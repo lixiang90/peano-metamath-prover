@@ -1,0 +1,17 @@
+{
+  "version": "pa-decisions-1",
+  "modes": ["original", "pair", "joint", "compare"],
+  "attempts_per_batch": 500,
+  "splits": {
+    "train": {"seeds": [4001, 4003], "count": 128},
+    "calibration": {"seeds": [4013], "count": 32},
+    "validation": {"seeds": [4019], "count": 48},
+    "test": {"seeds": [4021], "count": 64}
+  },
+  "min_depth": 3,
+  "max_train_per_shape": 4,
+  "expansions": 24,
+  "checks": 16000,
+  "save_fraction": 0.20,
+  "seed": 20261213
+}

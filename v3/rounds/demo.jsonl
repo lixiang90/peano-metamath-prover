@@ -1,0 +1,2 @@
+{"id":"d6eacfec58d2899c42e81904244d980d","observation":{"goal":"implies v0 v1","premises":["v2","iff iff v1 v0 v2"],"proved_intermediates":[],"variable_types":{"v0":"wff","v1":"wff","v2":"wff"},"disjoints":[]}}
+{"id":"4aad634ee32b077ddd7dffb34b0b4570","observation":{"goal":"forall v0 iff v1 v2 v3 v1 v2 v4","premises":["and = v5 v6 = v6 v7","implies = v5 v7 iff v3 v4"],"proved_intermediates":[],"variable_types":{"v0":"var","v1":"QUANT","v2":"var","v3":"wff","v4":"wff","v5":"var","v6":"term","v7":"term"},"disjoints":[["v0","v5"],["v0","v7"],["v2","v5"],["v2","v7"]]}}

@@ -1,0 +1,18 @@
+{
+  "version": "pa-decisions-2",
+  "exclude_pilot": true,
+  "modes": ["original", "pair", "joint", "compare"],
+  "attempts_per_batch": 600,
+  "splits": {
+    "train": {"seeds": [5003,5011,5021,5023,5039,5051], "count": 512},
+    "calibration": {"seeds": [5059], "count": 64},
+    "validation": {"seeds": [5077], "count": 64},
+    "test": {"seeds": [5081,5087], "count": 128}
+  },
+  "min_depth": 3,
+  "max_train_per_shape": 6,
+  "expansions": 24,
+  "checks": 16000,
+  "save_fraction": 0.20,
+  "seed": 50123
+}

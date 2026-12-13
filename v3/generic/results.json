@@ -1,0 +1,2983 @@
+{
+  "config": {
+    "head": "|-",
+    "steps": 500,
+    "seeds": [
+      101,
+      211,
+      307,
+      401,
+      503
+    ],
+    "sources": [
+      "peano-pa-plus",
+      "dependent-pi",
+      "miu",
+      "demo0",
+      "hol"
+    ],
+    "modes": [
+      "original",
+      "pair",
+      "joint",
+      "compare"
+    ],
+    "workers": 6,
+    "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+    "config": {
+      "max_tokens": 192,
+      "max_hypotheses": 8,
+      "max_variables": 16,
+      "max_proof_depth": 8,
+      "max_proof_labels": 4096,
+      "match_candidates": 24,
+      "match_budget": 4000,
+      "type_search_depth": 6,
+      "seed_assertions": 256,
+      "variables_per_type": 4,
+      "max_pool_nodes": 10000,
+      "instance_probability": 0.1,
+      "partial_premise_probability": 0.3,
+      "derived_rule_probability": 0.25
+    }
+  },
+  "modes": [
+    "original",
+    "pair",
+    "joint",
+    "compare",
+    "rigid",
+    "focus"
+  ],
+  "systems": {
+    "peano-pa-plus": {
+      "source_hash": "47c6db1b0c7cbb5545c0cac45d156fbcafc10d40086c4a40b801334975ad3fab",
+      "modes": {
+        "original": {
+          "attempts": 2500,
+          "generated": 288,
+          "judgments": 177,
+          "direct": {
+            "excluded": 60,
+            "possible": 100,
+            "unknown": 10,
+            "public": 7
+          },
+          "cuts": 22,
+          "per_seed": [
+            4,
+            5,
+            10,
+            1,
+            2
+          ],
+          "closed": 2,
+          "multiple_matches": 1,
+          "noncopy": 0,
+          "different_rules": 7,
+          "different_edges": 10,
+          "dominant_roots": [
+            [
+              "ax-mp",
+              11
+            ],
+            [
+              "alpha_2",
+              11
+            ]
+          ],
+          "depths": {
+            "3": 7,
+            "4": 12,
+            "5": 3
+          },
+          "median_public_tokens": 10.0,
+          "equal_n": 22,
+          "problem": {
+            "distinct": 19,
+            "expected": 19.0,
+            "effective": 17.29
+          },
+          "proof": {
+            "distinct": 18,
+            "expected": 18.0,
+            "effective": 16.13
+          },
+          "shape": {
+            "distinct": 13,
+            "expected": 13.0,
+            "effective": 8.64
+          },
+          "topology": {
+            "distinct": 13,
+            "expected": 13.0,
+            "effective": 8.64
+          },
+          "compressed": {
+            "distinct": 10,
+            "expected": 10.0,
+            "effective": 4.65
+          },
+          "generation_s": 9.695,
+          "generation_and_audit_s": 10.149,
+          "cuts_per_worker_second": 2.17,
+          "certificate_batches": {
+            "101": "c575b492c832317c4551c39346cc5df04617982932d3886bbb30707dae402393",
+            "211": "7bc0ba1082a9d42f48b24a33b9fa693b140d176985489ba5d6b034a2da703533",
+            "307": "8695108b251b1d22efb5faec7d0ec62dbf77193def905a28b8ce9af813a39fbd",
+            "401": "4478e03ccc89da12273b5d1b1b002f76e73cb650cf91fb4568f57bce970c906b",
+            "503": "dc2b9f55924ea73a818d8201a3a17759724dcd9fdf4591b11ced774b83108072"
+          }
+        },
+        "pair": {
+          "attempts": 2500,
+          "generated": 884,
+          "judgments": 766,
+          "direct": {
+            "excluded": 570,
+            "possible": 169,
+            "public": 7,
+            "unknown": 20
+          },
+          "cuts": 364,
+          "per_seed": [
+            50,
+            87,
+            76,
+            64,
+            87
+          ],
+          "closed": 26,
+          "multiple_matches": 76,
+          "noncopy": 5,
+          "different_rules": 29,
+          "different_edges": 52,
+          "dominant_roots": [
+            [
+              "ax-mp",
+              149
+            ],
+            [
+              "alpha_2",
+              110
+            ],
+            [
+              "alpha_1",
+              38
+            ],
+            [
+              "all_elim2",
+              37
+            ],
+            [
+              "all_elim3",
+              30
+            ]
+          ],
+          "depths": {
+            "3": 205,
+            "4": 122,
+            "5": 36,
+            "6": 1
+          },
+          "median_public_tokens": 24.0,
+          "equal_n": 22,
+          "problem": {
+            "distinct": 275,
+            "expected": 21.54,
+            "effective": 208.33
+          },
+          "proof": {
+            "distinct": 258,
+            "expected": 21.4,
+            "effective": 184.53
+          },
+          "shape": {
+            "distinct": 201,
+            "expected": 20.55,
+            "effective": 100.99
+          },
+          "topology": {
+            "distinct": 112,
+            "expected": 17.11,
+            "effective": 30.53
+          },
+          "compressed": {
+            "distinct": 155,
+            "expected": 19.45,
+            "effective": 61.86
+          },
+          "generation_s": 10.802,
+          "generation_and_audit_s": 11.89,
+          "cuts_per_worker_second": 30.61,
+          "certificate_batches": {
+            "101": "c0d121ac7461461cd4a9509949e4cd34da2e08f7e79a25998a3217b2a8719b41",
+            "211": "e426aec612603b9e5ebdddf0678849d6359c92eb4c72c3759e479c166edf1d7b",
+            "307": "621a7ba66cb96859bad85dea55fe65d28ba55b26ce9d93b2bd3da0707fbff97d",
+            "401": "b8590b7a5fe7c23ef18f46853110de9e23d307b99f6addade831fc2e3184d3b1",
+            "503": "942e78c5157d96007b6b09918b3e49327ba3c869dd68b427a545af9b2532d754"
+          }
+        },
+        "joint": {
+          "attempts": 2500,
+          "generated": 877,
+          "judgments": 772,
+          "direct": {
+            "excluded": 600,
+            "possible": 147,
+            "unknown": 23,
+            "public": 2
+          },
+          "cuts": 389,
+          "per_seed": [
+            73,
+            87,
+            68,
+            78,
+            83
+          ],
+          "closed": 27,
+          "multiple_matches": 54,
+          "noncopy": 4,
+          "different_rules": 30,
+          "different_edges": 54,
+          "dominant_roots": [
+            [
+              "ax-mp",
+              133
+            ],
+            [
+              "alpha_2",
+              110
+            ],
+            [
+              "alpha_1",
+              57
+            ],
+            [
+              "all_elim2",
+              49
+            ],
+            [
+              "all_elim3",
+              40
+            ]
+          ],
+          "depths": {
+            "3": 198,
+            "4": 146,
+            "5": 45
+          },
+          "median_public_tokens": 23,
+          "equal_n": 22,
+          "problem": {
+            "distinct": 312,
+            "expected": 21.67,
+            "effective": 247.66
+          },
+          "proof": {
+            "distinct": 285,
+            "expected": 21.52,
+            "effective": 212.83
+          },
+          "shape": {
+            "distinct": 208,
+            "expected": 20.66,
+            "effective": 113.69
+          },
+          "topology": {
+            "distinct": 115,
+            "expected": 16.41,
+            "effective": 26.31
+          },
+          "compressed": {
+            "distinct": 164,
+            "expected": 19.63,
+            "effective": 70.09
+          },
+          "generation_s": 12.336,
+          "generation_and_audit_s": 13.468,
+          "cuts_per_worker_second": 28.88,
+          "certificate_batches": {
+            "101": "a448cb8e19594c3898e6d2e04a544bc65cb5f3486caca753f988a7f26dd5c5d7",
+            "211": "272ecce1ac107a1163a4e0f0e2a040c8489687ed99b0b0b5358589f45265618d",
+            "307": "341b2fdcd67cea7bedefcd1529417f6153425ed03724933bd19cca9005600095",
+            "401": "80e4d78063414a11412d42ffd9cf8588b71663f7cf5fe1e024a3c8fc5b3a3b3b",
+            "503": "f079c75b4379ad7e16d28d7eef63ee3401f89fad0d18ab9fa3fd70a0f89fb7cf"
+          }
+        },
+        "compare": {
+          "attempts": 2500,
+          "generated": 1015,
+          "judgments": 887,
+          "direct": {
+            "excluded": 693,
+            "possible": 178,
+            "unknown": 16
+          },
+          "cuts": 452,
+          "per_seed": [
+            97,
+            90,
+            91,
+            86,
+            88
+          ],
+          "closed": 54,
+          "multiple_matches": 48,
+          "noncopy": 6,
+          "different_rules": 33,
+          "different_edges": 57,
+          "dominant_roots": [
+            [
+              "ax-mp",
+              170
+            ],
+            [
+              "alpha_2",
+              170
+            ],
+            [
+              "alpha_1",
+              49
+            ],
+            [
+              "all_elim3",
+              33
+            ],
+            [
+              "all_elim2",
+              30
+            ]
+          ],
+          "depths": {
+            "3": 207,
+            "4": 157,
+            "5": 77,
+            "6": 11
+          },
+          "median_public_tokens": 23.5,
+          "equal_n": 22,
+          "problem": {
+            "distinct": 334,
+            "expected": 21.58,
+            "effective": 244.38
+          },
+          "proof": {
+            "distinct": 320,
+            "expected": 21.5,
+            "effective": 226.5
+          },
+          "shape": {
+            "distinct": 217,
+            "expected": 20.63,
+            "effective": 114.91
+          },
+          "topology": {
+            "distinct": 113,
+            "expected": 16.51,
+            "effective": 27.81
+          },
+          "compressed": {
+            "distinct": 152,
+            "expected": 18.87,
+            "effective": 51.59
+          },
+          "generation_s": 21.2,
+          "generation_and_audit_s": 22.257,
+          "cuts_per_worker_second": 20.31,
+          "certificate_batches": {
+            "101": "350a6765d3301bf88ef068a5429259e5e743307e279cc4e28fc3bc2ff46e59f1",
+            "211": "e6b134689703d32dfbba8a9e63140b8b045bfef24ed3132046ffd573d64da904",
+            "307": "d40150fc18f303822c1faa1723776a39f426861a6ce74f66bd66a995d29a7202",
+            "401": "f425b2a7fd609793aec5396a01de3b9bcebcf4f7034825d52a96422fe848c8e9",
+            "503": "ad55115d6644031c4a35ab2bb9131b0f66243be4a4cf8a85b3296db87e813b75"
+          }
+        },
+        "rigid": {
+          "attempts": 2500,
+          "generated": 1023,
+          "judgments": 929,
+          "direct": {
+            "excluded": 473,
+            "possible": 426,
+            "unknown": 27,
+            "public": 3
+          },
+          "cuts": 158,
+          "per_seed": [
+            34,
+            30,
+            27,
+            45,
+            22
+          ],
+          "closed": 36,
+          "multiple_matches": 4,
+          "noncopy": 2,
+          "different_rules": 24,
+          "different_edges": 45,
+          "dominant_roots": [
+            [
+              "ax-mp",
+              86
+            ],
+            [
+              "alpha_2",
+              72
+            ]
+          ],
+          "depths": {
+            "3": 95,
+            "4": 46,
+            "5": 13,
+            "6": 4
+          },
+          "median_public_tokens": 14.0,
+          "equal_n": 22,
+          "problem": {
+            "distinct": 111,
+            "expected": 20.81,
+            "effective": 85.49
+          },
+          "proof": {
+            "distinct": 107,
+            "expected": 20.68,
+            "effective": 81.05
+          },
+          "shape": {
+            "distinct": 66,
+            "expected": 16.71,
+            "effective": 23.46
+          },
+          "topology": {
+            "distinct": 46,
+            "expected": 14.7,
+            "effective": 18.12
+          },
+          "compressed": {
+            "distinct": 40,
+            "expected": 13.29,
+            "effective": 12.26
+          },
+          "generation_s": 5.608,
+          "generation_and_audit_s": 7.313,
+          "cuts_per_worker_second": 21.61,
+          "certificate_batches": {
+            "101": "ad5ac050c34e62968bfbfecc7d0f8771d191be074bbc3e3eac8709fdad769192",
+            "211": "c503a0683022b761f854db241287829213856ac0e4c8df442804902501c1fc65",
+            "307": "9c0d8573eb92183bb3628f91129ed0310d94e3df4b43b45be24efc40953de92c",
+            "401": "576841398931a51b158a58a7061eb692e70794d3af194dd2b12dab91d0465628",
+            "503": "8fd2db53625d104c6b52879a22c64ebc38e4fdfe2afc87a7ab710ba40dc72a25"
+          }
+        },
+        "focus": {
+          "attempts": 2500,
+          "generated": 1021,
+          "judgments": 900,
+          "direct": {
+            "excluded": 724,
+            "possible": 164,
+            "unknown": 12
+          },
+          "cuts": 479,
+          "per_seed": [
+            97,
+            85,
+            94,
+            92,
+            111
+          ],
+          "closed": 60,
+          "multiple_matches": 37,
+          "noncopy": 8,
+          "different_rules": 32,
+          "different_edges": 54,
+          "dominant_roots": [
+            [
+              "alpha_2",
+              176
+            ],
+            [
+              "ax-mp",
+              155
+            ],
+            [
+              "alpha_1",
+              61
+            ],
+            [
+              "all_elim3",
+              46
+            ],
+            [
+              "all_elim2",
+              41
+            ]
+          ],
+          "depths": {
+            "3": 226,
+            "4": 163,
+            "5": 87,
+            "6": 3
+          },
+          "median_public_tokens": 20,
+          "equal_n": 22,
+          "problem": {
+            "distinct": 344,
+            "expected": 21.61,
+            "effective": 261.62
+          },
+          "proof": {
+            "distinct": 327,
+            "expected": 21.56,
+            "effective": 249.66
+          },
+          "shape": {
+            "distinct": 199,
+            "expected": 20.37,
+            "effective": 102.29
+          },
+          "topology": {
+            "distinct": 96,
+            "expected": 15.97,
+            "effective": 24.99
+          },
+          "compressed": {
+            "distinct": 136,
+            "expected": 18.8,
+            "effective": 53.62
+          },
+          "generation_s": 20.848,
+          "generation_and_audit_s": 21.801,
+          "cuts_per_worker_second": 21.97,
+          "certificate_batches": {
+            "101": "dafec6e621be4ece9c222cfd016a5fc7c85e9a52b553548ef44d0f26aba12dd1",
+            "211": "1c471a8a4cc8bad366818f451c79d53a5cc8471657139ace38983bde861ae05d",
+            "307": "4c04865fde4830fbe03146747a02df33dd45aa10f256f6a397e4cb507256c9f7",
+            "401": "172c89011502d9fa1e99b2c7c5431e3503ba59747c95b00f00ff04fbfacde291",
+            "503": "74187e48aba6e6f8cfac61398912c126ec80b5a168036936f18c3b56b45c21da"
+          }
+        }
+      },
+      "archive": {
+        "examples": 331,
+        "root_counts": {
+          "ax-mp": 257,
+          "alpha_2": 60,
+          "alpha_1": 12,
+          "all_elim3": 1,
+          "all_elim2": 1
+        },
+        "roles": 13,
+        "largest_role_count": 167,
+        "effective_roles": 3.23,
+        "noncopy": 12,
+        "topologies": 265,
+        "sha256": "22e9d872234a91a34750d33bbfd592de051a87b59e194159e3f99f9ac471dbba",
+        "balanced": {
+          "examples": 98,
+          "root_counts": {
+            "all_elim2": 10,
+            "all_elim3": 11,
+            "alpha_1": 13,
+            "ax-mp": 40,
+            "alpha_2": 24
+          },
+          "roles": 20,
+          "largest_role_count": 8,
+          "effective_roles": 15.1,
+          "noncopy": 9,
+          "topologies": 66,
+          "sha256": "1b319360428d0f1d93367314677e6235fb3a7c3b082b4bd241186e5d616f2b21"
+        }
+      }
+    },
+    "dependent-pi": {
+      "source_hash": "501978ad2b33524d021531254888f428d0d6bb8f5ded50cbdb010255c4a37795",
+      "modes": {
+        "original": {
+          "attempts": 2500,
+          "generated": 400,
+          "judgments": 373,
+          "direct": {
+            "excluded": 368,
+            "possible": 5
+          },
+          "cuts": 293,
+          "per_seed": [
+            62,
+            55,
+            49,
+            70,
+            57
+          ],
+          "closed": 0,
+          "multiple_matches": 0,
+          "noncopy": 0,
+          "different_rules": 9,
+          "different_edges": 9,
+          "dominant_roots": [
+            [
+              "pi-app",
+              171
+            ],
+            [
+              "pi-form",
+              122
+            ]
+          ],
+          "depths": {
+            "3": 73,
+            "4": 91,
+            "5": 77,
+            "6": 33,
+            "7": 16,
+            "8": 3
+          },
+          "median_public_tokens": 50,
+          "equal_n": 229,
+          "problem": {
+            "distinct": 264,
+            "expected": 210.33,
+            "effective": 233.92
+          },
+          "proof": {
+            "distinct": 43,
+            "expected": 41.57,
+            "effective": 27.86
+          },
+          "shape": {
+            "distinct": 35,
+            "expected": 33.69,
+            "effective": 21.42
+          },
+          "topology": {
+            "distinct": 31,
+            "expected": 29.73,
+            "effective": 18.7
+          },
+          "compressed": {
+            "distinct": 35,
+            "expected": 33.69,
+            "effective": 21.42
+          },
+          "generation_s": 3.517,
+          "generation_and_audit_s": 3.764,
+          "cuts_per_worker_second": 77.83,
+          "certificate_batches": {
+            "101": "7920a3a47966227ef26468128e707f93f9274917a71a15613e41333d2006ddc8",
+            "211": "451d974f89d2b1d7bca5048986e9b7492b9ce84b427c2311930ccd7480d9d441",
+            "307": "5d8e8253dcba280dc4681298a45e31e35f24784dc051e8f23ac5a4de4eb441e4",
+            "401": "41840fa56d59c4c9f4294fe7e192d27d79e6bda9273a52cb51f95099a54c31f8",
+            "503": "3421b625cd79c26817d8618341ad06088f12bd8cb90012620b55a25c067acd84"
+          }
+        },
+        "pair": {
+          "attempts": 2500,
+          "generated": 355,
+          "judgments": 325,
+          "direct": {
+            "possible": 5,
+            "excluded": 320
+          },
+          "cuts": 229,
+          "per_seed": [
+            35,
+            46,
+            48,
+            52,
+            48
+          ],
+          "closed": 0,
+          "multiple_matches": 0,
+          "noncopy": 0,
+          "different_rules": 9,
+          "different_edges": 9,
+          "dominant_roots": [
+            [
+              "pi-form",
+              157
+            ],
+            [
+              "pi-app",
+              72
+            ]
+          ],
+          "depths": {
+            "3": 42,
+            "4": 51,
+            "5": 45,
+            "6": 51,
+            "7": 35,
+            "8": 5
+          },
+          "median_public_tokens": 56,
+          "equal_n": 229,
+          "problem": {
+            "distinct": 197,
+            "expected": 197.0,
+            "effective": 150.26
+          },
+          "proof": {
+            "distinct": 37,
+            "expected": 37.0,
+            "effective": 27.59
+          },
+          "shape": {
+            "distinct": 30,
+            "expected": 30.0,
+            "effective": 24.72
+          },
+          "topology": {
+            "distinct": 28,
+            "expected": 28.0,
+            "effective": 23.05
+          },
+          "compressed": {
+            "distinct": 30,
+            "expected": 30.0,
+            "effective": 24.72
+          },
+          "generation_s": 11.516,
+          "generation_and_audit_s": 11.692,
+          "cuts_per_worker_second": 19.59,
+          "certificate_batches": {
+            "101": "584c29485b0728437a546dd547847952496574fecd56d554efb54a0f106bf3e2",
+            "211": "f822d52f281869d924ef87464eb24b724957fd40d72310cf9c46ae7060b9f60e",
+            "307": "44e5a84d63c44d6aedb4b3649565a8ac3dbcce5eaf811f91eacb31935cc616c8",
+            "401": "1d822c1dc2fe1ca83115d7c3ad0698bcb15030fb9794e54d6e11c266ada02975",
+            "503": "79333d44786d722726fcf96b72b03e36b27e85365cfd3fa28665872bdffe5098"
+          }
+        },
+        "joint": {
+          "attempts": 2500,
+          "generated": 355,
+          "judgments": 325,
+          "direct": {
+            "possible": 5,
+            "excluded": 320
+          },
+          "cuts": 229,
+          "per_seed": [
+            35,
+            46,
+            48,
+            52,
+            48
+          ],
+          "closed": 0,
+          "multiple_matches": 0,
+          "noncopy": 0,
+          "different_rules": 9,
+          "different_edges": 9,
+          "dominant_roots": [
+            [
+              "pi-form",
+              157
+            ],
+            [
+              "pi-app",
+              72
+            ]
+          ],
+          "depths": {
+            "3": 42,
+            "4": 51,
+            "5": 45,
+            "6": 51,
+            "7": 35,
+            "8": 5
+          },
+          "median_public_tokens": 56,
+          "equal_n": 229,
+          "problem": {
+            "distinct": 197,
+            "expected": 197.0,
+            "effective": 150.26
+          },
+          "proof": {
+            "distinct": 37,
+            "expected": 37.0,
+            "effective": 27.59
+          },
+          "shape": {
+            "distinct": 30,
+            "expected": 30.0,
+            "effective": 24.72
+          },
+          "topology": {
+            "distinct": 28,
+            "expected": 28.0,
+            "effective": 23.05
+          },
+          "compressed": {
+            "distinct": 30,
+            "expected": 30.0,
+            "effective": 24.72
+          },
+          "generation_s": 11.473,
+          "generation_and_audit_s": 11.636,
+          "cuts_per_worker_second": 19.68,
+          "certificate_batches": {
+            "101": "584c29485b0728437a546dd547847952496574fecd56d554efb54a0f106bf3e2",
+            "211": "f822d52f281869d924ef87464eb24b724957fd40d72310cf9c46ae7060b9f60e",
+            "307": "44e5a84d63c44d6aedb4b3649565a8ac3dbcce5eaf811f91eacb31935cc616c8",
+            "401": "1d822c1dc2fe1ca83115d7c3ad0698bcb15030fb9794e54d6e11c266ada02975",
+            "503": "79333d44786d722726fcf96b72b03e36b27e85365cfd3fa28665872bdffe5098"
+          }
+        },
+        "compare": {
+          "attempts": 2500,
+          "generated": 593,
+          "judgments": 570,
+          "direct": {
+            "excluded": 564,
+            "possible": 6
+          },
+          "cuts": 460,
+          "per_seed": [
+            105,
+            89,
+            85,
+            86,
+            95
+          ],
+          "closed": 0,
+          "multiple_matches": 0,
+          "noncopy": 0,
+          "different_rules": 9,
+          "different_edges": 9,
+          "dominant_roots": [
+            [
+              "pi-form",
+              245
+            ],
+            [
+              "pi-app",
+              215
+            ]
+          ],
+          "depths": {
+            "3": 57,
+            "4": 99,
+            "5": 103,
+            "6": 89,
+            "7": 88,
+            "8": 24
+          },
+          "median_public_tokens": 60.0,
+          "equal_n": 229,
+          "problem": {
+            "distinct": 396,
+            "expected": 208.99,
+            "effective": 316.77
+          },
+          "proof": {
+            "distinct": 50,
+            "expected": 47.39,
+            "effective": 32.44
+          },
+          "shape": {
+            "distinct": 41,
+            "expected": 39.43,
+            "effective": 29.7
+          },
+          "topology": {
+            "distinct": 36,
+            "expected": 34.5,
+            "effective": 22.36
+          },
+          "compressed": {
+            "distinct": 41,
+            "expected": 39.43,
+            "effective": 29.7
+          },
+          "generation_s": 14.239,
+          "generation_and_audit_s": 14.63,
+          "cuts_per_worker_second": 31.44,
+          "certificate_batches": {
+            "101": "9dbedaa91d8d0c909517da6d08d556df591f641624547e9a109421656a4c4116",
+            "211": "310779babfc9303c6d33872b27dd880040475342bf3fcb9475fcde9772267319",
+            "307": "b541461203d5a272d6105505ae31e0391e8ddebb7ea454c755593e24bbcaf5b9",
+            "401": "3d16517686df8403751b3eb7949580021adbad2f0eae4b99d70a5886b6a3462a",
+            "503": "9396c395f10e7409384ecb7de9c7d0050912448a3e2b94c2f87d2585e3401dfe"
+          }
+        },
+        "rigid": {
+          "attempts": 2500,
+          "generated": 498,
+          "judgments": 466,
+          "direct": {
+            "excluded": 460,
+            "possible": 5,
+            "unknown": 1
+          },
+          "cuts": 360,
+          "per_seed": [
+            64,
+            80,
+            73,
+            78,
+            65
+          ],
+          "closed": 0,
+          "multiple_matches": 0,
+          "noncopy": 0,
+          "different_rules": 9,
+          "different_edges": 9,
+          "dominant_roots": [
+            [
+              "pi-app",
+              182
+            ],
+            [
+              "pi-form",
+              178
+            ]
+          ],
+          "depths": {
+            "3": 54,
+            "4": 79,
+            "5": 74,
+            "6": 80,
+            "7": 56,
+            "8": 17
+          },
+          "median_public_tokens": 64.0,
+          "equal_n": 229,
+          "problem": {
+            "distinct": 311,
+            "expected": 206.07,
+            "effective": 252.14
+          },
+          "proof": {
+            "distinct": 50,
+            "expected": 47.49,
+            "effective": 34.36
+          },
+          "shape": {
+            "distinct": 40,
+            "expected": 39.23,
+            "effective": 31.47
+          },
+          "topology": {
+            "distinct": 35,
+            "expected": 34.38,
+            "effective": 28.31
+          },
+          "compressed": {
+            "distinct": 40,
+            "expected": 39.23,
+            "effective": 31.47
+          },
+          "generation_s": 2.141,
+          "generation_and_audit_s": 2.5,
+          "cuts_per_worker_second": 144.01,
+          "certificate_batches": {
+            "101": "7e51c6df0a12c68309478754d01acbc72fc7d5a63142842da8f9279a44af2477",
+            "211": "86d0d23c5c6fb47b1ee77e493d972fd2942abfba2c007779f59c246f177a8929",
+            "307": "f7541658a4aaef1b85bd0405aba470b2becfcbe2e2c21d3c1dba49150f0affe1",
+            "401": "b36c0a2e9f69f7a5ca3c25557684fc4212348a8e4311f992e0487a2b348ba32b",
+            "503": "615fbd019ef11c107a6e88bcc6bc301784a5ce56f7cf414a6c3cb2c28dba6d18"
+          }
+        },
+        "focus": {
+          "attempts": 2500,
+          "generated": 581,
+          "judgments": 553,
+          "direct": {
+            "excluded": 548,
+            "possible": 5
+          },
+          "cuts": 419,
+          "per_seed": [
+            81,
+            84,
+            80,
+            80,
+            94
+          ],
+          "closed": 0,
+          "multiple_matches": 0,
+          "noncopy": 0,
+          "different_rules": 9,
+          "different_edges": 9,
+          "dominant_roots": [
+            [
+              "pi-form",
+              242
+            ],
+            [
+              "pi-app",
+              177
+            ]
+          ],
+          "depths": {
+            "3": 80,
+            "4": 76,
+            "5": 86,
+            "6": 85,
+            "7": 71,
+            "8": 21
+          },
+          "median_public_tokens": 56,
+          "equal_n": 229,
+          "problem": {
+            "distinct": 362,
+            "expected": 207.76,
+            "effective": 285.47
+          },
+          "proof": {
+            "distinct": 49,
+            "expected": 46.72,
+            "effective": 36.58
+          },
+          "shape": {
+            "distinct": 39,
+            "expected": 37.48,
+            "effective": 28.38
+          },
+          "topology": {
+            "distinct": 34,
+            "expected": 33.26,
+            "effective": 26.62
+          },
+          "compressed": {
+            "distinct": 39,
+            "expected": 37.48,
+            "effective": 28.38
+          },
+          "generation_s": 11.846,
+          "generation_and_audit_s": 12.168,
+          "cuts_per_worker_second": 34.44,
+          "certificate_batches": {
+            "101": "b4680f907dede42fc6c47f13c63eaa241802e2db4df254669b1a1343cefae156",
+            "211": "c980be35836300d11b0a12ef15118f3c9be934db1e3aef02dc4d4077f0b327bf",
+            "307": "1a8d41a69e6f41290f381ab7eb073e59ca2980a9ac38a0d381f2471d8d39b376",
+            "401": "42ae921942428c8e9c828608da6892302b79c56c21f3d96ef8b999c01d1579e1",
+            "503": "76952d5b2e6492e9dadc3e93cdb4de94a2209e1a024492a99228bc8d5198c1e5"
+          }
+        }
+      },
+      "archive": {
+        "examples": 42,
+        "root_counts": {
+          "pi-form": 21,
+          "pi-app": 21
+        },
+        "roles": 2,
+        "largest_role_count": 21,
+        "effective_roles": 2.0,
+        "noncopy": 0,
+        "topologies": 37,
+        "sha256": "8169107680c233b3dd99c53d18c3f7bfa4b6fc5b822579fee2c4a236edcddf13",
+        "balanced": {
+          "examples": 16,
+          "root_counts": {
+            "pi-app": 8,
+            "pi-form": 8
+          },
+          "roles": 2,
+          "largest_role_count": 8,
+          "effective_roles": 2.0,
+          "noncopy": 0,
+          "topologies": 14,
+          "sha256": "ed6bc1295afdef1f66450e630e8c7c3f2cdc723955f2bf3bf072796dfffba735"
+        }
+      }
+    },
+    "miu": {
+      "source_hash": "c4502a8385c9f135a66c92c06c7035348d58860f7225898049571ede60c30b4b",
+      "modes": {
+        "original": {
+          "attempts": 2500,
+          "generated": 216,
+          "judgments": 190,
+          "direct": {
+            "excluded": 190
+          },
+          "cuts": 162,
+          "per_seed": [
+            40,
+            31,
+            12,
+            35,
+            44
+          ],
+          "closed": 147,
+          "multiple_matches": 0,
+          "noncopy": 0,
+          "different_rules": 6,
+          "different_edges": 14,
+          "dominant_roots": [
+            [
+              "II",
+              90
+            ],
+            [
+              "III",
+              39
+            ],
+            [
+              "I_",
+              20
+            ],
+            [
+              "IV",
+              13
+            ]
+          ],
+          "depths": {
+            "3": 20,
+            "4": 42,
+            "5": 41,
+            "6": 39,
+            "7": 20
+          },
+          "median_public_tokens": 10.0,
+          "equal_n": 162,
+          "problem": {
+            "distinct": 73,
+            "expected": 73.0,
+            "effective": 54.22
+          },
+          "proof": {
+            "distinct": 55,
+            "expected": 55.0,
+            "effective": 41.53
+          },
+          "shape": {
+            "distinct": 53,
+            "expected": 53.0,
+            "effective": 40.25
+          },
+          "topology": {
+            "distinct": 10,
+            "expected": 10.0,
+            "effective": 5.45
+          },
+          "compressed": {
+            "distinct": 22,
+            "expected": 22.0,
+            "effective": 15.12
+          },
+          "generation_s": 2.924,
+          "generation_and_audit_s": 2.994,
+          "cuts_per_worker_second": 54.1,
+          "certificate_batches": {
+            "101": "bdf3052a31891eb2b0b748b86e98046f5c406904d8a977dba4bd3deb10bc80ce",
+            "211": "dc7c9fa8a95136c46f3b7ed2e36ad55e5ae124bed6f43d703ffb75214ceacb18",
+            "307": "b275fdacd2c46e73e7e6eab07a7245e62a73b31e67ac6cc5dda442d1629b1570",
+            "401": "d730873c2cd8575801f43603f2b65068d6b4493b1f168c174b13a72536a97934",
+            "503": "06e307e5d57a3b40a8dd1a54b193e680bccc8a673eaaca625f943c5d013ce59b"
+          }
+        },
+        "pair": {
+          "attempts": 2500,
+          "generated": 510,
+          "judgments": 484,
+          "direct": {
+            "excluded": 462,
+            "possible": 15,
+            "public": 7
+          },
+          "cuts": 312,
+          "per_seed": [
+            44,
+            62,
+            71,
+            59,
+            76
+          ],
+          "closed": 44,
+          "multiple_matches": 0,
+          "noncopy": 0,
+          "different_rules": 6,
+          "different_edges": 18,
+          "dominant_roots": [
+            [
+              "II",
+              106
+            ],
+            [
+              "IV",
+              77
+            ],
+            [
+              "III",
+              71
+            ],
+            [
+              "I_",
+              58
+            ]
+          ],
+          "depths": {
+            "3": 193,
+            "4": 88,
+            "5": 26,
+            "6": 5
+          },
+          "median_public_tokens": 11.0,
+          "equal_n": 162,
+          "problem": {
+            "distinct": 161,
+            "expected": 111.88,
+            "effective": 123.22
+          },
+          "proof": {
+            "distinct": 101,
+            "expected": 79.13,
+            "effective": 61.53
+          },
+          "shape": {
+            "distinct": 101,
+            "expected": 79.13,
+            "effective": 61.53
+          },
+          "topology": {
+            "distinct": 7,
+            "expected": 6.97,
+            "effective": 2.51
+          },
+          "compressed": {
+            "distinct": 63,
+            "expected": 54.56,
+            "effective": 39.19
+          },
+          "generation_s": 0.773,
+          "generation_and_audit_s": 0.916,
+          "cuts_per_worker_second": 340.72,
+          "certificate_batches": {
+            "101": "1b47f8893fc054ba92ce15877d367d85f1b963f54d9471c34d3a402618992888",
+            "211": "822f049de7d28185c34601d02b6c03354a9af35b2a897ecfe2a1eb9bef9902d8",
+            "307": "ed9a8abda68c64d8b04ebe626babb11e5e16080ace90ecd267ad139bb5e99656",
+            "401": "6745f4801da284994a57b10877ab1216683eb9441ab5630828037eb1037902d9",
+            "503": "35ca23002042273cc4b8d1365b6e97679445dccc328c45e3d56184a38a5fcab9"
+          }
+        },
+        "joint": {
+          "attempts": 2500,
+          "generated": 510,
+          "judgments": 484,
+          "direct": {
+            "excluded": 462,
+            "possible": 15,
+            "public": 7
+          },
+          "cuts": 312,
+          "per_seed": [
+            44,
+            62,
+            71,
+            59,
+            76
+          ],
+          "closed": 44,
+          "multiple_matches": 0,
+          "noncopy": 0,
+          "different_rules": 6,
+          "different_edges": 18,
+          "dominant_roots": [
+            [
+              "II",
+              106
+            ],
+            [
+              "IV",
+              77
+            ],
+            [
+              "III",
+              71
+            ],
+            [
+              "I_",
+              58
+            ]
+          ],
+          "depths": {
+            "3": 193,
+            "4": 88,
+            "5": 26,
+            "6": 5
+          },
+          "median_public_tokens": 11.0,
+          "equal_n": 162,
+          "problem": {
+            "distinct": 161,
+            "expected": 111.88,
+            "effective": 123.22
+          },
+          "proof": {
+            "distinct": 101,
+            "expected": 79.13,
+            "effective": 61.53
+          },
+          "shape": {
+            "distinct": 101,
+            "expected": 79.13,
+            "effective": 61.53
+          },
+          "topology": {
+            "distinct": 7,
+            "expected": 6.97,
+            "effective": 2.51
+          },
+          "compressed": {
+            "distinct": 63,
+            "expected": 54.56,
+            "effective": 39.19
+          },
+          "generation_s": 0.784,
+          "generation_and_audit_s": 0.905,
+          "cuts_per_worker_second": 344.68,
+          "certificate_batches": {
+            "101": "1b47f8893fc054ba92ce15877d367d85f1b963f54d9471c34d3a402618992888",
+            "211": "822f049de7d28185c34601d02b6c03354a9af35b2a897ecfe2a1eb9bef9902d8",
+            "307": "ed9a8abda68c64d8b04ebe626babb11e5e16080ace90ecd267ad139bb5e99656",
+            "401": "6745f4801da284994a57b10877ab1216683eb9441ab5630828037eb1037902d9",
+            "503": "35ca23002042273cc4b8d1365b6e97679445dccc328c45e3d56184a38a5fcab9"
+          }
+        },
+        "compare": {
+          "attempts": 2500,
+          "generated": 755,
+          "judgments": 733,
+          "direct": {
+            "excluded": 712,
+            "possible": 21
+          },
+          "cuts": 528,
+          "per_seed": [
+            103,
+            103,
+            124,
+            99,
+            99
+          ],
+          "closed": 118,
+          "multiple_matches": 0,
+          "noncopy": 0,
+          "different_rules": 6,
+          "different_edges": 18,
+          "dominant_roots": [
+            [
+              "II",
+              177
+            ],
+            [
+              "III",
+              133
+            ],
+            [
+              "IV",
+              114
+            ],
+            [
+              "I_",
+              104
+            ]
+          ],
+          "depths": {
+            "3": 293,
+            "4": 138,
+            "5": 57,
+            "6": 37,
+            "7": 3
+          },
+          "median_public_tokens": 11.0,
+          "equal_n": 162,
+          "problem": {
+            "distinct": 214,
+            "expected": 117.31,
+            "effective": 164.77
+          },
+          "proof": {
+            "distinct": 116,
+            "expected": 80.98,
+            "effective": 72.11
+          },
+          "shape": {
+            "distinct": 116,
+            "expected": 80.98,
+            "effective": 72.11
+          },
+          "topology": {
+            "distinct": 9,
+            "expected": 8.19,
+            "effective": 3.03
+          },
+          "compressed": {
+            "distinct": 69,
+            "expected": 55.95,
+            "effective": 42.37
+          },
+          "generation_s": 1.754,
+          "generation_and_audit_s": 1.936,
+          "cuts_per_worker_second": 272.67,
+          "certificate_batches": {
+            "101": "c4038dac2e5a40cac9f6fa887eaebe29c1353ecc89eeae1c1562a47c3264cf0b",
+            "211": "838468eacb655185f9c1e9fc2688a403b85690ea8cc51aad717448d8a3ce84f3",
+            "307": "6938531023758aff364bfc7cd8735c4d6a76c3f97a60f311b5674a2c8e7d1ca2",
+            "401": "b6dcf5aeb6de00206a9db999bf98299c8bcfc5d44fc820f3fc0211d78b58518d",
+            "503": "5d900debcb8d296662413c07718bf335f281181599621067badc62fc4d178566"
+          }
+        },
+        "rigid": {
+          "attempts": 2500,
+          "generated": 255,
+          "judgments": 231,
+          "direct": {
+            "excluded": 231
+          },
+          "cuts": 194,
+          "per_seed": [
+            45,
+            42,
+            29,
+            39,
+            39
+          ],
+          "closed": 187,
+          "multiple_matches": 0,
+          "noncopy": 0,
+          "different_rules": 6,
+          "different_edges": 15,
+          "dominant_roots": [
+            [
+              "II",
+              99
+            ],
+            [
+              "III",
+              58
+            ],
+            [
+              "I_",
+              32
+            ],
+            [
+              "IV",
+              5
+            ]
+          ],
+          "depths": {
+            "3": 18,
+            "4": 37,
+            "5": 55,
+            "6": 72,
+            "7": 12
+          },
+          "median_public_tokens": 8.0,
+          "equal_n": 162,
+          "problem": {
+            "distinct": 59,
+            "expected": 57.39,
+            "effective": 51.28
+          },
+          "proof": {
+            "distinct": 42,
+            "expected": 40.68,
+            "effective": 22.59
+          },
+          "shape": {
+            "distinct": 42,
+            "expected": 40.68,
+            "effective": 22.59
+          },
+          "topology": {
+            "distinct": 9,
+            "expected": 8.64,
+            "effective": 4.03
+          },
+          "compressed": {
+            "distinct": 18,
+            "expected": 17.66,
+            "effective": 9.57
+          },
+          "generation_s": 0.646,
+          "generation_and_audit_s": 0.75,
+          "cuts_per_worker_second": 258.8,
+          "certificate_batches": {
+            "101": "efc2c49e53c72cfafbbaa85ab25763c975ee0328e1d238e9f1c37633d7707980",
+            "211": "e6308eebf44d1c406721835b03cac47605036a5d1e3f132dfaa7fb9cf439e003",
+            "307": "2e0cb8770cae0f4272d92bd9ef37d50cd8fa0a5441729a0eed94867a34440808",
+            "401": "eab5e5e9f518fb96f5f2015263ba78d5ddeb464f40cd8e37033c18d6e74f980e",
+            "503": "64eb02d94fb8a9298e39ea0abae80d341565e0bd1c2121cc08188844518fff41"
+          }
+        },
+        "focus": {
+          "attempts": 2500,
+          "generated": 755,
+          "judgments": 733,
+          "direct": {
+            "excluded": 712,
+            "possible": 21
+          },
+          "cuts": 528,
+          "per_seed": [
+            103,
+            103,
+            124,
+            99,
+            99
+          ],
+          "closed": 118,
+          "multiple_matches": 0,
+          "noncopy": 0,
+          "different_rules": 6,
+          "different_edges": 18,
+          "dominant_roots": [
+            [
+              "II",
+              177
+            ],
+            [
+              "III",
+              133
+            ],
+            [
+              "IV",
+              114
+            ],
+            [
+              "I_",
+              104
+            ]
+          ],
+          "depths": {
+            "3": 293,
+            "4": 138,
+            "5": 57,
+            "6": 37,
+            "7": 3
+          },
+          "median_public_tokens": 11.0,
+          "equal_n": 162,
+          "problem": {
+            "distinct": 214,
+            "expected": 117.31,
+            "effective": 164.77
+          },
+          "proof": {
+            "distinct": 116,
+            "expected": 80.98,
+            "effective": 72.11
+          },
+          "shape": {
+            "distinct": 116,
+            "expected": 80.98,
+            "effective": 72.11
+          },
+          "topology": {
+            "distinct": 9,
+            "expected": 8.19,
+            "effective": 3.03
+          },
+          "compressed": {
+            "distinct": 69,
+            "expected": 55.95,
+            "effective": 42.37
+          },
+          "generation_s": 1.785,
+          "generation_and_audit_s": 1.947,
+          "cuts_per_worker_second": 271.2,
+          "certificate_batches": {
+            "101": "c4038dac2e5a40cac9f6fa887eaebe29c1353ecc89eeae1c1562a47c3264cf0b",
+            "211": "838468eacb655185f9c1e9fc2688a403b85690ea8cc51aad717448d8a3ce84f3",
+            "307": "6938531023758aff364bfc7cd8735c4d6a76c3f97a60f311b5674a2c8e7d1ca2",
+            "401": "b6dcf5aeb6de00206a9db999bf98299c8bcfc5d44fc820f3fc0211d78b58518d",
+            "503": "5d900debcb8d296662413c07718bf335f281181599621067badc62fc4d178566"
+          }
+        }
+      },
+      "archive": {
+        "examples": 19,
+        "root_counts": {
+          "IV": 7,
+          "III": 5,
+          "I_": 2,
+          "II": 5
+        },
+        "roles": 11,
+        "largest_role_count": 4,
+        "effective_roles": 8.8,
+        "noncopy": 0,
+        "topologies": 10,
+        "sha256": "9a9cf804071a162e0f5ecf07d3cf46549f26911d418bd81cc92413e8f6a5a487",
+        "balanced": {
+          "examples": 19,
+          "root_counts": {
+            "IV": 4,
+            "II": 8,
+            "III": 4,
+            "I_": 3
+          },
+          "roles": 15,
+          "largest_role_count": 3,
+          "effective_roles": 12.45,
+          "noncopy": 0,
+          "topologies": 10,
+          "sha256": "23cae5cc9f6f6a3d136f7b2e31770639c0ca49cdcf55d6a673338941a77edd3a"
+        }
+      }
+    },
+    "demo0": {
+      "source_hash": "a90f2239362938d389e57110000e0e28700ad59e044dd56d285e367940187f1f",
+      "modes": {
+        "original": {
+          "attempts": 2500,
+          "generated": 409,
+          "judgments": 373,
+          "direct": {
+            "excluded": 261,
+            "public": 28,
+            "possible": 84
+          },
+          "cuts": 143,
+          "per_seed": [
+            23,
+            26,
+            34,
+            35,
+            25
+          ],
+          "closed": 1,
+          "multiple_matches": 18,
+          "noncopy": 3,
+          "different_rules": 4,
+          "different_edges": 4,
+          "dominant_roots": [
+            [
+              "mp",
+              143
+            ]
+          ],
+          "depths": {
+            "3": 51,
+            "4": 41,
+            "5": 36,
+            "6": 11,
+            "7": 4
+          },
+          "median_public_tokens": 20,
+          "equal_n": 143,
+          "problem": {
+            "distinct": 116,
+            "expected": 116.0,
+            "effective": 86.28
+          },
+          "proof": {
+            "distinct": 62,
+            "expected": 62.0,
+            "effective": 26.39
+          },
+          "shape": {
+            "distinct": 55,
+            "expected": 55.0,
+            "effective": 23.0
+          },
+          "topology": {
+            "distinct": 55,
+            "expected": 55.0,
+            "effective": 23.0
+          },
+          "compressed": {
+            "distinct": 55,
+            "expected": 55.0,
+            "effective": 23.0
+          },
+          "generation_s": 1.639,
+          "generation_and_audit_s": 1.749,
+          "cuts_per_worker_second": 81.75,
+          "certificate_batches": {
+            "101": "cd2deab65d1a0ab9cb0bc1737a8ff153e356eaf2e50a1ee904145fe80dff3234",
+            "211": "105914911adec25ba3cb44172abbb23bb1d787b0e97d2b445b3ad84304efa322",
+            "307": "b5baa33aef748d74141af113e4b5935278ce6ac88dc9058bed981f47aacfc888",
+            "401": "6cdb55c96c7986cbace9d5d9bf4bca7f0d1de5032d6f16471072b821d079dddc",
+            "503": "8819190fb0d43daa6f1755c4488f4581bd0e98672f82582a351fdfddf4912e8d"
+          }
+        },
+        "pair": {
+          "attempts": 2500,
+          "generated": 884,
+          "judgments": 853,
+          "direct": {
+            "excluded": 638,
+            "public": 117,
+            "possible": 98
+          },
+          "cuts": 559,
+          "per_seed": [
+            128,
+            95,
+            96,
+            121,
+            119
+          ],
+          "closed": 0,
+          "multiple_matches": 410,
+          "noncopy": 31,
+          "different_rules": 4,
+          "different_edges": 4,
+          "dominant_roots": [
+            [
+              "mp",
+              559
+            ]
+          ],
+          "depths": {
+            "3": 85,
+            "4": 185,
+            "5": 226,
+            "6": 61,
+            "7": 2
+          },
+          "median_public_tokens": 48,
+          "equal_n": 143,
+          "problem": {
+            "distinct": 537,
+            "expected": 141.37,
+            "effective": 511.43
+          },
+          "proof": {
+            "distinct": 485,
+            "expected": 137.43,
+            "effective": 421.7
+          },
+          "shape": {
+            "distinct": 420,
+            "expected": 129.82,
+            "effective": 297.32
+          },
+          "topology": {
+            "distinct": 420,
+            "expected": 129.82,
+            "effective": 297.32
+          },
+          "compressed": {
+            "distinct": 420,
+            "expected": 129.82,
+            "effective": 297.32
+          },
+          "generation_s": 4.995,
+          "generation_and_audit_s": 5.308,
+          "cuts_per_worker_second": 105.31,
+          "certificate_batches": {
+            "101": "af4e07fa56332ce727ab046ca97b20f77dda76b93bf63e86702630856f568202",
+            "211": "59bc488ae8007d9b2b605a108a1830d89fd63cc65fa3fc41352400df4a7282a0",
+            "307": "31d59303270135a71e765b04143bc6bca33ccfabedcf8b990353b8494e0b20da",
+            "401": "50035e2a372b49aa3261b0beeac13953a33ddf4d1313df521d7280425ed7f34a",
+            "503": "82e8650d5fc931e4a7710a4825e6eb1d3299509b580ef7270bc5a7c964688106"
+          }
+        },
+        "joint": {
+          "attempts": 2500,
+          "generated": 930,
+          "judgments": 902,
+          "direct": {
+            "excluded": 725,
+            "possible": 75,
+            "public": 102
+          },
+          "cuts": 613,
+          "per_seed": [
+            136,
+            111,
+            125,
+            121,
+            120
+          ],
+          "closed": 2,
+          "multiple_matches": 440,
+          "noncopy": 46,
+          "different_rules": 4,
+          "different_edges": 4,
+          "dominant_roots": [
+            [
+              "mp",
+              613
+            ]
+          ],
+          "depths": {
+            "3": 132,
+            "4": 215,
+            "5": 197,
+            "6": 64,
+            "7": 5
+          },
+          "median_public_tokens": 40,
+          "equal_n": 143,
+          "problem": {
+            "distinct": 590,
+            "expected": 141.56,
+            "effective": 561.69
+          },
+          "proof": {
+            "distinct": 531,
+            "expected": 136.67,
+            "effective": 419.85
+          },
+          "shape": {
+            "distinct": 482,
+            "expected": 131.31,
+            "effective": 319.8
+          },
+          "topology": {
+            "distinct": 482,
+            "expected": 131.31,
+            "effective": 319.8
+          },
+          "compressed": {
+            "distinct": 482,
+            "expected": 131.31,
+            "effective": 319.8
+          },
+          "generation_s": 5.916,
+          "generation_and_audit_s": 6.208,
+          "cuts_per_worker_second": 98.75,
+          "certificate_batches": {
+            "101": "0c658aa60d3da75a6771f31a564360dd17b67307d37a93209d3424f0cf2998ce",
+            "211": "7a955fa3de387ecf48dcfce8721df8109993fb680dd764ac17635c21d93c80cb",
+            "307": "386571b9c3eeae97891f481d115557257110bbb54d2a12af5761ce241814a61b",
+            "401": "b85410c1b48d6e750edffc25b8c60844a55ee68251446f5b35da02eee23e7e0d",
+            "503": "7ba3f071fc171b306f782efe98ebb355a6d2916088735cf464b3a9abd019785d"
+          }
+        },
+        "compare": {
+          "attempts": 2500,
+          "generated": 1250,
+          "judgments": 1221,
+          "direct": {
+            "excluded": 1075,
+            "possible": 146
+          },
+          "cuts": 892,
+          "per_seed": [
+            198,
+            154,
+            171,
+            180,
+            189
+          ],
+          "closed": 5,
+          "multiple_matches": 688,
+          "noncopy": 102,
+          "different_rules": 4,
+          "different_edges": 4,
+          "dominant_roots": [
+            [
+              "mp",
+              892
+            ]
+          ],
+          "depths": {
+            "3": 159,
+            "4": 260,
+            "5": 360,
+            "6": 104,
+            "7": 9
+          },
+          "median_public_tokens": 38.0,
+          "equal_n": 143,
+          "problem": {
+            "distinct": 826,
+            "expected": 140.91,
+            "effective": 749.21
+          },
+          "proof": {
+            "distinct": 697,
+            "expected": 134.62,
+            "effective": 480.47
+          },
+          "shape": {
+            "distinct": 642,
+            "expected": 130.52,
+            "effective": 372.85
+          },
+          "topology": {
+            "distinct": 642,
+            "expected": 130.52,
+            "effective": 372.85
+          },
+          "compressed": {
+            "distinct": 642,
+            "expected": 130.52,
+            "effective": 372.85
+          },
+          "generation_s": 16.449,
+          "generation_and_audit_s": 16.886,
+          "cuts_per_worker_second": 52.83,
+          "certificate_batches": {
+            "101": "ec4d2a85144c081e42d05d70049e3423ba5c78e5f9035adfa6d6d3eed0dfe9a5",
+            "211": "715fc2f8f04db6432a5405e448cd044a48e24a5772c46f41eb74dd060a90baa1",
+            "307": "c2555fe134a367b3585c977ba80e3cb1608152632f5026bc19e87a1918e34424",
+            "401": "2a58e3ac406213549513c5f9985ba8b3582cad56e33d5e878323ced50ce303a4",
+            "503": "5738b3bcc57e586e6c41f3facbf9ebe990235bca6982ddf39d644257435ff3cc"
+          }
+        },
+        "rigid": {
+          "attempts": 2500,
+          "generated": 419,
+          "judgments": 382,
+          "direct": {
+            "excluded": 280,
+            "possible": 56,
+            "public": 46
+          },
+          "cuts": 158,
+          "per_seed": [
+            36,
+            31,
+            26,
+            33,
+            32
+          ],
+          "closed": 0,
+          "multiple_matches": 25,
+          "noncopy": 10,
+          "different_rules": 4,
+          "different_edges": 4,
+          "dominant_roots": [
+            [
+              "mp",
+              158
+            ]
+          ],
+          "depths": {
+            "3": 52,
+            "4": 50,
+            "5": 41,
+            "6": 9,
+            "7": 6
+          },
+          "median_public_tokens": 24.0,
+          "equal_n": 143,
+          "problem": {
+            "distinct": 117,
+            "expected": 107.9,
+            "effective": 84.34
+          },
+          "proof": {
+            "distinct": 70,
+            "expected": 65.83,
+            "effective": 30.67
+          },
+          "shape": {
+            "distinct": 62,
+            "expected": 58.41,
+            "effective": 27.55
+          },
+          "topology": {
+            "distinct": 62,
+            "expected": 58.41,
+            "effective": 27.55
+          },
+          "compressed": {
+            "distinct": 62,
+            "expected": 58.41,
+            "effective": 27.55
+          },
+          "generation_s": 0.954,
+          "generation_and_audit_s": 1.067,
+          "cuts_per_worker_second": 148.13,
+          "certificate_batches": {
+            "101": "a246e1f38fb4b7ead90c9dfbaab9008904c325d407ba7d37ebdc78f88fd8eaec",
+            "211": "d1f721e2d989906e4ee0db1fc1b91caf973c94dbf824b2e0a362a8da81d1d332",
+            "307": "eb0056e5a11e9683fa6f6ea38e5e1b2c74b07622d932fe754870195ba162a45e",
+            "401": "2e04534755ba7a6757a30e204fcbdcdb814f3d80043d14e95bda6f6b01724f54",
+            "503": "ec4642ed94cb6107e9e28b4ee359c81df8886baf5ebf83f64898d6f8852a47b0"
+          }
+        },
+        "focus": {
+          "attempts": 2500,
+          "generated": 1138,
+          "judgments": 1099,
+          "direct": {
+            "excluded": 930,
+            "possible": 169
+          },
+          "cuts": 724,
+          "per_seed": [
+            134,
+            142,
+            149,
+            167,
+            132
+          ],
+          "closed": 6,
+          "multiple_matches": 536,
+          "noncopy": 56,
+          "different_rules": 4,
+          "different_edges": 4,
+          "dominant_roots": [
+            [
+              "mp",
+              724
+            ]
+          ],
+          "depths": {
+            "3": 216,
+            "4": 290,
+            "5": 188,
+            "6": 28,
+            "7": 2
+          },
+          "median_public_tokens": 34.0,
+          "equal_n": 143,
+          "problem": {
+            "distinct": 626,
+            "expected": 137.83,
+            "effective": 516.94
+          },
+          "proof": {
+            "distinct": 429,
+            "expected": 113.56,
+            "effective": 147.16
+          },
+          "shape": {
+            "distinct": 358,
+            "expected": 100.77,
+            "effective": 85.96
+          },
+          "topology": {
+            "distinct": 358,
+            "expected": 100.77,
+            "effective": 85.96
+          },
+          "compressed": {
+            "distinct": 358,
+            "expected": 100.77,
+            "effective": 85.96
+          },
+          "generation_s": 23.207,
+          "generation_and_audit_s": 23.589,
+          "cuts_per_worker_second": 30.69,
+          "certificate_batches": {
+            "101": "d723c224e199134508df6b670a6111ccc18e9db17ac24cb0c9d346415b691f52",
+            "211": "d85b435f2db2d99010d15553290c28721cc4dddf6053f9726a6050cde8be4087",
+            "307": "5eeae68d28d4fd3e87899458706c2783ff5e0611a6b45b47f328209d4773f301",
+            "401": "7ed01ee4946cd13d9d2934fee5f81ec1cacc15b006648bd8d5c2f47e43432dc9",
+            "503": "aacaf715aef1f6fc244b1677ff0c0e1ea8bd93c3e1f972a79d940f1bfa51a42f"
+          }
+        }
+      },
+      "archive": {
+        "examples": 1631,
+        "root_counts": {
+          "mp": 1631
+        },
+        "roles": 1,
+        "largest_role_count": 1631,
+        "effective_roles": 1.0,
+        "noncopy": 143,
+        "topologies": 1631,
+        "sha256": "f990e6402199c84894f5e1a8c9d7365d965fd6c1dec99afc7b619f9bde89fb55",
+        "balanced": {
+          "examples": 8,
+          "root_counts": {
+            "mp": 8
+          },
+          "roles": 1,
+          "largest_role_count": 8,
+          "effective_roles": 1.0,
+          "noncopy": 8,
+          "topologies": 8,
+          "sha256": "c7baf0c85a383f5738af8929fdc8dc9bad9ce442901ab1a3771b0c61c0b436e6"
+        }
+      }
+    },
+    "hol": {
+      "source_hash": "815d28219eea4aacd3584b7dc028846bda72924266fdcbb995ce8f4f7ae28546",
+      "modes": {
+        "original": {
+          "attempts": 2500,
+          "generated": 974,
+          "judgments": 956,
+          "direct": {
+            "excluded": 841,
+            "unknown": 10,
+            "possible": 82,
+            "public": 23
+          },
+          "cuts": 291,
+          "per_seed": [
+            66,
+            48,
+            62,
+            58,
+            57
+          ],
+          "closed": 4,
+          "multiple_matches": 59,
+          "noncopy": 17,
+          "different_rules": 165,
+          "different_edges": 512,
+          "dominant_roots": [
+            [
+              "ax-distrc",
+              6
+            ],
+            [
+              "exlimdv",
+              6
+            ],
+            [
+              "olc",
+              6
+            ],
+            [
+              "ax-wc",
+              6
+            ],
+            [
+              "eximdv",
+              6
+            ]
+          ],
+          "depths": {
+            "3": 141,
+            "4": 86,
+            "5": 42,
+            "6": 13,
+            "7": 5,
+            "8": 4
+          },
+          "median_public_tokens": 56,
+          "equal_n": 291,
+          "problem": {
+            "distinct": 291,
+            "expected": 291.0,
+            "effective": 291.0
+          },
+          "proof": {
+            "distinct": 290,
+            "expected": 290.0,
+            "effective": 289.01
+          },
+          "shape": {
+            "distinct": 290,
+            "expected": 290.0,
+            "effective": 289.01
+          },
+          "topology": {
+            "distinct": 238,
+            "expected": 238.0,
+            "effective": 184.49
+          },
+          "compressed": {
+            "distinct": 290,
+            "expected": 290.0,
+            "effective": 289.01
+          },
+          "generation_s": 15.328,
+          "generation_and_audit_s": 16.717,
+          "cuts_per_worker_second": 17.41,
+          "certificate_batches": {
+            "101": "4cb1c57992ab16875f8954a7f395d4cb35b1879217a12cfa530ee1b8b5b55d52",
+            "211": "7f519255890997ab65ee045449878e8dde531731a57715e0d70d5b8d30c1aa97",
+            "307": "bf8b1631f8c90ef90143d0e66e3ef13f27b4f9df20d53171bee26962bcd39390",
+            "401": "40b39b8321494ef74d0877d3c3482602708bd06cca79309384632ec4a9b049c5",
+            "503": "7171ef44d47d8a2a55f647b796cec0ad563f79454a5d207e9c921a2d75288972"
+          }
+        },
+        "pair": {
+          "attempts": 2500,
+          "generated": 1289,
+          "judgments": 1263,
+          "direct": {
+            "excluded": 1179,
+            "unknown": 29,
+            "possible": 50,
+            "public": 5
+          },
+          "cuts": 394,
+          "per_seed": [
+            84,
+            74,
+            96,
+            82,
+            58
+          ],
+          "closed": 2,
+          "multiple_matches": 189,
+          "noncopy": 34,
+          "different_rules": 175,
+          "different_edges": 816,
+          "dominant_roots": [
+            [
+              "dfan2",
+              8
+            ],
+            [
+              "wct",
+              7
+            ],
+            [
+              "pm2.21",
+              6
+            ],
+            [
+              "adantl",
+              6
+            ],
+            [
+              "ax-id",
+              6
+            ]
+          ],
+          "depths": {
+            "3": 254,
+            "4": 107,
+            "5": 30,
+            "6": 3
+          },
+          "median_public_tokens": 58.0,
+          "equal_n": 291,
+          "problem": {
+            "distinct": 394,
+            "expected": 291.0,
+            "effective": 394.0
+          },
+          "proof": {
+            "distinct": 394,
+            "expected": 291.0,
+            "effective": 394.0
+          },
+          "shape": {
+            "distinct": 394,
+            "expected": 291.0,
+            "effective": 394.0
+          },
+          "topology": {
+            "distinct": 318,
+            "expected": 243.26,
+            "effective": 169.1
+          },
+          "compressed": {
+            "distinct": 394,
+            "expected": 291.0,
+            "effective": 394.0
+          },
+          "generation_s": 24.463,
+          "generation_and_audit_s": 26.776,
+          "cuts_per_worker_second": 14.71,
+          "certificate_batches": {
+            "101": "0f833bca310de11079539f2931b8ee9e362acac6662cb47847e60fc95ba92a28",
+            "211": "1009ad48af82c3eaa5e2c249570a8943e44b065f089f70aff320f888611fcf9b",
+            "307": "d5e7d49de5e4a777896c23ae2bf458447dc675939b8a94ba8daedc14efedc85a",
+            "401": "ff83a4213da238e0e9150bb277b92b515297983393909b82a0712398c2bbf23a",
+            "503": "be812831a3c9574a91386c1cb97c6e6465f459da181ddbef1128da672d6ca67c"
+          }
+        },
+        "joint": {
+          "attempts": 2500,
+          "generated": 1336,
+          "judgments": 1318,
+          "direct": {
+            "excluded": 1223,
+            "possible": 57,
+            "unknown": 26,
+            "public": 12
+          },
+          "cuts": 441,
+          "per_seed": [
+            88,
+            79,
+            95,
+            104,
+            75
+          ],
+          "closed": 7,
+          "multiple_matches": 216,
+          "noncopy": 31,
+          "different_rules": 179,
+          "different_edges": 925,
+          "dominant_roots": [
+            [
+              "hbl1",
+              9
+            ],
+            [
+              "adantr",
+              7
+            ],
+            [
+              "exnal",
+              6
+            ],
+            [
+              "ax4g",
+              6
+            ],
+            [
+              "ax8",
+              6
+            ]
+          ],
+          "depths": {
+            "3": 277,
+            "4": 124,
+            "5": 35,
+            "6": 5
+          },
+          "median_public_tokens": 60,
+          "equal_n": 291,
+          "problem": {
+            "distinct": 440,
+            "expected": 290.57,
+            "effective": 439.01
+          },
+          "proof": {
+            "distinct": 440,
+            "expected": 290.57,
+            "effective": 439.01
+          },
+          "shape": {
+            "distinct": 440,
+            "expected": 290.57,
+            "effective": 439.01
+          },
+          "topology": {
+            "distinct": 345,
+            "expected": 239.67,
+            "effective": 186.82
+          },
+          "compressed": {
+            "distinct": 440,
+            "expected": 290.57,
+            "effective": 439.01
+          },
+          "generation_s": 31.191,
+          "generation_and_audit_s": 33.554,
+          "cuts_per_worker_second": 13.14,
+          "certificate_batches": {
+            "101": "bef82822301f2881a02b2404732d1e4fe050b35e6fea27eecdd4d465a0505d27",
+            "211": "8602d090c8d9035ec5e3a4be1d76c33d6d5d82357cf59942bf33000dcc009807",
+            "307": "26b66a52299698274de106c7bae041881b8cb7552482d9998d6b5752e1530dd9",
+            "401": "3a5ddb1739d780e3d6369bae48ef426c12e7214f2a940ba03758d34481e4f2e9",
+            "503": "d96a0d2b76599d3d57eeb82ca57f40e5dfb2dbdccdcddd754000f439c6f3db5d"
+          }
+        },
+        "compare": {
+          "attempts": 2500,
+          "generated": 1444,
+          "judgments": 1428,
+          "direct": {
+            "excluded": 1347,
+            "possible": 48,
+            "unknown": 33
+          },
+          "cuts": 650,
+          "per_seed": [
+            130,
+            116,
+            130,
+            134,
+            140
+          ],
+          "closed": 9,
+          "multiple_matches": 236,
+          "noncopy": 62,
+          "different_rules": 180,
+          "different_edges": 1166,
+          "dominant_roots": [
+            [
+              "ax-jca",
+              9
+            ],
+            [
+              "ax-eqtypi",
+              9
+            ],
+            [
+              "jca",
+              8
+            ],
+            [
+              "eqtri",
+              8
+            ],
+            [
+              "eximdv",
+              8
+            ]
+          ],
+          "depths": {
+            "3": 357,
+            "4": 228,
+            "5": 62,
+            "6": 3
+          },
+          "median_public_tokens": 61.0,
+          "equal_n": 291,
+          "problem": {
+            "distinct": 650,
+            "expected": 291.0,
+            "effective": 650.0
+          },
+          "proof": {
+            "distinct": 650,
+            "expected": 291.0,
+            "effective": 650.0
+          },
+          "shape": {
+            "distinct": 650,
+            "expected": 291.0,
+            "effective": 650.0
+          },
+          "topology": {
+            "distinct": 505,
+            "expected": 249.45,
+            "effective": 310.21
+          },
+          "compressed": {
+            "distinct": 649,
+            "expected": 290.8,
+            "effective": 648.01
+          },
+          "generation_s": 44.472,
+          "generation_and_audit_s": 47.43,
+          "cuts_per_worker_second": 13.7,
+          "certificate_batches": {
+            "101": "a29280087cf729c95e2779d17d13646962152e152ce2d4c1d00f970452f4eab0",
+            "211": "a9bbd804564a11aad34b900a3f508a062f8214c81992a6d6b7485defa4d8e736",
+            "307": "4666de8dc968fd2bb9be425c6d404d0af175441ea922ffa6bc87d69afde55151",
+            "401": "bfd4a51a63a2af655fda391db75071d69f975219f42e5744df84cf30e7735c09",
+            "503": "ae1c801b7e784370b71e4f6900c2eef549474767daa21d4b9aec57e93c5dc89a"
+          }
+        },
+        "rigid": {
+          "attempts": 2500,
+          "generated": 1394,
+          "judgments": 1375,
+          "direct": {
+            "excluded": 1248,
+            "possible": 66,
+            "public": 20,
+            "unknown": 41
+          },
+          "cuts": 424,
+          "per_seed": [
+            79,
+            95,
+            119,
+            65,
+            66
+          ],
+          "closed": 6,
+          "multiple_matches": 133,
+          "noncopy": 26,
+          "different_rules": 178,
+          "different_edges": 767,
+          "dominant_roots": [
+            [
+              "cl",
+              8
+            ],
+            [
+              "ax5",
+              7
+            ],
+            [
+              "ceq1",
+              7
+            ],
+            [
+              "ax-jca",
+              6
+            ],
+            [
+              "eqtru",
+              6
+            ]
+          ],
+          "depths": {
+            "3": 195,
+            "4": 128,
+            "5": 74,
+            "6": 23,
+            "7": 4
+          },
+          "median_public_tokens": 63.5,
+          "equal_n": 291,
+          "problem": {
+            "distinct": 424,
+            "expected": 291.0,
+            "effective": 424.0
+          },
+          "proof": {
+            "distinct": 422,
+            "expected": 290.06,
+            "effective": 420.04
+          },
+          "shape": {
+            "distinct": 422,
+            "expected": 290.06,
+            "effective": 420.04
+          },
+          "topology": {
+            "distinct": 342,
+            "expected": 246.18,
+            "effective": 245.6
+          },
+          "compressed": {
+            "distinct": 421,
+            "expected": 289.59,
+            "effective": 418.08
+          },
+          "generation_s": 6.28,
+          "generation_and_audit_s": 8.969,
+          "cuts_per_worker_second": 47.27,
+          "certificate_batches": {
+            "101": "1399c7545e30dc430526616322b83782034436d81a35ec3838fdc86595040a9b",
+            "211": "5236045f028071aa284c8cbb579194d67d464b08a89928f7b440f18f9644d9ee",
+            "307": "f688c15098e963fb90ccaebc987ad25ef1846e9a5a2c7e554f425dfd61773d76",
+            "401": "f9062faff66c448e971f224f4853e7352be09ce379f29d8003042ca8b4110c32",
+            "503": "442ba94d7450851a6af27bce4f71d3093f345ae306685a92880bda7b908cada4"
+          }
+        },
+        "focus": {
+          "attempts": 2500,
+          "generated": 1479,
+          "judgments": 1465,
+          "direct": {
+            "excluded": 1385,
+            "possible": 50,
+            "unknown": 30
+          },
+          "cuts": 643,
+          "per_seed": [
+            115,
+            135,
+            133,
+            130,
+            130
+          ],
+          "closed": 30,
+          "multiple_matches": 272,
+          "noncopy": 54,
+          "different_rules": 186,
+          "different_edges": 1198,
+          "dominant_roots": [
+            [
+              "ax-jca",
+              13
+            ],
+            [
+              "mpbir",
+              12
+            ],
+            [
+              "dfan2",
+              11
+            ],
+            [
+              "axgen",
+              10
+            ],
+            [
+              "ancoms",
+              9
+            ]
+          ],
+          "depths": {
+            "3": 409,
+            "4": 188,
+            "5": 40,
+            "6": 6
+          },
+          "median_public_tokens": 55,
+          "equal_n": 291,
+          "problem": {
+            "distinct": 642,
+            "expected": 290.8,
+            "effective": 641.01
+          },
+          "proof": {
+            "distinct": 643,
+            "expected": 291.0,
+            "effective": 643.0
+          },
+          "shape": {
+            "distinct": 642,
+            "expected": 290.8,
+            "effective": 641.01
+          },
+          "topology": {
+            "distinct": 467,
+            "expected": 236.8,
+            "effective": 247.13
+          },
+          "compressed": {
+            "distinct": 640,
+            "expected": 290.39,
+            "effective": 637.06
+          },
+          "generation_s": 45.186,
+          "generation_and_audit_s": 47.898,
+          "cuts_per_worker_second": 13.42,
+          "certificate_batches": {
+            "101": "260850a5cb84b5d3f4a818926451a2d0882fd063f3fa7f6f693a7f1fec466769",
+            "211": "41a7474807937f2c751bf076a4ea4d9b9511e26505b1dbbd67037aced08d9fba",
+            "307": "aa42d211b74cc9cc69da3280b4a267e21db8bd43a2bd053d107a5f809f9933c2",
+            "401": "bbab9f97d11fb91a6c6c052caa3750cef6b77f7623b098a5082913e53df35430",
+            "503": "7d627f4eda71a5b20a80508d1bcf8d0f5af2ad1f29e2488848b29f26cef5e6a0"
+          }
+        }
+      },
+      "archive": {
+        "examples": 2174,
+        "root_counts": {
+          "ax14": 14,
+          "ax-hbl1": 18,
+          "ax-distrc": 21,
+          "eqid": 19,
+          "ax-wov": 9,
+          "ax-eqtypi": 17,
+          "weqi": 11,
+          "ac": 20,
+          "ax4g": 20,
+          "olc": 17,
+          "eqcomx": 15,
+          "eqtypri": 17,
+          "ax-17": 16,
+          "cl": 23,
+          "ax-eqtypri": 11,
+          "3eqtr3i": 21,
+          "ceq2": 16,
+          "ax8": 22,
+          "hbl1": 31,
+          "eqtri": 20,
+          "a17i": 20,
+          "leq": 17,
+          "ax-leq": 14,
+          "hbl": 9,
+          "eqcomi": 17,
+          "dfov1": 17,
+          "eqtypi": 16,
+          "distrc": 12,
+          "cbv": 17,
+          "distrl": 16,
+          "oveq1": 10,
+          "axmp": 14,
+          "ax-distrl": 16,
+          "alrimi": 13,
+          "clf": 6,
+          "leqf": 8,
+          "ax-wl": 14,
+          "ex": 19,
+          "ax-syl": 17,
+          "hbxfrf": 6,
+          "3eqtr4i": 14,
+          "ax-cb2": 18,
+          "ax-cb1": 7,
+          "beta": 13,
+          "pm2.21": 13,
+          "notval2": 7,
+          "wctr": 5,
+          "ax-refl": 13,
+          "simpr": 22,
+          "notnot1": 5,
+          "ax-id": 12,
+          "ax-beta": 13,
+          "notval": 5,
+          "mpbi": 15,
+          "simpld": 13,
+          "oveq12": 6,
+          "ecase": 9,
+          "ax5": 19,
+          "wct": 29,
+          "exnal1": 10,
+          "oveq2": 8,
+          "imval": 12,
+          "exnal": 7,
+          "jca": 22,
+          "cbvf": 5,
+          "ax-wc": 17,
+          "hbth": 19,
+          "dfan2": 25,
+          "axrep": 7,
+          "simpl": 14,
+          "orc": 20,
+          "wc": 14,
+          "mpbir": 27,
+          "ax-trud": 14,
+          "ax1": 15,
+          "ax-simpr": 18,
+          "ct2": 21,
+          "ax-simpl": 17,
+          "ax-wct": 13,
+          "mpd": 18,
+          "adantl": 23,
+          "con2d": 13,
+          "ax-wrep": 15,
+          "notnot": 8,
+          "ax-eqmp": 12,
+          "syl2anc": 16,
+          "a1i": 13,
+          "syldan": 17,
+          "df-ov": 14,
+          "adantr": 24,
+          "cla4ev": 19,
+          "cla4v": 13,
+          "ceq1": 21,
+          "wov": 12,
+          "mpdan": 11,
+          "imp": 27,
+          "ax3": 24,
+          "ax-wabs": 16,
+          "syl": 20,
+          "ax13": 20,
+          "ax-ded": 15,
+          "ax-jca": 28,
+          "mpbirx": 19,
+          "sylan": 17,
+          "hbxfr": 7,
+          "ax4e": 8,
+          "ax2": 26,
+          "exlimdv2": 8,
+          "oveq": 9,
+          "ct1": 16,
+          "ax4": 12,
+          "ancoms": 19,
+          "dedi": 14,
+          "con3d": 11,
+          "ceq12": 13,
+          "wctl": 5,
+          "exlimdv": 17,
+          "wrep": 12,
+          "dfov2": 11,
+          "exlimd": 12,
+          "insti": 12,
+          "ax-ceq": 11,
+          "anasss": 9,
+          "orval": 10,
+          "trul": 10,
+          "axgen": 16,
+          "axext": 13,
+          "hbct": 7,
+          "simprd": 10,
+          "anval": 13,
+          "isfree": 5,
+          "alimdv": 11,
+          "ax-inst": 11,
+          "ded": 13,
+          "hbc": 2,
+          "wabs": 9,
+          "eximdv": 20,
+          "alnex": 10,
+          "ovl": 3,
+          "hbov": 3,
+          "ax-tdef": 9,
+          "anassrs": 6,
+          "oveq123": 2,
+          "trud": 12,
+          "alrimiv": 16,
+          "axun": 3,
+          "ax-wctr": 3,
+          "eqtru": 21,
+          "wl": 8,
+          "id": 9,
+          "an32s": 10,
+          "19.8a": 7,
+          "exmid": 5,
+          "alval": 3,
+          "eta": 9,
+          "ax9": 10,
+          "ax17m": 5,
+          "ax6": 4,
+          "euval": 4,
+          "ax7": 4,
+          "exval": 2,
+          "ax11": 5,
+          "dfex2": 1,
+          "axpow": 4
+        },
+        "roles": 1721,
+        "largest_role_count": 8,
+        "effective_roles": 1393.36,
+        "noncopy": 215,
+        "topologies": 1864,
+        "sha256": "8c08fd145b048abfc114c02c408550abd0121f7cadb803608cc8530e0557534b",
+        "balanced": {
+          "examples": 2172,
+          "root_counts": {
+            "19.8a": 8,
+            "3eqtr3i": 21,
+            "3eqtr4i": 14,
+            "a17i": 20,
+            "a1i": 15,
+            "ac": 20,
+            "adantl": 27,
+            "adantr": 27,
+            "alimdv": 18,
+            "alnex": 12,
+            "alrimi": 16,
+            "alrimiv": 21,
+            "alval": 6,
+            "an32s": 14,
+            "anassrs": 11,
+            "anasss": 12,
+            "ancoms": 21,
+            "anval": 14,
+            "ax-17": 15,
+            "ax-beta": 12,
+            "ax-cb1": 3,
+            "ax-cb2": 11,
+            "ax-ceq": 12,
+            "ax-ded": 18,
+            "ax-distrc": 21,
+            "ax-distrl": 18,
+            "ax-eqmp": 14,
+            "ax-eqtypi": 17,
+            "ax-eqtypri": 11,
+            "ax-hbl1": 17,
+            "ax-id": 9,
+            "ax-inst": 11,
+            "ax-jca": 31,
+            "ax-leq": 16,
+            "ax-refl": 9,
+            "ax-simpl": 12,
+            "ax-simpr": 19,
+            "ax-syl": 18,
+            "ax-tdef": 10,
+            "ax-trud": 10,
+            "ax-wabs": 15,
+            "ax-wc": 17,
+            "ax-wct": 13,
+            "ax-wctr": 2,
+            "ax-wl": 12,
+            "ax-wov": 9,
+            "ax-wrep": 15,
+            "ax1": 16,
+            "ax11": 9,
+            "ax13": 19,
+            "ax14": 14,
+            "ax17m": 6,
+            "ax2": 26,
+            "ax3": 25,
+            "ax4": 12,
+            "ax4e": 11,
+            "ax4g": 21,
+            "ax5": 19,
+            "ax6": 6,
+            "ax7": 8,
+            "ax8": 22,
+            "ax9": 14,
+            "axext": 13,
+            "axgen": 18,
+            "axmp": 14,
+            "axpow": 4,
+            "axrep": 10,
+            "axun": 5,
+            "beta": 8,
+            "cbv": 20,
+            "cbvf": 5,
+            "ceq1": 21,
+            "ceq12": 13,
+            "ceq2": 16,
+            "cl": 23,
+            "cla4ev": 19,
+            "cla4v": 13,
+            "clf": 6,
+            "con2d": 15,
+            "con3d": 11,
+            "ct1": 18,
+            "ct2": 22,
+            "ded": 14,
+            "dedi": 15,
+            "df-ov": 14,
+            "dfan2": 25,
+            "dfex2": 2,
+            "dfov1": 17,
+            "dfov2": 11,
+            "distrc": 12,
+            "distrl": 13,
+            "ecase": 9,
+            "eqcomi": 16,
+            "eqcomx": 15,
+            "eqid": 14,
+            "eqtri": 20,
+            "eqtru": 17,
+            "eqtypi": 13,
+            "eqtypri": 14,
+            "eta": 9,
+            "euval": 5,
+            "ex": 19,
+            "eximdv": 20,
+            "exlimd": 12,
+            "exlimdv": 17,
+            "exlimdv2": 8,
+            "exmid": 5,
+            "exnal": 10,
+            "exnal1": 10,
+            "exval": 2,
+            "hbc": 2,
+            "hbct": 7,
+            "hbl": 9,
+            "hbl1": 31,
+            "hbov": 3,
+            "hbth": 18,
+            "hbxfr": 7,
+            "hbxfrf": 7,
+            "id": 6,
+            "imp": 26,
+            "imval": 13,
+            "insti": 12,
+            "isfree": 7,
+            "jca": 22,
+            "leq": 17,
+            "leqf": 8,
+            "mpbi": 11,
+            "mpbir": 28,
+            "mpbirx": 19,
+            "mpd": 18,
+            "mpdan": 12,
+            "notnot": 7,
+            "notnot1": 4,
+            "notval": 5,
+            "notval2": 4,
+            "olc": 15,
+            "orc": 15,
+            "orval": 12,
+            "oveq": 9,
+            "oveq1": 10,
+            "oveq12": 6,
+            "oveq123": 2,
+            "oveq2": 8,
+            "ovl": 3,
+            "pm2.21": 10,
+            "simpl": 12,
+            "simpld": 13,
+            "simpr": 19,
+            "simprd": 9,
+            "syl": 19,
+            "syl2anc": 16,
+            "sylan": 14,
+            "syldan": 15,
+            "trud": 7,
+            "trul": 8,
+            "wabs": 8,
+            "wc": 13,
+            "wct": 24,
+            "wctl": 3,
+            "wctr": 5,
+            "weqi": 11,
+            "wl": 6,
+            "wov": 12,
+            "wrep": 11
+          },
+          "roles": 1797,
+          "largest_role_count": 8,
+          "effective_roles": 1491.02,
+          "noncopy": 178,
+          "topologies": 1862,
+          "sha256": "2eda61cd3c5f44335174942e089bf97ec32ecb6884b9e020872fb1bee8e53ef9"
+        }
+      }
+    }
+  }
+}

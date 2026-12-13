@@ -1,0 +1,373 @@
+{
+  "peano-pa-plus": {
+    "probe": 80,
+    "test": 80,
+    "strategies": {
+      "original": {
+        "bank": 42,
+        "all_hits": 0,
+        "useful_lemmas": 0,
+        "capacity": 32,
+        "uniform_expected": 0,
+        "short": 0,
+        "probe_then_short": 0,
+        "probe_covered": 0,
+        "timeouts": 4,
+        "certificates": 0,
+        "checked": {}
+      },
+      "pair": {
+        "bank": 386,
+        "all_hits": 3,
+        "useful_lemmas": 3,
+        "capacity": 32,
+        "uniform_expected": 0.25,
+        "short": 0,
+        "probe_then_short": 0,
+        "probe_covered": 4,
+        "timeouts": 124,
+        "certificates": 9,
+        "checked": {
+          "101": "adf0ff6ec8defeb9cc5716726691e41f90592b61c513620949b8363b3445d3e2",
+          "211": "81f2784715c4d509befcddee12c798fed07808935ac7838be02a5dad25c8d885",
+          "307": "561e8c1d151ff87ffd87a4d9417196894d09d055c47cb63b625d2c016367c5a0",
+          "401": "2d4b9e4ce1390486012857bde4464d43e45a846e667ba6630a538b3008d48a3e",
+          "503": "3d5442df0d442191b6d76a4207dddfb2d46dc0c5f1e41f63fddabc32b6538f71"
+        }
+      },
+      "joint": {
+        "bank": 448,
+        "all_hits": 3,
+        "useful_lemmas": 4,
+        "capacity": 32,
+        "uniform_expected": 0.28,
+        "short": 0,
+        "probe_then_short": 0,
+        "probe_covered": 5,
+        "timeouts": 188,
+        "certificates": 9,
+        "checked": {
+          "101": "e7ae932d99fca102a1f96f9d74486151ad9876c8997ff3c088b8448bf08dd199",
+          "211": "d7fe4039ed8d63c1b3752a551831d93a60472c58f0997ab25b2b93c93b815ee5",
+          "307": "96d90072394a99c822817d961f7636df099700eeadf24d351bcefc1d13a5d59c",
+          "401": "13408df3668a105df8c49ffd95b4ee961f26207f1a42896259e820efd8e93605",
+          "503": "d054f8965b2fe312cbdeb598986bb24d36667f1812b725f28c86f8389233fc4f"
+        }
+      },
+      "compare": {
+        "bank": 478,
+        "all_hits": 7,
+        "useful_lemmas": 7,
+        "capacity": 32,
+        "uniform_expected": 0.47,
+        "short": 0,
+        "probe_then_short": 0,
+        "probe_covered": 8,
+        "timeouts": 141,
+        "certificates": 16,
+        "checked": {
+          "101": "4a9c5af241f8f64fa1ff26b4d8dee27594c6d9e4d38b858fd7d7aa930f38ff4a",
+          "211": "ab829048aee6d985c5c6db93ebf78d21705b867e29d7ed7b08893b02809d7711",
+          "401": "3842f133a2f186f452f00aced847889711a917297ac9985cd6e5023bfa99aa20",
+          "503": "c5bfb1e404d202891146f36f8b45e7066403eb19b0028db5557e6704256f9e0f"
+        }
+      }
+    }
+  },
+  "dependent-pi": {
+    "probe": 80,
+    "test": 80,
+    "strategies": {
+      "original": {
+        "bank": 304,
+        "all_hits": 13,
+        "useful_lemmas": 14,
+        "capacity": 32,
+        "uniform_expected": 1.84,
+        "short": 2,
+        "probe_then_short": 10,
+        "probe_covered": 11,
+        "timeouts": 4,
+        "certificates": 32,
+        "checked": {
+          "101": "cd7bc3acb6c6798314e8a2e7c4caf74a474de1b393f4ac760373c250cf5c1d43",
+          "211": "4911bcd29b13b5bf71cca87f2aa41173b999c78ad40da3c4c00d7ab383f8b756",
+          "307": "1137d47b927267421c661b4166520f65f58b9016cdf7a14f7c6fa91b8c402985",
+          "401": "062c382d642905a11d083c3755b8564e413a02d0a21058fdd955eef0e1efe859",
+          "503": "af59c036a66f1c8b68a7bbcf6291caef0d033759990011fb77f66dbb81175083"
+        }
+      },
+      "pair": {
+        "bank": 259,
+        "all_hits": 19,
+        "useful_lemmas": 24,
+        "capacity": 32,
+        "uniform_expected": 3.3,
+        "short": 3,
+        "probe_then_short": 12,
+        "probe_covered": 13,
+        "timeouts": 38,
+        "certificates": 43,
+        "checked": {
+          "101": "e4b9487cddc47b567c9cd83a3b350116c25428a091b2e0bbacb2ef66e6364464",
+          "211": "8e22521dfa14bf19624f382f086e5e2e2af810bb4fa61324d8caee97cf90e93c",
+          "307": "272464a35662b7d3ec1bb63440c5f8fe5936c2585028faabd44821d4690f0605",
+          "401": "e636bb08ce6c02ffa126f2369e4e507ab9aa0145c05b4eafe4c58961f60743ca",
+          "503": "2337649e6aeb64461a23e209d3102c8a81bf768d1b5a36f724c0a23859f65848"
+        }
+      },
+      "joint": {
+        "bank": 259,
+        "all_hits": 19,
+        "useful_lemmas": 24,
+        "capacity": 32,
+        "uniform_expected": 3.3,
+        "short": 3,
+        "probe_then_short": 12,
+        "probe_covered": 13,
+        "timeouts": 38,
+        "certificates": 43,
+        "checked": {
+          "101": "e4b9487cddc47b567c9cd83a3b350116c25428a091b2e0bbacb2ef66e6364464",
+          "211": "8e22521dfa14bf19624f382f086e5e2e2af810bb4fa61324d8caee97cf90e93c",
+          "307": "272464a35662b7d3ec1bb63440c5f8fe5936c2585028faabd44821d4690f0605",
+          "401": "e636bb08ce6c02ffa126f2369e4e507ab9aa0145c05b4eafe4c58961f60743ca",
+          "503": "2337649e6aeb64461a23e209d3102c8a81bf768d1b5a36f724c0a23859f65848"
+        }
+      },
+      "compare": {
+        "bank": 455,
+        "all_hits": 17,
+        "useful_lemmas": 24,
+        "capacity": 32,
+        "uniform_expected": 1.89,
+        "short": 2,
+        "probe_then_short": 11,
+        "probe_covered": 22,
+        "timeouts": 52,
+        "certificates": 56,
+        "checked": {
+          "101": "1b83fb5ed2147535eed13b9c929a2edf551b5f51bf860c0babfff159abb32c58",
+          "211": "694d0d2cecd6d5ae32cc43044f3768bae523d22f33a2fe4e0677a0e962ab9208",
+          "307": "6bf16b107b4e01696b6946836adf55b8e1658bbd989a3a621ad71fac5260c7e3",
+          "401": "cf5c22f3d5f9919dc4248b5b0988c1da2ccd049e2b387554ebf78a8d95c0b139",
+          "503": "ca90f0b50036d6618058eacab4e58c7b12637cb9481fa3c7dd0fac9b7b637ad6"
+        }
+      }
+    }
+  },
+  "miu": {
+    "probe": 10,
+    "test": 14,
+    "strategies": {
+      "original": {
+        "bank": 77,
+        "all_hits": 0,
+        "useful_lemmas": 0,
+        "capacity": 32,
+        "uniform_expected": 0,
+        "short": 0,
+        "probe_then_short": 0,
+        "probe_covered": 0,
+        "timeouts": 0,
+        "certificates": 0,
+        "checked": {}
+      },
+      "pair": {
+        "bank": 208,
+        "all_hits": 2,
+        "useful_lemmas": 6,
+        "capacity": 32,
+        "uniform_expected": 0.77,
+        "short": 1,
+        "probe_then_short": 1,
+        "probe_covered": 0,
+        "timeouts": 0,
+        "certificates": 6,
+        "checked": {
+          "101": "2867a1b302f77e03c994a58770d58fb89ada9f66cc2a21d36c9fcede4290979c",
+          "211": "cc18ecd1f502544c28baef300e93e825bc466e2ac1da617e5982053a0448e595",
+          "401": "4bd6af3dee450ea974dc314d21f6ef8d90a72b9a98a7c25c79bbdf3018ed7330"
+        }
+      },
+      "joint": {
+        "bank": 208,
+        "all_hits": 2,
+        "useful_lemmas": 6,
+        "capacity": 32,
+        "uniform_expected": 0.77,
+        "short": 1,
+        "probe_then_short": 1,
+        "probe_covered": 0,
+        "timeouts": 0,
+        "certificates": 6,
+        "checked": {
+          "101": "2867a1b302f77e03c994a58770d58fb89ada9f66cc2a21d36c9fcede4290979c",
+          "211": "cc18ecd1f502544c28baef300e93e825bc466e2ac1da617e5982053a0448e595",
+          "401": "4bd6af3dee450ea974dc314d21f6ef8d90a72b9a98a7c25c79bbdf3018ed7330"
+        }
+      },
+      "compare": {
+        "bank": 261,
+        "all_hits": 3,
+        "useful_lemmas": 7,
+        "capacity": 32,
+        "uniform_expected": 0.76,
+        "short": 1,
+        "probe_then_short": 1,
+        "probe_covered": 1,
+        "timeouts": 0,
+        "certificates": 9,
+        "checked": {
+          "101": "b317d8ca87ba8b4d8f5f13b8ddfa6842ce90a2eb52c6387c004f0125d063683b",
+          "211": "bde0628dd3488756b57f0d176ae7a683934e9976b56613a96fa824c8758fd180",
+          "307": "69a3afbd873a8ade6ff5eaf573ded4d2c1fbcca7c4e3539ca9f24de93d81e522",
+          "401": "b122e97be223835da6a1e00e440dc1da87d1659057d09c3984535576b0a5e418",
+          "503": "01ce82bb3688277773bfa30a23c58014eeef9c61f9aee9ee18bc17256a5f9cfb"
+        }
+      }
+    }
+  },
+  "demo0": {
+    "probe": 80,
+    "test": 80,
+    "strategies": {
+      "original": {
+        "bank": 186,
+        "all_hits": 6,
+        "useful_lemmas": 9,
+        "capacity": 32,
+        "uniform_expected": 1.58,
+        "short": 0,
+        "probe_then_short": 0,
+        "probe_covered": 11,
+        "timeouts": 0,
+        "certificates": 65,
+        "checked": {
+          "101": "342b9169b07e8ec09878fef767b6ea4b6b6dc10ca248e73e3832ca09cfa03d49",
+          "211": "4b885518cd72d6e5c6005b77cac44e655c5b1d4b63f8d50d0ffb22607eb14f8e",
+          "307": "8f30c3b500c367e60cba1eec0a96b4807a1b1ad0c01af465d8f4142bd4c1d887",
+          "401": "ab565b0dbd669bc47b17b119fdfc84cd2b7078e2b0abb75aae379dbd50b1b393",
+          "503": "b1e4e9e59f461270e3fad72b9903f2662950a4e9339d0d11c1d2db8eef1778ec"
+        }
+      },
+      "pair": {
+        "bank": 591,
+        "all_hits": 8,
+        "useful_lemmas": 9,
+        "capacity": 32,
+        "uniform_expected": 0.54,
+        "short": 4,
+        "probe_then_short": 3,
+        "probe_covered": 9,
+        "timeouts": 13,
+        "certificates": 30,
+        "checked": {
+          "101": "be53a0f5e3d956ca8bdf3a74b9cfba47274c25f3f5aa232c7fd477ea489b5b43",
+          "211": "439fe7e365ff121fda0d6885f8763c0fdcb4376f762c2e98e8e740336a888966",
+          "307": "3b6d89a4a16019e71c77d93b49b1eac138e52d207eec6075e0bfb2003eea5c33",
+          "401": "48a950d1d59f5f1c697c8b60d9fef55b4dc605d56bd35db5508cdcaa0a2794ae",
+          "503": "c06ffc19d837333a8c35d875836ad0aab71ab8b1407b75ca458550641e1dd154"
+        }
+      },
+      "joint": {
+        "bank": 668,
+        "all_hits": 8,
+        "useful_lemmas": 9,
+        "capacity": 32,
+        "uniform_expected": 0.43,
+        "short": 0,
+        "probe_then_short": 0,
+        "probe_covered": 8,
+        "timeouts": 11,
+        "certificates": 28,
+        "checked": {
+          "101": "51d402d752067edd1633304e20739ec7fefd449230b458e6f1c653552de1fab4",
+          "211": "d9cf8cacb29cf57f506fa6238380c547ed20ea6cb6e23b7270496269c8e571af",
+          "307": "83a84a8695ef7d9144139eea7126e170a4d32eb5eb2c0aad2c72036c15f2c72a",
+          "401": "4dfb0e2f972c3f59abaf02142c0c6fce1829cff6f15e47f36fded3fa474e6f2a",
+          "503": "ad104cd7ebccdfb71376a7a0fd508978aa35607f8a37d6630547822b000a2f77"
+        }
+      },
+      "compare": {
+        "bank": 960,
+        "all_hits": 9,
+        "useful_lemmas": 9,
+        "capacity": 32,
+        "uniform_expected": 0.33,
+        "short": 0,
+        "probe_then_short": 1,
+        "probe_covered": 10,
+        "timeouts": 8,
+        "certificates": 32,
+        "checked": {
+          "101": "b88e2366f5f66070db6d6f85fbc89d760be2e99f8cfc2d096750d2031e2ba374",
+          "211": "69486555bfbfba76aa756e035f44c638c9f87f05766017ab45b67dbb81379969",
+          "307": "d61b16c7b0b9f4d7a79a5384ae2a10a37634b4b6284e53dd8eac696a51374a12",
+          "401": "ea204d6967eaf30fb2f4c6cfb32d6ea0aaf28f4fe10a70437b5130caa1c39fcf",
+          "503": "72e0ffed22d985e3dab121405f08d9c77cc209338293cba8f10ede4457739d28"
+        }
+      }
+    }
+  },
+  "hol": {
+    "probe": 80,
+    "test": 80,
+    "strategies": {
+      "original": {
+        "bank": 822,
+        "all_hits": 0,
+        "useful_lemmas": 0,
+        "capacity": 32,
+        "uniform_expected": 0,
+        "short": 0,
+        "probe_then_short": 0,
+        "probe_covered": 0,
+        "timeouts": 7,
+        "certificates": 0,
+        "checked": {}
+      },
+      "pair": {
+        "bank": 1159,
+        "all_hits": 0,
+        "useful_lemmas": 0,
+        "capacity": 32,
+        "uniform_expected": 0,
+        "short": 0,
+        "probe_then_short": 0,
+        "probe_covered": 0,
+        "timeouts": 2,
+        "certificates": 0,
+        "checked": {}
+      },
+      "joint": {
+        "bank": 1196,
+        "all_hits": 0,
+        "useful_lemmas": 0,
+        "capacity": 32,
+        "uniform_expected": 0,
+        "short": 0,
+        "probe_then_short": 0,
+        "probe_covered": 1,
+        "timeouts": 0,
+        "certificates": 1,
+        "checked": {
+          "401": "ae4606e7953f9822af7eac1121898e0609771ec1bb9079225489129b60dad9b1"
+        }
+      },
+      "compare": {
+        "bank": 1337,
+        "all_hits": 0,
+        "useful_lemmas": 0,
+        "capacity": 32,
+        "uniform_expected": 0,
+        "short": 0,
+        "probe_then_short": 0,
+        "probe_covered": 0,
+        "timeouts": 2,
+        "certificates": 0,
+        "checked": {}
+      }
+    }
+  }
+}
