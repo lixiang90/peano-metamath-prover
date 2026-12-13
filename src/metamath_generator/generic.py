@@ -416,6 +416,10 @@ class GenericGenerator:
         self.stats["unmatched_premises"] += len(rule.essential) - len(parents) - reserved
         return True
 
+    def _choose_rule(self, rules: list[TokenAssertion]) -> TokenAssertion:
+        weights = [1 / (1 + self.rule_uses[r.label]) ** .5 for r in rules]
+        return self.rng.choices(rules, weights=weights, k=1)[0]
+
     def generate(self, steps: int) -> list[GeneratedStatement]:
         if steps < 0:
             raise ValueError("steps must be non-negative")
@@ -431,7 +435,7 @@ class GenericGenerator:
             conditional = [r for r in rules if r.essential]
             closed = [r for r in rules if not r.essential]
             rules = (conditional if conditional and (not closed or self.rng.random() < .75) else closed)
-            rule = self.rng.choices(rules, weights=[1 / (1 + self.rule_uses[r.label]) ** .5 for r in rules], k=1)[0]
+            rule = self._choose_rule(rules)
             self.rule_uses[rule.label] += 1
             try:
                 fact, parents, reserved = self.sample(rule)
