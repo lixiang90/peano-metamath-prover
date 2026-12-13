@@ -2,7 +2,9 @@
 *.jsonl text eol=lf
 *.mm text eol=lf
 
-# The recorded experiment plans hash the original bytes of these frozen tables.
+# The recorded experiments hash the original bytes of these frozen inputs.
+reuse/feedback.json -text whitespace=cr-at-eol
+synthesis/data/curriculum.json -text whitespace=cr-at-eol
 growth/credit.json -text whitespace=cr-at-eol
 growth/rates.json -text whitespace=cr-at-eol
 
