@@ -1,0 +1,24 @@
+Metamath - Version 0.200.pre 17-Aug-2026      Type HELP for help, EXIT to exit.
+MM> Reading source file "generated.mm"... 1037607 bytes
+1037607 bytes were read into the source buffer.
+The source has 9491 statements; 282 are $a and 640 are $p.
+No errors were found.  However, proofs were not checked.  Type VERIFY PROOF *
+if you want to check them.
+MM> 0 10%  20%  30%  40%  50%  60%  70%  80%  90% 100%
+.........................................
+?Error on line 7298 of file "generated.mm" at statement 7883, label "ug-g198",
+type "$p":
+ug-g198 $p |- qadd ug-v4-6 ug-v4-5 ug-v4-1 ug-v4-8 ug-v4-0 ug-v4-7 ug-v4-2 ug-v
+4-4 ug-v4-3 $= ug-f4-6 ug-f4-5 ug-f4-1 ug-f4-8 ug-f4-0 ug-f4-7 ug-f4-2 ug-f4-4 
+ug-f4-3 ug-f5-7 ug-f5-11 ug-f4-6 ug-f4-5 ug-f4-1 wff_qvalid ug-g198-h0 ug-g109 
+ug-f4-4 ug-f5-1 ug-f6-0 ug-f4-8 ug-f4-0 ug-f4-7 wff_qvalid ug-g198-h1 ug-g198-h
+2 ug-g106 ug-f4-6 ug-f4-7 ug-f4-0 ug-f4-0 ug-f4-2 ug-f4-4 ug-f4-3 wff_qvalid ug
+-g198-h3 ug-g198-h4 ug-g79 ug-g198-h5 xr-df-qadd-reverse $.
+                                                                               
+                                                                               
+                                                                               
+                                                                               
+                                  ^^^^^^^
+The token at proof step 31 is not an active statement label or a local label.
+.........
+MM> 

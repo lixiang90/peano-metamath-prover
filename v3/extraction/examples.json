@@ -1,0 +1,441 @@
+[
+  {
+    "batch": "confirmation/pa/staged/9029",
+    "sha256": "d9f403f0eeb4fbeb7f8ece84d6768f6c228dc933b6bf5834c9f7b3e02594b94e",
+    "observation": {
+      "goal": [
+        "|-",
+        "=",
+        "+",
+        "*",
+        "ug-v5-5",
+        "ug-v5-10",
+        "ug-v5-5",
+        "ug-v4-0"
+      ],
+      "premises": [
+        [
+          "|-",
+          "=",
+          "ug-v4-5",
+          "*",
+          "ug-v5-5",
+          "S",
+          "ug-v5-10"
+        ],
+        [
+          "|-",
+          "=",
+          "ug-v4-0",
+          "ug-v4-4"
+        ],
+        [
+          "|-",
+          "=",
+          "ug-v4-4",
+          "ug-v4-5"
+        ]
+      ],
+      "variable_types": {
+        "ug-v4-0": "term",
+        "ug-v4-4": "term",
+        "ug-v4-5": "term",
+        "ug-v5-5": "var",
+        "ug-v5-10": "var"
+      },
+      "disjoints": []
+    },
+    "target": {
+      "op": "HAVE",
+      "formula": [
+        "|-",
+        "=",
+        "*",
+        "ug-v5-5",
+        "S",
+        "ug-v5-10",
+        "ug-v4-0"
+      ]
+    },
+    "metadata": {
+      "id": "ug-g168",
+      "certificate": "ug-g168-cut",
+      "shape": "68d9f53d7c99c3d7bf990c8acc7cbc41",
+      "rule": "xr-eq-trans-imp",
+      "problem": "11839fd62860962167876d7bc5c5935b"
+    },
+    "short": {
+      "goal": [
+        "|-",
+        "=",
+        "+",
+        "*",
+        "a",
+        "b",
+        "a",
+        "c"
+      ],
+      "premises": [
+        [
+          "|-",
+          "=",
+          "d",
+          "*",
+          "a",
+          "S",
+          "b"
+        ],
+        [
+          "|-",
+          "=",
+          "c",
+          "e"
+        ],
+        [
+          "|-",
+          "=",
+          "e",
+          "d"
+        ]
+      ],
+      "cut": [
+        "|-",
+        "=",
+        "*",
+        "a",
+        "S",
+        "b",
+        "c"
+      ],
+      "rename": {
+        "ug-v5-5": "a",
+        "ug-v5-10": "b",
+        "ug-v4-0": "c",
+        "ug-v4-5": "d",
+        "ug-v4-4": "e"
+      }
+    },
+    "trace": {
+      "depth": 4,
+      "root": "xr-eq-trans-imp",
+      "proof": "f561b9a652246e7ab428c1a8c2f64061",
+      "shape": "68d9f53d7c99c3d7bf990c8acc7cbc41",
+      "rules": [
+        "ax-mp",
+        "eq-sym",
+        "pa_ax6",
+        "xr-eq-congr-reverse",
+        "xr-eq-trans-imp"
+      ],
+      "edges": [
+        [
+          "ax-mp",
+          "eq-sym"
+        ],
+        [
+          "xr-eq-congr-reverse",
+          "ax-mp"
+        ],
+        [
+          "xr-eq-trans-imp",
+          "pa_ax6"
+        ],
+        [
+          "xr-eq-trans-imp",
+          "xr-eq-congr-reverse"
+        ]
+      ],
+      "id": "ug-g168",
+      "problem": "11839fd62860962167876d7bc5c5935b",
+      "direct": "excluded",
+      "premises": 3,
+      "cut": true,
+      "hidden": false,
+      "multi": true,
+      "reuse": false,
+      "tokens": 23
+    },
+    "metrics": {
+      "seed": 9029,
+      "id": "ug-g168",
+      "problem": "11839fd62860962167876d7bc5c5935b",
+      "goal": "e7e0ce13a9d2e7eda80da2c2a84427c8",
+      "depth": 4,
+      "typed": true,
+      "cut": true,
+      "novel": true,
+      "direct": "excluded",
+      "root": "xr-eq-trans-imp",
+      "shape": "68d9f53d7c99c3d7bf990c8acc7cbc41",
+      "topology": "d7ae9e5bff742f7edb2683731f8205f0",
+      "kernel": "934f0ca8ebeacfdbc3f038d94065c677",
+      "primitive_root": "ax-mp",
+      "axiom_set": "ed614a71a1822d93d7a3f9710877e697",
+      "branched": true,
+      "hypotheses": 3,
+      "tokens": 23,
+      "uses_extract": true,
+      "uses_theorem": false
+    }
+  },
+  {
+    "batch": "confirmation/k2/staged/9011",
+    "sha256": "913a5fee444ade6a7a857cd0877e9f8f671995aafacbca27091194e37827145c",
+    "observation": {
+      "goal": [
+        "|-",
+        "forall",
+        "ug-g-v5-6",
+        "forall",
+        "ug-g-v5-11",
+        "forall",
+        "ug-g-v5-14",
+        "ug-g-v1-1",
+        "ug-g-v4-2",
+        "+",
+        "ug-g-v5-13",
+        "S",
+        "ug-g-v5-3"
+      ],
+      "premises": [
+        [
+          "|-",
+          "ug-g-v6-0"
+        ],
+        [
+          "|-",
+          "implies",
+          "ug-g-v6-0",
+          "=",
+          "ug-g-v4-2",
+          "ug-g-v4-4"
+        ],
+        [
+          "|-",
+          "ug-g-v1-1",
+          "ug-g-v4-4",
+          "S",
+          "+",
+          "ug-g-v5-13",
+          "ug-g-v5-3"
+        ]
+      ],
+      "variable_types": {
+        "ug-g-v1-1": "BINPRED",
+        "ug-g-v4-2": "term",
+        "ug-g-v4-4": "term",
+        "ug-g-v5-3": "var",
+        "ug-g-v5-6": "var",
+        "ug-g-v5-11": "var",
+        "ug-g-v5-13": "var",
+        "ug-g-v5-14": "var",
+        "ug-g-v6-0": "wff"
+      },
+      "disjoints": [
+        [
+          "ug-g-v1-1",
+          "ug-g-v5-11"
+        ],
+        [
+          "ug-g-v1-1",
+          "ug-g-v5-14"
+        ],
+        [
+          "ug-g-v1-1",
+          "ug-g-v5-6"
+        ],
+        [
+          "ug-g-v4-4",
+          "ug-g-v5-11"
+        ],
+        [
+          "ug-g-v4-4",
+          "ug-g-v5-14"
+        ],
+        [
+          "ug-g-v4-4",
+          "ug-g-v5-6"
+        ],
+        [
+          "ug-g-v5-11",
+          "ug-g-v5-13"
+        ],
+        [
+          "ug-g-v5-11",
+          "ug-g-v5-3"
+        ],
+        [
+          "ug-g-v5-13",
+          "ug-g-v5-14"
+        ],
+        [
+          "ug-g-v5-13",
+          "ug-g-v5-6"
+        ],
+        [
+          "ug-g-v5-14",
+          "ug-g-v5-3"
+        ],
+        [
+          "ug-g-v5-3",
+          "ug-g-v5-6"
+        ]
+      ]
+    },
+    "target": {
+      "op": "HAVE",
+      "formula": [
+        "|-",
+        "iff",
+        "ug-g-v1-1",
+        "ug-g-v4-2",
+        "+",
+        "ug-g-v5-13",
+        "S",
+        "ug-g-v5-3",
+        "ug-g-v1-1",
+        "ug-g-v4-4",
+        "S",
+        "+",
+        "ug-g-v5-13",
+        "ug-g-v5-3"
+      ]
+    },
+    "metadata": {
+      "id": "ug-g-g219",
+      "certificate": "ug-g-g219-cut",
+      "shape": "52de43caf812084712cf979b7d6fbae4",
+      "rule": "xr-rl-d307-g179-imp",
+      "problem": "1acc11cce6b0b5cd4a6ab746d0e19c2f"
+    },
+    "short": {
+      "goal": [
+        "|-",
+        "forall",
+        "a",
+        "forall",
+        "b",
+        "forall",
+        "c",
+        "d",
+        "e",
+        "+",
+        "f",
+        "S",
+        "g"
+      ],
+      "premises": [
+        [
+          "|-",
+          "h"
+        ],
+        [
+          "|-",
+          "implies",
+          "h",
+          "=",
+          "e",
+          "i"
+        ],
+        [
+          "|-",
+          "d",
+          "i",
+          "S",
+          "+",
+          "f",
+          "g"
+        ]
+      ],
+      "cut": [
+        "|-",
+        "iff",
+        "d",
+        "e",
+        "+",
+        "f",
+        "S",
+        "g",
+        "d",
+        "i",
+        "S",
+        "+",
+        "f",
+        "g"
+      ],
+      "rename": {
+        "ug-g-v5-6": "a",
+        "ug-g-v5-11": "b",
+        "ug-g-v5-14": "c",
+        "ug-g-v1-1": "d",
+        "ug-g-v4-2": "e",
+        "ug-g-v5-13": "f",
+        "ug-g-v5-3": "g",
+        "ug-g-v6-0": "h",
+        "ug-g-v4-4": "i"
+      }
+    },
+    "trace": {
+      "depth": 4,
+      "root": "xr-rl-d307-g179-imp",
+      "proof": "5b47914c6dbce5a36e1ab959132f94ac",
+      "shape": "52de43caf812084712cf979b7d6fbae4",
+      "rules": [
+        "ax-mp",
+        "pa_ax4",
+        "rl-d401-g43",
+        "xr-eq-congr-imp",
+        "xr-rl-d307-g179-imp"
+      ],
+      "edges": [
+        [
+          "rl-d401-g43",
+          "pa_ax4"
+        ],
+        [
+          "xr-eq-congr-imp",
+          "ax-mp"
+        ],
+        [
+          "xr-eq-congr-imp",
+          "rl-d401-g43"
+        ],
+        [
+          "xr-rl-d307-g179-imp",
+          "xr-eq-congr-imp"
+        ]
+      ],
+      "id": "ug-g-g219",
+      "problem": "1acc11cce6b0b5cd4a6ab746d0e19c2f",
+      "direct": "excluded",
+      "premises": 3,
+      "cut": true,
+      "hidden": false,
+      "multi": false,
+      "reuse": false,
+      "tokens": 28
+    },
+    "metrics": {
+      "seed": 9011,
+      "id": "ug-g-g219",
+      "problem": "1acc11cce6b0b5cd4a6ab746d0e19c2f",
+      "goal": "7acc8106bc13aa3ac3555c95c410aadb",
+      "depth": 4,
+      "typed": true,
+      "cut": true,
+      "novel": true,
+      "direct": "excluded",
+      "root": "xr-rl-d307-g179-imp",
+      "shape": "52de43caf812084712cf979b7d6fbae4",
+      "topology": "4c88b68518899aceef2d4335cf2fad79",
+      "kernel": "401e0b4205142de38eb919ef355e44a2",
+      "primitive_root": "ax-mp",
+      "axiom_set": "64df0c1baab2c4bba76902c3507aa672",
+      "branched": true,
+      "hypotheses": 3,
+      "tokens": 28,
+      "uses_extract": true,
+      "uses_theorem": true
+    }
+  }
+]
