@@ -1,0 +1,10 @@
+# Preserve sample and proof hashes when cloning with core.autocrlf enabled.
+*.jsonl text eol=lf
+*.mm text eol=lf
+
+# The recorded experiment plans hash the original bytes of these frozen tables.
+growth/credit.json -text whitespace=cr-at-eol
+growth/rates.json -text whitespace=cr-at-eol
+
+# Keep the verifier's original whitespace, including the error marker alignment.
+bridges/initial-verifier.txt -text whitespace=-blank-at-eol

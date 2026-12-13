@@ -1,0 +1,459 @@
+{
+  "certified_sha256": "dfa9feaea5f8c40bf5e696212b02f8514599f19c9829ace3bcfdcb528810c3dc",
+  "growth": [
+    {
+      "attempts": 80000,
+      "eligible": 252,
+      "problem": 246,
+      "dag": 247,
+      "family": 220
+    },
+    {
+      "attempts": 160000,
+      "eligible": 517,
+      "problem": 494,
+      "dag": 506,
+      "family": 390
+    },
+    {
+      "attempts": 240000,
+      "eligible": 759,
+      "problem": 716,
+      "dag": 740,
+      "family": 523
+    }
+  ],
+  "all": {
+    "cases": 512,
+    "split": {
+      "train": 417,
+      "test": 48,
+      "validation": 47
+    },
+    "goals": {
+      "=": 52,
+      "arithterm": 59,
+      "divides": 113,
+      "even": 90,
+      "inteq": 45,
+      "natdiff": 62,
+      "square": 91
+    },
+    "techniques": {
+      "associate": 191,
+      "add_comm": 11,
+      "congruence": 177,
+      "distribute": 47,
+      "scale": 45,
+      "sum": 41
+    },
+    "technique": {
+      "unique": 6,
+      "top_share": 0.37305,
+      "effective": 3.55,
+      "entropy_bits": 2.096
+    },
+    "skeleton": {
+      "unique": 106,
+      "top_share": 0.13867,
+      "effective": 19.57,
+      "entropy_bits": 5.489
+    },
+    "family": {
+      "unique": 385,
+      "top_share": 0.00781,
+      "effective": 292.57,
+      "entropy_bits": 8.416
+    },
+    "dag": {
+      "unique": 512,
+      "top_share": 0.00195,
+      "effective": 512.0,
+      "entropy_bits": 9.0
+    },
+    "problem": {
+      "unique": 512,
+      "top_share": 0.00195,
+      "effective": 512.0,
+      "entropy_bits": 9.0
+    }
+  },
+  "uncaught_by_second_round": {
+    "cases": 223,
+    "split": {
+      "train": 185,
+      "test": 20,
+      "validation": 18
+    },
+    "goals": {
+      "=": 21,
+      "arithterm": 19,
+      "even": 49,
+      "inteq": 25,
+      "square": 43,
+      "natdiff": 19,
+      "divides": 47
+    },
+    "techniques": {
+      "associate": 97,
+      "congruence": 79,
+      "distribute": 14,
+      "add_comm": 1,
+      "sum": 12,
+      "scale": 20
+    },
+    "technique": {
+      "unique": 6,
+      "top_share": 0.43498,
+      "effective": 3.03,
+      "entropy_bits": 1.877
+    },
+    "skeleton": {
+      "unique": 78,
+      "top_share": 0.12108,
+      "effective": 21.73,
+      "entropy_bits": 5.368
+    },
+    "family": {
+      "unique": 191,
+      "top_share": 0.01345,
+      "effective": 165.21,
+      "entropy_bits": 7.49
+    },
+    "dag": {
+      "unique": 223,
+      "top_share": 0.00448,
+      "effective": 223.0,
+      "entropy_bits": 7.801
+    },
+    "problem": {
+      "unique": 223,
+      "top_share": 0.00448,
+      "effective": 223.0,
+      "entropy_bits": 7.801
+    }
+  },
+  "uncaught_and_needed": {
+    "cases": 98,
+    "split": {
+      "train": 81,
+      "test": 8,
+      "validation": 9
+    },
+    "goals": {
+      "=": 8,
+      "arithterm": 11,
+      "inteq": 11,
+      "natdiff": 10,
+      "divides": 23,
+      "square": 15,
+      "even": 20
+    },
+    "techniques": {
+      "associate": 52,
+      "congruence": 29,
+      "distribute": 5,
+      "add_comm": 1,
+      "scale": 7,
+      "sum": 4
+    },
+    "technique": {
+      "unique": 6,
+      "top_share": 0.53061,
+      "effective": 2.64,
+      "entropy_bits": 1.752
+    },
+    "skeleton": {
+      "unique": 44,
+      "top_share": 0.15306,
+      "effective": 17.79,
+      "entropy_bits": 4.827
+    },
+    "family": {
+      "unique": 94,
+      "top_share": 0.02041,
+      "effective": 90.6,
+      "entropy_bits": 6.533
+    },
+    "dag": {
+      "unique": 98,
+      "top_share": 0.0102,
+      "effective": 98.0,
+      "entropy_bits": 6.615
+    },
+    "problem": {
+      "unique": 98,
+      "top_share": 0.0102,
+      "effective": 98.0,
+      "entropy_bits": 6.615
+    }
+  },
+  "balanced_train": {
+    "cases": 12,
+    "split": {
+      "train": 12
+    },
+    "goals": {
+      "arithterm": 3,
+      "=": 3,
+      "divides": 3,
+      "natdiff": 3
+    },
+    "techniques": {
+      "add_comm": 1,
+      "distribute": 3,
+      "sum": 2,
+      "congruence": 3,
+      "associate": 3
+    },
+    "technique": {
+      "unique": 5,
+      "top_share": 0.25,
+      "effective": 4.5,
+      "entropy_bits": 2.23
+    },
+    "skeleton": {
+      "unique": 7,
+      "top_share": 0.33333,
+      "effective": 5.14,
+      "entropy_bits": 2.585
+    },
+    "family": {
+      "unique": 12,
+      "top_share": 0.08333,
+      "effective": 12.0,
+      "entropy_bits": 3.585
+    },
+    "dag": {
+      "unique": 12,
+      "top_share": 0.08333,
+      "effective": 12.0,
+      "entropy_bits": 3.585
+    },
+    "problem": {
+      "unique": 12,
+      "top_share": 0.08333,
+      "effective": 12.0,
+      "entropy_bits": 3.585
+    }
+  },
+  "symbolic_checks": {
+    "miss": 325,
+    "double": 44,
+    "identity": 73,
+    "multiple": 3,
+    "square_subterm": 33,
+    "restatement": 20,
+    "scaled_multiple": 3,
+    "square_monomial": 11
+  },
+  "remaining_checks": {
+    "miss": 132,
+    "double": 27,
+    "scaled_multiple": 3,
+    "identity": 30,
+    "restatement": 6,
+    "square_subterm": 19,
+    "square_monomial": 6
+  },
+  "test_seen_coarse_skeleton": 43,
+  "coarse_split": {
+    "cases": 98,
+    "split": {
+      "train": 71,
+      "validation": 15,
+      "test": 12
+    },
+    "goals": {
+      "=": 8,
+      "arithterm": 11,
+      "inteq": 11,
+      "natdiff": 10,
+      "divides": 23,
+      "square": 15,
+      "even": 20
+    },
+    "techniques": {
+      "associate": 52,
+      "congruence": 29,
+      "distribute": 5,
+      "add_comm": 1,
+      "scale": 7,
+      "sum": 4
+    },
+    "technique": {
+      "unique": 6,
+      "top_share": 0.53061,
+      "effective": 2.64,
+      "entropy_bits": 1.752
+    },
+    "skeleton": {
+      "unique": 44,
+      "top_share": 0.15306,
+      "effective": 17.79,
+      "entropy_bits": 4.827
+    },
+    "family": {
+      "unique": 94,
+      "top_share": 0.02041,
+      "effective": 90.6,
+      "entropy_bits": 6.533
+    },
+    "dag": {
+      "unique": 98,
+      "top_share": 0.0102,
+      "effective": 98.0,
+      "entropy_bits": 6.615
+    },
+    "problem": {
+      "unique": 98,
+      "top_share": 0.0102,
+      "effective": 98.0,
+      "entropy_bits": 6.615
+    }
+  },
+  "coarse_balanced_train": {
+    "cases": 8,
+    "split": {
+      "train": 8
+    },
+    "goals": {
+      "=": 2,
+      "arithterm": 2,
+      "divides": 2,
+      "natdiff": 2
+    },
+    "techniques": {
+      "distribute": 2,
+      "sum": 2,
+      "congruence": 2,
+      "associate": 2
+    },
+    "technique": {
+      "unique": 4,
+      "top_share": 0.25,
+      "effective": 4.0,
+      "entropy_bits": 2.0
+    },
+    "skeleton": {
+      "unique": 4,
+      "top_share": 0.5,
+      "effective": 2.91,
+      "entropy_bits": 1.75
+    },
+    "family": {
+      "unique": 8,
+      "top_share": 0.125,
+      "effective": 8.0,
+      "entropy_bits": 3.0
+    },
+    "dag": {
+      "unique": 8,
+      "top_share": 0.125,
+      "effective": 8.0,
+      "entropy_bits": 3.0
+    },
+    "problem": {
+      "unique": 8,
+      "top_share": 0.125,
+      "effective": 8.0,
+      "entropy_bits": 3.0
+    }
+  },
+  "warmup_cases": {
+    "validation": 275,
+    "train": 1278,
+    "test": 495
+  },
+  "weighting": {
+    "train_cases": 71,
+    "equal": {
+      "effective_cases": 71.0,
+      "weight_range": [
+        1,
+        1
+      ],
+      "technique": {
+        "associate": 0.50704,
+        "congruence": 0.30986,
+        "distribute": 0.07042,
+        "scale": 0.07042,
+        "sum": 0.04225
+      },
+      "goal": {
+        "=": 0.07042,
+        "inteq": 0.12676,
+        "divides": 0.26761,
+        "arithterm": 0.08451,
+        "square": 0.15493,
+        "even": 0.22535,
+        "natdiff": 0.07042
+      }
+    },
+    "inverse_method": {
+      "effective_cases": 31.0,
+      "weight_range": [
+        0.3944,
+        4.7333
+      ],
+      "technique": {
+        "associate": 0.2,
+        "congruence": 0.2,
+        "distribute": 0.2,
+        "scale": 0.2,
+        "sum": 0.2
+      },
+      "goal": {
+        "=": 0.06929,
+        "inteq": 0.05707,
+        "divides": 0.57152,
+        "arithterm": 0.07485,
+        "square": 0.08586,
+        "even": 0.11364,
+        "natdiff": 0.02778
+      }
+    },
+    "joint": {
+      "effective_cases": 59.35,
+      "weight_range": [
+        0.5,
+        2.1846
+      ],
+      "technique": {
+        "associate": 0.33333,
+        "congruence": 0.33333,
+        "distribute": 0.13566,
+        "scale": 0.12354,
+        "sum": 0.07413
+      },
+      "goal": {
+        "=": 0.08158,
+        "inteq": 0.09932,
+        "divides": 0.33333,
+        "arithterm": 0.09128,
+        "square": 0.14873,
+        "even": 0.19724,
+        "natdiff": 0.04851
+      }
+    }
+  },
+  "rows": {
+    "train": 78,
+    "validation": 18,
+    "test": 12
+  },
+  "warmup_rows": {
+    "train": 2340,
+    "validation": 479,
+    "test": 1078
+  },
+  "sha256": {
+    "diagnostics.jsonl": "e65b86ca020420f6241479ef9558a00c413d0e6f47ae3db701424489d6156541",
+    "train.jsonl": "dad2de38426446562744cbbe6c340e52217a7e0e197e9a0408003c1ea4edccf2",
+    "validation.jsonl": "8f4e3ba163520b5cdf2e52e757bc36cfc5d504e5ecdf8524e72f47b05844176a",
+    "test.jsonl": "7a54313cfcfd45bf8c21604eb18bc5138ef4e4445872e985d5b78e4e7a3a0d90",
+    "warmup/train.jsonl": "00c51a4bc430a2f425f2a583d9a4c29ea2661578d87a5d1c67162388b6951985",
+    "warmup/validation.jsonl": "903b6bbdb94ea92cc7e488a8ca33b0a120bde4e6f063376d2e75e3c7961bfc1d",
+    "warmup/test.jsonl": "6527e200286e6f1552f38de29f2c51df8eeb0743024627ea39cfccf47f4b6093"
+  }
+}

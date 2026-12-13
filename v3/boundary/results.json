@@ -1,0 +1,2872 @@
+{
+  "date": "2026-12-12",
+  "stock_commit": "a91e8b9c026cd1e34d0dda5e857652624a645e53",
+  "formal_source_sha256": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+  "verifier_sha256": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+  "frozen_input_sha256": "18ddd5bdeb8df9db9ef8a2b9021f2bca9bcdaf6455570915a4eaeec38f46f56a",
+  "populations": {
+    "diagnostic": [
+      {
+        "id": "add_step",
+        "group": "controls",
+        "goal": "= + x0 S x1 S + x0 x1"
+      },
+      {
+        "id": "zero_add",
+        "group": "controls",
+        "goal": "= + 0 x0 x0"
+      },
+      {
+        "id": "succ_add",
+        "group": "controls",
+        "goal": "= + S x0 x1 S + x0 x1"
+      },
+      {
+        "id": "add_assoc",
+        "group": "controls",
+        "goal": "= + + x0 x1 x2 + x0 + x1 x2"
+      },
+      {
+        "id": "zero_mul",
+        "group": "controls",
+        "goal": "= * 0 x0 0"
+      },
+      {
+        "id": "neutral_suffix",
+        "group": "contexts",
+        "goal": "= + x1 + 0 x0 + + x1 x0 * x1 0"
+      },
+      {
+        "id": "mul_context_zero",
+        "group": "contexts",
+        "goal": "= * x1 + 0 x0 * x1 x0"
+      },
+      {
+        "id": "mul_context_succ",
+        "group": "contexts",
+        "goal": "= * x1 + S x0 x2 * x1 S + x0 x2"
+      },
+      {
+        "id": "add_comm",
+        "group": "additive",
+        "goal": "= + x0 x1 + x1 x0"
+      },
+      {
+        "id": "permute_three",
+        "group": "additive",
+        "goal": "= + x0 + x1 x2 + x1 + x0 x2"
+      },
+      {
+        "id": "natdiff_one",
+        "group": "definitions",
+        "goal": "natdiff S x0 x0 S 0"
+      },
+      {
+        "id": "inteq_balanced",
+        "group": "definitions",
+        "goal": "inteq x0 x0 x1 x1"
+      },
+      {
+        "id": "mul_comm",
+        "group": "multiplicative",
+        "goal": "= * x0 x1 * x1 x0"
+      },
+      {
+        "id": "distribute",
+        "group": "multiplicative",
+        "goal": "= * x0 + x1 x2 + * x0 x1 * x0 x2"
+      },
+      {
+        "id": "mul_assoc",
+        "group": "multiplicative",
+        "goal": "= * * x0 x1 x2 * x0 * x1 x2"
+      }
+    ],
+    "frozen": [
+      {
+        "id": "p0004",
+        "group": "conjecture",
+        "goal": "= x0 * S 0 x0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0012",
+        "group": "conjecture",
+        "goal": "forall x0 = 0 * 0 + 0 x0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0017",
+        "group": "conjecture",
+        "goal": "forall x0 = 0 * x0 0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0019",
+        "group": "conjecture",
+        "goal": "= * 0 0 * x0 0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0021",
+        "group": "conjecture",
+        "goal": "and = + 0 x0 + x0 * 0 0 forall x1 = + x1 0 x1",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0029",
+        "group": "conjecture",
+        "goal": "forall x0 = * 0 S x0 + 0 * 0 x0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0031",
+        "group": "conjecture",
+        "goal": "= * 0 0 * 0 x0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0032",
+        "group": "conjecture",
+        "goal": "= * 0 x0 * 0 S x0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0043",
+        "group": "conjecture",
+        "goal": "forall x0 = * x0 0 * 0 * 0 x0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0047",
+        "group": "conjecture",
+        "goal": "= * x0 0 * 0 S x0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0055",
+        "group": "conjecture",
+        "goal": "= * * x0 0 x0 * x0 + 0 0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0064",
+        "group": "conjecture",
+        "goal": "forall x0 = x0 * S 0 x0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0066",
+        "group": "conjecture",
+        "goal": "forall x0 = * 0 0 * 0 S x0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0067",
+        "group": "conjecture",
+        "goal": "= * 0 0 * * 0 x0 0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0073",
+        "group": "conjecture",
+        "goal": "= + 0 x0 * x0 S 0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0076",
+        "group": "conjecture",
+        "goal": "forall x0 = + S S x0 0 + x0 S S 0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0077",
+        "group": "conjecture",
+        "goal": "forall x0 = x0 + x0 * 0 x0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0083",
+        "group": "conjecture",
+        "goal": "forall x0 = S * x0 0 * S 0 S 0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0084",
+        "group": "conjecture",
+        "goal": "forall x0 = + S 0 S x0 S + 0 S x0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0085",
+        "group": "conjecture",
+        "goal": "forall x0 = x0 + + 0 0 x0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0089",
+        "group": "conjecture",
+        "goal": "and forall x0 = S 0 S * 0 x0 forall x1 = + x1 0 x1",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0091",
+        "group": "conjecture",
+        "goal": "forall x0 = + x0 0 + + 0 0 x0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0097",
+        "group": "conjecture",
+        "goal": "forall x0 = * 0 x0 * 0 S S x0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0110",
+        "group": "conjecture",
+        "goal": "forall x0 = 0 * 0 + x0 x0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0112",
+        "group": "conjecture",
+        "goal": "forall x0 = * x0 0 + 0 * 0 0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0116",
+        "group": "conjecture",
+        "goal": "= + 0 0 * S x0 0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0127",
+        "group": "conjecture",
+        "goal": "forall x0 = * x0 * 0 0 * x0 * 0 x0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0132",
+        "group": "conjecture",
+        "goal": "= * 0 x0 * 0 S 0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0136",
+        "group": "conjecture",
+        "goal": "= S x0 + S 0 x0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0139",
+        "group": "conjecture",
+        "goal": "= + x0 S 0 * S x0 S 0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0142",
+        "group": "conjecture",
+        "goal": "and = 0 * * 0 x0 x0 forall x1 = + x1 0 x1",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0158",
+        "group": "conjecture",
+        "goal": "forall x0 = * 0 S x0 * + 0 0 0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0184",
+        "group": "conjecture",
+        "goal": "forall x0 = + x0 0 * S 0 x0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0187",
+        "group": "conjecture",
+        "goal": "and forall x0 = * 0 * x0 0 * 0 + 0 0 forall x1 = + x1 0 x1",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0195",
+        "group": "conjecture",
+        "goal": "and forall x0 = + * x0 0 0 + 0 * 0 0 forall x1 = + x1 0 x1",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      },
+      {
+        "id": "p0201",
+        "group": "conjecture",
+        "goal": "forall x0 = S 0 S * x0 0",
+        "variable_types": {
+          "x0": "var",
+          "x1": "var",
+          "x2": "var"
+        },
+        "hypotheses": [],
+        "d_constraints": [
+          [
+            "x0",
+            "x1"
+          ],
+          [
+            "x0",
+            "x2"
+          ],
+          [
+            "x1",
+            "x2"
+          ]
+        ]
+      }
+    ],
+    "witness": [
+      {
+        "id": "visible_square",
+        "goal": "square * x0 x0"
+      },
+      {
+        "id": "double_plus_2",
+        "goal": "exists x1 = + x1 x1 S S + x0 x0"
+      },
+      {
+        "id": "double_plus_4",
+        "goal": "exists x1 = + x1 x1 S S S S + x0 x0"
+      },
+      {
+        "id": "double_plus_6",
+        "goal": "exists x1 = + x1 x1 S S S S S S + x0 x0"
+      }
+    ]
+  },
+  "polynomial_identities": {
+    "frozen": 36,
+    "diagnostic": 15
+  },
+  "runs": {
+    "stock-final": {
+      "counts": {
+        "4s": {
+          "proved": 6,
+          "unknown_timeout": 5,
+          "engine_error": 4
+        },
+        "16s": {
+          "proved": 7,
+          "unknown_timeout": 4,
+          "engine_error": 4
+        }
+      },
+      "cases": {
+        "add_step": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 0.1309,
+            "fragment_sha256": "bd120b5064d797df0eba8a18877927760400e8e56d4913238308ac19819fb036"
+          },
+          "16s": {
+            "status": "proved",
+            "elapsed": 0.1296,
+            "fragment_sha256": "bd120b5064d797df0eba8a18877927760400e8e56d4913238308ac19819fb036"
+          }
+        },
+        "zero_add": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 1.4043,
+            "fragment_sha256": "78acf7ac03d1a8a53854d3a301f72b3347f3bbded44198e6bffd9d3b629e92b7"
+          },
+          "16s": {
+            "status": "proved",
+            "elapsed": 1.3971,
+            "fragment_sha256": "78acf7ac03d1a8a53854d3a301f72b3347f3bbded44198e6bffd9d3b629e92b7"
+          }
+        },
+        "succ_add": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 2.2688,
+            "fragment_sha256": "e15c5b2c93199959f6430a3b7dbc5fa735bb06cf52327f32ad4a1ff8605c0701"
+          },
+          "16s": {
+            "status": "proved",
+            "elapsed": 2.269,
+            "fragment_sha256": "e15c5b2c93199959f6430a3b7dbc5fa735bb06cf52327f32ad4a1ff8605c0701"
+          }
+        },
+        "add_assoc": {
+          "4s": {
+            "status": "unknown_timeout",
+            "elapsed": 4.0213
+          },
+          "16s": {
+            "status": "proved",
+            "elapsed": 4.0916,
+            "fragment_sha256": "5fb2ef2895f68d04621587da9e7c72b8989516460f03b71eadff4ae99376e751"
+          }
+        },
+        "zero_mul": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 1.6331,
+            "fragment_sha256": "9a05d15b5cea5c7a215e694497d7d1fa277d55ec812ce08bbd5d49579e708824"
+          },
+          "16s": {
+            "status": "proved",
+            "elapsed": 1.561,
+            "fragment_sha256": "9a05d15b5cea5c7a215e694497d7d1fa277d55ec812ce08bbd5d49579e708824"
+          }
+        },
+        "neutral_suffix": {
+          "4s": {
+            "status": "unknown_timeout",
+            "elapsed": 3.9942
+          },
+          "16s": {
+            "status": "unknown_timeout",
+            "elapsed": 16.673
+          }
+        },
+        "mul_context_zero": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 2.8663,
+            "fragment_sha256": "98993b2f63096a1436dc771250bfc212d3823a1a35a33fa632ddd200f08737a6"
+          },
+          "16s": {
+            "status": "proved",
+            "elapsed": 2.8213,
+            "fragment_sha256": "98993b2f63096a1436dc771250bfc212d3823a1a35a33fa632ddd200f08737a6"
+          }
+        },
+        "mul_context_succ": {
+          "4s": {
+            "status": "engine_error",
+            "elapsed": 3.569,
+            "error": "missing distinct-variable conditions for alpha_3"
+          },
+          "16s": {
+            "status": "engine_error",
+            "elapsed": 3.5844,
+            "error": "missing distinct-variable conditions for alpha_3"
+          }
+        },
+        "add_comm": {
+          "4s": {
+            "status": "unknown_timeout",
+            "elapsed": 3.9718
+          },
+          "16s": {
+            "status": "unknown_timeout",
+            "elapsed": 16.1552
+          }
+        },
+        "permute_three": {
+          "4s": {
+            "status": "engine_error",
+            "elapsed": 2.4989,
+            "error": "missing distinct-variable conditions for alpha_3"
+          },
+          "16s": {
+            "status": "engine_error",
+            "elapsed": 2.0847,
+            "error": "missing distinct-variable conditions for alpha_3"
+          }
+        },
+        "natdiff_one": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 0.4612,
+            "fragment_sha256": "8bfe920af8eaef2e809f8a234b5dfbe3400714502f79c77a80c56fc44fea4277"
+          },
+          "16s": {
+            "status": "proved",
+            "elapsed": 0.4297,
+            "fragment_sha256": "8bfe920af8eaef2e809f8a234b5dfbe3400714502f79c77a80c56fc44fea4277"
+          }
+        },
+        "inteq_balanced": {
+          "4s": {
+            "status": "unknown_timeout",
+            "elapsed": 3.8796
+          },
+          "16s": {
+            "status": "unknown_timeout",
+            "elapsed": 15.9447
+          }
+        },
+        "mul_comm": {
+          "4s": {
+            "status": "unknown_timeout",
+            "elapsed": 3.9391
+          },
+          "16s": {
+            "status": "unknown_timeout",
+            "elapsed": 16.1032
+          }
+        },
+        "distribute": {
+          "4s": {
+            "status": "engine_error",
+            "elapsed": 2.3908,
+            "error": "missing distinct-variable conditions for alpha_3"
+          },
+          "16s": {
+            "status": "engine_error",
+            "elapsed": 2.0035,
+            "error": "missing distinct-variable conditions for alpha_3"
+          }
+        },
+        "mul_assoc": {
+          "4s": {
+            "status": "engine_error",
+            "elapsed": 1.8813,
+            "error": "missing distinct-variable conditions for alpha_3"
+          },
+          "16s": {
+            "status": "engine_error",
+            "elapsed": 1.8755,
+            "error": "missing distinct-variable conditions for alpha_3"
+          }
+        }
+      }
+    },
+    "diagnostic": {
+      "counts": {
+        "plain": {
+          "proved": 9,
+          "open": 6
+        },
+        "mirrors": {
+          "proved": 12,
+          "open": 3
+        },
+        "assoc": {
+          "proved": 13,
+          "open": 2
+        }
+      },
+      "cases": {
+        "add_step": {
+          "plain": {
+            "status": "proved",
+            "elapsed": 0.049,
+            "used": [],
+            "proof_nodes": 3,
+            "fragment_sha256": "a9c83910376943a4d82c10915b26e35d283828a90ea5c1ce2a5b5d17fe15e217"
+          },
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 0.0458,
+            "used": [],
+            "proof_nodes": 3,
+            "fragment_sha256": "a9c83910376943a4d82c10915b26e35d283828a90ea5c1ce2a5b5d17fe15e217"
+          },
+          "assoc": {
+            "status": "proved",
+            "elapsed": 0.0468,
+            "used": [],
+            "proof_nodes": 3,
+            "fragment_sha256": "a9c83910376943a4d82c10915b26e35d283828a90ea5c1ce2a5b5d17fe15e217"
+          }
+        },
+        "zero_add": {
+          "plain": {
+            "status": "proved",
+            "elapsed": 1.1945,
+            "used": [],
+            "proof_nodes": 4309,
+            "fragment_sha256": "f237cc3f8de612061dc793b1aa7fa32409f57b3d929be52a7d8ca75b88b31deb"
+          },
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.2342,
+            "used": [
+              "zero_add"
+            ],
+            "proof_nodes": 4560,
+            "fragment_sha256": "93c940a042c8f191add555ebc5b7261ff0100f933a39e01a488749c294ad439c"
+          },
+          "assoc": {
+            "status": "proved",
+            "elapsed": 1.2423,
+            "used": [
+              "zero_add"
+            ],
+            "proof_nodes": 4560,
+            "fragment_sha256": "93c940a042c8f191add555ebc5b7261ff0100f933a39e01a488749c294ad439c"
+          }
+        },
+        "succ_add": {
+          "plain": {
+            "status": "proved",
+            "elapsed": 1.6447,
+            "used": [],
+            "proof_nodes": 5117,
+            "fragment_sha256": "8731cdde4f52ac8019d7c3e131a44dad28b3045c1f6ec161dd753d82ee42a8f6"
+          },
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.8982,
+            "used": [
+              "succ_add"
+            ],
+            "proof_nodes": 5890,
+            "fragment_sha256": "9ce76563f21b726687006cc9197c2fd81a16bd220fa11e16be30d8dc251d73fe"
+          },
+          "assoc": {
+            "status": "proved",
+            "elapsed": 1.8645,
+            "used": [
+              "succ_add"
+            ],
+            "proof_nodes": 5890,
+            "fragment_sha256": "9ce76563f21b726687006cc9197c2fd81a16bd220fa11e16be30d8dc251d73fe"
+          }
+        },
+        "add_assoc": {
+          "plain": {
+            "status": "proved",
+            "elapsed": 2.5589,
+            "used": [],
+            "proof_nodes": 6669,
+            "fragment_sha256": "e106606b300497f27862aedac4e26d5829958398b7b0237c307fa7348380b2bf"
+          },
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 3.0059,
+            "used": [],
+            "proof_nodes": 6669,
+            "fragment_sha256": "104db7b2744c1ec4e16b72a76f58cafacd388d952585809f2a7df7ffd2eafff1"
+          },
+          "assoc": {
+            "status": "proved",
+            "elapsed": 3.0648,
+            "used": [
+              "add_assoc"
+            ],
+            "proof_nodes": 8276,
+            "fragment_sha256": "2c5a05f9014a21237b18eecfb9a8f39ae3d88f5dd11be085c909c33069cf4848"
+          }
+        },
+        "zero_mul": {
+          "plain": {
+            "status": "proved",
+            "elapsed": 1.3616,
+            "used": [],
+            "proof_nodes": 5039,
+            "fragment_sha256": "f3c2b01b6fc88a99b1052ba14f740c2011a0acd0b077994bd1e246257e4187ec"
+          },
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.4907,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 5288,
+            "fragment_sha256": "d5e4425175773c98af2aaad8befaa49fc2f3eb4bcfbd01108374aa504184c902"
+          },
+          "assoc": {
+            "status": "proved",
+            "elapsed": 1.4387,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 5288,
+            "fragment_sha256": "d5e4425175773c98af2aaad8befaa49fc2f3eb4bcfbd01108374aa504184c902"
+          }
+        },
+        "neutral_suffix": {
+          "plain": {
+            "status": "proved",
+            "elapsed": 1.4668,
+            "used": [],
+            "proof_nodes": 4930,
+            "fragment_sha256": "1d4b230df24f16573c62eb2c038520762cee12c67d9cbc40a939b2a7040a408b"
+          },
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.4241,
+            "used": [
+              "zero_add"
+            ],
+            "proof_nodes": 5181,
+            "fragment_sha256": "e61b736aa71e3ef142b361876cfe77333b330afbfddadd4e37acf4965ddf3794"
+          },
+          "assoc": {
+            "status": "proved",
+            "elapsed": 1.4177,
+            "used": [
+              "zero_add"
+            ],
+            "proof_nodes": 5181,
+            "fragment_sha256": "e61b736aa71e3ef142b361876cfe77333b330afbfddadd4e37acf4965ddf3794"
+          }
+        },
+        "mul_context_zero": {
+          "plain": {
+            "status": "proved",
+            "elapsed": 1.2225,
+            "used": [],
+            "proof_nodes": 4396,
+            "fragment_sha256": "68c37d1437b8808ee2c3c63f2ef9eec35d4f20ceebfe891f8bf9ac0269cfb440"
+          },
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.2532,
+            "used": [
+              "zero_add"
+            ],
+            "proof_nodes": 4647,
+            "fragment_sha256": "b0ed0f178311f35c20927c3ff8a94e89132ade51bac2f096bc114e6108ca08c2"
+          },
+          "assoc": {
+            "status": "proved",
+            "elapsed": 1.2366,
+            "used": [
+              "zero_add"
+            ],
+            "proof_nodes": 4647,
+            "fragment_sha256": "b0ed0f178311f35c20927c3ff8a94e89132ade51bac2f096bc114e6108ca08c2"
+          }
+        },
+        "mul_context_succ": {
+          "plain": {
+            "status": "proved",
+            "elapsed": 3.9443,
+            "used": [],
+            "proof_nodes": 10880,
+            "fragment_sha256": "296600747bdc11c0df0fcfea2018bd66a2b6a503863f87b8291d1fe2dd4c707c"
+          },
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 2.6411,
+            "used": [
+              "succ_add"
+            ],
+            "proof_nodes": 8188,
+            "fragment_sha256": "21ef1062443b05a9118235b010d018d8f9d72431a4ac23f7027e6e64df157aad"
+          },
+          "assoc": {
+            "status": "proved",
+            "elapsed": 2.644,
+            "used": [
+              "succ_add"
+            ],
+            "proof_nodes": 8188,
+            "fragment_sha256": "21ef1062443b05a9118235b010d018d8f9d72431a4ac23f7027e6e64df157aad"
+          }
+        },
+        "add_comm": {
+          "plain": {
+            "status": "open",
+            "elapsed": 0.2357,
+            "used": []
+          },
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 4.3645,
+            "used": [
+              "succ_add",
+              "zero_add"
+            ],
+            "proof_nodes": 14540,
+            "fragment_sha256": "2dc5c53e0915a6cb66f6d6b055b44c4daa4627a1c1a00b5ec99a589965d245d9"
+          },
+          "assoc": {
+            "status": "proved",
+            "elapsed": 4.4197,
+            "used": [
+              "succ_add",
+              "zero_add"
+            ],
+            "proof_nodes": 14540,
+            "fragment_sha256": "2dc5c53e0915a6cb66f6d6b055b44c4daa4627a1c1a00b5ec99a589965d245d9"
+          }
+        },
+        "permute_three": {
+          "plain": {
+            "status": "open",
+            "elapsed": 0.3542,
+            "used": []
+          },
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 5.6863,
+            "used": [
+              "succ_add",
+              "zero_add"
+            ],
+            "proof_nodes": 17205,
+            "fragment_sha256": "50fc933c7d15849abcdb386f1c540525d6659dbdd15d7c90f075e4028579780f"
+          },
+          "assoc": {
+            "status": "proved",
+            "elapsed": 5.6667,
+            "used": [
+              "succ_add",
+              "zero_add"
+            ],
+            "proof_nodes": 17205,
+            "fragment_sha256": "50fc933c7d15849abcdb386f1c540525d6659dbdd15d7c90f075e4028579780f"
+          }
+        },
+        "natdiff_one": {
+          "plain": {
+            "status": "proved",
+            "elapsed": 0.2906,
+            "used": [],
+            "proof_nodes": 876,
+            "fragment_sha256": "860978527064ffa6cd1e554e6d3c99a370d830358cf2d88c5722dcf99a180d69"
+          },
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 0.2949,
+            "used": [],
+            "proof_nodes": 876,
+            "fragment_sha256": "860978527064ffa6cd1e554e6d3c99a370d830358cf2d88c5722dcf99a180d69"
+          },
+          "assoc": {
+            "status": "proved",
+            "elapsed": 0.3918,
+            "used": [],
+            "proof_nodes": 876,
+            "fragment_sha256": "860978527064ffa6cd1e554e6d3c99a370d830358cf2d88c5722dcf99a180d69"
+          }
+        },
+        "inteq_balanced": {
+          "plain": {
+            "status": "open",
+            "elapsed": 0.2148,
+            "used": []
+          },
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 4.3407,
+            "used": [
+              "succ_add",
+              "zero_add"
+            ],
+            "proof_nodes": 14544,
+            "fragment_sha256": "1ac2c13b15b3823ad82800d6773bf0f3c1de84f7deacc418204bcc84b594a82f"
+          },
+          "assoc": {
+            "status": "proved",
+            "elapsed": 4.3886,
+            "used": [
+              "succ_add",
+              "zero_add"
+            ],
+            "proof_nodes": 14544,
+            "fragment_sha256": "1ac2c13b15b3823ad82800d6773bf0f3c1de84f7deacc418204bcc84b594a82f"
+          }
+        },
+        "mul_comm": {
+          "plain": {
+            "status": "open",
+            "elapsed": 0.1547,
+            "used": []
+          },
+          "mirrors": {
+            "status": "open",
+            "elapsed": 1.7066,
+            "used": []
+          },
+          "assoc": {
+            "status": "open",
+            "elapsed": 1.7093,
+            "used": []
+          }
+        },
+        "distribute": {
+          "plain": {
+            "status": "open",
+            "elapsed": 0.6914,
+            "used": []
+          },
+          "mirrors": {
+            "status": "open",
+            "elapsed": 3.6181,
+            "used": []
+          },
+          "assoc": {
+            "status": "proved",
+            "elapsed": 6.0422,
+            "used": [
+              "add_assoc"
+            ],
+            "proof_nodes": 15481,
+            "fragment_sha256": "bc5360d93468619f8aa49dfe19c2b4768a782427345bcb482b109f46b56a1190"
+          }
+        },
+        "mul_assoc": {
+          "plain": {
+            "status": "open",
+            "elapsed": 0.7052,
+            "used": []
+          },
+          "mirrors": {
+            "status": "open",
+            "elapsed": 2.217,
+            "used": []
+          },
+          "assoc": {
+            "status": "open",
+            "elapsed": 2.2074,
+            "used": []
+          }
+        }
+      }
+    },
+    "guarded": {
+      "counts": {
+        "16s": {
+          "unknown_timeout": 4
+        }
+      },
+      "cases": {
+        "mul_context_succ": {
+          "16s": {
+            "status": "unknown_timeout",
+            "elapsed": 17.339
+          }
+        },
+        "permute_three": {
+          "16s": {
+            "status": "unknown_timeout",
+            "elapsed": 16.1662
+          }
+        },
+        "distribute": {
+          "16s": {
+            "status": "unknown_timeout",
+            "elapsed": 16.5656
+          }
+        },
+        "mul_assoc": {
+          "16s": {
+            "status": "unknown_timeout",
+            "elapsed": 16.2007
+          }
+        }
+      }
+    },
+    "comm-ablations": {
+      "counts": {
+        "zero_only": {
+          "open": 1
+        },
+        "successor_only": {
+          "open": 1
+        },
+        "both_additive": {
+          "proved": 1
+        }
+      },
+      "cases": {
+        "add_comm": {
+          "zero_only": {
+            "status": "open",
+            "elapsed": 0.6162,
+            "used": []
+          },
+          "successor_only": {
+            "status": "open",
+            "elapsed": 0.1728,
+            "used": []
+          },
+          "both_additive": {
+            "status": "proved",
+            "elapsed": 4.4167,
+            "used": [
+              "succ_add",
+              "zero_add"
+            ],
+            "proof_nodes": 14540,
+            "fragment_sha256": "2dc5c53e0915a6cb66f6d6b055b44c4daa4627a1c1a00b5ec99a589965d245d9"
+          }
+        }
+      }
+    },
+    "distribution-cut": {
+      "counts": {
+        "assoc": {
+          "open": 1
+        },
+        "with_distribution": {
+          "proved": 1
+        }
+      },
+      "cases": {
+        "mul_assoc": {
+          "assoc": {
+            "status": "open",
+            "elapsed": 2.2171,
+            "used": []
+          },
+          "with_distribution": {
+            "status": "proved",
+            "elapsed": 11.3926,
+            "used": [
+              "add_assoc",
+              "distribute"
+            ],
+            "proof_nodes": 23639,
+            "fragment_sha256": "93f6484add84a3300599c2bb1914cc82e9f9983156eed827dd7e4b3c2d3dd4bf"
+          }
+        }
+      }
+    },
+    "frozen-stock": {
+      "counts": {
+        "4s": {
+          "proved": 21,
+          "unknown_timeout": 13,
+          "unknown_verification": 2
+        }
+      },
+      "cases": {
+        "p0004": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 2.0485,
+            "fragment_sha256": "26fa38bc814c05951db12fb4dae792cb0cfc31bcbc6491823d1eb8e2835a4970"
+          }
+        },
+        "p0012": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 2.3116,
+            "fragment_sha256": "7ad01818ca28fbc8a4bd46a34bfd577eb34eac368bac219e81b718fce229deed"
+          }
+        },
+        "p0017": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 0.1194,
+            "fragment_sha256": "81b12381ece3aea99cf962b787a9d29bb7dfc78db8b2842efeca582b23def220"
+          }
+        },
+        "p0019": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 0.2381,
+            "fragment_sha256": "8b3afd33331801e2793d80ea95229a62c243aac37e7bc74e6298369aa912cc79"
+          }
+        },
+        "p0021": {
+          "4s": {
+            "status": "unknown_timeout",
+            "elapsed": 3.9378
+          }
+        },
+        "p0029": {
+          "4s": {
+            "status": "unknown_verification",
+            "elapsed": 4.1889
+          }
+        },
+        "p0031": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 1.9349,
+            "fragment_sha256": "4bc9486dd9416c54b44df7b8cffdc1d6a7ad382704333caba3f44f33c47cf077"
+          }
+        },
+        "p0032": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 0.6071,
+            "fragment_sha256": "bb5bdf2364585bcb9533e5cf8b3a61c1c62f4f6f6895d50d364fe182c77fac9f"
+          }
+        },
+        "p0043": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 2.5112,
+            "fragment_sha256": "6e2d1e955567193481f967bb43516c7108fccec26292849632d9a8963fdc1cfc"
+          }
+        },
+        "p0047": {
+          "4s": {
+            "status": "unknown_timeout",
+            "elapsed": 3.8535
+          }
+        },
+        "p0055": {
+          "4s": {
+            "status": "unknown_timeout",
+            "elapsed": 3.8475
+          }
+        },
+        "p0064": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 2.0031,
+            "fragment_sha256": "8bd574c909fd635b8f2fbc7a4c736b1616da6cb29037f4317c7d7b59ec313b30"
+          }
+        },
+        "p0066": {
+          "4s": {
+            "status": "unknown_timeout",
+            "elapsed": 3.9279
+          }
+        },
+        "p0067": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 0.3193,
+            "fragment_sha256": "a20e693e95cdf9b8cd58b3ec63d6d2c8f3f6f176965af2473d6e704723643a5f"
+          }
+        },
+        "p0073": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 0.5326,
+            "fragment_sha256": "5bf9f10bea657ecbc894ad544a6dfeb46c51d10facb1eae9d0e047ea273c0c6f"
+          }
+        },
+        "p0076": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 0.8855,
+            "fragment_sha256": "93169ab1a44fcad88be49b7502e0b454e231b2ca999e96977df92f14105c35dd"
+          }
+        },
+        "p0077": {
+          "4s": {
+            "status": "unknown_verification",
+            "elapsed": 4.11
+          }
+        },
+        "p0083": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 1.1063,
+            "fragment_sha256": "3c44f227ac36bc03dea2c986b4a24d529d64e08f77d67bd8cf5fad0be0bfa27b"
+          }
+        },
+        "p0084": {
+          "4s": {
+            "status": "unknown_timeout",
+            "elapsed": 3.8877
+          }
+        },
+        "p0085": {
+          "4s": {
+            "status": "unknown_timeout",
+            "elapsed": 3.8711
+          }
+        },
+        "p0089": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 1.8066,
+            "fragment_sha256": "d195845a1b0561dcdece96b6f714b3f36798fb5f1444f1679f2c276016f02bd2"
+          }
+        },
+        "p0091": {
+          "4s": {
+            "status": "unknown_timeout",
+            "elapsed": 3.8619
+          }
+        },
+        "p0097": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 1.1768,
+            "fragment_sha256": "ed06a3dd7f324052add86b9276e3eda2518a78147ff6b542300022e130ecea7d"
+          }
+        },
+        "p0110": {
+          "4s": {
+            "status": "unknown_timeout",
+            "elapsed": 3.8667
+          }
+        },
+        "p0112": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 0.3579,
+            "fragment_sha256": "eb60eba493780568c89a2aab45874339f6794279852f46aed2792d0059cad64a"
+          }
+        },
+        "p0116": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 0.2978,
+            "fragment_sha256": "9fd257aefeaa175da2b37101e77dc1d57b64b61db0774271ff68ec1ba549e892"
+          }
+        },
+        "p0127": {
+          "4s": {
+            "status": "unknown_timeout",
+            "elapsed": 3.8641
+          }
+        },
+        "p0132": {
+          "4s": {
+            "status": "unknown_timeout",
+            "elapsed": 3.9625
+          }
+        },
+        "p0136": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 1.6198,
+            "fragment_sha256": "7a23de6de7b30c9f4d84ceaf5b9f63db74651b7e237d90b196a25f64099894c2"
+          }
+        },
+        "p0139": {
+          "4s": {
+            "status": "unknown_timeout",
+            "elapsed": 3.8954
+          }
+        },
+        "p0142": {
+          "4s": {
+            "status": "unknown_timeout",
+            "elapsed": 3.8553
+          }
+        },
+        "p0158": {
+          "4s": {
+            "status": "unknown_timeout",
+            "elapsed": 3.8831
+          }
+        },
+        "p0184": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 2.5442,
+            "fragment_sha256": "2672bfd472268bf7cb6f7733ae5d69c72020769f4f8b509f9100c1a7397f2626"
+          }
+        },
+        "p0187": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 0.5872,
+            "fragment_sha256": "0ce174646c6f1223e520d8af7112ed6a01771f72908b494404016f81b43f77f3"
+          }
+        },
+        "p0195": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 0.5452,
+            "fragment_sha256": "819cb14178c396a7a708708acaf8d7c6e9190df392cde5c16c87068300d5dfb6"
+          }
+        },
+        "p0201": {
+          "4s": {
+            "status": "proved",
+            "elapsed": 0.1254,
+            "fragment_sha256": "41cf49d2df7f08e9901055ac648295725bcb7706303444f1f66447acbd5cd768"
+          }
+        }
+      }
+    },
+    "frozen-mirrors": {
+      "counts": {
+        "mirrors": {
+          "proved": 36
+        }
+      },
+      "cases": {
+        "p0004": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 3.3249,
+            "used": [],
+            "proof_nodes": 5662,
+            "fragment_sha256": "373a08922db7770996c69203739038c8307f4fc152d77da68883efb70044b1d2"
+          }
+        },
+        "p0012": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 2.7559,
+            "used": [
+              "zero_add",
+              "zero_mul"
+            ],
+            "proof_nodes": 10013,
+            "fragment_sha256": "ae310d42b37172f23d6758ec5b56c77306e31ca8ad52cd3d7f3359e572e5a83d"
+          }
+        },
+        "p0017": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 0.0438,
+            "used": [],
+            "proof_nodes": 10,
+            "fragment_sha256": "27e37af153b6dba6d5ef05c3ab828c2a421c58c2230ea5aeefb35cdcd080d5af"
+          }
+        },
+        "p0019": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 0.1232,
+            "used": [],
+            "proof_nodes": 344,
+            "fragment_sha256": "be450e04c695422a681263ea48c0d1422599b362e582a353c67748a28f9c898c"
+          }
+        },
+        "p0021": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.4433,
+            "used": [
+              "zero_add"
+            ],
+            "proof_nodes": 5167,
+            "fragment_sha256": "de94cba888a9c181f82c74c66476d042e537919c115b3e30412aac00766b9400"
+          }
+        },
+        "p0029": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 2.0581,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 7367,
+            "fragment_sha256": "a1c925cbddf2df210d5964219224214b0d76b1c0a4440e27ebe97e605cbe3b18"
+          }
+        },
+        "p0031": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.5087,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 5627,
+            "fragment_sha256": "42f567a4f9a6f9189868ec36236cd3d89c0343362528d749b16fcf3e3d15a2a2"
+          }
+        },
+        "p0032": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.8893,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 6922,
+            "fragment_sha256": "008eb0e0b343913efbd573c2a7d2156d60b84a251a0ef503c9b804ac0efbea91"
+          }
+        },
+        "p0043": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.6063,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 5806,
+            "fragment_sha256": "ea3a767be0f67bcf3fbc21cb0f036941797ce42146f24ce4e1bab634299bce8c"
+          }
+        },
+        "p0047": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.8934,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 6925,
+            "fragment_sha256": "6ee5f509c9e17c17914d6a54c2585ab6a23a51f88dd38b3ccd7cf8869a19d831"
+          }
+        },
+        "p0055": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.6558,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 5993,
+            "fragment_sha256": "d29bea86b1cd434ec0772c06106b73991b3198679a3503f94d7455f0fcc6241a"
+          }
+        },
+        "p0064": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 3.3239,
+            "used": [],
+            "proof_nodes": 5666,
+            "fragment_sha256": "2d853247c8d2e44a94e3e3de94a723991d0e88af973c5c96da80409685a86b12"
+          }
+        },
+        "p0066": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.9894,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 7177,
+            "fragment_sha256": "0dd145a9a045262aba206e7b37591866fa437bfea50a2c89cfbb6a00c223603a"
+          }
+        },
+        "p0067": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.6253,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 6050,
+            "fragment_sha256": "1b8475328b60c5c4fe401739dc06191bf3d0863fbacd5fab7feeb5db95026b3b"
+          }
+        },
+        "p0073": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.652,
+            "used": [
+              "zero_add"
+            ],
+            "proof_nodes": 5929,
+            "fragment_sha256": "d1a74ce71f2fd12a55375c689e423c51f249542edf2d222f19a306cdb41b00b4"
+          }
+        },
+        "p0076": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 0.6933,
+            "used": [],
+            "proof_nodes": 2097,
+            "fragment_sha256": "92d6d47ea950e1e743e3532836dcefd6657458d46aef559b722f04a654f96dd0"
+          }
+        },
+        "p0077": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.4744,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 5470,
+            "fragment_sha256": "446e6e35878be5aea00f6513a412aa533c0332d5c276894ad68fe6473983dd54"
+          }
+        },
+        "p0083": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 0.8889,
+            "used": [],
+            "proof_nodes": 2763,
+            "fragment_sha256": "426cd3530d65587952d7a3fbb7057661c1174afdc96330db47718a77d2cf8280"
+          }
+        },
+        "p0084": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 3.7125,
+            "used": [
+              "succ_add",
+              "zero_add"
+            ],
+            "proof_nodes": 12349,
+            "fragment_sha256": "ded9bba33e46deede3cbab67cb6504dab4f21ef29f87185263babecda3af71d2"
+          }
+        },
+        "p0085": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.348,
+            "used": [
+              "zero_add"
+            ],
+            "proof_nodes": 5008,
+            "fragment_sha256": "fef36e69ce87e178678fd3e717079dd4f1dfc30c2bd16a648602ce7d0bc5300b"
+          }
+        },
+        "p0089": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.4637,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 5387,
+            "fragment_sha256": "4804493a5cb40f7a9772e377a09daf76b5071b879fe312d57647a400955a0a80"
+          }
+        },
+        "p0091": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.3782,
+            "used": [
+              "zero_add"
+            ],
+            "proof_nodes": 5097,
+            "fragment_sha256": "5c39478b0c688e6fb9017f8d32f6fe9472ff81ac2fb1e3533a8fac90f3b39a6d"
+          }
+        },
+        "p0097": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 2.4073,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 8472,
+            "fragment_sha256": "68406359ba0555bd8790a376f4a0e9c23e9fdc75f7bd8bfb1678f54cb5b6935e"
+          }
+        },
+        "p0110": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.4714,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 5294,
+            "fragment_sha256": "1e426417901c51a7f423cc0176edaf0f14add2d85db4f7537be3e9d5f56212aa"
+          }
+        },
+        "p0112": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 0.2763,
+            "used": [],
+            "proof_nodes": 790,
+            "fragment_sha256": "3eceeda0f664d6a5fcfe4e97300c7dd3790f57f6fa641652c68d8762dcb160b5"
+          }
+        },
+        "p0116": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 0.191,
+            "used": [],
+            "proof_nodes": 611,
+            "fragment_sha256": "70ed93d8111080706318de0434f09155555b2836bb34e4fdf390b166a760a67c"
+          }
+        },
+        "p0127": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.6299,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 5979,
+            "fragment_sha256": "754eaedb7bc9cdc22aa981d3e42792c39b1e746fcbc8111a0a2671e33736474c"
+          }
+        },
+        "p0132": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.9639,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 7173,
+            "fragment_sha256": "629325db683873f5ebb2aa98372e5c4409de6e288fa0099db42f827697ebf264"
+          }
+        },
+        "p0136": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 3.1047,
+            "used": [
+              "succ_add",
+              "zero_add"
+            ],
+            "proof_nodes": 10528,
+            "fragment_sha256": "2d5c4315a2f4f1ef08e0a91f990c5be3522b23dd1cd32bbb4b040904d890bf41"
+          }
+        },
+        "p0139": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 2.3061,
+            "used": [
+              "zero_add"
+            ],
+            "proof_nodes": 7912,
+            "fragment_sha256": "6178250fc60e0447ba1119ddd3168b6d34fe9c1ff1c3ed1f95e7a0d3882d2cee"
+          }
+        },
+        "p0142": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.5035,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 5554,
+            "fragment_sha256": "8f7933cdc72e8f2c0e6d055fe01572709d9c08ee40bcfe4dd375ad9e388872ed"
+          }
+        },
+        "p0158": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 2.0798,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 7618,
+            "fragment_sha256": "d72c797e0bd4e6d17bd64bdc604336dc68f12786ed15850f9b5d82997c3edee1"
+          }
+        },
+        "p0184": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 3.3426,
+            "used": [],
+            "proof_nodes": 5755,
+            "fragment_sha256": "4724ed178f2832f0096e03f832e8382a89db35f491101388a2b813530da3b017"
+          }
+        },
+        "p0187": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 0.4313,
+            "used": [],
+            "proof_nodes": 1304,
+            "fragment_sha256": "0068076531dacce8c7384b014d52fbfdb921dbf762b03c12683d6f388b8668b6"
+          }
+        },
+        "p0195": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 0.4094,
+            "used": [],
+            "proof_nodes": 1322,
+            "fragment_sha256": "64ba7aa0bfc11aebcc02ab7421b898f5c073a1cb07e97cd111fc25d8b9a80dab"
+          }
+        },
+        "p0201": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 0.0456,
+            "used": [],
+            "proof_nodes": 12,
+            "fragment_sha256": "2420571b4435ca766539996393fea5bb2921d9e31594e89209f167f5648bb496"
+          }
+        }
+      }
+    },
+    "frozen-repeat": {
+      "counts": {
+        "mirrors": {
+          "proved": 36
+        }
+      },
+      "cases": {
+        "p0004": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 3.3149,
+            "used": [],
+            "proof_nodes": 5662,
+            "fragment_sha256": "373a08922db7770996c69203739038c8307f4fc152d77da68883efb70044b1d2"
+          }
+        },
+        "p0012": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 2.7701,
+            "used": [
+              "zero_add",
+              "zero_mul"
+            ],
+            "proof_nodes": 10013,
+            "fragment_sha256": "ae310d42b37172f23d6758ec5b56c77306e31ca8ad52cd3d7f3359e572e5a83d"
+          }
+        },
+        "p0017": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 0.043,
+            "used": [],
+            "proof_nodes": 10,
+            "fragment_sha256": "27e37af153b6dba6d5ef05c3ab828c2a421c58c2230ea5aeefb35cdcd080d5af"
+          }
+        },
+        "p0019": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 0.1259,
+            "used": [],
+            "proof_nodes": 344,
+            "fragment_sha256": "be450e04c695422a681263ea48c0d1422599b362e582a353c67748a28f9c898c"
+          }
+        },
+        "p0021": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.4225,
+            "used": [
+              "zero_add"
+            ],
+            "proof_nodes": 5167,
+            "fragment_sha256": "de94cba888a9c181f82c74c66476d042e537919c115b3e30412aac00766b9400"
+          }
+        },
+        "p0029": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 2.0607,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 7367,
+            "fragment_sha256": "a1c925cbddf2df210d5964219224214b0d76b1c0a4440e27ebe97e605cbe3b18"
+          }
+        },
+        "p0031": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.5588,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 5627,
+            "fragment_sha256": "42f567a4f9a6f9189868ec36236cd3d89c0343362528d749b16fcf3e3d15a2a2"
+          }
+        },
+        "p0032": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.9376,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 6922,
+            "fragment_sha256": "008eb0e0b343913efbd573c2a7d2156d60b84a251a0ef503c9b804ac0efbea91"
+          }
+        },
+        "p0043": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.6077,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 5806,
+            "fragment_sha256": "ea3a767be0f67bcf3fbc21cb0f036941797ce42146f24ce4e1bab634299bce8c"
+          }
+        },
+        "p0047": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.9326,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 6925,
+            "fragment_sha256": "6ee5f509c9e17c17914d6a54c2585ab6a23a51f88dd38b3ccd7cf8869a19d831"
+          }
+        },
+        "p0055": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.6646,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 5993,
+            "fragment_sha256": "d29bea86b1cd434ec0772c06106b73991b3198679a3503f94d7455f0fcc6241a"
+          }
+        },
+        "p0064": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 3.3667,
+            "used": [],
+            "proof_nodes": 5666,
+            "fragment_sha256": "2d853247c8d2e44a94e3e3de94a723991d0e88af973c5c96da80409685a86b12"
+          }
+        },
+        "p0066": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 2.044,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 7177,
+            "fragment_sha256": "0dd145a9a045262aba206e7b37591866fa437bfea50a2c89cfbb6a00c223603a"
+          }
+        },
+        "p0067": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.6835,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 6050,
+            "fragment_sha256": "1b8475328b60c5c4fe401739dc06191bf3d0863fbacd5fab7feeb5db95026b3b"
+          }
+        },
+        "p0073": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.6447,
+            "used": [
+              "zero_add"
+            ],
+            "proof_nodes": 5929,
+            "fragment_sha256": "d1a74ce71f2fd12a55375c689e423c51f249542edf2d222f19a306cdb41b00b4"
+          }
+        },
+        "p0076": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 0.7006,
+            "used": [],
+            "proof_nodes": 2097,
+            "fragment_sha256": "92d6d47ea950e1e743e3532836dcefd6657458d46aef559b722f04a654f96dd0"
+          }
+        },
+        "p0077": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.4758,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 5470,
+            "fragment_sha256": "446e6e35878be5aea00f6513a412aa533c0332d5c276894ad68fe6473983dd54"
+          }
+        },
+        "p0083": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 0.9009,
+            "used": [],
+            "proof_nodes": 2763,
+            "fragment_sha256": "426cd3530d65587952d7a3fbb7057661c1174afdc96330db47718a77d2cf8280"
+          }
+        },
+        "p0084": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 3.6987,
+            "used": [
+              "succ_add",
+              "zero_add"
+            ],
+            "proof_nodes": 12349,
+            "fragment_sha256": "ded9bba33e46deede3cbab67cb6504dab4f21ef29f87185263babecda3af71d2"
+          }
+        },
+        "p0085": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.3856,
+            "used": [
+              "zero_add"
+            ],
+            "proof_nodes": 5008,
+            "fragment_sha256": "fef36e69ce87e178678fd3e717079dd4f1dfc30c2bd16a648602ce7d0bc5300b"
+          }
+        },
+        "p0089": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.4669,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 5387,
+            "fragment_sha256": "4804493a5cb40f7a9772e377a09daf76b5071b879fe312d57647a400955a0a80"
+          }
+        },
+        "p0091": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.376,
+            "used": [
+              "zero_add"
+            ],
+            "proof_nodes": 5097,
+            "fragment_sha256": "5c39478b0c688e6fb9017f8d32f6fe9472ff81ac2fb1e3533a8fac90f3b39a6d"
+          }
+        },
+        "p0097": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 2.4206,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 8472,
+            "fragment_sha256": "68406359ba0555bd8790a376f4a0e9c23e9fdc75f7bd8bfb1678f54cb5b6935e"
+          }
+        },
+        "p0110": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.4907,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 5294,
+            "fragment_sha256": "1e426417901c51a7f423cc0176edaf0f14add2d85db4f7537be3e9d5f56212aa"
+          }
+        },
+        "p0112": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 0.2397,
+            "used": [],
+            "proof_nodes": 790,
+            "fragment_sha256": "3eceeda0f664d6a5fcfe4e97300c7dd3790f57f6fa641652c68d8762dcb160b5"
+          }
+        },
+        "p0116": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 0.2,
+            "used": [],
+            "proof_nodes": 611,
+            "fragment_sha256": "70ed93d8111080706318de0434f09155555b2836bb34e4fdf390b166a760a67c"
+          }
+        },
+        "p0127": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.607,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 5979,
+            "fragment_sha256": "754eaedb7bc9cdc22aa981d3e42792c39b1e746fcbc8111a0a2671e33736474c"
+          }
+        },
+        "p0132": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.949,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 7173,
+            "fragment_sha256": "629325db683873f5ebb2aa98372e5c4409de6e288fa0099db42f827697ebf264"
+          }
+        },
+        "p0136": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 3.0902,
+            "used": [
+              "succ_add",
+              "zero_add"
+            ],
+            "proof_nodes": 10528,
+            "fragment_sha256": "2d5c4315a2f4f1ef08e0a91f990c5be3522b23dd1cd32bbb4b040904d890bf41"
+          }
+        },
+        "p0139": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 2.2979,
+            "used": [
+              "zero_add"
+            ],
+            "proof_nodes": 7912,
+            "fragment_sha256": "6178250fc60e0447ba1119ddd3168b6d34fe9c1ff1c3ed1f95e7a0d3882d2cee"
+          }
+        },
+        "p0142": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 1.5415,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 5554,
+            "fragment_sha256": "8f7933cdc72e8f2c0e6d055fe01572709d9c08ee40bcfe4dd375ad9e388872ed"
+          }
+        },
+        "p0158": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 2.1162,
+            "used": [
+              "zero_mul"
+            ],
+            "proof_nodes": 7618,
+            "fragment_sha256": "d72c797e0bd4e6d17bd64bdc604336dc68f12786ed15850f9b5d82997c3edee1"
+          }
+        },
+        "p0184": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 3.3254,
+            "used": [],
+            "proof_nodes": 5755,
+            "fragment_sha256": "4724ed178f2832f0096e03f832e8382a89db35f491101388a2b813530da3b017"
+          }
+        },
+        "p0187": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 0.4528,
+            "used": [],
+            "proof_nodes": 1304,
+            "fragment_sha256": "0068076531dacce8c7384b014d52fbfdb921dbf762b03c12683d6f388b8668b6"
+          }
+        },
+        "p0195": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 0.3995,
+            "used": [],
+            "proof_nodes": 1322,
+            "fragment_sha256": "64ba7aa0bfc11aebcc02ab7421b898f5c073a1cb07e97cd111fc25d8b9a80dab"
+          }
+        },
+        "p0201": {
+          "mirrors": {
+            "status": "proved",
+            "elapsed": 0.0424,
+            "used": [],
+            "proof_nodes": 12,
+            "fragment_sha256": "2420571b4435ca766539996393fea5bb2921d9e31594e89209f167f5648bb496"
+          }
+        }
+      }
+    },
+    "witness": {
+      "counts": {
+        "0": {
+          "proved": 1,
+          "grammar_exhausted": 3
+        },
+        "1": {
+          "proved": 2,
+          "grammar_exhausted": 2
+        },
+        "2": {
+          "proved": 3,
+          "grammar_exhausted": 1
+        },
+        "3": {
+          "proved": 4
+        }
+      },
+      "cases": {
+        "visible_square": {
+          "0": {
+            "status": "proved",
+            "elapsed": 0.2087,
+            "used": [],
+            "tried": 2,
+            "witness": "x0",
+            "v21": "unsupported_input",
+            "fragment_sha256": "ecb2ab4436a68eb46cdf6af3677c496cbd51c35b399d9ad287391d8c9775b552"
+          },
+          "1": {
+            "status": "proved",
+            "elapsed": 0.2043,
+            "used": [],
+            "tried": 2,
+            "witness": "x0",
+            "v21": "unsupported_input",
+            "fragment_sha256": "ecb2ab4436a68eb46cdf6af3677c496cbd51c35b399d9ad287391d8c9775b552"
+          },
+          "2": {
+            "status": "proved",
+            "elapsed": 0.2012,
+            "used": [],
+            "tried": 2,
+            "witness": "x0",
+            "v21": "unsupported_input",
+            "fragment_sha256": "ecb2ab4436a68eb46cdf6af3677c496cbd51c35b399d9ad287391d8c9775b552"
+          },
+          "3": {
+            "status": "proved",
+            "elapsed": 0.2056,
+            "used": [],
+            "tried": 2,
+            "witness": "x0",
+            "v21": "unsupported_input",
+            "fragment_sha256": "ecb2ab4436a68eb46cdf6af3677c496cbd51c35b399d9ad287391d8c9775b552"
+          }
+        },
+        "double_plus_2": {
+          "0": {
+            "status": "grammar_exhausted",
+            "elapsed": 0.0004,
+            "tried": 5,
+            "v21": "unsupported_input"
+          },
+          "1": {
+            "status": "proved",
+            "elapsed": 2.4161,
+            "used": [
+              "succ_add"
+            ],
+            "tried": 7,
+            "witness": "S x0",
+            "v21": "unsupported_input",
+            "fragment_sha256": "817ac37a5d9dddaceb8d334a5e2cf6a582145543b9cc55655cefa8dd51e61f53"
+          },
+          "2": {
+            "status": "proved",
+            "elapsed": 2.3914,
+            "used": [
+              "succ_add"
+            ],
+            "tried": 7,
+            "witness": "S x0",
+            "v21": "unsupported_input",
+            "fragment_sha256": "817ac37a5d9dddaceb8d334a5e2cf6a582145543b9cc55655cefa8dd51e61f53"
+          },
+          "3": {
+            "status": "proved",
+            "elapsed": 2.4155,
+            "used": [
+              "succ_add"
+            ],
+            "tried": 7,
+            "witness": "S x0",
+            "v21": "unsupported_input",
+            "fragment_sha256": "817ac37a5d9dddaceb8d334a5e2cf6a582145543b9cc55655cefa8dd51e61f53"
+          }
+        },
+        "double_plus_4": {
+          "0": {
+            "status": "grammar_exhausted",
+            "elapsed": 0.0006,
+            "tried": 7,
+            "v21": "unsupported_input"
+          },
+          "1": {
+            "status": "grammar_exhausted",
+            "elapsed": 0.0049,
+            "tried": 45,
+            "v21": "unsupported_input"
+          },
+          "2": {
+            "status": "proved",
+            "elapsed": 3.0541,
+            "used": [
+              "succ_add"
+            ],
+            "tried": 47,
+            "witness": "S S x0",
+            "v21": "unsupported_input",
+            "fragment_sha256": "a06537750fd096fa325e26c9dfc09e252edb4928ac8fe90da9bd6ee31251031c"
+          },
+          "3": {
+            "status": "proved",
+            "elapsed": 3.0108,
+            "used": [
+              "succ_add"
+            ],
+            "tried": 47,
+            "witness": "S S x0",
+            "v21": "unsupported_input",
+            "fragment_sha256": "a06537750fd096fa325e26c9dfc09e252edb4928ac8fe90da9bd6ee31251031c"
+          }
+        },
+        "double_plus_6": {
+          "0": {
+            "status": "grammar_exhausted",
+            "elapsed": 0.0009,
+            "tried": 9,
+            "v21": "unsupported_input"
+          },
+          "1": {
+            "status": "grammar_exhausted",
+            "elapsed": 0.0095,
+            "tried": 68,
+            "v21": "unsupported_input"
+          },
+          "2": {
+            "status": "grammar_exhausted",
+            "elapsed": 0.1393,
+            "tried": 532,
+            "v21": "unsupported_input"
+          },
+          "3": {
+            "status": "proved",
+            "elapsed": 3.8304,
+            "used": [
+              "succ_add"
+            ],
+            "tried": 534,
+            "witness": "S S S x0",
+            "v21": "unsupported_input",
+            "fragment_sha256": "c1461260c1d280eb5ab8887ad4f493b2f7af4097e9b92998b4112fc78bfb0157"
+          }
+        }
+      }
+    }
+  },
+  "independent_replay": {
+    "credited_attempts": 152,
+    "distinct_passed": 90
+  }
+}
