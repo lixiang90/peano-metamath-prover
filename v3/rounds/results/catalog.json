@@ -1,0 +1,924 @@
+[
+  {
+    "name": "rl-d101-g126",
+    "statement": {
+      "goal": "implies = v0 v1 forall v2 = v1 v0",
+      "premises": [],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "term",
+        "v1": "term",
+        "v2": "var"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v2"
+        ],
+        [
+          "v1",
+          "v2"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d101-g136",
+    "statement": {
+      "goal": "implies v0 forall v1 forall v2 forall v3 v4",
+      "premises": [
+        "v5",
+        "implies v5 implies v0 v4"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "wff",
+        "v1": "var",
+        "v2": "var",
+        "v3": "var",
+        "v4": "wff",
+        "v5": "wff"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v1"
+        ],
+        [
+          "v0",
+          "v2"
+        ],
+        [
+          "v0",
+          "v3"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d101-g164",
+    "statement": {
+      "goal": "forall v0 iff v1 v2 v3 v1 v2 v4",
+      "premises": [
+        "v5",
+        "implies iff positive v6 < 0 v6 v7",
+        "implies v7 iff v3 v4"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "var",
+        "v1": "QUANT",
+        "v2": "var",
+        "v3": "wff",
+        "v4": "wff",
+        "v5": "wff",
+        "v6": "term",
+        "v7": "wff"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v7"
+        ],
+        [
+          "v2",
+          "v7"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d101-g171",
+    "statement": {
+      "goal": "forall v0 forall v1 v2",
+      "premises": [
+        "v3",
+        "v4",
+        "implies v4 implies v3 v2"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "var",
+        "v1": "var",
+        "v2": "wff",
+        "v3": "wff",
+        "v4": "wff"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v3"
+        ],
+        [
+          "v1",
+          "v3"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d101-g172",
+    "statement": {
+      "goal": "implies v0 forall v1 forall v2 implies v3 v0",
+      "premises": [],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "wff",
+        "v1": "var",
+        "v2": "var",
+        "v3": "wff"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v1"
+        ],
+        [
+          "v0",
+          "v2"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d101-g189",
+    "statement": {
+      "goal": "implies v0 forall v1 forall v2 iff v3 v4 v5 v3 v4 v6",
+      "premises": [
+        "iff v0 iff v5 v6"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "wff",
+        "v1": "var",
+        "v2": "var",
+        "v3": "QUANT",
+        "v4": "var",
+        "v5": "wff",
+        "v6": "wff"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v1"
+        ],
+        [
+          "v0",
+          "v2"
+        ],
+        [
+          "v0",
+          "v4"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d101-g2",
+    "statement": {
+      "goal": "implies = v0 v1 iff v2 v3 v4 v2 v3 v5",
+      "premises": [
+        "v6",
+        "implies v6 implies = v0 v1 iff v4 v5"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "var",
+        "v1": "term",
+        "v2": "QUANT",
+        "v3": "var",
+        "v4": "wff",
+        "v5": "wff",
+        "v6": "wff"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v3"
+        ],
+        [
+          "v1",
+          "v3"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d101-g22",
+    "statement": {
+      "goal": "implies v0 iff v1 v2 v3 v4 v5 v1 v2 v3 v4 v6",
+      "premises": [
+        "v7",
+        "implies v7 implies v0 iff v5 v6"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "wff",
+        "v1": "QUANT",
+        "v2": "var",
+        "v3": "QUANT",
+        "v4": "var",
+        "v5": "wff",
+        "v6": "wff",
+        "v7": "wff"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v2"
+        ],
+        [
+          "v0",
+          "v4"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d101-g34",
+    "statement": {
+      "goal": "iff v0 v1 v2 v0 v1 v3",
+      "premises": [
+        "v4",
+        "implies v4 iff v2 v3"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "QUANT",
+        "v1": "var",
+        "v2": "wff",
+        "v3": "wff",
+        "v4": "wff"
+      },
+      "disjoints": [
+        [
+          "v1",
+          "v4"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d101-g37",
+    "statement": {
+      "goal": "implies v0 iff v1 v2 v3 v1 v2 v4",
+      "premises": [
+        "iff v0 iff v3 v4"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "wff",
+        "v1": "QUANT",
+        "v2": "var",
+        "v3": "wff",
+        "v4": "wff"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v2"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d101-g6",
+    "statement": {
+      "goal": "implies = v0 v1 iff v2 v3 v4 v5 v6 v2 v3 v4 v5 v7",
+      "premises": [
+        "v8",
+        "implies v8 implies = v0 v1 iff v6 v7"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "var",
+        "v1": "term",
+        "v2": "QUANT",
+        "v3": "var",
+        "v4": "QUANT",
+        "v5": "var",
+        "v6": "wff",
+        "v7": "wff",
+        "v8": "wff"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v3"
+        ],
+        [
+          "v0",
+          "v5"
+        ],
+        [
+          "v1",
+          "v3"
+        ],
+        [
+          "v1",
+          "v5"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d101-g63",
+    "statement": {
+      "goal": "implies forall v0 implies = v0 v1 v2 iff v3 v4 v5 v6 v7 v3 v4 v5 v6 v8",
+      "premises": [
+        "implies = v0 v1 iff v2 iff v7 v8"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "var",
+        "v1": "term",
+        "v2": "wff",
+        "v3": "QUANT",
+        "v4": "var",
+        "v5": "QUANT",
+        "v6": "var",
+        "v7": "wff",
+        "v8": "wff"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v1"
+        ],
+        [
+          "v0",
+          "v4"
+        ],
+        [
+          "v0",
+          "v6"
+        ],
+        [
+          "v0",
+          "v7"
+        ],
+        [
+          "v0",
+          "v8"
+        ],
+        [
+          "v1",
+          "v4"
+        ],
+        [
+          "v1",
+          "v6"
+        ],
+        [
+          "v2",
+          "v4"
+        ],
+        [
+          "v2",
+          "v6"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d101-g8",
+    "statement": {
+      "goal": "implies v0 iff v1 v2 v3 v1 v2 v4",
+      "premises": [
+        "v5",
+        "implies v5 implies v0 iff v3 v4"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "wff",
+        "v1": "QUANT",
+        "v2": "var",
+        "v3": "wff",
+        "v4": "wff",
+        "v5": "wff"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v2"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d101-g83",
+    "statement": {
+      "goal": "implies v0 iff v1 v2 v3 v4 v5 v1 v2 v3 v4 v6",
+      "premises": [
+        "iff v0 iff v5 v6"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "wff",
+        "v1": "QUANT",
+        "v2": "var",
+        "v3": "QUANT",
+        "v4": "var",
+        "v5": "wff",
+        "v6": "wff"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v2"
+        ],
+        [
+          "v0",
+          "v4"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d101-g9",
+    "statement": {
+      "goal": "implies forall v0 implies = v0 v1 v2 v3 v4 v2 v3 v5",
+      "premises": [
+        "v6",
+        "implies v6 implies = v0 v1 iff v4 v5"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "var",
+        "v1": "term",
+        "v2": "QUANT",
+        "v3": "var",
+        "v4": "wff",
+        "v5": "wff",
+        "v6": "wff"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v1"
+        ],
+        [
+          "v0",
+          "v2"
+        ],
+        [
+          "v0",
+          "v3"
+        ],
+        [
+          "v0",
+          "v5"
+        ],
+        [
+          "v1",
+          "v3"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d101-g94",
+    "statement": {
+      "goal": "implies = v0 v1 forall v2 = S v0 S v1",
+      "premises": [],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "term",
+        "v1": "term",
+        "v2": "var"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v2"
+        ],
+        [
+          "v1",
+          "v2"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d211-g165",
+    "statement": {
+      "goal": "implies = S v0 S v1 forall v2 forall v3 = v0 v1",
+      "premises": [],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "var",
+        "v1": "var",
+        "v2": "var",
+        "v3": "var"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v2"
+        ],
+        [
+          "v0",
+          "v3"
+        ],
+        [
+          "v1",
+          "v2"
+        ],
+        [
+          "v1",
+          "v3"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d211-g18",
+    "statement": {
+      "goal": "forall v0 v1",
+      "premises": [
+        "v2",
+        "implies v2 v1"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "var",
+        "v1": "wff",
+        "v2": "wff"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v2"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d211-g26",
+    "statement": {
+      "goal": "implies v0 iff v1 v2 exists v3 v4 v1 v2 exists v3 v5",
+      "premises": [
+        "v6",
+        "implies v6 implies v0 iff v4 v5"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "wff",
+        "v1": "QUANT",
+        "v2": "var",
+        "v3": "var",
+        "v4": "wff",
+        "v5": "wff",
+        "v6": "wff"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v2"
+        ],
+        [
+          "v0",
+          "v3"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d211-g73",
+    "statement": {
+      "goal": "iff v0 v1 v2 v0 v1 v3",
+      "premises": [
+        "= v4 v5",
+        "implies = v4 v5 iff v2 v3"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "QUANT",
+        "v1": "var",
+        "v2": "wff",
+        "v3": "wff",
+        "v4": "var",
+        "v5": "term"
+      },
+      "disjoints": [
+        [
+          "v1",
+          "v4"
+        ],
+        [
+          "v1",
+          "v5"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d307-g179",
+    "statement": {
+      "goal": "implies v0 forall v1 forall v2 forall v3 v4",
+      "premises": [
+        "iff v4 v0"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "wff",
+        "v1": "var",
+        "v2": "var",
+        "v3": "var",
+        "v4": "wff"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v1"
+        ],
+        [
+          "v0",
+          "v2"
+        ],
+        [
+          "v0",
+          "v3"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d307-g33",
+    "statement": {
+      "goal": "implies v0 implies implies not v1 not v2 implies v2 v1",
+      "premises": [],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "wff",
+        "v1": "wff",
+        "v2": "wff"
+      },
+      "disjoints": []
+    }
+  },
+  {
+    "name": "rl-d307-g53",
+    "statement": {
+      "goal": "implies v0 iff v1 v2 v3 v1 v2 v4",
+      "premises": [
+        "iff iff v3 v4 v0"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "wff",
+        "v1": "QUANT",
+        "v2": "var",
+        "v3": "wff",
+        "v4": "wff"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v2"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d307-g57",
+    "statement": {
+      "goal": "implies v0 iff v1 v2 v3 v1 v2 v4",
+      "premises": [
+        "iff v3 v4"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "wff",
+        "v1": "QUANT",
+        "v2": "var",
+        "v3": "wff",
+        "v4": "wff"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v2"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d307-g90",
+    "statement": {
+      "goal": "forall v0 forall v0 forall v1 = v2 v3",
+      "premises": [
+        "= v3 v2"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "var",
+        "v1": "var",
+        "v2": "term",
+        "v3": "term"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v2"
+        ],
+        [
+          "v0",
+          "v3"
+        ],
+        [
+          "v1",
+          "v2"
+        ],
+        [
+          "v1",
+          "v3"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d401-g100",
+    "statement": {
+      "goal": "implies v0 iff v1 v2 v3 v1 v2 v4",
+      "premises": [
+        "implies not iff v3 v4 not v0"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "wff",
+        "v1": "QUANT",
+        "v2": "var",
+        "v3": "wff",
+        "v4": "wff"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v2"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d401-g103",
+    "statement": {
+      "goal": "= S v0 S v1",
+      "premises": [
+        "v2",
+        "implies v2 = v0 v1"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "term",
+        "v1": "term",
+        "v2": "wff"
+      },
+      "disjoints": []
+    }
+  },
+  {
+    "name": "rl-d401-g113",
+    "statement": {
+      "goal": "implies forall v0 implies = v0 v1 v2 v3",
+      "premises": [
+        "implies not iff v2 v3 not = v0 v1"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "var",
+        "v1": "term",
+        "v2": "wff",
+        "v3": "wff"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v1"
+        ],
+        [
+          "v0",
+          "v3"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d401-g156",
+    "statement": {
+      "goal": "implies = v0 v1 forall v2 forall v3 = S v0 S v1",
+      "premises": [],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "term",
+        "v1": "term",
+        "v2": "var",
+        "v3": "var"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v2"
+        ],
+        [
+          "v0",
+          "v3"
+        ],
+        [
+          "v1",
+          "v2"
+        ],
+        [
+          "v1",
+          "v3"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d401-g43",
+    "statement": {
+      "goal": "= v0 v1",
+      "premises": [
+        "= v1 v0"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "term",
+        "v1": "term"
+      },
+      "disjoints": []
+    }
+  },
+  {
+    "name": "rl-d503-g185",
+    "statement": {
+      "goal": "forall v0 forall v1 forall v2 = S v3 S v4",
+      "premises": [
+        "= v3 v4"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "var",
+        "v1": "var",
+        "v2": "var",
+        "v3": "term",
+        "v4": "term"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v3"
+        ],
+        [
+          "v0",
+          "v4"
+        ],
+        [
+          "v1",
+          "v3"
+        ],
+        [
+          "v1",
+          "v4"
+        ],
+        [
+          "v2",
+          "v3"
+        ],
+        [
+          "v2",
+          "v4"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "rl-d503-g87",
+    "statement": {
+      "goal": "implies forall v0 implies = v0 v1 v2 v3",
+      "premises": [
+        "implies iff or v4 v5 implies not v4 v5 implies = v0 v1 iff v2 v3"
+      ],
+      "proved_intermediates": [],
+      "variable_types": {
+        "v0": "var",
+        "v1": "term",
+        "v2": "wff",
+        "v3": "wff",
+        "v4": "wff",
+        "v5": "wff"
+      },
+      "disjoints": [
+        [
+          "v0",
+          "v1"
+        ],
+        [
+          "v0",
+          "v3"
+        ]
+      ]
+    }
+  }
+]

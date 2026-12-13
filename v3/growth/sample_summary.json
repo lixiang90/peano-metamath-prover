@@ -1,0 +1,372 @@
+{
+  "memberships": 145,
+  "blocked": 1,
+  "duplicates": 0,
+  "protected": 860,
+  "source": "ff00f098450e9e211a4a4fa84b63bf8e55681d733a62e8c0d36eec92fa3a8f58",
+  "comparison": {
+    "balanced": {
+      "memberships": 49,
+      "blocked": 0,
+      "duplicates": 0,
+      "rows": 49,
+      "independent": 36,
+      "diverse": 33,
+      "double": 38,
+      "original_non_copy": 1,
+      "raw": {
+        "goal": {
+          "distinct": 45,
+          "effective": 43.29,
+          "largest_share": 0.0612
+        },
+        "topology": {
+          "distinct": 37,
+          "effective": 33.2,
+          "largest_share": 0.0816
+        },
+        "kernel": {
+          "distinct": 38,
+          "effective": 34.89,
+          "largest_share": 0.0816
+        },
+        "axiom_set": {
+          "distinct": 49,
+          "effective": 49.0,
+          "largest_share": 0.0204
+        },
+        "root": {
+          "distinct": 17,
+          "effective": 12.68,
+          "largest_share": 0.2041
+        }
+      },
+      "draw": 49,
+      "equal_size": {
+        "goal": 45.0,
+        "topology": 37.0,
+        "kernel": 38.0,
+        "axiom_set": 49.0
+      }
+    },
+    "efficient": {
+      "memberships": 61,
+      "blocked": 0,
+      "duplicates": 0,
+      "rows": 61,
+      "independent": 37,
+      "diverse": 29,
+      "double": 50,
+      "original_non_copy": 5,
+      "raw": {
+        "goal": {
+          "distinct": 50,
+          "effective": 45.65,
+          "largest_share": 0.0656
+        },
+        "topology": {
+          "distinct": 42,
+          "effective": 34.75,
+          "largest_share": 0.1311
+        },
+        "kernel": {
+          "distinct": 47,
+          "effective": 42.64,
+          "largest_share": 0.0656
+        },
+        "axiom_set": {
+          "distinct": 59,
+          "effective": 58.29,
+          "largest_share": 0.0328
+        },
+        "root": {
+          "distinct": 14,
+          "effective": 9.75,
+          "largest_share": 0.2295
+        }
+      },
+      "draw": 49,
+      "equal_size": {
+        "goal": 41.38,
+        "topology": 35.6,
+        "kernel": 39.46,
+        "axiom_set": 47.71
+      }
+    },
+    "feedback": {
+      "memberships": 145,
+      "blocked": 1,
+      "duplicates": 0,
+      "rows": 144,
+      "independent": 67,
+      "diverse": 54,
+      "double": 110,
+      "original_non_copy": 7,
+      "raw": {
+        "goal": {
+          "distinct": 108,
+          "effective": 87.0,
+          "largest_share": 0.0764
+        },
+        "topology": {
+          "distinct": 85,
+          "effective": 66.82,
+          "largest_share": 0.0556
+        },
+        "kernel": {
+          "distinct": 86,
+          "effective": 67.76,
+          "largest_share": 0.0556
+        },
+        "axiom_set": {
+          "distinct": 131,
+          "effective": 126.14,
+          "largest_share": 0.0208
+        },
+        "root": {
+          "distinct": 19,
+          "effective": 10.77,
+          "largest_share": 0.2292
+        }
+      },
+      "draw": 49,
+      "equal_size": {
+        "goal": 41.8,
+        "topology": 38.13,
+        "kernel": 38.32,
+        "axiom_set": 47.36
+      }
+    }
+  },
+  "train": {
+    "rows": 144,
+    "sha256": "156962d38b1d91aeccebaa9393d7948d047765ff7ca2082a4d63b3b6d8fc3ca9",
+    "by_library": {
+      "k2": 84,
+      "pa": 60
+    },
+    "by_phase": {
+      "repeat": 63,
+      "holdout": 81
+    },
+    "double": 110,
+    "formulas": 134,
+    "canonical_formulas": 97,
+    "solver_paths": 140,
+    "heads": {
+      "=": 75,
+      "implies": 43,
+      "forall": 17,
+      "not": 4,
+      "iff": 5
+    },
+    "raw": {
+      "goal": {
+        "distinct": 108,
+        "effective": 87.0,
+        "largest_share": 0.0764
+      },
+      "topology": {
+        "distinct": 85,
+        "effective": 66.82,
+        "largest_share": 0.0556
+      },
+      "kernel": {
+        "distinct": 86,
+        "effective": 67.76,
+        "largest_share": 0.0556
+      },
+      "axiom_set": {
+        "distinct": 131,
+        "effective": 126.14,
+        "largest_share": 0.0208
+      },
+      "root": {
+        "distinct": 19,
+        "effective": 10.77,
+        "largest_share": 0.2292
+      }
+    },
+    "weighted": {
+      "goal": {
+        "distinct": 108,
+        "effective": 87.03,
+        "largest_share": 0.0716
+      },
+      "topology": {
+        "distinct": 85,
+        "effective": 72.43,
+        "largest_share": 0.0425
+      },
+      "kernel": {
+        "distinct": 86,
+        "effective": 71.58,
+        "largest_share": 0.0425
+      },
+      "axiom_set": {
+        "distinct": 131,
+        "effective": 127.06,
+        "largest_share": 0.0167
+      },
+      "root": {
+        "distinct": 19,
+        "effective": 12.18,
+        "largest_share": 0.203
+      }
+    }
+  },
+  "core": {
+    "rows": 67,
+    "sha256": "bb4e0b4726560a877104f8fad2332d537953d3ce6eead5ec2c27a5174e045672",
+    "by_library": {
+      "k2": 39,
+      "pa": 28
+    },
+    "by_phase": {
+      "repeat": 29,
+      "holdout": 38
+    },
+    "double": 54,
+    "formulas": 64,
+    "canonical_formulas": 52,
+    "solver_paths": 66,
+    "heads": {
+      "=": 36,
+      "implies": 22,
+      "forall": 4,
+      "iff": 4,
+      "not": 1
+    },
+    "raw": {
+      "goal": {
+        "distinct": 67,
+        "effective": 67.0,
+        "largest_share": 0.0149
+      },
+      "topology": {
+        "distinct": 67,
+        "effective": 67.0,
+        "largest_share": 0.0149
+      },
+      "kernel": {
+        "distinct": 61,
+        "effective": 58.72,
+        "largest_share": 0.0448
+      },
+      "axiom_set": {
+        "distinct": 65,
+        "effective": 64.28,
+        "largest_share": 0.0299
+      },
+      "root": {
+        "distinct": 16,
+        "effective": 10.82,
+        "largest_share": 0.209
+      }
+    },
+    "weighted": {
+      "goal": {
+        "distinct": 67,
+        "effective": 67.0,
+        "largest_share": 0.0149
+      },
+      "topology": {
+        "distinct": 67,
+        "effective": 67.0,
+        "largest_share": 0.0149
+      },
+      "kernel": {
+        "distinct": 61,
+        "effective": 58.72,
+        "largest_share": 0.0448
+      },
+      "axiom_set": {
+        "distinct": 65,
+        "effective": 64.28,
+        "largest_share": 0.0299
+      },
+      "root": {
+        "distinct": 16,
+        "effective": 10.82,
+        "largest_share": 0.209
+      }
+    }
+  },
+  "diverse": {
+    "rows": 54,
+    "sha256": "e4251622f174fd9f04411a1f0a245aed0d3011e7adb0ffd1d977fac186eb2547",
+    "by_library": {
+      "k2": 34,
+      "pa": 20
+    },
+    "by_phase": {
+      "repeat": 21,
+      "holdout": 33
+    },
+    "double": 43,
+    "formulas": 54,
+    "canonical_formulas": 54,
+    "solver_paths": 54,
+    "heads": {
+      "iff": 4,
+      "=": 29,
+      "implies": 17,
+      "forall": 3,
+      "not": 1
+    },
+    "raw": {
+      "goal": {
+        "distinct": 54,
+        "effective": 54.0,
+        "largest_share": 0.0185
+      },
+      "topology": {
+        "distinct": 54,
+        "effective": 54.0,
+        "largest_share": 0.0185
+      },
+      "kernel": {
+        "distinct": 54,
+        "effective": 54.0,
+        "largest_share": 0.0185
+      },
+      "axiom_set": {
+        "distinct": 54,
+        "effective": 54.0,
+        "largest_share": 0.0185
+      },
+      "root": {
+        "distinct": 17,
+        "effective": 11.56,
+        "largest_share": 0.2037
+      }
+    },
+    "weighted": {
+      "goal": {
+        "distinct": 54,
+        "effective": 54.0,
+        "largest_share": 0.0185
+      },
+      "topology": {
+        "distinct": 54,
+        "effective": 54.0,
+        "largest_share": 0.0185
+      },
+      "kernel": {
+        "distinct": 54,
+        "effective": 54.0,
+        "largest_share": 0.0185
+      },
+      "axiom_set": {
+        "distinct": 54,
+        "effective": 54.0,
+        "largest_share": 0.0185
+      },
+      "root": {
+        "distinct": 17,
+        "effective": 11.56,
+        "largest_share": 0.2037
+      }
+    }
+  }
+}

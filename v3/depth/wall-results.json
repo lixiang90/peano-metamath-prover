@@ -1,0 +1,703 @@
+{
+  "seed": 1103,
+  "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+  "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+  "library": "dc5a3c92a0d3f5af3e2dc127d5906aafd92fef6c52d3e257ea50d1ce9548c37d",
+  "verification": {
+    "verify": "d755dee178adc3e8e18a0195353f1b78d57ce081f3fa8e4feb74ae265c046364",
+    "replay": "da0f997119c060d901cab96eb2ac314341dec6d0d69bbab49e72432bfa026261"
+  },
+  "distinct_fragments": 6,
+  "cases": {
+    "composed_8_mixed_s1103": {
+      "stages": 8,
+      "premises": 161,
+      "reference": "aeb7d0d0158e2ee04d27",
+      "reference_depth": 64,
+      "hint_count": 48,
+      "attempts": [
+        {
+          "repeat": 0,
+          "budget": 1,
+          "arm": "feedback",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 0,
+          "budget": 1,
+          "arm": "guided",
+          "status": "found",
+          "elapsed_s": 0.0583,
+          "terms": 802,
+          "proposals": 48,
+          "firings": 64,
+          "proof": "aeb7d0d0158e2ee04d27"
+        },
+        {
+          "repeat": 0,
+          "budget": 1,
+          "arm": "exhaustive",
+          "status": "found",
+          "elapsed_s": 0.1172,
+          "terms": 1138,
+          "proposals": 220,
+          "firings": 256,
+          "proof": "aeb7d0d0158e2ee04d27"
+        },
+        {
+          "repeat": 0,
+          "budget": 4,
+          "arm": "feedback",
+          "status": "found",
+          "elapsed_s": 1.2178,
+          "terms": 954,
+          "proposals": 116,
+          "firings": 256,
+          "feedback_calls": 30,
+          "feedback_firings": 2434,
+          "proof": "aeb7d0d0158e2ee04d27"
+        },
+        {
+          "repeat": 0,
+          "budget": 4,
+          "arm": "guided",
+          "status": "found",
+          "elapsed_s": 0.0588,
+          "terms": 802,
+          "proposals": 48,
+          "firings": 64,
+          "proof": "aeb7d0d0158e2ee04d27"
+        },
+        {
+          "repeat": 0,
+          "budget": 4,
+          "arm": "exhaustive",
+          "status": "found",
+          "elapsed_s": 0.1169,
+          "terms": 1138,
+          "proposals": 220,
+          "firings": 256,
+          "proof": "aeb7d0d0158e2ee04d27"
+        },
+        {
+          "repeat": 1,
+          "budget": 1,
+          "arm": "guided",
+          "status": "found",
+          "elapsed_s": 0.0593,
+          "terms": 802,
+          "proposals": 48,
+          "firings": 64,
+          "proof": "aeb7d0d0158e2ee04d27"
+        },
+        {
+          "repeat": 1,
+          "budget": 1,
+          "arm": "feedback",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 1,
+          "budget": 1,
+          "arm": "exhaustive",
+          "status": "found",
+          "elapsed_s": 0.117,
+          "terms": 1138,
+          "proposals": 220,
+          "firings": 256,
+          "proof": "aeb7d0d0158e2ee04d27"
+        },
+        {
+          "repeat": 1,
+          "budget": 4,
+          "arm": "guided",
+          "status": "found",
+          "elapsed_s": 0.059,
+          "terms": 802,
+          "proposals": 48,
+          "firings": 64,
+          "proof": "aeb7d0d0158e2ee04d27"
+        },
+        {
+          "repeat": 1,
+          "budget": 4,
+          "arm": "feedback",
+          "status": "found",
+          "elapsed_s": 1.1882,
+          "terms": 954,
+          "proposals": 116,
+          "firings": 256,
+          "feedback_calls": 30,
+          "feedback_firings": 2434,
+          "proof": "aeb7d0d0158e2ee04d27"
+        },
+        {
+          "repeat": 1,
+          "budget": 4,
+          "arm": "exhaustive",
+          "status": "found",
+          "elapsed_s": 0.1183,
+          "terms": 1138,
+          "proposals": 220,
+          "firings": 256,
+          "proof": "aeb7d0d0158e2ee04d27"
+        }
+      ]
+    },
+    "composed_16_mixed_s1103": {
+      "stages": 16,
+      "premises": 321,
+      "reference": "397bd030707a71c84642",
+      "reference_depth": 108,
+      "hint_count": 76,
+      "attempts": [
+        {
+          "repeat": 0,
+          "budget": 4,
+          "arm": "guided",
+          "status": "found",
+          "elapsed_s": 0.2115,
+          "terms": 1422,
+          "proposals": 76,
+          "firings": 108,
+          "proof": "397bd030707a71c84642"
+        },
+        {
+          "repeat": 0,
+          "budget": 4,
+          "arm": "exhaustive",
+          "status": "found",
+          "elapsed_s": 0.4067,
+          "terms": 1974,
+          "proposals": 370,
+          "firings": 432,
+          "proof": "397bd030707a71c84642"
+        },
+        {
+          "repeat": 0,
+          "budget": 4,
+          "arm": "feedback",
+          "status": "wall_timeout",
+          "elapsed_s": 4.0041
+        },
+        {
+          "repeat": 0,
+          "budget": 1,
+          "arm": "guided",
+          "status": "found",
+          "elapsed_s": 0.2082,
+          "terms": 1422,
+          "proposals": 76,
+          "firings": 108,
+          "proof": "397bd030707a71c84642"
+        },
+        {
+          "repeat": 0,
+          "budget": 1,
+          "arm": "exhaustive",
+          "status": "found",
+          "elapsed_s": 0.4002,
+          "terms": 1974,
+          "proposals": 370,
+          "firings": 432,
+          "proof": "397bd030707a71c84642"
+        },
+        {
+          "repeat": 0,
+          "budget": 1,
+          "arm": "feedback",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 1,
+          "budget": 4,
+          "arm": "feedback",
+          "status": "wall_timeout",
+          "elapsed_s": 4.0042
+        },
+        {
+          "repeat": 1,
+          "budget": 4,
+          "arm": "exhaustive",
+          "status": "found",
+          "elapsed_s": 0.4086,
+          "terms": 1974,
+          "proposals": 370,
+          "firings": 432,
+          "proof": "397bd030707a71c84642"
+        },
+        {
+          "repeat": 1,
+          "budget": 4,
+          "arm": "guided",
+          "status": "found",
+          "elapsed_s": 0.2075,
+          "terms": 1422,
+          "proposals": 76,
+          "firings": 108,
+          "proof": "397bd030707a71c84642"
+        },
+        {
+          "repeat": 1,
+          "budget": 1,
+          "arm": "feedback",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 1,
+          "budget": 1,
+          "arm": "exhaustive",
+          "status": "found",
+          "elapsed_s": 0.4021,
+          "terms": 1974,
+          "proposals": 370,
+          "firings": 432,
+          "proof": "397bd030707a71c84642"
+        },
+        {
+          "repeat": 1,
+          "budget": 1,
+          "arm": "guided",
+          "status": "found",
+          "elapsed_s": 0.2118,
+          "terms": 1422,
+          "proposals": 76,
+          "firings": 108,
+          "proof": "397bd030707a71c84642"
+        }
+      ]
+    },
+    "composed_24_mixed_s1103": {
+      "stages": 24,
+      "premises": 481,
+      "reference": "1f4a12c1a6a484284a2d",
+      "reference_depth": 160,
+      "hint_count": 112,
+      "attempts": [
+        {
+          "repeat": 0,
+          "budget": 1,
+          "arm": "exhaustive",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 0,
+          "budget": 1,
+          "arm": "feedback",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 0,
+          "budget": 1,
+          "arm": "guided",
+          "status": "found",
+          "elapsed_s": 0.5419,
+          "terms": 2114,
+          "proposals": 112,
+          "firings": 160,
+          "proof": "1f4a12c1a6a484284a2d"
+        },
+        {
+          "repeat": 0,
+          "budget": 4,
+          "arm": "exhaustive",
+          "status": "found",
+          "elapsed_s": 1.0591,
+          "terms": 2930,
+          "proposals": 548,
+          "firings": 640,
+          "proof": "1f4a12c1a6a484284a2d"
+        },
+        {
+          "repeat": 0,
+          "budget": 4,
+          "arm": "feedback",
+          "status": "wall_timeout",
+          "elapsed_s": 4.0041
+        },
+        {
+          "repeat": 0,
+          "budget": 4,
+          "arm": "guided",
+          "status": "found",
+          "elapsed_s": 0.5495,
+          "terms": 2114,
+          "proposals": 112,
+          "firings": 160,
+          "proof": "1f4a12c1a6a484284a2d"
+        },
+        {
+          "repeat": 1,
+          "budget": 1,
+          "arm": "exhaustive",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 1,
+          "budget": 1,
+          "arm": "guided",
+          "status": "found",
+          "elapsed_s": 0.5461,
+          "terms": 2114,
+          "proposals": 112,
+          "firings": 160,
+          "proof": "1f4a12c1a6a484284a2d"
+        },
+        {
+          "repeat": 1,
+          "budget": 1,
+          "arm": "feedback",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 1,
+          "budget": 4,
+          "arm": "exhaustive",
+          "status": "found",
+          "elapsed_s": 1.0624,
+          "terms": 2930,
+          "proposals": 548,
+          "firings": 640,
+          "proof": "1f4a12c1a6a484284a2d"
+        },
+        {
+          "repeat": 1,
+          "budget": 4,
+          "arm": "guided",
+          "status": "found",
+          "elapsed_s": 0.5402,
+          "terms": 2114,
+          "proposals": 112,
+          "firings": 160,
+          "proof": "1f4a12c1a6a484284a2d"
+        },
+        {
+          "repeat": 1,
+          "budget": 4,
+          "arm": "feedback",
+          "status": "wall_timeout",
+          "elapsed_s": 4.0041
+        }
+      ]
+    },
+    "composed_32_mixed_s1103": {
+      "stages": 32,
+      "premises": 641,
+      "reference": "ebe17a437f72d364d477",
+      "reference_depth": 240,
+      "hint_count": 176,
+      "attempts": [
+        {
+          "repeat": 0,
+          "budget": 4,
+          "arm": "feedback",
+          "status": "wall_timeout",
+          "elapsed_s": 4.0041
+        },
+        {
+          "repeat": 0,
+          "budget": 4,
+          "arm": "guided",
+          "status": "found",
+          "elapsed_s": 1.5777,
+          "terms": 3058,
+          "proposals": 176,
+          "firings": 240,
+          "proof": "ebe17a437f72d364d477"
+        },
+        {
+          "repeat": 0,
+          "budget": 4,
+          "arm": "exhaustive",
+          "status": "found",
+          "elapsed_s": 3.2088,
+          "terms": 4306,
+          "proposals": 824,
+          "firings": 960,
+          "proof": "ebe17a437f72d364d477"
+        },
+        {
+          "repeat": 0,
+          "budget": 1,
+          "arm": "feedback",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 0,
+          "budget": 1,
+          "arm": "guided",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 0,
+          "budget": 1,
+          "arm": "exhaustive",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 1,
+          "budget": 4,
+          "arm": "guided",
+          "status": "found",
+          "elapsed_s": 1.5883,
+          "terms": 3058,
+          "proposals": 176,
+          "firings": 240,
+          "proof": "ebe17a437f72d364d477"
+        },
+        {
+          "repeat": 1,
+          "budget": 4,
+          "arm": "feedback",
+          "status": "wall_timeout",
+          "elapsed_s": 4.0041
+        },
+        {
+          "repeat": 1,
+          "budget": 4,
+          "arm": "exhaustive",
+          "status": "found",
+          "elapsed_s": 3.2209,
+          "terms": 4306,
+          "proposals": 824,
+          "firings": 960,
+          "proof": "ebe17a437f72d364d477"
+        },
+        {
+          "repeat": 1,
+          "budget": 1,
+          "arm": "guided",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 1,
+          "budget": 1,
+          "arm": "feedback",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 1,
+          "budget": 1,
+          "arm": "exhaustive",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        }
+      ]
+    },
+    "composed_40_mixed_s1103": {
+      "stages": 40,
+      "premises": 801,
+      "reference": "06928bd2b8cd3849b3eb",
+      "reference_depth": 284,
+      "hint_count": 204,
+      "attempts": [
+        {
+          "repeat": 0,
+          "budget": 1,
+          "arm": "guided",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 0,
+          "budget": 1,
+          "arm": "exhaustive",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 0,
+          "budget": 1,
+          "arm": "feedback",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 0,
+          "budget": 4,
+          "arm": "guided",
+          "status": "found",
+          "elapsed_s": 2.446,
+          "terms": 3678,
+          "proposals": 204,
+          "firings": 284,
+          "proof": "06928bd2b8cd3849b3eb"
+        },
+        {
+          "repeat": 0,
+          "budget": 4,
+          "arm": "exhaustive",
+          "status": "wall_timeout",
+          "elapsed_s": 4.0041
+        },
+        {
+          "repeat": 0,
+          "budget": 4,
+          "arm": "feedback",
+          "status": "wall_timeout",
+          "elapsed_s": 4.0041
+        },
+        {
+          "repeat": 1,
+          "budget": 1,
+          "arm": "feedback",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 1,
+          "budget": 1,
+          "arm": "exhaustive",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 1,
+          "budget": 1,
+          "arm": "guided",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 1,
+          "budget": 4,
+          "arm": "feedback",
+          "status": "wall_timeout",
+          "elapsed_s": 4.0041
+        },
+        {
+          "repeat": 1,
+          "budget": 4,
+          "arm": "exhaustive",
+          "status": "wall_timeout",
+          "elapsed_s": 4.0041
+        },
+        {
+          "repeat": 1,
+          "budget": 4,
+          "arm": "guided",
+          "status": "found",
+          "elapsed_s": 2.4741,
+          "terms": 3678,
+          "proposals": 204,
+          "firings": 284,
+          "proof": "06928bd2b8cd3849b3eb"
+        }
+      ]
+    },
+    "composed_48_mixed_s1103": {
+      "stages": 48,
+      "premises": 961,
+      "reference": "f0035b815e66895967c6",
+      "reference_depth": 322,
+      "hint_count": 226,
+      "attempts": [
+        {
+          "repeat": 0,
+          "budget": 4,
+          "arm": "exhaustive",
+          "status": "wall_timeout",
+          "elapsed_s": 4.0041
+        },
+        {
+          "repeat": 0,
+          "budget": 4,
+          "arm": "feedback",
+          "status": "wall_timeout",
+          "elapsed_s": 4.0041
+        },
+        {
+          "repeat": 0,
+          "budget": 4,
+          "arm": "guided",
+          "status": "found",
+          "elapsed_s": 3.4774,
+          "terms": 4244,
+          "proposals": 226,
+          "firings": 322,
+          "proof": "f0035b815e66895967c6"
+        },
+        {
+          "repeat": 0,
+          "budget": 1,
+          "arm": "exhaustive",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 0,
+          "budget": 1,
+          "arm": "feedback",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 0,
+          "budget": 1,
+          "arm": "guided",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 1,
+          "budget": 4,
+          "arm": "exhaustive",
+          "status": "wall_timeout",
+          "elapsed_s": 4.0042
+        },
+        {
+          "repeat": 1,
+          "budget": 4,
+          "arm": "guided",
+          "status": "found",
+          "elapsed_s": 3.4732,
+          "terms": 4244,
+          "proposals": 226,
+          "firings": 322,
+          "proof": "f0035b815e66895967c6"
+        },
+        {
+          "repeat": 1,
+          "budget": 4,
+          "arm": "feedback",
+          "status": "wall_timeout",
+          "elapsed_s": 4.0041
+        },
+        {
+          "repeat": 1,
+          "budget": 1,
+          "arm": "exhaustive",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 1,
+          "budget": 1,
+          "arm": "guided",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        },
+        {
+          "repeat": 1,
+          "budget": 1,
+          "arm": "feedback",
+          "status": "wall_timeout",
+          "elapsed_s": 1.0011
+        }
+      ]
+    }
+  }
+}

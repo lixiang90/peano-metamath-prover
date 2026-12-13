@@ -143,6 +143,7 @@ formal/                  共享 PA、数论、PA+ 形式库与定义目录
 src/metamath_generator/  形式内核、保守定义与合成数据生成
 src/neural_prover/       模型、MCTS、Scale、共享环境与认证
 src/htps_prover/         前向 DAG 数据、HTPS、latent 训练与同步回放
+v3/                      PA+ 随机证明图、引理复用与策略模型实验
 tests/                   共享内核及两个后端的回归测试
 tools/                   验证工具
 docs/                    使用指南、设计、审计与历史实验报告
@@ -150,6 +151,13 @@ outputs/                 本地数据/检查点/报告（不跟踪）
 ```
 
 [文档导航](docs/README.md)按任务而非分支组织资料。目前详细设计文档主要为中文。
+
+[v3 实验](v3/README.md)用 Metamath 生成 PA+ 随机证明图，检验辅助命题能否让求解器在给定预算内多解出题。
+每种策略尝试生成 19,200 次，基线得到 49 道新训练题，利用历史证明的反馈后得到 144 道。
+要求结论、两种证明树、公理组合、辅助式和求解路径均不重复，两组分别留下 33 和 54 道。
+这批数据对模型训练的影响仍待验证。
+[生成实验](v3/growth/README.md) · [样本统计](v3/growth/sample_summary.json) ·
+[此前的模型实验](v3/rounds/README.md) · [初始基准](v3/results.json)
 
 - 运行实验：[训练与评估](docs/training-and-evaluation.md)。
 - 理解实现：[系统架构](docs/architecture.md)、[HTPS](docs/htps-design.md)、

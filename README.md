@@ -162,6 +162,7 @@ formal/                  Shared PA, number theory, PA+ library and definition ca
 src/metamath_generator/  Formal kernel, conservative definitions, synthetic generation
 src/neural_prover/       Models, MCTS, Scale, shared environments and certification
 src/htps_prover/         Forward DAG data, HTPS, latent training and synchronous replay
+v3/                      Random PA+ proof graphs, lemma reuse and policy experiments
 tests/                   Shared-kernel and both-backend regression tests
 tools/                   Verification utilities
 docs/                    Guides, designs, audits, and historical experiment reports
@@ -170,6 +171,15 @@ outputs/                 Local data/checkpoints/reports (not tracked)
 
 The [documentation index](docs/README.md) is organized by task rather than branch.
 Most detailed design documents are currently in Chinese.
+
+The [v3 experiments](v3/README.md) use Metamath to generate PA+ proof graphs and check whether
+auxiliary claims help a bounded solver. With 19,200 generation attempts per strategy, feedback
+from previous proofs yielded 144 new training examples, compared with 49 for the baseline.
+Requiring distinct conclusions, both proof tree shapes, axiom sets, auxiliary formulas and
+solver paths left 54 and 33 examples, respectively.
+The effect on model training remains untested.
+[Generation study](v3/growth/README.md) · [Sample counts](v3/growth/sample_summary.json) ·
+[Earlier policy experiments](v3/rounds/README.md) · [Initial benchmark](v3/results.json)
 
 - Run experiments: [training and evaluation](docs/training-and-evaluation.md).
 - Understand the implementation: [architecture](docs/architecture.md),

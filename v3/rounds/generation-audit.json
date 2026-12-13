@@ -1,0 +1,186 @@
+{
+  "replayed_batches": {
+    "original": 23,
+    "pair": 23,
+    "joint": 23,
+    "compare": 23,
+    "algebra/source": 3,
+    "algebra/old": 3,
+    "algebra/new": 3
+  },
+  "logical_assertions": 127,
+  "by_essential_count": {
+    "0": 122,
+    "2": 1,
+    "1": 4
+  },
+  "explicit_inputs": {
+    "ax-mp": 2,
+    "alpha_1": 1,
+    "alpha_2": 1,
+    "all_elim2": 1,
+    "all_elim3": 1
+  },
+  "generic_before_filter": {
+    "judgments": 4730,
+    "root_count": 111,
+    "depth_at_least_three": {
+      "ax-mp": 1079,
+      "alpha_1": 430,
+      "alpha_2": 943,
+      "all_elim3": 249,
+      "all_elim2": 275
+    }
+  },
+  "generic_frozen": {
+    "questions": 640,
+    "shapes": 438,
+    "roots": {
+      "alpha_2": 105,
+      "ax-mp": 414,
+      "all_elim2": 31,
+      "alpha_1": 67,
+      "all_elim3": 23
+    },
+    "modes": {
+      "original": 6,
+      "pair": 220,
+      "joint": 193,
+      "compare": 221
+    }
+  },
+  "generic_used": {
+    "questions": 603,
+    "shapes": 415,
+    "roots": {
+      "ax-mp": 383,
+      "all_elim2": 31,
+      "all_elim3": 22,
+      "alpha_2": 100,
+      "alpha_1": 67
+    },
+    "modes": {
+      "pair": 216,
+      "joint": 183,
+      "compare": 200,
+      "original": 4
+    }
+  },
+  "arithmetic_controls": {
+    "source": {
+      "cuts": 371,
+      "roots": 5,
+      "top": {
+        "alpha_2": 141,
+        "ax-mp": 132,
+        "alpha_1": 37
+      }
+    },
+    "old": {
+      "cuts": 572,
+      "roots": 28,
+      "top": {
+        "synth_even_scale": 39,
+        "depth_sum": 38,
+        "synth_replace_value": 33
+      }
+    },
+    "new": {
+      "cuts": 647,
+      "roots": 36,
+      "top": {
+        "depth_scale": 31,
+        "synth_replace_square": 30,
+        "round_product": 29
+      }
+    }
+  },
+  "generic_per_task": {
+    "gate": {
+      "questions": 242,
+      "shapes": 155,
+      "roots": {
+        "ax-mp": 149,
+        "alpha_1": 35,
+        "alpha_2": 37,
+        "all_elim3": 9,
+        "all_elim2": 12
+      },
+      "modes": {
+        "pair": 93,
+        "joint": 72,
+        "compare": 76,
+        "original": 1
+      }
+    },
+    "retrieve": {
+      "questions": 232,
+      "shapes": 158,
+      "roots": {
+        "ax-mp": 99,
+        "all_elim2": 28,
+        "alpha_1": 61,
+        "alpha_2": 31,
+        "all_elim3": 13
+      },
+      "modes": {
+        "pair": 80,
+        "compare": 72,
+        "joint": 77,
+        "original": 3
+      }
+    },
+    "have": {
+      "questions": 554,
+      "shapes": 397,
+      "roots": {
+        "ax-mp": 358,
+        "all_elim2": 28,
+        "all_elim3": 22,
+        "alpha_2": 86,
+        "alpha_1": 60
+      },
+      "modes": {
+        "pair": 206,
+        "joint": 168,
+        "compare": 177,
+        "original": 3
+      }
+    }
+  },
+  "primary": {
+    "generic": 861,
+    "arithmetic": 78
+  },
+  "weak": {
+    "reference": 167,
+    "extension": 383
+  },
+  "all_training_rows": 1489,
+  "all_training_questions": 1057,
+  "legacy": {
+    "rows": 78,
+    "questions": 71,
+    "first_method": {
+      "associate": 36,
+      "congruence": 22,
+      "distribute": 5,
+      "scale": 5,
+      "sum": 3
+    }
+  },
+  "evaluation": {
+    "validation": 112,
+    "test": 192,
+    "confirm": 512
+  },
+  "separate_directed": {
+    "induct": 48,
+    "witness": 24
+  },
+  "posthoc_shortcut_hits": {
+    "induct": 48,
+    "witness": 24
+  },
+  "directed_overlap": 0
+}
