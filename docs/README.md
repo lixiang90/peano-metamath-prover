@@ -44,7 +44,9 @@
 
 ## 结果、路线与设计提案
 
-- v3 沿用 PA+ 的实验可从符号词表、手工引理和单题文件读写三个原型入手。配对评测复用了 v2.1 模型，Lean 另有独立的生成与验证示例。[v3 总览与运行方法](../v3/README.md) · [对照结果与证书指纹](../v3/results.json)
+- [v3 总览与运行方法](../v3/README.md)汇总 PA+ 与 Metamath 的证明实验，另有独立的 Lean 示例。[初始对照与证书指纹](../v3/results.json)
+- 随机证明图如何生长可依次阅读[通用合一算法](../v3/generic/README.md)、[多前提规则提取](../v3/extraction/README.md)、[控制开放前提](../v3/bridges/README.md)和[辅助命题价值反馈](../v3/growth/README.md)。[最新样本统计](../v3/growth/sample_summary.json)
+- 模型与求解器的分工见[启发式能力边界](../v3/boundary/README.md)和[多步推理](../v3/depth/README.md)。[引理复用](../v3/reuse/README.md) · [训练管线](../v3/pipeline/README.md) · [模型与跨轮实验](../v3/rounds/README.md)
 - [v2.1 ATP 与冻结模型诊断](v21-atp-evaluation.md)：受限片段的证书通路、
   36 道自生成题的历史同预算对比；附新高层策略的数据、NTP/SFT/RLVR、
   引理库与微型联调说明，区分历史指标与尚待正式训练的新模型。
