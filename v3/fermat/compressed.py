@@ -48,35 +48,40 @@ class Graph:
         uses = Counter()
         seen = set()
 
-        def collect(i):
+        # Deep nested inductions can exceed Python's call stack. Visit
+        # children in the original left-to-right order in both passes.
+        stack = [root]
+        while stack:
+            i = stack.pop()
             op, children = self.nodes[i]
             if i in seen and children:
-                return
+                continue
             uses[op] += 1
             seen.add(i)
-            for j in children:
-                collect(j)
+            stack.extend(reversed(children))
 
-        collect(root)
         others = [s for s, _ in uses.most_common() if s not in mandatory]
         names = mandatory + others
         codes = {s: number(i + 1) for i, s in enumerate(names)}
         saved = {}
         parts = []
 
-        def emit(i):
+        work = [(root, False)]
+        while work:
+            i, done = work.pop()
             if i in saved:
                 parts.append(saved[i])
-                return
+                continue
             op, children = self.nodes[i]
-            for j in children:
-                emit(j)
+            if children and not done:
+                work.append((i, True))
+                work.extend((j, False) for j in reversed(children))
+                continue
             parts.append(codes[op])
             if children and self.users[i] > 1:
                 parts.append("Z")
                 saved[i] = number(len(names) + len(saved) + 1)
 
-        emit(root)
         text = "".join(parts)
         body = "\n".join(text[i : i + 96] for i in range(0, len(text), 96))
         header = "\n".join(
@@ -135,18 +140,31 @@ def export(builder, proof, target, path):
 
     compiler.compile = atom
 
-    @lru_cache(maxsize=None)
-    def visit(p):
+    completed = {}
+    active = set()
+    todo = [(proof, None)]
+    while todo:
+        p, fs = todo.pop()
+        if p in completed:
+            continue
         if p.rule == "hyp" or p.assumptions:
             raise ValueError("dangling local hypothesis")
         ax = db.logical_assertions[p.rule]
-        fs = [atom(h.expr.op, p.subst[h.expr.args[0].op]) for h in ax.floating]
-        return graph.add(
-            _ordered_application_proof(ax, fs, [visit(q) for q in p.parents])
-        )
+        if fs is None:
+            if p in active:
+                raise ValueError("cyclic proof")
+            active.add(p)
+            fs = [atom(h.expr.op, p.subst[h.expr.args[0].op]) for h in ax.floating]
+            todo.append((p, fs))
+            todo.extend((q, None) for q in reversed(p.parents))
+        else:
+            active.remove(p)
+            args = [completed[q] for q in p.parents]
+            completed[p] = graph.add(_ordered_application_proof(ax, fs, args))
 
-    root = visit(proof)[0]
-    count = visit.cache_info().currsize
+    root = completed[proof][0]
+    count = len(completed)
+    completed.clear()
     lines += [
         "${",
         f"v21_result $p {target.conclusion} $= "
@@ -156,6 +174,5 @@ def export(builder, proof, target, path):
         "$}",
     ]
     path.write_bytes(("\n".join(lines) + "\n").encode("ascii"))
-    visit.cache_clear()
     atom.cache_clear()
     return count

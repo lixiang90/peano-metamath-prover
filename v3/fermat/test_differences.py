@@ -133,3 +133,22 @@ def test_compressed_steps():
     assert g.serialize(z, ["f"]) == "( both succ )\nACZDB"
     with pytest.raises(ValueError):
         g.add([99, "missing"])
+
+
+def test_deep_shared_compressed_proof(tmp_path):
+    from v3.boundary.recheck import contract
+    from v3.depth.divisibility import theorem
+    from .compressed import export
+
+    b = Compact(parse(SOURCE), {"x0": "var"})
+    p = b.refl(X)
+    same = b.identity(p.formula)
+    target = theorem("deep", [], p.formula, b.types)
+    for _ in range(13000):
+        p = b.mp(p, same)
+    path = tmp_path / "deep.mm"
+    assert export(b, p, target, path) == 13006
+    contract(path.read_bytes(), target)
+    p.parents = (p, same)
+    with pytest.raises(ValueError, match="cyclic"):
+        export(b, p, target, path)

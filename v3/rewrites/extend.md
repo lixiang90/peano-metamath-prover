@@ -49,3 +49,7 @@ AR18 比最佳手写策略多 71 题，差值为 +55.47 个百分点，95% 配�
 ```powershell
 python -m v3.rewrites.exhibits $a "$a/replayExtended" --replay v3/rewrites/extend_exhibit.json --metamath "$r/mm64" --wsl
 ```
+
+## 追加搜索预算的诊断计划
+
+前面的分数保持不变。看到 128 次展开的结果后，在[同一批题上](effort_lock.json)让所有 19 个手写策略分别得到 512 次展开。先把 AR18 的 128 次结果与这些对照的最佳单项、并集比较，再让 AR18 也得到 512 次展开。全程不更换权重、改写规则、策略和长度限制。重新验证每一条成功证明，分开报告全部题和至少 40 步组。这个比较会复用已知测试题，只研究搜索上限的影响。
