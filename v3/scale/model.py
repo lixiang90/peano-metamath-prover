@@ -76,6 +76,9 @@ class Config:
     decoder: int = 3
     dropout: float = 0.1
     mlp: int = 3
+    pointer: bool = False
+    local_layers: int = 2
+    major: bool = False
 
 
 def attend(query, key, value, nheads, mask=None, causal=False):
@@ -138,6 +141,11 @@ class Policy(nn.Module):
         self.decoder = nn.ModuleList(Layer(c, True) for _ in range(c.decoder))
         self.readout = nn.Sequential(nn.LayerNorm(d), nn.Linear(d, c.actions))
         self.drop = nn.Dropout(c.dropout)
+        if c.pointer:
+            self.ref_input = nn.Linear(d, d, bias=False)
+            self.ref_query = nn.Sequential(nn.LayerNorm(d), nn.Linear(d, d, bias=False))
+            self.ref_key = nn.Linear(d, d, bias=False)
+            self.register_buffer("indices", torch.arange(2, 10), persistent=False)
         self.apply(self._init)
 
     @staticmethod
@@ -148,18 +156,58 @@ class Policy(nn.Module):
     def encode(self, state):
         word, role, types, rel = state.unbind(-1)
         mask = (word != PAD)[:, None, None, :]
-        x = self.symbol(word) + self.role(role) + self.types(types) + self.offset(rel)
-        x = self.drop(x + self.pos.weight[: state.size(1)])
-        for layer in self.encoder:
-            x = layer(x, mask)
-        return self.norm(x), mask
+        if not self.config.pointer:
+            x = (
+                self.symbol(word)
+                + self.role(role)
+                + self.types(types)
+                + self.offset(rel)
+            )
+            x = self.drop(x + self.pos.weight[: state.size(1)])
+            for layer in self.encoder:
+                x = layer(x, mask)
+            return self.norm(x), mask
+        # Every public premise shares the same role embedding. First encode each
+        # formula in isolation, then let the goal and premises exchange information.
+        x = (
+            self.symbol(word)
+            + self.role(role.clamp_max(2))
+            + self.types(types)
+            + self.offset(rel)
+        )
+        local = mask & (role[:, None, :, None] == role[:, None, None, :])
+        x = self.drop(x)
+        for i, layer in enumerate(self.encoder):
+            x = layer(x, local if i < self.config.local_layers else mask)
+        memory = self.norm(x)
+        first = (role[:, :, None] == self.indices) & (rel[:, :, None] == 0)
+        slot = first.int().argmax(1)
+        facts = memory.gather(1, slot.unsqueeze(-1).expand(-1, -1, memory.size(-1)))
+        return memory, mask, facts, first.any(1)
 
     def decode(self, encoded, prefix):
-        memory, mask = encoded
-        x = self.drop(self.action(prefix) + self.step.weight[: prefix.size(1)])
+        memory, mask = encoded[:2]
+        if self.config.pointer:
+            facts, present = encoded[2:]
+            is_ref = (prefix >= 2) & (prefix < 10)
+            pointer = (prefix - 2).clamp(0, 7).long()
+            selected = facts.gather(
+                1, pointer.unsqueeze(-1).expand(-1, -1, facts.size(-1))
+            )
+            data = self.action(prefix.masked_fill(is_ref, 2))
+            data = data + self.ref_input(selected) * is_ref.unsqueeze(-1)
+        else:
+            data = self.action(prefix)
+        x = self.drop(data + self.step.weight[: prefix.size(1)])
         for layer in self.decoder:
             x = layer(x, mask, memory)
-        return self.readout(x)
+        logits = self.readout(x)
+        if self.config.pointer:
+            scores = self.ref_query(x) @ self.ref_key(facts).transpose(1, 2)
+            pointers = logits[:, :, 2:3] + scores * (self.config.width**-0.5)
+            pointers = pointers.masked_fill(~present[:, None, :], -10000.0)
+            logits = torch.cat([logits[:, :, :2], pointers, logits[:, :, 10:]], dim=-1)
+        return logits
 
     def forward(self, states, prefixes):
         return self.decode(self.encode(states), prefixes)

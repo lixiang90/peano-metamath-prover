@@ -62,11 +62,11 @@ class Neural:
         ]
 
 
-def make_problems(root, items):
+def make_problems(root, items, major=False):
     libs = {}
     for name in ("pa", "k2"):
         _, parser, index = setup(root / "warm" / name, "expanded")
-        libs[name] = (parser, Library(index))
+        libs[name] = (parser, Library(index, major))
     problems = []
     for q in items:
         parser, lib = libs[q["family"]]
@@ -108,7 +108,6 @@ def solve(items, problems, methods, caps, net):
 def run(a):
     root = a.root
     items = questions(root, a.split)
-    problems = make_problems(root, items)
     methods = {k: STRATEGIES[k] for k in a.methods}
     if any((c.kind == "neural") != bool(a.weights) for c in methods.values()):
         raise ValueError("use weights only for learned policies")
@@ -116,6 +115,7 @@ def run(a):
     caps = {k: cap for k in methods}
     out = root / "runs" / a.name
     model = Neural(root, a.weights, a.device) if a.weights else None
+    problems = make_problems(root, items, bool(model and model.net.config.major))
     if (out / "plan.json").exists():
         raise ValueError("do not overwrite a sealed prediction")
     out.mkdir(parents=True, exist_ok=True)

@@ -122,3 +122,62 @@ def test_budget(pa):
             if f.live:
                 f.expand([(t, 0.0)])
         assert not f.result()["won"]
+
+
+def test_flexible_sibling_order(pa):
+    from v3.scale.hand import Buckets, Lookahead
+
+    p, _ = problem(pa, "v0", ["v1", "implies v1 v0"])
+    solver = Lookahead(p, Buckets(p.lib), (24, 16000), "focus")
+    result = solver.result()
+    assert result["won"] and result["expanded"] <= 24 and result["work"] <= 16000
+    solved = p.replay(result["program"])
+    assert solved[1] == 1 and solved[0][0].rule == "ax-mp"
+
+
+def test_structured_first_restores_order(pa):
+    from v3.scale.ordering import rearrange
+
+    lib = Library(Index(pa[0].database, []), major=True)
+    assert lib.order["ax-mp"] == (1, 0)
+    direct, _ = problem(pa, "v0", ["v1", "implies v1 v0"])
+    major = Problem(lib, direct.target)
+    path = ["ax-mp", "@0", "@1"]
+    swapped = rearrange(path, lib.order)
+    assert swapped == ["ax-mp", "@1", "@0"]
+    assert major.replay(swapped) == direct.replay(path)
+    deep = ["ax-mp", "ax-mp", "@1", "@2", "ax-mp", "@3", "@0"]
+    assert lib.original(rearrange(deep, lib.order)) == deep
+    solver = Frontier(major, STRATEGIES["greedy"], (3, 6))
+    for t in swapped:
+        solver.expand([(t, 0.0)])
+    assert solver.result()["program"] == path
+
+
+def test_synthetic_composition_replays(pa):
+    from v3.scale.compose import Composer, Target, distinct, raw_statement
+
+    assert distinct([(1, 2)], {1: ("not", 3), 2: 3}) is None
+    assert distinct([(1, 2)], {1: ("not", 3)}) == {(2, 3)}
+    parser, lib, db = pa
+    gen = Composer(lib, Random(713))
+    ids = set()
+    cert = Certificates(db)
+    claims = []
+    for _ in range(60):
+        result = gen.draw(Target(4, 17), parser, None, ids)
+        if not result:
+            continue
+        q, p, (actions, depth, _) = result
+        assert depth >= 4 and len(q["steps"]) <= 17
+        assert public_key(raw_statement(q["observation"])) == q["id"]
+        key = cert.submit(with_dummies(p.target, actions), actions, db.rules)
+        claims.append(("reuse_" + key, q["id"]))
+        if len(claims) >= 4:
+            break
+    assert len(claims) >= 2
+    batch = TokenDatabase.from_text(
+        "\n".join([db.source.isolated_source(), *cert.fragments.values()])
+    )
+    for name, key in claims:
+        assert public_key(batch.assertions[name]) == key

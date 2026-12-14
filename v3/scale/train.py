@@ -18,6 +18,7 @@ from v3.reuse.assets import checksum
 from .data import load
 from .model import Codec, Config, Policy, PAD, BOS
 from .permutation import reorder, SEED
+from .ordering import binding_order, rearrange
 
 
 def lr_factor(step, total, warmup):
@@ -123,7 +124,16 @@ def train(a):
     codec = Codec(a.root / "warm")
     print(gpu, "actions", len(codec.actions), flush=True)
     cfg = Config(
-        codec.size, len(codec.actions), a.width, a.heads, a.enc, a.dec, a.dropout
+        codec.size,
+        len(codec.actions),
+        a.width,
+        a.heads,
+        a.enc,
+        a.dec,
+        a.dropout,
+        pointer=a.pointer,
+        local_layers=a.local_layers,
+        major=a.major,
     )
     net = Policy(cfg)
     if a.initial:
@@ -134,10 +144,27 @@ def train(a):
     net = net.to(device)
     n_params = sum(p.numel() for p in net.parameters())
     folder = a.root / "data"
+    if {"validation", "pilot", "test", "composedTest", "composedDev"} & set(a.sets):
+        raise ValueError("evaluation rows cannot be used for training")
     rows = [q for name in a.sets for q in load(folder, name)]
-    dev = load(folder, a.dev)
+    if len({q["key"] for q in rows})!=len(rows):
+        raise ValueError("training sources overlap before augmentation")
+    validations = ["pilot","composedDev"] if a.dev=="joint" else [a.dev]
+    dev = [q for tag in validations for q in load(folder,tag)]
     if {q["key"] for q in rows} & {q["key"] for q in dev}:
         raise ValueError("development question found in training")
+    if a.major:
+        from v3.bridges.search import setup
+
+        orders = {}
+        for f in ("pa", "k2"):
+            _, _, index = setup(a.root / "warm" / f, "expanded")
+            orders[f] = {
+                r.name: binding_order(r) for rs in index.rules.values() for r in rs
+            }
+        for batch in (rows, dev):
+            for q in batch:
+                q["steps"] = rearrange(q["steps"], orders[q["family"]])
     if a.views:
         rng = Random(a.seed + 10000)
         rows = [reorder(q, rng) for q in rows for _ in range(a.views)]
@@ -171,7 +198,7 @@ def train(a):
         "lr": a.lr,
         "warmup": warm,
         "train": {n: checksum(folder / (n + ".jsonl")) for n in a.sets},
-        "development": {a.dev: checksum(folder / (a.dev + ".jsonl"))},
+        "development": {tag: checksum(folder / (tag + ".jsonl")) for tag in validations},
         "initial": checksum(a.initial) if a.initial else None,
         "trace": [],
         "views": a.views,
@@ -234,7 +261,9 @@ if __name__ == "__main__":
     p.add_argument("root", type=Path)
     p.add_argument("name")
     p.add_argument("--sets", nargs="+", default=["warm"])
-    p.add_argument("--dev", choices=["pilot", "validation"], default="pilot")
+    p.add_argument(
+        "--dev", choices=["pilot", "validation", "composedDev","joint"], default="pilot"
+    )
     p.add_argument("--device", default="cuda")
     p.add_argument("--initial", type=Path)
     p.add_argument("--seed", type=int, default=41201)
@@ -248,6 +277,9 @@ if __name__ == "__main__":
     p.add_argument("--lr", type=float, default=0.0007)
     p.add_argument("--dropout", type=float, default=0.1)
     p.add_argument("--views", type=int, default=0)
+    p.add_argument("--pointer", action="store_true")
+    p.add_argument("--major", action="store_true")
+    p.add_argument("--local-layers", type=int, default=2)
     p.add_argument("--shuffle-dev", action="store_true")
     p.add_argument("--keep", type=int, nargs="*", default=[])
     train(p.parse_args())

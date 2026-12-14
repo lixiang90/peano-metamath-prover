@@ -10,6 +10,7 @@ from functools import lru_cache
 
 from metamath_generator.model import Node
 from neural_prover.environment import Tactic
+from .ordering import binding_order, rearrange
 
 
 def encode(node, names):
@@ -63,12 +64,20 @@ class Rule:
 
 
 class Library:
-    def __init__(self, index):
+    def __init__(self, index, major=False):
         self.rules = {r.name: r for rs in index.rules.values() for r in rs}
         self.types = {h: t for h, (t, _) in index.syntax.items()}
         self.outputs = {t: u for t, (u, _) in index.operators.items()}
         self.labels = tuple(sorted(self.rules))
         self.arities = {n: len(r.hypotheses) for n, r in self.rules.items()}
+        self.major = major
+        self.order = {
+            n: (binding_order(r) if major else tuple(range(len(r.hypotheses))))
+            for n, r in self.rules.items()
+        }
+
+    def original(self, path):
+        return rearrange(path, self.order, inverse=True) if self.major else list(path)
 
     @lru_cache(maxsize=32768)
     def compile(self, label, position):
@@ -82,7 +91,9 @@ class Library:
             names,
             {v: r.variable_types[n] for n, v in names.items()},
             encode(r.conclusion.args[0], names),
-            tuple(encode(h.expr.args[0], names) for h in r.hypotheses),
+            tuple(
+                encode(r.hypotheses[i].expr.args[0], names) for i in self.order[label]
+            ),
             tuple((names[x], names[y]) for x, y in sorted(r.d_constraints)),
         )
 
@@ -256,7 +267,7 @@ class Problem:
         actions, intermediates = [], []
         path = iter(enumerate(state.path))
 
-        def visit(skip=False, depth=1):
+        def visit(skip=False, depth=1, location=()):
             i, label = next(path)
             if label.startswith("@"):
                 return 0
@@ -265,16 +276,18 @@ class Problem:
             skip = skip or goal in self.fact_set
             if not skip:
                 mapping = {n: node(resolve(v, env)) for n, v in r.variables.items()}
-                actions.append(Tactic.create(label, mapping))
+                actions.append((location, Tactic.create(label, mapping)))
                 if depth > 1 and r.hypotheses:
                     intermediates.append(str(node(goal)))
-            values = [visit(skip, depth + 1) for _ in r.hypotheses]
+            values = [
+                visit(skip, depth + 1, location + (j,)) for j in self.lib.order[label]
+            ]
             return 0 if skip else 1 + max(values, default=0)
 
         height = visit()
         if next(path, None) is not None or not actions:
             raise ValueError("malformed closed proof tree")
-        return tuple(actions), height, intermediates
+        return tuple(t for _, t in sorted(actions)), height, intermediates
 
     def replay(self, program):
         state = self.root

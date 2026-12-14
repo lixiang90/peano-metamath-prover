@@ -21,6 +21,10 @@ STRATEGIES = {
     "policy": Strategy("neural"),
     "legal": Strategy("neural", mask=1.0),
     "hybrid": Strategy("neural", mask=0.55, length=0.3),
+    "depth": Strategy("neural", mask=0.5, length=0.8, action_cost=0.03),
+    "narrow": Strategy("neural", width=4, mask=0.7, length=0.6, action_cost=0.08),
+    "finish": Strategy("neural", width=8, mask=0.8, length=0.65, pending=0.25),
+    "breadth": Strategy("neural", width=16, mask=0.2, length=0.6),
     "short": Strategy("short", width=16),
     "match": Strategy("match", width=16),
 }
@@ -154,7 +158,7 @@ class Frontier:
             raise ValueError("invalid or unfinished search")
         return {
             "won": self.solution is not None,
-            "program": list(self.solution.path) if self.solution else [],
+            "program": self.p.lib.original(self.solution.path) if self.solution else [],
             "expanded": self.expanded,
             "checks": self.checks,
             "instances": self.instances,
