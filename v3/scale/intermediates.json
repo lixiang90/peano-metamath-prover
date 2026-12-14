@@ -1,0 +1,204 @@
+{
+  "panels": {
+    "primary": {
+      "n": 3584,
+      "solved": 3554,
+      "candidate": 1841,
+      "unmatched": 487,
+      "unmatched_not_reference": 44,
+      "unmatched_two_premises": 280,
+      "unmatched_two_not_reference": 24
+    },
+    "primary/main": {
+      "n": 2048,
+      "solved": 2038,
+      "candidate": 833,
+      "unmatched": 139,
+      "unmatched_not_reference": 10,
+      "unmatched_two_premises": 71,
+      "unmatched_two_not_reference": 3
+    },
+    "primary/pa": {
+      "n": 1792,
+      "solved": 1783,
+      "candidate": 881,
+      "unmatched": 165,
+      "unmatched_not_reference": 15,
+      "unmatched_two_premises": 62,
+      "unmatched_two_not_reference": 3
+    },
+    "primary/k2": {
+      "n": 1792,
+      "solved": 1771,
+      "candidate": 960,
+      "unmatched": 322,
+      "unmatched_not_reference": 29,
+      "unmatched_two_premises": 218,
+      "unmatched_two_not_reference": 21
+    },
+    "primary/deep": {
+      "n": 1024,
+      "solved": 1008,
+      "candidate": 694,
+      "unmatched": 287,
+      "unmatched_not_reference": 29,
+      "unmatched_two_premises": 168,
+      "unmatched_two_not_reference": 18
+    },
+    "primary/branch": {
+      "n": 512,
+      "solved": 508,
+      "candidate": 314,
+      "unmatched": 61,
+      "unmatched_not_reference": 5,
+      "unmatched_two_premises": 41,
+      "unmatched_two_not_reference": 3
+    },
+    "joined": {
+      "n": 2048,
+      "solved": 2001,
+      "candidate": 1462,
+      "unmatched": 1188,
+      "unmatched_not_reference": 116,
+      "unmatched_two_premises": 1098,
+      "unmatched_two_not_reference": 100
+    },
+    "joined/medium": {
+      "n": 1024,
+      "solved": 1009,
+      "candidate": 638,
+      "unmatched": 510,
+      "unmatched_not_reference": 40,
+      "unmatched_two_premises": 469,
+      "unmatched_two_not_reference": 33
+    },
+    "joined/k2": {
+      "n": 1024,
+      "solved": 990,
+      "candidate": 750,
+      "unmatched": 655,
+      "unmatched_not_reference": 76,
+      "unmatched_two_premises": 604,
+      "unmatched_two_not_reference": 68
+    },
+    "joined/long": {
+      "n": 1024,
+      "solved": 992,
+      "candidate": 824,
+      "unmatched": 678,
+      "unmatched_not_reference": 76,
+      "unmatched_two_premises": 629,
+      "unmatched_two_not_reference": 67
+    },
+    "joined/pa": {
+      "n": 1024,
+      "solved": 1011,
+      "candidate": 712,
+      "unmatched": 533,
+      "unmatched_not_reference": 40,
+      "unmatched_two_premises": 494,
+      "unmatched_two_not_reference": 32
+    },
+    "deep": {
+      "n": 2048,
+      "solved": 1963,
+      "candidate": 1897,
+      "unmatched": 1870,
+      "unmatched_not_reference": 750,
+      "unmatched_two_premises": 1810,
+      "unmatched_two_not_reference": 640
+    },
+    "deep/stretch": {
+      "n": 1024,
+      "solved": 1001,
+      "candidate": 950,
+      "unmatched": 929,
+      "unmatched_not_reference": 315,
+      "unmatched_two_premises": 894,
+      "unmatched_two_not_reference": 274
+    },
+    "deep/k2": {
+      "n": 1024,
+      "solved": 973,
+      "candidate": 945,
+      "unmatched": 935,
+      "unmatched_not_reference": 382,
+      "unmatched_two_premises": 910,
+      "unmatched_two_not_reference": 337
+    },
+    "deep/extreme": {
+      "n": 1024,
+      "solved": 962,
+      "candidate": 947,
+      "unmatched": 941,
+      "unmatched_not_reference": 435,
+      "unmatched_two_premises": 916,
+      "unmatched_two_not_reference": 366
+    },
+    "deep/pa": {
+      "n": 1024,
+      "solved": 990,
+      "candidate": 952,
+      "unmatched": 935,
+      "unmatched_not_reference": 368,
+      "unmatched_two_premises": 900,
+      "unmatched_two_not_reference": 303
+    },
+    "far": {
+      "n": 1024,
+      "solved": 927,
+      "candidate": 912,
+      "unmatched": 907,
+      "unmatched_not_reference": 424,
+      "unmatched_two_premises": 888,
+      "unmatched_two_not_reference": 365
+    },
+    "far/far": {
+      "n": 512,
+      "solved": 494,
+      "candidate": 486,
+      "unmatched": 484,
+      "unmatched_not_reference": 194,
+      "unmatched_two_premises": 472,
+      "unmatched_two_not_reference": 171
+    },
+    "far/k2": {
+      "n": 512,
+      "solved": 470,
+      "candidate": 464,
+      "unmatched": 461,
+      "unmatched_not_reference": 198,
+      "unmatched_two_premises": 451,
+      "unmatched_two_not_reference": 176
+    },
+    "far/further": {
+      "n": 512,
+      "solved": 433,
+      "candidate": 426,
+      "unmatched": 423,
+      "unmatched_not_reference": 230,
+      "unmatched_two_premises": 416,
+      "unmatched_two_not_reference": 194
+    },
+    "far/pa": {
+      "n": 512,
+      "solved": 457,
+      "candidate": 448,
+      "unmatched": 446,
+      "unmatched_not_reference": 226,
+      "unmatched_two_premises": 437,
+      "unmatched_two_not_reference": 189
+    }
+  },
+  "signatures": 15497,
+  "unmatched": 13057,
+  "training_rows": 955482,
+  "by_source": {
+    "root": 1080,
+    "used_context": 1102,
+    "internal": 2329
+  },
+  "lock": "bff23e302473e428fa3b55fb2fba9ef9ce8779e15aa8d040b9f4194f471ccc3f",
+  "audit": "18b114de99e372b37cd14783b583935d7aa3411c4996316825be3dd6990f1015",
+  "claims": "8d14bff1a797e483df2502971336310156ff1089c70458799e31414341f7b304"
+}
