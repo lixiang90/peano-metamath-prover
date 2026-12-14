@@ -20,9 +20,10 @@ def summarize(root, folder, questions):
         "composedDev",
         "stressDev",
         "frontierDev",
+        "instanceDev",
     ) or plan["public"] != checksum(root / "data" / (split + ".public.jsonl")):
         raise ValueError("wrong panel")
-    if split in ("composedDev", "stressDev", "frontierDev"):
+    if split in ("composedDev", "stressDev", "frontierDev", "instanceDev"):
         questions = load(root / "data", split)
     rows = {
         q["id"]: q["results"]

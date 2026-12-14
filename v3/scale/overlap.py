@@ -162,11 +162,16 @@ def blocks(stream):
         yield rows
 
 
-def run(root, out, training, workers, take):
+def run(root, out, training, workers, take, instance=False):
     folder = root / "data"
-    panels = {tag: load(folder, tag) for tag in PANELS}
+    names = [*PANELS, "instanceTest"] if instance else PANELS
+    panels = {tag: load(folder, tag) for tag in names}
+    if instance and "instanceMixed" not in training:
+        training = [*training, "instanceMixed"]
     protected = set()
     for src in sorted(folder.glob("*.public.jsonl")):
+        if not instance and src.name.startswith("instance"):
+            continue
         for q in load(folder, src.name.removesuffix(".public.jsonl"), visible=True):
             protected.add(identity(q["observation"]))
     dims = set()
@@ -242,5 +247,6 @@ if __name__ == "__main__":
     p.add_argument("--training", nargs="+", default=TRAIN)
     p.add_argument("--workers", type=int, default=7)
     p.add_argument("--take", type=int)
+    p.add_argument("--instance", action="store_true")
     args = p.parse_args()
-    run(args.root, args.out, args.training, args.workers, args.take)
+    run(args.root, args.out, args.training, args.workers, args.take, args.instance)
