@@ -1,0 +1,270 @@
+{
+  "one": {
+    "training": {
+      "torch": "2.10.0+cu130",
+      "device": "NVIDIA GeForce RTX 3090",
+      "data": "extendedWalk",
+      "pack": "353d27f8ad8a9392ee07c3ecb339e2d5041562d38d1119c183323e28831d48ae",
+      "extra": {
+        "practiceWalk": "c21c0fd1a08457ca39f3eb75aecaa7ab5278ffcd05f10cf945c79a9fd9742b3d"
+      },
+      "dev": "dc753995e84665d77d5047b26b347370c8eec7df305e06eddbd586ce42082aa8",
+      "initial": "acce3b200ba178ed391f9c4760c45c500ab9871845f36163530eca57977f7b56",
+      "seed": 71288,
+      "config": {
+        "width": 192,
+        "heads": 3,
+        "layers": 6,
+        "dropout": 0.12,
+        "mlp": 3,
+        "positional": false,
+        "children": true
+      },
+      "updates": 4000,
+      "batch": 320,
+      "warmup": 300,
+      "lr": 0.00012,
+      "mix": true,
+      "value": 0.35,
+      "params": 2635211,
+      "examples": 1926006,
+      "trace": [
+        {
+          "step": 1000,
+          "train": {
+            "policy": 3.607652,
+            "distance": 0.029946,
+            "accuracy": 0.109025,
+            "law": 0.303414,
+            "mae": 10.169738,
+            "random": 0.013527,
+            "n": 319698
+          },
+          "dev": {
+            "policy": 2.208762,
+            "distance": 0.037046,
+            "accuracy": 0.363486,
+            "law": 0.467157,
+            "mae": 1.920943,
+            "random": 0.034578,
+            "n": 13321
+          },
+          "seconds": 64.02
+        },
+        {
+          "step": 2000,
+          "train": {
+            "policy": 3.589801,
+            "distance": 0.023775,
+            "accuracy": 0.110676,
+            "law": 0.300518,
+            "mae": 8.953485,
+            "random": 0.013549,
+            "n": 319465
+          },
+          "dev": {
+            "policy": 2.180358,
+            "distance": 0.048028,
+            "accuracy": 0.36206,
+            "law": 0.466632,
+            "mae": 2.333626,
+            "random": 0.034578,
+            "n": 13321
+          },
+          "seconds": 137.82
+        },
+        {
+          "step": 3000,
+          "train": {
+            "policy": 3.569783,
+            "distance": 0.021879,
+            "accuracy": 0.112496,
+            "law": 0.305944,
+            "mae": 8.464893,
+            "random": 0.013644,
+            "n": 319745
+          },
+          "dev": {
+            "policy": 2.176525,
+            "distance": 0.056619,
+            "accuracy": 0.362886,
+            "law": 0.466932,
+            "mae": 2.667675,
+            "random": 0.034578,
+            "n": 13321
+          },
+          "seconds": 226.48
+        },
+        {
+          "step": 4000,
+          "train": {
+            "policy": 3.572913,
+            "distance": 0.020989,
+            "accuracy": 0.112769,
+            "law": 0.305993,
+            "mae": 8.403624,
+            "random": 0.013568,
+            "n": 319955
+          },
+          "dev": {
+            "policy": 2.172735,
+            "distance": 0.060789,
+            "accuracy": 0.363261,
+            "law": 0.467307,
+            "mae": 2.826691,
+            "random": 0.034578,
+            "n": 13321
+          },
+          "seconds": 313.32
+        }
+      ],
+      "best": 4000,
+      "seconds": 313.35,
+      "peak_allocated_mib": 5707,
+      "weights": {
+        "best": "ffb84212974fc8e36f7702ec75741d20eb7e63b92039c7478bd7b8f164cd9f6a",
+        "last": "0620a46425a8e3e7ea2f4c17b1bca775d3b8123c80d963134eaad1eaa9c2bc61"
+      }
+    },
+    "counts": {
+      "walk": 8191,
+      "length": 1051796,
+      "initial_length": 1051796
+    }
+  },
+  "paired": {
+    "training": {
+      "torch": "2.10.0+cu130",
+      "device": "NVIDIA GeForce RTX 3090",
+      "data": "extendedPaired",
+      "pack": "b88a22e7357d8195f2f34dd37cecd1d31cc8d719b98aa2f355e79e6c9cf0451c",
+      "extra": {
+        "practiceWalk": "c21c0fd1a08457ca39f3eb75aecaa7ab5278ffcd05f10cf945c79a9fd9742b3d"
+      },
+      "dev": "dc753995e84665d77d5047b26b347370c8eec7df305e06eddbd586ce42082aa8",
+      "initial": "acce3b200ba178ed391f9c4760c45c500ab9871845f36163530eca57977f7b56",
+      "seed": 71288,
+      "config": {
+        "width": 192,
+        "heads": 3,
+        "layers": 6,
+        "dropout": 0.12,
+        "mlp": 3,
+        "positional": false,
+        "children": true
+      },
+      "updates": 4000,
+      "batch": 320,
+      "warmup": 300,
+      "lr": 0.00012,
+      "mix": true,
+      "value": 0.35,
+      "params": 2635211,
+      "examples": 1926006,
+      "trace": [
+        {
+          "step": 1000,
+          "train": {
+            "policy": 3.629634,
+            "distance": 0.029806,
+            "accuracy": 0.106647,
+            "law": 0.2994,
+            "mae": 10.39399,
+            "random": 0.013422,
+            "n": 320000
+          },
+          "dev": {
+            "policy": 2.221059,
+            "distance": 0.043326,
+            "accuracy": 0.358457,
+            "law": 0.464229,
+            "mae": 2.173165,
+            "random": 0.034578,
+            "n": 13321
+          },
+          "seconds": 90.07
+        },
+        {
+          "step": 2000,
+          "train": {
+            "policy": 3.591132,
+            "distance": 0.023274,
+            "accuracy": 0.110507,
+            "law": 0.302405,
+            "mae": 8.796075,
+            "random": 0.013543,
+            "n": 319790
+          },
+          "dev": {
+            "policy": 2.184324,
+            "distance": 0.058594,
+            "accuracy": 0.358832,
+            "law": 0.46438,
+            "mae": 2.765976,
+            "random": 0.034578,
+            "n": 13321
+          },
+          "seconds": 162.58
+        },
+        {
+          "step": 3000,
+          "train": {
+            "policy": 3.586239,
+            "distance": 0.021762,
+            "accuracy": 0.112158,
+            "law": 0.308271,
+            "mae": 8.614908,
+            "random": 0.013521,
+            "n": 319300
+          },
+          "dev": {
+            "policy": 2.187131,
+            "distance": 0.062631,
+            "accuracy": 0.360258,
+            "law": 0.466406,
+            "mae": 2.902645,
+            "random": 0.034578,
+            "n": 13321
+          },
+          "seconds": 224.38
+        },
+        {
+          "step": 4000,
+          "train": {
+            "policy": 3.567505,
+            "distance": 0.020845,
+            "accuracy": 0.113348,
+            "law": 0.305468,
+            "mae": 8.313846,
+            "random": 0.013672,
+            "n": 319742
+          },
+          "dev": {
+            "policy": 2.177216,
+            "distance": 0.063175,
+            "accuracy": 0.359733,
+            "law": 0.464154,
+            "mae": 2.904841,
+            "random": 0.034578,
+            "n": 13321
+          },
+          "seconds": 285.91
+        }
+      ],
+      "best": 4000,
+      "seconds": 285.97,
+      "peak_allocated_mib": 5700,
+      "weights": {
+        "best": "e5ad308fff91cbb3961559c7d2c00567799aa7c4ebd1507aa384b4bc7a6d1eaf",
+        "last": "4f596d72753226af1187a03f438a4fed4171d75ea04b23b01eb60a7483765f4a"
+      }
+    },
+    "counts": {
+      "walk": 8191,
+      "length": 1051796,
+      "initial_length": 1051796,
+      "forward": 526613,
+      "reverse": 525183
+    }
+  }
+}
