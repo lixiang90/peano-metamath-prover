@@ -32,3 +32,15 @@ def test_conclusion_only_key_preserves_repetition_and_types():
     assert a != key("= v + u u".split(), {"u": "term", "v": "term"})
     assert a != key("= v + v u".split(), {"u": "term", "v": "var"})
     assert a != key("= v * v u".split(), {"u": "term", "v": "term"})
+
+
+def test_subtree_tracks_premises_and_zero_arity():
+    import pytest
+    from v3.scale.impact import subtree
+
+    program = ["root", "fork", "@1", "axiom", "@0"]
+    arities = {"root": 2, "fork": 2, "axiom": 0}
+    assert subtree(program, 1, arities) == ["fork", "@1", "axiom"]
+    assert subtree(program, 4, arities) == ["@0"]
+    with pytest.raises(ValueError):
+        subtree(program[:-1], 0, arities)

@@ -1,0 +1,4874 @@
+{
+  "counts": {
+    "primary": {
+      "n": 1,
+      "ordinary_won": 0,
+      "ordinary_raw_solved": 0,
+      "ordinary_spliced": 0,
+      "reflexive_won": 0,
+      "reflexive_raw_solved": 0,
+      "reflexive_spliced": 0,
+      "oracle_won": 1,
+      "oracle_raw_solved": 1,
+      "oracle_spliced": 1
+    },
+    "all": {
+      "n": 301,
+      "ordinary_won": 0,
+      "ordinary_raw_solved": 0,
+      "ordinary_spliced": 0,
+      "reflexive_won": 0,
+      "reflexive_raw_solved": 0,
+      "reflexive_spliced": 0,
+      "oracle_won": 15,
+      "oracle_raw_solved": 15,
+      "oracle_spliced": 15
+    },
+    "multi": {
+      "n": 301,
+      "ordinary_won": 0,
+      "ordinary_raw_solved": 0,
+      "ordinary_spliced": 0,
+      "reflexive_won": 0,
+      "reflexive_raw_solved": 0,
+      "reflexive_spliced": 0,
+      "oracle_won": 15,
+      "oracle_raw_solved": 15,
+      "oracle_spliced": 15
+    },
+    "far": {
+      "n": 78,
+      "ordinary_won": 0,
+      "ordinary_raw_solved": 0,
+      "ordinary_spliced": 0,
+      "reflexive_won": 0,
+      "reflexive_raw_solved": 0,
+      "reflexive_spliced": 0,
+      "oracle_won": 6,
+      "oracle_raw_solved": 6,
+      "oracle_spliced": 6
+    },
+    "joined": {
+      "n": 24,
+      "ordinary_won": 0,
+      "ordinary_raw_solved": 0,
+      "ordinary_spliced": 0,
+      "reflexive_won": 0,
+      "reflexive_raw_solved": 0,
+      "reflexive_spliced": 0,
+      "oracle_won": 0,
+      "oracle_raw_solved": 0,
+      "oracle_spliced": 0
+    },
+    "deep": {
+      "n": 198,
+      "ordinary_won": 0,
+      "ordinary_raw_solved": 0,
+      "ordinary_spliced": 0,
+      "reflexive_won": 0,
+      "reflexive_raw_solved": 0,
+      "reflexive_spliced": 0,
+      "oracle_won": 8,
+      "oracle_raw_solved": 8,
+      "oracle_spliced": 8
+    }
+  },
+  "checked": {
+    "k2_primary": {
+      "verification": {
+        "sha256": "fa435a495798c6b6ea0176580975ecc2ca7e0b2d599b80abf3b206a86d95724d",
+        "logs": [
+          [
+            "verification-0.log",
+            "fd3a85b0c4bc389ba76ab8b17c0cb590a9f14813235f65675169671c62c7f36a",
+            true
+          ]
+        ],
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+      },
+      "traces": 1,
+      "outcomes": "cfdb50ddf9d352b7156b423a45433136363e61cf9c0ff5227cb9a317979c7831",
+      "caps": {
+        "ordinary": [
+          24,
+          16000
+        ],
+        "reflexive": [
+          24,
+          16000
+        ],
+        "oracle": [
+          24,
+          16000
+        ]
+      },
+      "questions": 1,
+      "wins": {
+        "ordinary": 0,
+        "reflexive": 0,
+        "oracle": 1
+      }
+    },
+    "k2_far": {
+      "verification": {
+        "sha256": "db294daf89ce2d3444ebd4f483a9b984929557e7b41cfa0203f6437b69805ef0",
+        "logs": [
+          [
+            "verification-0.log",
+            "bf27771a70e6c1b4d9ca905d3492cacfe2a75f20389c7fcd39b5b41d5c23ceb3",
+            true
+          ]
+        ],
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+      },
+      "traces": 3,
+      "outcomes": "5c580055f6b149d01a0a7a5d7e7748a8983a0b101228503c3140c52685539163",
+      "caps": {
+        "ordinary": [
+          64,
+          48000
+        ],
+        "reflexive": [
+          64,
+          48000
+        ],
+        "oracle": [
+          64,
+          48000
+        ]
+      },
+      "questions": 28,
+      "wins": {
+        "ordinary": 0,
+        "reflexive": 0,
+        "oracle": 3
+      }
+    },
+    "pa_far": {
+      "verification": {
+        "sha256": "e9e1a6a6b3a821adc4276952800f5774ce673ad23dc3721f009e0b6f25b83916",
+        "logs": [
+          [
+            "verification-0.log",
+            "c8730799a42c61b682e689d54078432e4b296b754bac0a943838f89a47c56f2e",
+            true
+          ]
+        ],
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+      },
+      "traces": 3,
+      "outcomes": "0ea8d33a6249e2672b6f7ca8bfbfcb759bc34b74825835e0c4f37375132139a1",
+      "caps": {
+        "ordinary": [
+          64,
+          48000
+        ],
+        "reflexive": [
+          64,
+          48000
+        ],
+        "oracle": [
+          64,
+          48000
+        ]
+      },
+      "questions": 50,
+      "wins": {
+        "ordinary": 0,
+        "reflexive": 0,
+        "oracle": 3
+      }
+    },
+    "k2_joined": {
+      "verification": {
+        "sha256": "4cb8fdc8f6c1e5767a9f45b76f995775dfb9232c60b72608113d53abaa903115",
+        "logs": [
+          [
+            "verification-0.log",
+            "4fc9bd42e573bc7a13b3ef74b98c08a526f0bb30a460fb18056885fe152a379a",
+            true
+          ]
+        ],
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+      },
+      "traces": 0,
+      "outcomes": "ebe359954b454ba5145b1e9eac2ff0d2259d589af38cd8b24c388db9c655e0a7",
+      "caps": {
+        "ordinary": [
+          24,
+          16000
+        ],
+        "reflexive": [
+          24,
+          16000
+        ],
+        "oracle": [
+          24,
+          16000
+        ]
+      },
+      "questions": 12,
+      "wins": {
+        "ordinary": 0,
+        "reflexive": 0,
+        "oracle": 0
+      }
+    },
+    "pa_joined": {
+      "verification": {
+        "sha256": "d03e6eab9bc5067b44974f837441956db9312664cc773c3d09d3813f2cc6d1c2",
+        "logs": [
+          [
+            "verification-0.log",
+            "243cfca1adb94a970ef5166eeba608c5b55c21ccfe82fc678cae2e02d0fbd07e",
+            true
+          ]
+        ],
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+      },
+      "traces": 0,
+      "outcomes": "879503fd4dfad43227b95f0bcd1ebb09c2a3e7d88e1c97946800abad2dfc1134",
+      "caps": {
+        "ordinary": [
+          24,
+          16000
+        ],
+        "reflexive": [
+          24,
+          16000
+        ],
+        "oracle": [
+          24,
+          16000
+        ]
+      },
+      "questions": 12,
+      "wins": {
+        "ordinary": 0,
+        "reflexive": 0,
+        "oracle": 0
+      }
+    },
+    "k2_deep": {
+      "verification": {
+        "sha256": "9804b79cbfbc8c85be92dc9a1f657bd6e7f41127aba5d679fa11a85ed497b8d2",
+        "logs": [
+          [
+            "verification-0.log",
+            "40437b7e5e9acf353be3adfba2bd4ff6d0f01df6f591c888054364ea42a6b542",
+            true
+          ]
+        ],
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+      },
+      "traces": 4,
+      "outcomes": "33d1084fe05697bf4d77a9318f94c847659b19c68b3baab18b182bbbf5951bec",
+      "caps": {
+        "ordinary": [
+          48,
+          32000
+        ],
+        "reflexive": [
+          48,
+          32000
+        ],
+        "oracle": [
+          48,
+          32000
+        ]
+      },
+      "questions": 89,
+      "wins": {
+        "ordinary": 0,
+        "reflexive": 0,
+        "oracle": 4
+      }
+    },
+    "pa_deep": {
+      "verification": {
+        "sha256": "1cf05e66a28805717da1e97a0b35f8a45ba34cc45748fd15b9fa5c042ba29c07",
+        "logs": [
+          [
+            "verification-0.log",
+            "60b86048919fb28e7017672928d608f26a469f41299ae29cae9efe653a6898c3",
+            true
+          ]
+        ],
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+      },
+      "traces": 4,
+      "outcomes": "703333c80fb219385edb3784e2b0160af5edf3f09edc86ec5b295eb158f00222",
+      "caps": {
+        "ordinary": [
+          48,
+          32000
+        ],
+        "reflexive": [
+          48,
+          32000
+        ],
+        "oracle": [
+          48,
+          32000
+        ]
+      },
+      "questions": 109,
+      "wins": {
+        "ordinary": 0,
+        "reflexive": 0,
+        "oracle": 4
+      }
+    }
+  },
+  "questions": [
+    {
+      "id": "58a47931a57007477a2b28fa65c2d6ed",
+      "panel": "primary",
+      "family": "k2",
+      "formula": "implies iff ge 0 0 le 0 0 iff v1 v2 v3 v4 v5 v6 v5 v7 v8 v9 v10 v1 v2 v3 v4 v5 v6 v5 v7 v8 v9 v11",
+      "index": 2,
+      "hint_steps": 5,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 3
+      },
+      "wins": [
+        "oracle"
+      ]
+    },
+    {
+      "id": "41b93e34d9d134f430cceb45836ff14a",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff implies iff gt v6 v7 < v7 v6 iff iff iff v4 v5 = v0 v1 implies v8 implies v9 v8 iff positive v10 < 0 v10",
+      "index": 6,
+      "hint_steps": 19,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "a00ae451f4254c81be91c7ae2b148961",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff forall v20 forall v20 forall v21 = v10 v10 implies iff natne v11 v12 not = v11 v12 implies not implies implies = S v13 S v14 = v13 v14 or = 0 S v15 = v16 v17 not = v18 + v18 0",
+      "index": 18,
+      "hint_steps": 8,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "c11292eabdaab8794b1fc899e48b72aa",
+      "panel": "far",
+      "family": "k2",
+      "formula": "implies = 0 0 implies forall v0 implies = v0 v1 v2 v3 v4 v5 v6 forall v10 v2 v3 v4 v5 v11",
+      "index": 2,
+      "hint_steps": 31,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 16
+      },
+      "wins": [
+        "oracle"
+      ]
+    },
+    {
+      "id": "5b4567cc3400f2bbbd8bb293cbd016a5",
+      "panel": "far",
+      "family": "k2",
+      "formula": "implies forall v5 implies = v5 v6 v7 iff implies = v16 v17 = S v16 S v17 implies iff even v18 exists v19 = v18 + v19 v19 = v20 v21",
+      "index": 10,
+      "hint_steps": 22,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "283035cc76ff36ee897045861b8cb07e",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff implies = S v24 S v25 = v24 v25 implies not positive v0 not implies = v22 v23 = v23 v22",
+      "index": 3,
+      "hint_steps": 26,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "03595b889f2dbccc9bd2364f3bb709fb",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff iff natne v5 v6 not = v5 v6 implies implies v7 implies v8 v7 = v9 v10",
+      "index": 17,
+      "hint_steps": 8,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "96ea2094880b7a69175f32520f1909cd",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff iff gt v26 v27 < v27 v26 iff v6 v7 v8 v9 implies implies not v13 not v14 implies v14 v13 v6 v7 v8 v9 forall v10 v11",
+      "index": 12,
+      "hint_steps": 15,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "3aaf9ad2134ea359380d25b722a98c18",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff implies implies not implies v21 v22 not implies not v22 not v21 implies implies not v22 not v21 implies v21 v22 forall v6 v7",
+      "index": 13,
+      "hint_steps": 25,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "cc6afab1380a1b4d105a221bfefc8996",
+      "panel": "far",
+      "family": "k2",
+      "formula": "or = 0 S v26 iff or = 0 S v27 = * v1 v3 + * v0 v3 * v2 v1 implies forall v28 v29 forall v28 implies = v28 v30 v29",
+      "index": 9,
+      "hint_steps": 33,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "d1d67698cc8015760ac7134bc9b18fbd",
+      "panel": "far",
+      "family": "k2",
+      "formula": "implies implies iff = 0 0 = 0 0 implies = 0 0 = 0 0 forall v8 iff v9 v10 implies implies not v11 not v12 implies v12 v11 v9 v10 forall v13 v14",
+      "index": 11,
+      "hint_steps": 19,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "c66a2229cbce75b7bb0372f791e59d2d",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff iff v18 v19 v20 v21 v22 v18 v19 v20 v21 v23 implies not v10 not implies iff v24 v25 implies v24 v25",
+      "index": 15,
+      "hint_steps": 13,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "a46ad8a865deef16f3cff3e440469b47",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff = 0 * v30 0 iff v14 v14",
+      "index": 25,
+      "hint_steps": 4,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "4bbdac183440c5a4f1910044d1010814",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff iff = + * v8 v9 v8 * v8 S v9 = v10 v11 iff or v12 v13 implies not v12 v13",
+      "index": 9,
+      "hint_steps": 18,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 63,
+        "reflexive": 63,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "f18efa85c3a4dd53237930b403266255",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff implies = S v18 S v19 = v18 v19 implies not v20 not implies forall v21 v22 forall v21 implies = v21 v23 v22",
+      "index": 26,
+      "hint_steps": 3,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "5adddfd6e8d814c064d4951c4afa3d48",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff iff gt v26 v27 < v27 v26 implies = + * v24 v25 v24 * v24 S v25 le v13 v14",
+      "index": 10,
+      "hint_steps": 23,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "3fa80a1f4072c942eb841952f4535cc4",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff implies iff ge v17 v18 le v18 v17 = v5 v6 implies = v15 v16 = S v15 S v16",
+      "index": 5,
+      "hint_steps": 18,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "87ae2e2cc38eb6d0a1cae8a1578dfe40",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff iff iff v4 v5 or = 0 S v6 v7 iff ge v24 v25 le v25 v24",
+      "index": 15,
+      "hint_steps": 16,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "4f72901874f4b82547b8dad4c8d69cde",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff implies implies = S v13 S v14 = v13 v14 implies v15 v16 iff cube v17 exists v18 = v17 * * v18 v18 v18",
+      "index": 17,
+      "hint_steps": 13,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "43d1303d011f45ed66cc3bc68a0f38c6",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff not implies v3 implies v4 v3 = 0 * v5 0",
+      "index": 10,
+      "hint_steps": 19,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "e39b791f3e7ede7180b761fd81d10ab3",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff iff ge 0 0 le 0 0 implies not iff v16 v17 not v13",
+      "index": 11,
+      "hint_steps": 23,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 22
+      },
+      "wins": [
+        "oracle"
+      ]
+    },
+    {
+      "id": "5abef4c57ef7d249e7a20733c3ec6f89",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff implies iff v9 v10 implies v10 v9 forall v4 iff v5 v6 v7 v8 iff v9 v10 v5 v6 v7 v8 implies v10 v9",
+      "index": 30,
+      "hint_steps": 6,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "78c1ab36d1f9b0d7b1092b15b0a67cfa",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff implies iff iff = v7 v8 iff even v15 exists v16 = v15 + v16 v16 iff ge v17 v18 le v18 v17 implies iff ge v17 v18 le v18 v17 iff = v7 v8 iff even v15 exists v16 = v15 + v16 v16 implies iff ge v17 v18 le v18 v17 iff = v7 v8 iff even v15 exists v16 = v15 + v16 v16",
+      "index": 23,
+      "hint_steps": 9,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "0feadb55113c261dc140c86ad2e61d8d",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff iff iff and v2 v3 not implies v2 not v3 = S v4 S v5 not = 0 S v6",
+      "index": 9,
+      "hint_steps": 21,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "188ece1c665265c1b36c5fe2f393bb32",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff iff v10 v11 v12 v10 v11 v13 or = 0 S v14 implies = v15 + v15 0 = v8 v9",
+      "index": 18,
+      "hint_steps": 10,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "53ef173f1b53f56acd5defb31d499d90",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff iff cube v23 exists v24 = v23 * * v24 v24 v24 or = 0 S v22 pellsolution v19 v21 v20",
+      "index": 7,
+      "hint_steps": 30,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "9b80b4971e48aa4482946b57ae56dfb9",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff = S v12 S v15 = * v13 S v14 + * v13 v14 v13",
+      "index": 9,
+      "hint_steps": 18,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "e248d9b15a922f936927d6b350ba3f41",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff forall v12 v7 implies iff natdiff v2 v3 v4 = v2 + v3 v4 = v5 v6",
+      "index": 21,
+      "hint_steps": 6,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "a2396b4d62e39b80b85f4c861bea42fb",
+      "panel": "far",
+      "family": "k2",
+      "formula": "iff implies implies not = 0 0 not = 0 0 implies = 0 0 = 0 0 iff v2 v3",
+      "index": 3,
+      "hint_steps": 34,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 15
+      },
+      "wins": [
+        "oracle"
+      ]
+    },
+    {
+      "id": "e39b38363f1acfb577937561f41724e8",
+      "panel": "far",
+      "family": "pa",
+      "formula": "implies not quadraticresidue v28 v26 not iff qvalid v15 v16 v17 positive v17",
+      "index": 15,
+      "hint_steps": 11,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "69ccb4c0908532cf25bf113286d890e6",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff implies iff implies iff v25 v26 implies v26 v25 implies = v23 v1 iff v24 v2 implies implies iff v25 v26 implies v26 v25 implies = v23 v1 iff v24 v2 implies implies iff v25 v26 implies v26 v25 implies = v23 v1 iff v24 v2",
+      "index": 4,
+      "hint_steps": 22,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "566cb7375f0b8d258c475658831bdba1",
+      "panel": "far",
+      "family": "pa",
+      "formula": "implies forall v17 implies = v17 v18 v19 iff or = 0 S v20 implies not iff implies v21 implies v22 v21 implies iff and v23 v24 not implies v23 not v24 = v16 v15 not = v25 + v25 0 iff positive v26 < 0 v26",
+      "index": 18,
+      "hint_steps": 17,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "85c1001beef6ec5ee9fa61d66a9d651d",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff not = 0 S v12 implies = v13 v13 implies not le v14 v15 not = v16 v16",
+      "index": 10,
+      "hint_steps": 28,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "61cbed80a6b3dda3e2ae5ec78a6b4d31",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff abundantnumber v10 implies iff v11 v12 implies v11 v12",
+      "index": 18,
+      "hint_steps": 16,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 55
+      },
+      "wins": [
+        "oracle"
+      ]
+    },
+    {
+      "id": "113131f3786476b70946e0d6d5a55c82",
+      "panel": "far",
+      "family": "pa",
+      "formula": "implies forall v2 implies = v2 v3 v4 iff implies not implies not not implies v5 implies v6 v5 not not v7 not iff le v8 v9 or < v8 v9 = v8 v9 not = 0 S v10",
+      "index": 9,
+      "hint_steps": 22,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "6661a9abea96c449edfa8e900ae6e84f",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff iff positive 0 < 0 0 implies v8 iff v11 v12",
+      "index": 20,
+      "hint_steps": 14,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "043c6397f20c2d8d357c15c5380a3426",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff forall v20 v19 implies implies = v15 v16 iff or v17 v18 implies not v17 v18 iff or v17 v18 implies not v17 v18",
+      "index": 10,
+      "hint_steps": 17,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "57fc9e7904af00014c0532d9b16cf70f",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff forall v2 v3 implies iff pythagorean v4 v5 v6 = + * v4 v4 * v5 v5 * v6 v6 v1",
+      "index": 2,
+      "hint_steps": 32,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "46fdaebf3a92fff513bed01c96aca40c",
+      "panel": "far",
+      "family": "pa",
+      "formula": "implies = 0 0 forall v25 = v26 0",
+      "index": 8,
+      "hint_steps": 23,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "38be79f13cb539f704f35f8ac73b75af",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff forall v3 implies forall v4 implies = v4 v5 v6 v7 v8 v9 v10 v6 v7 v8 v9 v11 or = 0 S v12 iff iff implies v13 implies v14 v13 v0 not = 0 S v15",
+      "index": 4,
+      "hint_steps": 25,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "f662ba46ea01e347a2d9b9d4d6eb522b",
+      "panel": "far",
+      "family": "pa",
+      "formula": "implies not implies positive v14 v16 not iff le v2 v3 or < v2 v3 = v2 v3",
+      "index": 16,
+      "hint_steps": 19,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "6efc54bc43653cb9a1f8238debc6bcb0",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff or v5 not implies v10 implies v11 v10 forall v6 iff positive v7 < 0 v7",
+      "index": 9,
+      "hint_steps": 30,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "aa86e7c5aca239a700e4db37c91f5070",
+      "panel": "far",
+      "family": "pa",
+      "formula": "implies iff positive 0 < 0 0 forall v16 iff v17 v18 v19 v17 v18 forall v20 v21",
+      "index": 3,
+      "hint_steps": 31,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 7
+      },
+      "wins": [
+        "oracle"
+      ]
+    },
+    {
+      "id": "2114c714f0f98a33afaffe82e54fbf07",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff implies iff v10 v11 implies v11 v10 forall v6 implies v7 forall v8 v9",
+      "index": 14,
+      "hint_steps": 22,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "4ea194cb5ad29b85a700f08b1dda84c2",
+      "panel": "far",
+      "family": "pa",
+      "formula": "implies iff positive 0 < 0 0 forall v8 deficientnumber v4",
+      "index": 16,
+      "hint_steps": 14,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "73c73f60e904cf46959a9d6082f80b09",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff iff ge v8 v9 le v9 v8 implies = v10 v11 iff v12 iff < v3 v4 iff positive v13 < 0 v13",
+      "index": 23,
+      "hint_steps": 9,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "f38cccd1a91fd87f3589dc432a1c74f8",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff forall v4 v5 or = 0 S v9 implies not implies = 0 * v10 0 implies not implies implies = S v11 S v12 = v11 v12 v13 not = v14 + v14 0 not = v15 v15",
+      "index": 15,
+      "hint_steps": 16,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "4e27d683bcdbccc7a917821d958bc5c4",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff implies iff iff positive v21 < 0 v21 not v2 implies iff positive v21 < 0 v21 not v2 implies iff positive v21 < 0 v21 not v2",
+      "index": 16,
+      "hint_steps": 20,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "224fb9a8c1cfe414d2cdd6ca8f8d3e2e",
+      "panel": "far",
+      "family": "pa",
+      "formula": "implies = 0 0 iff v27 v28 forall v14 v8 v27 v28 v7",
+      "index": 17,
+      "hint_steps": 17,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "de0e640e9ac905a1ea5a974ba87803fd",
+      "panel": "far",
+      "family": "pa",
+      "formula": "implies not or = 0 S v6 implies not positive v7 not = v8 + v8 0 not = 0 * v26 0",
+      "index": 16,
+      "hint_steps": 9,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "4faa6c02fd9b2f2ddf8c3c7ce337b8a5",
+      "panel": "far",
+      "family": "pa",
+      "formula": "implies forall v28 implies = v28 v29 v11 iff implies iff v12 v13 implies v12 v13 implies not or = 0 S v14 iff = v15 v15 or = 0 S v16 iff implies not implies implies iff positive v7 < 0 v7 v8 v6 not iff natdiff v17 v18 v19 = v17 + v18 v19 implies = v20 v21 = v21 v20 not = v22 + v22 0",
+      "index": 22,
+      "hint_steps": 9,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "918760f1c0e7bce20426fab2957b54df",
+      "panel": "far",
+      "family": "pa",
+      "formula": "implies not = 0 0 not iff properdivides v7 v8 and divides v7 v8 < v7 v8",
+      "index": 12,
+      "hint_steps": 23,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "991c628945a0dee3676239fba7599d1f",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff = v18 + v18 0 forall v14 implies v15 forall v16 v17",
+      "index": 19,
+      "hint_steps": 16,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "d001cea62ae19b227ffd28e90c556017",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff iff divides v5 v6 exists v7 = v6 * v5 v7 implies iff natne v8 v9 not = v8 v9 positive v4",
+      "index": 4,
+      "hint_steps": 27,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "38b725a036b54d4d9b5d406395500d86",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff = v13 v13 implies = 0 * v10 0 implies implies = v11 v12 = v12 v11 implies = v0 v1 iff v8 v9",
+      "index": 9,
+      "hint_steps": 23,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "98662c2d7b4c0f0818ad41ced54035eb",
+      "panel": "far",
+      "family": "pa",
+      "formula": "implies not or v4 iff v8 v9 v10 v8 v9 v11 not iff ge v22 v23 le v23 v22",
+      "index": 17,
+      "hint_steps": 17,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "7ce017680fa4a8701d95ddd55198e411",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff forall v16 v17 implies = S + v18 v19 + v18 S v19 implies not v20 v21",
+      "index": 17,
+      "hint_steps": 18,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "2c889157d807f329d682bacc3f16aa69",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff implies iff not v9 = 0 * v23 0 implies = 0 * v23 0 not v9 implies = 0 * v23 0 not v9",
+      "index": 19,
+      "hint_steps": 15,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "b073b305bb377a16236a9dd222b5987c",
+      "panel": "far",
+      "family": "pa",
+      "formula": "implies iff intle v15 v16 v17 v18 le + v15 v18 + v17 v16 iff exists v20 v19 exists v20 congruent * v20 v20 v21 v22",
+      "index": 10,
+      "hint_steps": 19,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "48a0e36593b5d1d0aa47432e23c29b2d",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff implies = S + v3 v4 + v3 S v4 iff implies v5 implies v6 v5 not iff natne v7 v8 not = v7 v8 iff ge v9 v10 le v10 v9",
+      "index": 19,
+      "hint_steps": 19,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "daa989b50668f214d489b6f907a72650",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff iff qvalid v5 v6 v7 positive v7 forall v0 not implies iff ge v1 v2 le v2 v1 not implies v3 implies v4 v3",
+      "index": 1,
+      "hint_steps": 26,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 3
+      },
+      "wins": [
+        "oracle"
+      ]
+    },
+    {
+      "id": "8a418766bfd538632d99bed348fc1314",
+      "panel": "far",
+      "family": "pa",
+      "formula": "implies not implies iff natne v9 v10 not = v9 v10 implies iff ge v6 v7 le v7 v6 not v8 not implies = v15 v16 = v16 v15",
+      "index": 14,
+      "hint_steps": 9,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "edbd3f40a5810edb898ecac92312e82e",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff implies not implies iff natdiff v22 v23 v24 = v22 + v23 v24 not v2 not iff properdivides v25 v26 and divides v25 v26 < v25 v26 iff positive v21 < 0 v21",
+      "index": 9,
+      "hint_steps": 20,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "142b4c0f2a72aa1b1e61ff278a6f6583",
+      "panel": "far",
+      "family": "pa",
+      "formula": "implies not implies iff positive v24 < 0 v24 = * v23 0 v8 not = 0 * v20 0",
+      "index": 20,
+      "hint_steps": 16,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "b33b7c6928a13ca6bcb7d2f3f416e069",
+      "panel": "far",
+      "family": "pa",
+      "formula": "implies = + * v10 v11 v10 * v10 S v11 iff exists v13 v12 exists v13 and divisorsum v0 v13 = v13 + v0 v0",
+      "index": 5,
+      "hint_steps": 29,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "8082b172c66a8c8b62dbb7a397c787a6",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff implies = + * v8 v9 v8 * v8 S v9 positive v4 implies iff = + * v8 v9 v8 * v8 S v9 positive v4 implies = + * v8 v9 v8 * v8 S v9 positive v4",
+      "index": 4,
+      "hint_steps": 28,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "c4f87637e10ab7461d4b18d34fb41cc5",
+      "panel": "far",
+      "family": "pa",
+      "formula": "or = 0 S v16 implies implies = S v17 S v18 = v17 v18 implies implies implies = v17 v18 = S v17 S v18 iff = S v17 S v18 = v17 v18 iff iff exists v19 v20 not forall v19 not v20 implies = 0 * v21 0 iff implies not = 0 S v22 implies not divides v0 v1 not not = 0 S v23 implies = v24 v25 = S v24 S v25",
+      "index": 10,
+      "hint_steps": 17,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "d9040f5589a218503d932c16d1a01d26",
+      "panel": "far",
+      "family": "pa",
+      "formula": "implies forall v17 implies = v17 v18 v19 iff implies implies = v14 v15 = v15 v14 or = 0 S v13 v7 implies iff v20 v21 implies v21 v20",
+      "index": 17,
+      "hint_steps": 20,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "d03c5db01c923864a2900547faf8a12e",
+      "panel": "far",
+      "family": "pa",
+      "formula": "implies forall v5 implies = v5 v6 v7 iff congruent v17 v12 v13 = v28 + v28 0",
+      "index": 22,
+      "hint_steps": 8,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "066578e200f48a72cd72c7addf395281",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff iff iff le v8 v9 or < v8 v9 = v8 v9 implies = v1 v2 iff v3 divides v10 v11 iff even v6 exists v7 = v6 + v7 v7",
+      "index": 18,
+      "hint_steps": 16,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "d573fe62a465944bba3cf482d371b5fe",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff iff implies = v8 v9 = v9 v8 not iff even v10 exists v11 = v10 + v11 v11 forall v6 v7",
+      "index": 5,
+      "hint_steps": 25,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "f85aefb54e4a1f13c94a29b979eb816d",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff implies iff implies v0 v0 implies v0 v1 implies implies v0 v1 implies v0 v0 implies implies v0 v1 implies v0 v0",
+      "index": 3,
+      "hint_steps": 27,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "fe6e6cff677bb6856ced6ce6070be149",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff forall v1 sqrtupper v2 v3 v4 implies = v5 v6 iff v7 v8",
+      "index": 9,
+      "hint_steps": 19,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "638b192a7ab72808b97f872a740d4b9f",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff forall v1 not implies iff squarefree v2 forall v3 implies divides * v3 v3 v2 = v3 S 0 not forall v4 forall v5 v6 or = 0 S v28 implies v19 iff v23 v24",
+      "index": 21,
+      "hint_steps": 12,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "d2bafb1d39018605715b4eb3adb91404",
+      "panel": "far",
+      "family": "pa",
+      "formula": "implies not implies = v5 v6 iff v7 implies implies v19 v20 iff v20 v19 not implies = S v13 S v14 = v13 v14",
+      "index": 15,
+      "hint_steps": 12,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "b713f1e02baac71725ce6e482858a6e4",
+      "panel": "far",
+      "family": "pa",
+      "formula": "implies not or v21 iff v25 v26 v27 v25 v26 v28 not iff positive v13 < 0 v13",
+      "index": 21,
+      "hint_steps": 13,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "d169e94ed1f95ee7d9a3a09bbb1ab838",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff iff < v27 v28 exists v29 = v28 + v27 S v29 implies not or = 0 S v25 v22 not = 0 * v26 0",
+      "index": 8,
+      "hint_steps": 22,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "a49fe2c6c2bf318d40d9a09c0f63f922",
+      "panel": "far",
+      "family": "pa",
+      "formula": "iff iff qvalid v25 v26 v27 positive v27 implies not < v7 v6 not implies implies not v28 not v29 implies v29 v28",
+      "index": 19,
+      "hint_steps": 6,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "48d3defb6032019fff2bbe63243a41af",
+      "panel": "far",
+      "family": "pa",
+      "formula": "implies forall v2 implies = v2 v3 v4 implies implies iff v16 v17 implies v17 v16 iff not v13 iff gt v14 v15 < v15 v14",
+      "index": 10,
+      "hint_steps": 17,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 64,
+        "reflexive": 64,
+        "oracle": 64
+      },
+      "wins": []
+    },
+    {
+      "id": "7e3bf1c4ed82243069dc2d4696107573",
+      "panel": "joined",
+      "family": "k2",
+      "formula": "iff implies not positive v5 not = S + v9 v10 + v9 S v10 forall v7 implies = v7 v8 or positive v5 not = S + v9 v10 + v9 S v10",
+      "index": 6,
+      "hint_steps": 4,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "faca48bcfe2601228d9686f3d4a1a566",
+      "panel": "joined",
+      "family": "k2",
+      "formula": "iff iff v9 forall v10 implies = v11 v10 iff v12 v13 iff squarefree v7 forall v8 implies divides * v8 v8 v7 = v8 S 0",
+      "index": 10,
+      "hint_steps": 6,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "0a02398be5c5330e5fb8756ce63308de",
+      "panel": "joined",
+      "family": "k2",
+      "formula": "implies forall v9 implies = v9 v10 v11 implies not implies not iff v6 implies implies implies not v16 not v17 implies v17 v16 iff v0 not = 0 S v18 not = v4 v5 not v19",
+      "index": 6,
+      "hint_steps": 6,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "9a2938f323057e33e40bd58f1b883631",
+      "panel": "joined",
+      "family": "k2",
+      "formula": "iff iff v11 implies = v12 v13 v0 v1 or v2 v3 = v9 v10",
+      "index": 7,
+      "hint_steps": 8,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "713f6beb75bbb93a8349965060092756",
+      "panel": "joined",
+      "family": "k2",
+      "formula": "implies forall v17 implies = v17 v18 v13 iff v14 implies not or and le v1 v0 qeq v0 v1 v2 v3 0 v4 and le v0 v1 qeq v1 v0 v2 v3 0 v4 not = + * v15 v16 v15 * v15 S v16",
+      "index": 6,
+      "hint_steps": 4,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "edcecb629df0203765f3c7894d84d0d0",
+      "panel": "joined",
+      "family": "k2",
+      "formula": "implies = v10 v11 iff v2 v3 v4 v5 or and le v12 v13 = v14 v12 and le v13 v12 = v14 v13 v2 v3 v4 v5 v6",
+      "index": 1,
+      "hint_steps": 4,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "6ba8687c598782a8967216529afc8def",
+      "panel": "joined",
+      "family": "k2",
+      "formula": "iff implies iff ge v15 v16 le v16 v15 implies v0 iff v4 v5 = 0 * v14 0",
+      "index": 3,
+      "hint_steps": 10,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "72b7a3204df7daee699dfa496ae612a5",
+      "panel": "joined",
+      "family": "k2",
+      "formula": "implies forall v18 implies = v18 v19 = S v7 S v8 forall v1 v2",
+      "index": 7,
+      "hint_steps": 9,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "16a71b558eb0d128a2511ed722f9dcc4",
+      "panel": "joined",
+      "family": "k2",
+      "formula": "implies forall v3 implies = v3 v4 v5 iff iff ge v6 v7 le v7 v6 iff implies not iff iff positive v8 < 0 v8 implies = v9 v9 v2 not = v10 v11 v12",
+      "index": 10,
+      "hint_steps": 5,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "096cb3778059cc1559c518f5af72b783",
+      "panel": "joined",
+      "family": "k2",
+      "formula": "iff or = 0 S v10 implies = 0 * v11 0 iff = v12 v12 implies not = 0 S v13 implies not iff v5 v2 not = v3 v4 forall v16 forall v17 iff v18 v19 v14 v18 v19 v15",
+      "index": 9,
+      "hint_steps": 5,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "6f672e316073bdc9eb846742c8a4dda9",
+      "panel": "joined",
+      "family": "k2",
+      "formula": "iff forall v1 = v2 v3 iff = v4 v4 iff v5 v6",
+      "index": 7,
+      "hint_steps": 2,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "f9d8bdd7a42fc3482940587bb43eb6ca",
+      "panel": "joined",
+      "family": "k2",
+      "formula": "iff forall v5 forall v6 forall v7 = S * v8 S v9 S + * v8 v9 v8 or = 0 S v10 < v11 S * S v12 v13",
+      "index": 9,
+      "hint_steps": 2,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "ea3e4e33fa7491192b921b9b1b56ab01",
+      "panel": "joined",
+      "family": "pa",
+      "formula": "iff forall v5 implies = v5 v6 v7 implies le * v0 v3 * v2 v1 iff gcdrel v8 v9 v10 and divides v10 v8 and divides v10 v9 forall v11 implies and divides v11 v8 divides v11 v9 divides v11 v10",
+      "index": 10,
+      "hint_steps": 3,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "09c56b184b3d9bc464aea22fc25a82ae",
+      "panel": "joined",
+      "family": "pa",
+      "formula": "iff forall v5 implies = v5 v6 implies = v7 + v7 0 iff v3 v4 iff coprime v8 v9 forall v10 implies and divides v10 v8 divides v10 v9 = v10 S 0",
+      "index": 8,
+      "hint_steps": 8,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "8a93646a500485ede6b4f836630ea546",
+      "panel": "joined",
+      "family": "pa",
+      "formula": "iff implies not = v9 v10 not v7 forall v16 v11",
+      "index": 7,
+      "hint_steps": 4,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "0ee615d92728eaef7e7fb68a027889b0",
+      "panel": "joined",
+      "family": "pa",
+      "formula": "iff iff positive v16 < 0 v16 implies iff positive v17 < 0 v17 forall v18 implies and divides v0 v18 divides v1 v18 divides v2 v18",
+      "index": 6,
+      "hint_steps": 12,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "f14de290694cd0d0be711f6fa961f59c",
+      "panel": "joined",
+      "family": "pa",
+      "formula": "iff iff v12 v13 v14 v12 v13 v15 implies = v5 v6 iff v7 or = 0 S v16 implies v4 implies v11 iff implies = v8 v9 iff v10 iff implies = v0 v1 iff v2 v3 iff abundantnumber v17 and positive v17 exists v18 and divisorsum v17 v18 < + v17 v17 v18 = 0 * v19 0",
+      "index": 8,
+      "hint_steps": 2,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "4b51c68bd3c7e64d82efc000cf172ca8",
+      "panel": "joined",
+      "family": "pa",
+      "formula": "iff implies = v0 0 iff pellsolution v15 v16 v17 = * v16 v16 + S 0 * v15 * v17 v17 implies = v18 v19 = v19 v18",
+      "index": 4,
+      "hint_steps": 7,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "9d28819830d59f5be76e5ac90770c8ca",
+      "panel": "joined",
+      "family": "pa",
+      "formula": "iff forall v4 forall v5 forall v6 iff v7 v8 v9 v7 v8 v10 implies not or = 0 S v11 implies = v12 v13 iff v14 implies = v15 + v15 0 implies implies v16 = v15 + v15 0 positive v3 not iff positive v17 < 0 v17",
+      "index": 7,
+      "hint_steps": 5,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "4306cdf578d1dc1865925efac1343bc9",
+      "panel": "joined",
+      "family": "pa",
+      "formula": "iff or forall v9 not v10 sqrtlower v0 v1 v2 iff or v7 v8 implies not v7 v8",
+      "index": 3,
+      "hint_steps": 6,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "2af687c34130a40e545f0b5b22a7b8d4",
+      "panel": "joined",
+      "family": "pa",
+      "formula": "implies forall v10 implies = v10 v11 v12 implies forall v13 v7 implies not = 0 S v4 implies v5 not v6",
+      "index": 8,
+      "hint_steps": 6,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "d2dccac0a076a2922572085da1c6680a",
+      "panel": "joined",
+      "family": "pa",
+      "formula": "iff v5 or v6 implies not implies = v7 v8 iff = 0 * v9 0 = v1 v3 not iff sqrtlower v10 v11 v12 and positive v12 < * v11 v11 * v10 * v12 v12",
+      "index": 6,
+      "hint_steps": 5,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "0f1228766ed7c18992cb19fe991f2d7f",
+      "panel": "joined",
+      "family": "pa",
+      "formula": "iff = v18 + v18 0 implies iff ge v16 v17 le v17 v16 implies implies ge v16 v17 le v17 v16 v0",
+      "index": 2,
+      "hint_steps": 11,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "0a7442b023020bdb8b91f806314db949",
+      "panel": "joined",
+      "family": "pa",
+      "formula": "iff iff implies = S v5 S v6 = v5 v6 divides v1 v2 forall v3 v4",
+      "index": 4,
+      "hint_steps": 5,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 24,
+        "reflexive": 24,
+        "oracle": 24
+      },
+      "wins": []
+    },
+    {
+      "id": "ea1652df8079086a870b61d0f9798532",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies = v17 v18 iff v19 iff positive v2 implies iff = 0 0 = 0 0 implies = 0 0 = 0 0",
+      "index": 3,
+      "hint_steps": 11,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "2465631a24009f63723a5fdcf6ca6c57",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v8 implies = v8 v9 v10 implies implies implies not v11 not v12 implies v12 v11 implies not < v5 v6 not iff composite v13 exists v14 exists v15 and < S 0 v14 and < S 0 v15 = v13 * v14 v15",
+      "index": 7,
+      "hint_steps": 9,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 42
+      },
+      "wins": []
+    },
+    {
+      "id": "67374bbb2dc6feaa52d664364d06a560",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff implies not not v1 not = + * v2 v3 v2 * v2 S v3 implies and = v4 v5 = v6 v7 iff v8 v4 v6 v8 v5 v7",
+      "index": 12,
+      "hint_steps": 5,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "2818f541851d4649806bbb04e34a08b9",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "= * v0 S v1 * + v2 S v3 S v1",
+      "index": 2,
+      "hint_steps": 19,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 3
+      },
+      "wins": [
+        "oracle"
+      ]
+    },
+    {
+      "id": "29819788ccd52364ce4d0b99e99099dd",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v23 implies = v23 v24 v25 iff implies iff v26 v27 implies v26 v27 implies not iff v28 implies implies v19 v18 iff v18 v19 not = v29 v30",
+      "index": 18,
+      "hint_steps": 9,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "0ae7fbf23103e4f2e5b129850c9c9ac7",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff implies not implies not iff v2 v3 not v4 not = + * v16 v17 v16 * v16 S v17 not = + * v16 v17 v16 * v16 S v17",
+      "index": 4,
+      "hint_steps": 17,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "c7075c1817047a0c3dad8e1c71476572",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v4 implies = v4 v5 v6 iff implies iff v20 v21 implies v21 v20 < 0 v1",
+      "index": 4,
+      "hint_steps": 21,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "4f98988e7d48bbc940e3c64c5af144a4",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff forall v19 implies = v19 v20 v21 iff implies not iff v13 v14 not implies = v15 v16 = v16 v15 iff cube v17 exists v18 = v17 * * v18 v18 v18",
+      "index": 16,
+      "hint_steps": 4,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "780ca9a12af414f98da8041a63fce027",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v11 implies = v11 v12 v13 or = v14 v15 not iff perfectnumber v16 and positive v16 exists v17 and divisorsum v16 v17 = v17 + v16 v16",
+      "index": 12,
+      "hint_steps": 15,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "6e7b6a0087bc81cd5ac871698d61c947",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff iff iff le v20 v21 or < v20 v21 = v20 v21 implies not iff v11 v12 not v8 implies forall v17 v18 forall v17 implies = v17 v19 v18",
+      "index": 11,
+      "hint_steps": 12,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "59c57e843a9299992f4a42cab0581a99",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff forall v5 iff v6 v7 v8 v6 v7 v9 iff = + v2 S v3 v4 iff gt v10 v11 < v11 v10",
+      "index": 6,
+      "hint_steps": 21,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "c2ec3e1a3aca21ea70346fd02c09abf3",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff implies not implies not iff v4 v5 not = v8 v8 not iff perfectnumber v9 and positive v9 exists v10 and divisorsum v9 v10 = v10 + v9 v9 forall v24 iff v25 v26 v27 v28 v29 v30 v11 v25 v26 v27 v28 v29 v30 v12",
+      "index": 5,
+      "hint_steps": 17,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "559763bf0fc6aa7b390772cdf6bda194",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff implies not iff v12 implies = v19 v20 v21 not = v10 v11 iff qvalid v16 v17 v18 positive v18",
+      "index": 18,
+      "hint_steps": 2,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "2cf4246b6d49fa322b2882d4c96d63c4",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff not = 0 S v9 implies iff qvalid v10 v11 v12 positive v12 implies not iff iff v13 v14 v15 not implies = S v16 S v17 = v16 v17",
+      "index": 21,
+      "hint_steps": 5,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "45afd5b50736f81688c0aa2d93682843",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff implies not iff v10 sqrtupper v11 v12 v13 not = v14 v15 iff exists v8 v9 not forall v8 not v9",
+      "index": 10,
+      "hint_steps": 14,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 26
+      },
+      "wins": [
+        "oracle"
+      ]
+    },
+    {
+      "id": "2401a4142c384a3c3ac689a9a349deb1",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v10 implies = v10 v11 v12 iff implies not iff v8 v9 not = v6 v7 implies forall v22 v23 forall v22 implies = v22 v24 v23",
+      "index": 12,
+      "hint_steps": 19,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "eb4f04f2c922aa0187264320d01a2ac6",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff iff between v15 v16 v17 and le v15 v16 le v16 v17 iff or = 0 S v8 implies not iff v9 v10 not = v11 v12 implies v13 implies v14 v13",
+      "index": 18,
+      "hint_steps": 2,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "e4c3af573982b983e374a664b0e28d97",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v10 implies = v10 v11 v12 or = 0 S v13 implies implies v14 implies v15 v14 implies not not iff or v16 v17 implies not v16 v17 not not congruent v0 v2 v1",
+      "index": 8,
+      "hint_steps": 12,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "7307bd521db98fe40abd80695581283c",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff implies not = v10 v11 not implies = v12 v13 = v13 v12 implies and = v14 v15 = v16 v17 = v18 v14 v16 v18 v15 v17",
+      "index": 7,
+      "hint_steps": 10,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 44,
+        "reflexive": 44,
+        "oracle": 45
+      },
+      "wins": []
+    },
+    {
+      "id": "d943617799df874e07bbd539810fc887",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v8 implies = v8 v9 v10 implies not or = 0 S v16 iff sqrtupper v0 v3 v4 iff sqrtupper v17 v18 v19 and positive v19 < * v17 * v19 v19 * v18 v18 not implies iff v20 v21 implies v21 v20",
+      "index": 7,
+      "hint_steps": 15,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "53fd7da51e28252282070dc94033f140",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v5 implies = v5 v6 v7 iff iff between v12 v13 v14 and le v12 v13 le v13 v14 or = 0 S v15 implies not = 0 S v16 iff le v0 v1 iff qneg v17 v18 v19 v20 v21 v22 qeq v20 v21 v22 v18 v17 v19",
+      "index": 8,
+      "hint_steps": 12,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "67440f1ba9f52ff50d45b2c2bd2d1fbf",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies not implies = v25 v26 iff v27 qvalid 0 0 v23 not implies = S v8 S v9 = v8 v9",
+      "index": 15,
+      "hint_steps": 10,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 40,
+        "reflexive": 40,
+        "oracle": 38
+      },
+      "wins": []
+    },
+    {
+      "id": "5d143dfb4bf905a5bbc6472efd0c346e",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff iff = v6 + v6 0 implies not iff v7 v8 not = v9 v10 iff natne v11 v12 not = v11 v12",
+      "index": 6,
+      "hint_steps": 14,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "f38f022c0d94d018a89a96dd313b6730",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v24 implies = v24 v25 v26 or = 0 S v27 implies not or = 0 S v28 implies implies iff v17 v18 implies v17 v18 implies = v14 v15 v16 not not = 0 S v29",
+      "index": 21,
+      "hint_steps": 4,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "f68b602c0daf1b7c5700ce436d3389f9",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v1 implies = v1 v2 v3 or = S v8 S v9 not implies = v10 v11 forall v12 forall v13 = S v10 S v11",
+      "index": 20,
+      "hint_steps": 6,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 39
+      },
+      "wins": []
+    },
+    {
+      "id": "18c419654aaadfaef63f2371baa66598",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff or = 0 S v7 implies not iff v8 v9 not v10 iff v1 v2 v3 v4 v5 v1 v2 v3 v4 v6",
+      "index": 10,
+      "hint_steps": 5,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 43,
+        "reflexive": 43,
+        "oracle": 43
+      },
+      "wins": []
+    },
+    {
+      "id": "9a9f4e8af7f17a3fe068b77e0e19ed94",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff implies not iff le v5 v10 = 0 * v11 0 not = + * v12 v13 v12 * v12 S v13 implies iff v8 v9 implies v9 v8",
+      "index": 11,
+      "hint_steps": 14,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "0da811434e3d7a67d57185e9685a1d22",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff implies = v8 + v8 0 not v9 forall v5 implies = v5 v6 v7",
+      "index": 6,
+      "hint_steps": 18,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "0e761559592d12e866d0294a804df40a",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v12 implies = v12 v13 v14 implies implies iff v10 v11 implies implies not v5 not v6 implies v6 v5 iff implies implies not v5 not v6 implies v6 v5 iff v10 v11",
+      "index": 11,
+      "hint_steps": 12,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "adb4a481ff43d6f5171b97217b239215",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v13 implies = v13 v14 implies iff v15 v16 implies v16 v15 not v17",
+      "index": 14,
+      "hint_steps": 19,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "444e8e36f5ce471c532318137fcfb8f0",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff = 0 0 = S v2 S v1",
+      "index": 3,
+      "hint_steps": 24,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "bf5eb0549f65cfac6d9333ccdb8dd473",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "= + v0 + * v2 v3 v2 + v0 S v1",
+      "index": 2,
+      "hint_steps": 18,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 5
+      },
+      "wins": [
+        "oracle"
+      ]
+    },
+    {
+      "id": "2112188301831d3e3c0a912321664f7e",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v17 implies = v17 v18 v19 iff = S v20 S v21 implies = v22 v23 = S v22 S v23",
+      "index": 9,
+      "hint_steps": 10,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 45
+      },
+      "wins": []
+    },
+    {
+      "id": "a9aefc01de8a3ef23d58f7d6f0cd5f7c",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff iff iff sumtwosquares v4 exists v5 exists v6 = v4 + * v5 v5 * v6 v6 or = 0 S v7 = v8 v9 forall v10 implies = v10 v11 v12",
+      "index": 9,
+      "hint_steps": 15,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 44,
+        "reflexive": 44,
+        "oracle": 45
+      },
+      "wins": []
+    },
+    {
+      "id": "8136eab1e3bf4a4750a74203df75eeba",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff or = 0 S v3 = v4 0 iff < v5 v6 exists v7 = v6 + v5 S v7",
+      "index": 14,
+      "hint_steps": 8,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "7b787266a87d1abf5eae657787a3ad0d",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v10 implies = v10 v11 v12 implies not = * v15 0 v2 not implies v16 forall v17 forall v18 implies v19 v16",
+      "index": 7,
+      "hint_steps": 14,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "3abbb33920a6c11ed199455ade939145",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff = S v22 S v23 = S + v11 v12 + v13 0",
+      "index": 14,
+      "hint_steps": 3,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "16ec0eb30e60b39e55175b1292153208",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v12 implies = v12 v13 v14 implies not = 0 S v15 = v6 * v4 S v5",
+      "index": 15,
+      "hint_steps": 8,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "23b1e08d36b2c3b5cff677a276f9e0e9",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff iff and = 0 0 = 0 0 not implies = 0 0 not = 0 0 implies = v0 v1 iff v5 v6",
+      "index": 6,
+      "hint_steps": 18,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 15
+      },
+      "wins": [
+        "oracle"
+      ]
+    },
+    {
+      "id": "9d74ac28d0a455ed76affe68fc7af445",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v9 implies = v9 v10 v11 iff implies iff or v17 v18 implies not v17 v18 iff iff or v19 v20 implies not v19 v20 or = 0 S v21 positive v4 = S + v22 v23 + v22 S v23",
+      "index": 10,
+      "hint_steps": 13,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 44
+      },
+      "wins": []
+    },
+    {
+      "id": "ab1b1127472faec87caff46b79f4a648",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v4 implies = v4 v5 v6 iff iff gt v7 v8 < v8 v7 or = 0 S v9 implies not iff v2 v3 not = v0 v1",
+      "index": 5,
+      "hint_steps": 13,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "4132b177882dc0a9aac4c6443f0e5559",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff = S v13 + * v1 v2 v1 iff congruent v8 v9 v10 and positive v10 exists v11 exists v12 = + v8 * v10 v11 + v9 * v10 v12",
+      "index": 8,
+      "hint_steps": 8,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "9f8ea3f06a5b2e1a7aaab33efd84b5e9",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff forall v12 implies = v12 v13 v14 or = 0 S v23 implies implies = v24 v25 = v25 v24 le v0 v1",
+      "index": 5,
+      "hint_steps": 18,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 47,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "56a81579f73de805c4884e6e4b0f31fc",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff implies iff abundantnumber v23 and positive v23 exists v24 and divisorsum v23 v24 < + v23 v23 v24 implies = v20 v21 iff v22 = v12 v13 implies implies = v20 v21 iff v22 = v12 v13 implies iff abundantnumber v23 and positive v23 exists v24 and divisorsum v23 v24 < + v23 v23 v24 implies = v20 v21 iff v22 = v12 v13",
+      "index": 16,
+      "hint_steps": 9,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "05d0d9d46d55edb2f99699087d438add",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies not = 0 S v20 or = 0 S v21 iff iff v12 v13 iff v10 v11",
+      "index": 17,
+      "hint_steps": 5,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "3cfd020043246d6ea2f892d0c1bc4f08",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "or = 0 S v6 implies iff exists v7 congruent * v7 v7 v0 v1 implies = v8 v9 forall v10 = v9 v8 implies v11 forall v12 forall v13 implies v14 v11",
+      "index": 7,
+      "hint_steps": 17,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 45,
+        "reflexive": 45,
+        "oracle": 44
+      },
+      "wins": []
+    },
+    {
+      "id": "ea938bf4d33bbcf7fabf0e9a72fc975f",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v11 implies = v11 v12 v13 implies not or = 0 S v14 forall v15 implies = v15 v16 v17 not iff even v18 exists v19 = v18 + v19 v19",
+      "index": 13,
+      "hint_steps": 5,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "b1ba4d8181eae75c396ba79019fbb75d",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v5 implies = v5 v6 v7 or v22 not implies iff v23 v24 implies v23 v24",
+      "index": 10,
+      "hint_steps": 12,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "6ba019ca3837c29bb7be30b7d1e87d15",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v3 implies = v3 v4 v5 iff < * v1 v1 * v0 * v2 v2 iff lnqupper v12 v13 v14 v15 exists v16 exists v17 exists v18 exists v19 and lnupper v12 v16 v17 and lnlower v13 v18 v19 ratsub v16 v17 v18 v19 v14 v15",
+      "index": 5,
+      "hint_steps": 22,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 42
+      },
+      "wins": []
+    },
+    {
+      "id": "9d9eeee53b3d162b9da963d427e379ba",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies = * v10 S v11 + * v10 v11 v10 forall v15 forall v15 forall v16 v9",
+      "index": 16,
+      "hint_steps": 8,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "6fb173f0d4770d12fc83af77eb24498f",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff iff v7 v8 v9 v7 v8 v10 iff implies not iff v11 v12 not v13 = + * v14 v15 v14 * v14 S v15",
+      "index": 9,
+      "hint_steps": 13,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "2d4a47e4ebb2b4c3718278acbcd49c65",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v2 implies = v2 v3 v4 iff implies iff v24 v25 implies v25 v24 iff = v8 v9 = + * v26 v27 v26 * v26 S v27",
+      "index": 11,
+      "hint_steps": 11,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "b3554362a8ec578c58c1648b813b652f",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v5 implies = v5 v6 v7 iff iff perfectpower v8 exists v9 exists v10 and < S 0 v9 and < S 0 v10 pow v9 v10 v8 implies < * v11 v11 * v12 * v13 v13 iff remainder v14 v15 v16 and < v16 v15 congruent v14 v16 v15",
+      "index": 16,
+      "hint_steps": 9,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "56aa3fb5527d9eff3a263f3ddbcc6d5c",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v11 implies = v11 v12 v13 iff iff qvalid v14 v15 v16 positive v16 implies not iff v17 = S v18 S v19 not = v20 v21",
+      "index": 12,
+      "hint_steps": 16,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "952a3aa1d06972e167cf07d9ddb6486f",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff implies not iff v10 v12 not = v4 v5 iff positive 0 < 0 0",
+      "index": 11,
+      "hint_steps": 13,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "1c5e554288cab238d5325a2abeb09ae5",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff implies not = v17 v18 implies not iff v19 = v5 v6 not = v17 v18 implies not iff v19 = v5 v6 not = v17 v18",
+      "index": 20,
+      "hint_steps": 3,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 40,
+        "reflexive": 40,
+        "oracle": 41
+      },
+      "wins": []
+    },
+    {
+      "id": "4720cbe9b0140975b8ca8f0f3daa8505",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff iff iff maxrel v9 v10 v11 or and le v9 v10 = v11 v10 and le v10 v9 = v11 v9 = v0 v2 implies = S v12 S v13 forall v14 forall v15 = v12 v13",
+      "index": 6,
+      "hint_steps": 22,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "9cc10c753cb5054a405b79cd2e98d768",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v13 implies = v13 v14 v15 implies not implies not or = 0 S v22 positive v3 not implies = v23 v24 forall v25 = v24 v23 not implies forall v26 forall v27 implies = v26 v27 iff v28 v29 iff v30 v26 v28 v30 v27 v29",
+      "index": 11,
+      "hint_steps": 14,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "c9d56b5ce2e0860a40c0ee9a7abbf72b",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff iff v24 v25 v22 v24 v25 v23 iff implies not iff v26 implies = v0 v1 iff v4 v5 not = v27 v28 not = 0 S v29",
+      "index": 5,
+      "hint_steps": 15,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "bffc3cd1700596feec26b656efb82d66",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v4 implies = v4 v5 v6 iff < * v0 v3 * v2 v1 implies implies not v19 not v20 implies v20 v19",
+      "index": 6,
+      "hint_steps": 21,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "fcf66249693ba03116aa44a83d80a593",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff implies not = 0 S v4 forall v5 implies = v6 v5 iff v7 implies = v5 v8 v9 iff even v10 exists v11 = v10 + v11 v11",
+      "index": 14,
+      "hint_steps": 10,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "97e7db2904a19fd79cb6f94bbb035b50",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v11 implies = v11 v12 v13 or = 0 S v14 iff implies not iff implies implies v15 implies v16 v17 implies implies v15 v16 implies v15 v17 implies implies v18 v19 v19 not iff properdivides v20 v21 and divides v20 v21 < v20 v21 iff natne v22 v23 not = v22 v23",
+      "index": 12,
+      "hint_steps": 12,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "a541438d2c831af5d1cb84dd1f35600c",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff implies = v19 v20 iff v21 implies iff or v22 v23 implies not v22 v23 implies = v13 v14 iff v15 implies iff or v24 v25 implies not v24 v25 implies = v0 v1 iff v2 v3 implies v16 implies implies not v17 not v18 implies v18 v17",
+      "index": 6,
+      "hint_steps": 12,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "c05e10f15ef455d2a1ef5b890a24dab3",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v13 implies = v13 v14 v15 or = 0 S v16 or implies = v6 v7 iff v8 implies iff or v17 v18 implies not v17 v18 implies = v19 v20 iff v21 v22 not iff intlt v23 v24 v25 v26 < + v23 v26 + v25 v24",
+      "index": 12,
+      "hint_steps": 3,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "8665dbc9af43903d80013bd13197f96b",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff implies not natne v9 v10 not implies iff v21 v22 implies v22 v21 forall v6 implies = v6 v7 v8",
+      "index": 12,
+      "hint_steps": 13,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "406a4d9e18381678e58fecb469b89024",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v16 implies = v16 v17 v18 or = 0 S v19 iff implies implies v20 v21 implies implies v21 v20 iff v20 v21 or < v1 v2 = v1 v2",
+      "index": 8,
+      "hint_steps": 18,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "ba0122d2935e4a1379c0b9f9fed796f9",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff = v21 + v21 0 implies not iff implies not iff v5 v6 not v7 implies not iff v5 v6 not v7 not = v3 v4",
+      "index": 19,
+      "hint_steps": 2,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "898eba12b2797d92b6c01d181b8787db",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff implies not = * v1 0 v0 not implies forall v2 forall v3 implies = v2 v3 iff v4 v5 iff v6 v2 v4 v6 v3 v5 forall v7 implies = v7 v8 v9",
+      "index": 4,
+      "hint_steps": 21,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "84377e33d7035fe5c3fc384a14db8870",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v4 implies = v4 v5 v6 iff iff pythagorean v7 v8 v9 = + * v7 v7 * v8 v8 * v9 v9 < 0 v0",
+      "index": 6,
+      "hint_steps": 21,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "49cbe5d19f4c84447ac1f56369ba7680",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies = v9 v10 iff v11 iff v15 implies iff = 0 0 = 0 0 implies = 0 0 = 0 0",
+      "index": 12,
+      "hint_steps": 3,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "9e296bd977657f183ec8e6540023da12",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff implies not iff v15 = v24 v25 not = v13 v14 forall v22 implies = v22 v23 implies not iff v15 = v24 v25 not = v13 v14",
+      "index": 11,
+      "hint_steps": 16,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "4b12192d1aba4b8d78d6d3839e800307",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v4 implies = v4 v5 v6 iff implies not or = 0 S v21 < * v0 v3 * v2 v1 not implies = S v22 S v23 forall v24 forall v25 = v22 v23 iff properdivides v26 v27 and divides v26 v27 < v26 v27",
+      "index": 8,
+      "hint_steps": 19,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "9b0e02bfb95dab246fb236fb54086059",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff iff iff positive v15 < 0 v15 le v16 v4 implies v12 implies implies not v13 not v14 implies v14 v13",
+      "index": 14,
+      "hint_steps": 5,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "cb6e6b5aa5b1c67009c9bb6782576ceb",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "or iff = v21 v21 or = 0 S v22 and positive v4 < * v0 * v4 v4 * v3 v3 not implies implies not v23 not v24 implies v24 v23",
+      "index": 9,
+      "hint_steps": 19,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "53ecb84ccbb57873bda41bfc56e18a7c",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff iff intlt v17 v18 v19 v20 < + v17 v20 + v19 v18 implies iff even v15 exists v16 = v15 + v16 v16 forall v0 implies forall v1 implies = v1 v0 v2 forall v1 implies = v1 S v0 v2",
+      "index": 5,
+      "hint_steps": 15,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 38,
+        "reflexive": 38,
+        "oracle": 38
+      },
+      "wins": []
+    },
+    {
+      "id": "8126ae5a76051f8b5b20a24af10cd792",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v4 implies = v4 v5 v6 implies not implies not iff v7 not v8 not = v9 v10 not iff qvalid v11 v12 v13 positive v13",
+      "index": 16,
+      "hint_steps": 4,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "9884dcdcbe977c4b707112df4e230c70",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v19 implies = v19 v20 v21 iff implies iff v15 v7 v9 v15 v8 v10 forall v7 forall v8 implies = v7 v8 iff v9 v10 implies v22 implies v23 v22",
+      "index": 14,
+      "hint_steps": 7,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "1d612b7969ba52bf0b65cc0ce90c7a9d",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v20 implies = v20 v21 v22 iff implies implies v0 v1 iff v0 v1 iff maxrel v23 v24 v25 or and le v23 v24 = v25 v24 and le v24 v23 = v25 v23",
+      "index": 5,
+      "hint_steps": 15,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "7ca2b6ec77ed35e0c3277ec0fc2f335e",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v14 implies = v14 v15 v16 iff implies implies v0 v1 iff v0 v1 iff qneg v25 v26 v27 v28 v29 v30 qeq v28 v29 v30 v26 v25 v27",
+      "index": 5,
+      "hint_steps": 13,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "831af1e7da161914c8ef20a3030e34af",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v5 implies = v5 v6 v7 implies not implies iff natne v8 v9 not = v8 v9 not v10 not iff beta v11 v12 v13 v14 and < v14 S * S v13 v12 exists v15 = v11 + * v15 S * S v13 v12 v14",
+      "index": 18,
+      "hint_steps": 6,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "b2cd3cc7ed3f65fe867fb995209eba97",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff implies not v13 not = v27 v27 not = v27 v27",
+      "index": 10,
+      "hint_steps": 11,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "7121018288efea7cef060571a445f0c0",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff not = 0 S v7 implies not intle * v0 v5 * v1 v5 * v3 v2 * v4 v2 not implies = v8 v9 = v9 v8",
+      "index": 5,
+      "hint_steps": 16,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 44
+      },
+      "wins": []
+    },
+    {
+      "id": "e86545a88531e248736f403fd355eec5",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v4 implies = v4 v5 v6 or = 0 S v20 iff = S v21 S v22 iff ge v23 v24 le v24 v23",
+      "index": 19,
+      "hint_steps": 7,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "83e6d7c51d7e893bd7f8157b268264d0",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "or = 0 S v11 implies not implies not iff v7 implies iff exists v12 v13 not forall v12 not v13 = v4 v3 not = v5 v6 not = 0 * v14 0",
+      "index": 10,
+      "hint_steps": 16,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "09dc29e7abd3104f3c18786dd892a607",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff = + v13 S v14 * v15 S v16 = + * v15 v16 v15 * v15 S v16",
+      "index": 9,
+      "hint_steps": 18,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "06ff97ea1f5bf721998f495f167710e7",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v10 implies = v10 v11 v12 iff iff deficientnumber v15 and positive v15 exists v16 and divisorsum v15 v16 < v16 + v15 v15 or = 0 S v17 implies = v7 v8 iff v9 implies not or = 0 S v18 implies not iff v19 v20 not = v21 v22 not iff ge v23 v24 le v24 v23",
+      "index": 14,
+      "hint_steps": 9,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "6cec1107a4cdff309e08c5e2aedb5f11",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies not implies = v28 v29 iff v30 implies v13 iff v17 v18 not iff ratadd v5 v6 v7 v8 v9 v10 and < 0 v6 and < 0 v8 and < 0 v10 = * v9 * v6 v8 * v10 + * v5 v8 * v7 v6",
+      "index": 13,
+      "hint_steps": 8,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "d3e483eb4ddabf08bc6b160bf3008818",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "iff implies implies implies v14 v15 implies not v15 not v14 iff v16 v17 v18 v19 implies not v15 not v14 v16 v17 v18 v19 implies v14 v15 forall v11 implies = v11 v12 v13",
+      "index": 13,
+      "hint_steps": 4,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "f34ccc7ed009acfb2cad5709f30745d6",
+      "panel": "deep",
+      "family": "k2",
+      "formula": "implies forall v3 implies = v3 v4 v5 or = 0 S v6 iff not = 0 S v7 implies iff gt v8 v9 < v9 v8 or = 0 S v10 < 0 v2",
+      "index": 10,
+      "hint_steps": 16,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "0daf840fa40286ab5758c31c9e41d1db",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff implies = v4 v5 iff v6 v0 + v1 0 * v7 0 iff le v2 v3 or < v2 v3 = v2 v3",
+      "index": 5,
+      "hint_steps": 12,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "cfff8da822457bcef534843788e46162",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v14 implies = v14 v15 v16 implies = v17 v18 iff v19 or = 0 S v20 implies implies iff v21 v22 implies v22 v21 < v2 v3",
+      "index": 23,
+      "hint_steps": 4,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "2ebfe730bb9675991773b8a85e960d58",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v6 implies = v6 v7 v8 iff iff quadraticresidue v17 v18 and positive v18 exists v19 congruent * v19 v19 v17 v18 or = 0 S v20 sqrtlower v0 v1 v2",
+      "index": 5,
+      "hint_steps": 14,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "406624681edf1d43f5e9b6be3bbd36b0",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff forall v12 iff v13 v14 v15 v13 v14 v16 iff coprime v17 v18 forall v19 implies and divides v19 v17 divides v19 v18 = v19 S 0",
+      "index": 3,
+      "hint_steps": 24,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 7
+      },
+      "wins": [
+        "oracle"
+      ]
+    },
+    {
+      "id": "6a263cb1dce73a409c6a5792f8eb4315",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff implies not or = 0 S v10 iff implies = v11 v12 iff v13 positive v0 iff nthrootupper v14 v15 v16 v17 and positive v15 and positive v17 exists v18 exists v19 and pow v16 v15 v18 and pow v17 v15 v19 < * v14 v19 v18 not implies iff v20 v21 implies v21 v20 iff squarefree v8 forall v9 implies divides * v9 v9 v8 = v9 S 0",
+      "index": 8,
+      "hint_steps": 13,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "07f31a6cf2a9368666a82ca9c67b4328",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff implies iff v12 v13 implies v12 v13 and = v14 v15 = 0 S v16",
+      "index": 13,
+      "hint_steps": 14,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "84a607e449f472f2d72def23d1e8fc71",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v17 implies = v17 v18 exists v13 implies v12 and divisorsum v5 v13 = v13 + v5 v5 exists v13 and divisorsum v5 v13 = v13 + v5 v5",
+      "index": 15,
+      "hint_steps": 17,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "8b57d28be0f8934095654c0164125734",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v1 implies = v1 v2 v3 iff implies = v10 v11 = v11 v10 and = v12 v13 = v14 v15",
+      "index": 12,
+      "hint_steps": 15,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "ca342f4b2c1816c6847f6cbe76398464",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff iff implies iff v4 v5 implies v4 v5 not v6 implies v2 implies v3 v2",
+      "index": 18,
+      "hint_steps": 10,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "3c17334c0aae30d05d49c7837f3e731f",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff iff implies and = v12 v13 = v13 v14 = v12 v14 implies not or = 0 S v15 exists v16 = v0 + * v16 S * S v2 v1 v3 not implies = v17 v18 = v18 v17 forall v22 v19",
+      "index": 6,
+      "hint_steps": 21,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "634cf02c499562ea56105f9a5c41882c",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v21 implies = v21 v22 v23 or = 0 S v24 implies not implies iff ge v25 v26 le v26 v25 implies = v17 v18 iff v20 and divisorsum v6 v19 < + v6 v6 v19 not implies iff v27 v28 implies v28 v27",
+      "index": 18,
+      "hint_steps": 8,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "e142e9c3111ce09cc9498ee8ba20f2d9",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff iff intneg v7 v8 v9 v10 inteq v9 v10 v8 v7 iff implies implies = v11 v12 = v12 v11 le v13 v14 = 0 * v15 0",
+      "index": 9,
+      "hint_steps": 15,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "2f16e376d3adb0b57aa60bce8ab84b66",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff implies = v0 S + v1 v2 implies and = v7 v8 = v8 v9 = v7 v9 implies and = v7 v8 = v8 v9 = v7 v9",
+      "index": 5,
+      "hint_steps": 17,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "f247a072b01be77b24884c293623bb56",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff = v11 + v11 0 iff or = 0 S v8 forall v5 implies = v5 v6 v7 implies = v9 v10 = S v9 S v10",
+      "index": 6,
+      "hint_steps": 12,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "f9dc8e06549bba8b2ce701ff451cd97a",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v5 implies = v5 v6 implies v7 implies v8 v7 = + v0 0 v1",
+      "index": 6,
+      "hint_steps": 23,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "3174bd3bed9493bb2f5eff985c207af4",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff iff qabs v8 v9 v10 v11 v12 and positive v12 or and le v9 v8 qeq v8 v9 v10 v11 0 v12 and le v8 v9 qeq v9 v8 v10 v11 0 v12 iff positive v3 implies = v6 v7 = v7 v6",
+      "index": 4,
+      "hint_steps": 16,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "73dbc1014a5f5c3b7156c9bc6060c6a0",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies not implies iff prime v6 and < S 0 v6 forall v7 implies divides v7 v6 or = v7 S 0 = v7 v6 forall v3 implies = v3 v4 v5 not implies implies not v26 not v27 implies v27 v26",
+      "index": 16,
+      "hint_steps": 7,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "9f20486ea8497e8165a22cd2f5ba2b77",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies not iff iff positive 0 < 0 0 implies v1 v0 not iff fermatnumber v15 v16 exists v17 exists v18 and pow S S 0 v16 v17 and pow S S 0 v17 v18 = v15 S v18",
+      "index": 5,
+      "hint_steps": 22,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "47d95d369ef4ee7fd5eb84906a84b1c7",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff forall v11 iff v12 v13 v14 v12 v13 v15 iff ratsub v16 v17 v18 v19 v20 v21 ratadd v18 v19 v20 v21 v16 v17",
+      "index": 3,
+      "hint_steps": 26,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 13
+      },
+      "wins": [
+        "oracle"
+      ]
+    },
+    {
+      "id": "dedb5c2235008e53f9bc3494391ca09e",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v9 implies = v9 v10 v11 iff implies implies not v15 not v16 implies v16 v15 or = 0 S v17 < * v18 * v19 v19 * v20 v20",
+      "index": 11,
+      "hint_steps": 17,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "2126a336e172c49cfb7a76323b30e322",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v7 implies = v7 v8 v9 implies not implies = v10 v11 iff v12 or = 0 S v13 < v14 v15 not iff natdiff v16 v17 v18 = v16 + v17 v18",
+      "index": 14,
+      "hint_steps": 4,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "8d9be327a4f874168b30bef590cfce64",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff implies not not v4 not iff pythagorean v5 v6 v7 = + * v5 v5 * v6 v6 * v7 v7 iff sqrtlower v8 v9 v10 and positive v10 < * v9 v9 * v8 * v10 v10",
+      "index": 20,
+      "hint_steps": 2,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "8427ded384293d8ef776120b6cf8b2cc",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff = v9 v9 forall v23 iff v24 v25 v26 v27 v10 v24 v25 v26 v27 v11",
+      "index": 17,
+      "hint_steps": 6,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "26b4e128cc28928d3307d3ec831158ba",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v4 implies = v4 v5 v6 or = 0 S v7 implies not iff iff iff intabs v8 v9 v10 or = v8 + v9 v10 = v9 + v8 v10 sqrtupper v11 v12 v13 implies and = v14 v15 = v16 v17 iff v18 v14 v16 v18 v15 v17 not = v19 + v19 0",
+      "index": 14,
+      "hint_steps": 4,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "8a81de4fa1d1cda7629127b09ee1c431",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff forall v5 perfectnumber v6 implies not positive v7 not iff sqrtinterval v8 v9 v10 v11 v12 and sqrtlower v8 v9 v10 sqrtupper v8 v11 v12",
+      "index": 6,
+      "hint_steps": 11,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "02026191d9342c4dc1d8a4c02c45abb8",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff v9 v10 v11 v12 v13 v14 v15 v16 v17 forall v18 implies = v18 v19 v9 v10 v11 v12 v13 v14 v15 v16 v17",
+      "index": 9,
+      "hint_steps": 18,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "3eba151b39ab2ea205b3322ce8f6323b",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff iff positive v20 < 0 v20 implies not implies = v17 v18 iff v19 iff natne v1 v2 iff abundantnumber v21 and positive v21 exists v22 and divisorsum v21 v22 < + v21 v21 v22 not iff even v23 exists v24 = v23 + v24 v24",
+      "index": 26,
+      "hint_steps": 3,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "242801caefe0219a705181e5634444e0",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v8 implies = v8 v9 v10 iff not iff lcmrel v17 v18 v19 and divides v17 v19 and divides v18 v19 forall v20 implies and divides v17 v20 divides v18 v20 divides v19 v20 iff ratle v21 v22 v23 v24 and < 0 v22 and < 0 v24 le * v21 v24 * v23 v22",
+      "index": 11,
+      "hint_steps": 3,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "ae18da01d425a90ab2b0ada8dbf0efaf",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff < * v16 v20 * v15 * v4 v4 < * + v16 0 + v16 0 * v15 * v4 v4",
+      "index": 21,
+      "hint_steps": 14,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "e1ce71dfc347bda8e86a2a5716a1247c",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff implies = v13 v14 iff v9 implies not v0 not iff between v10 v11 v12 and le v10 v11 le v11 v12 implies implies not iff v9 implies not v0 not iff between v10 v11 v12 and le v10 v11 le v11 v12 not = v13 v14 implies = v13 v14 iff v9 implies not v0 not iff between v10 v11 v12 and le v10 v11 le v11 v12",
+      "index": 3,
+      "hint_steps": 13,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "f9b843b8e2133dc1c6b352facd231ddf",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff implies = v4 v5 iff v6 implies not implies = v7 v7 iff v8 v9 not iff ratlt v10 v11 v12 v13 and < 0 v11 and < 0 v13 < * v10 v13 * v12 v11 = + * v14 v15 v14 * v14 S v15",
+      "index": 21,
+      "hint_steps": 3,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "d7f4a3781511735b3b35a4a28600983e",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v4 implies = v4 v5 v6 or = 0 S v15 implies iff square v11 exists v12 = v11 * v12 v12 iff implies v7 implies v8 v7 exists v9 v10",
+      "index": 12,
+      "hint_steps": 15,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "b9afdc3346e08c9129fcec04fb7a6bbd",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff iff sumtwosquares v16 exists v17 exists v18 = v16 + * v17 v17 * v18 v18 or = 0 S v13 and v14 v15",
+      "index": 14,
+      "hint_steps": 9,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "0aed5631d43d0a0c6dbf50ac4d61e741",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "or = 0 S v5 iff implies implies v6 v7 v8 v9 v10 v11 v7 v8 v9 v10 v11 implies = S v12 S v13 = v12 v13",
+      "index": 16,
+      "hint_steps": 6,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "11a1b2adf387c197721ed1dc6d3e57c0",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v24 implies = v24 v25 v26 = * v0 0 0",
+      "index": 9,
+      "hint_steps": 19,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "73783f3375db0875bab06c15ee704a6f",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff implies implies and = v1 v2 = v3 v4 = v5 v1 v3 v5 v2 v4 or = 0 S v6 iff = v7 + v7 0 iff v8 v9 implies iff implies and = v1 v2 = v3 v4 = v5 v1 v3 v5 v2 v4 or = 0 S v6 iff = v7 + v7 0 iff v8 v9 implies implies and = v1 v2 = v3 v4 = v5 v1 v3 v5 v2 v4 or = 0 S v6 iff = v7 + v7 0 iff v8 v9",
+      "index": 11,
+      "hint_steps": 17,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "611c9f6d74ef6fcf22d2f4d36055a61c",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies iff positive 0 < 0 0 iff v18 implies divides v17 v4 or = v17 S 0 = v17 v4",
+      "index": 13,
+      "hint_steps": 8,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "6005e123ea3ad35ff10066fa1866595d",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff iff iff gt v3 v4 < v4 v3 or = 0 S v5 forall v6 v7 iff qeq v8 v9 v10 v11 v12 v13 and positive v10 and positive v13 inteq * v8 v13 * v9 v13 * v11 v10 * v12 v10",
+      "index": 7,
+      "hint_steps": 18,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "150f237aa9ab2ddaff0f6a327a21900d",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff implies not exists v14 and divisorsum v15 v14 < + v15 v15 v14 not iff intadd v16 v17 v18 v19 v20 v21 inteq v20 v21 + v16 v18 + v17 v19 iff natdiff v11 v12 v13 = v11 + v12 v13",
+      "index": 12,
+      "hint_steps": 9,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "21080f4a7bd7102260a98595532e2b42",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v3 implies = v3 v4 v5 iff iff implies iff v6 v7 implies v7 v6 implies not or = 0 S v8 exists v9 and divisorsum v10 v9 < v9 + v10 v10 not iff positive v11 < 0 v11 implies implies not v12 not v13 implies v13 v12",
+      "index": 12,
+      "hint_steps": 16,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "b49f4a3e21a2d3247ff842c260cce690",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff forall v14 v15 iff positive 0 < 0 0",
+      "index": 15,
+      "hint_steps": 12,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "1854a69f1c47841a85226250e82e08b6",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v10 implies = v10 v11 v12 implies not implies not = 0 S v13 implies = v14 v15 iff v16 v17 not iff le v18 v19 or < v18 v19 = v18 v19",
+      "index": 24,
+      "hint_steps": 2,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "69656115cf1502af61b00471a0a2c719",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v14 implies = v14 v15 v16 or = 0 S v20 iff implies iff v21 v22 implies v21 v22 implies iff ratsub v23 v24 v25 v26 v27 v28 ratadd v25 v26 v27 v28 v23 v24 implies not implies = v6 v7 iff v8 v5 not implies v29 implies v30 v29",
+      "index": 20,
+      "hint_steps": 5,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "f0624be40f431c0b777f913dfbfc19fb",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff or = 0 S v1 implies implies implies v2 v3 implies implies v3 v2 iff v2 v3 = v4 + * v5 v6 v5 iff exists v7 v8 not forall v7 not v8",
+      "index": 19,
+      "hint_steps": 6,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "70a5494721b2027b1ce1579a69fee83f",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v4 implies = v4 v5 v6 iff iff sqrtupper v23 v24 v25 and positive v25 < * v23 * v25 v25 * v24 v24 < v3 S * S v2 v1",
+      "index": 4,
+      "hint_steps": 14,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "759801dc0ed27664edd175e4544f64a0",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff iff properdivides v4 v5 and divides v4 v5 < v4 v5 or = 0 S v6 iff = v7 v8 iff intlt v9 v10 v11 v12 < + v9 v12 + v11 v10",
+      "index": 11,
+      "hint_steps": 6,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "31f91f5fad8ed7ae95006ace086d5086",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff iff prime v5 and < S 0 v5 forall v6 implies divides v6 v5 or = v6 S 0 = v6 v5 implies iff qvalid v7 v8 v9 positive v9 or = 0 S v10 implies = v11 v12 iff v13 v14",
+      "index": 11,
+      "hint_steps": 12,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "e3274a230f4c9047cd177494244fce8e",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v12 implies = v12 v13 v14 iff iff iff natne v15 v16 not = v15 v16 or = 0 S v17 iff implies iff natdiff v18 v19 v20 = v18 + v19 v20 implies not implies = v21 v22 iff v23 implies implies and = v5 v6 = v7 v8 iff v9 v5 v7 v9 v6 v8 iff = v3 + v3 0 iff v4 v2 not implies iff v24 v25 implies v25 v24 iff perfectpower v26 exists v27 exists v28 and < S 0 v27 and < S 0 v28 pow v27 v28 v26 = v29 v29",
+      "index": 14,
+      "hint_steps": 6,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "0c6397703ef5863eda597626b4a28bbb",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff = + * v2 v3 v2 * v2 S v3 iff implies implies v4 v5 iff v5 v4 implies implies v6 implies v7 v8 implies implies v6 v7 implies v6 v8",
+      "index": 6,
+      "hint_steps": 18,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "5b9c60ab03d0e4866c060943295ed295",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v10 implies = v10 v11 v12 iff implies = v13 v14 = S v13 S v14 or = 0 S v15 iff iff squarefree v16 forall v17 implies divides * v17 v17 v16 = v17 S 0 exists v18 exists v19 and seqat v18 v19 0 0 and seqat v18 v19 v0 v1 forall v20 implies < v20 v0 exists v21 exists v22 and seqat v18 v19 v20 v21 and seqat v18 v19 S v20 v22 and implies divides S v20 v0 = v22 + v21 S v20 implies not divides S v20 v0 = v22 v21",
+      "index": 7,
+      "hint_steps": 12,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "68af80b61cd631833e4794efb7427fd3",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies iff and = 0 0 = 0 0 not implies = 0 0 not = 0 0 not implies iff perfectpower v1 exists v2 exists v3 and < S 0 v2 and < S 0 v3 pow v2 v3 v1 not properdivides v4 v5",
+      "index": 1,
+      "hint_steps": 21,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 3
+      },
+      "wins": [
+        "oracle"
+      ]
+    },
+    {
+      "id": "b702253c858a4649e55690e37e265be2",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff or = 0 S v17 implies = v18 v19 iff v20 = v21 + * v22 v23 v22 iff deficientnumber v15 and positive v15 exists v16 and divisorsum v15 v16 < v16 + v15 v15",
+      "index": 23,
+      "hint_steps": 2,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "4470426fe7db217d0f2ab07ca66d42e7",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff implies = v8 v9 = v9 v8 implies not implies v10 iff v11 v12 not iff mersenne v13 v14 exists v15 and pow S S 0 v14 v15 = v15 S v13",
+      "index": 17,
+      "hint_steps": 9,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "89e703c40b83e02ae21694648a98dd4c",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff forall v22 iff v23 v24 v25 v23 v24 v26 or = 0 S v27 not implies forall v28 v29 forall v28 implies = v28 v30 v29",
+      "index": 9,
+      "hint_steps": 16,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "90e01c63305872427fcfb541a3638036",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v25 implies = v25 v26 v27 implies = v18 v19 iff v20 implies not or = 0 S v12 implies not = 0 S v13 implies not positive v2 not iff and v14 v15 not implies v14 not v15 not iff cube v16 exists v17 = v16 * * v17 v17 v17",
+      "index": 12,
+      "hint_steps": 10,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "d1cefa840f9deed011722249271daccc",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff iff cube v16 exists v17 = v16 * * v17 v17 v17 implies = S + v10 v11 + v10 S v11 implies implies = v8 v9 = v9 v8 v1",
+      "index": 5,
+      "hint_steps": 20,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "8edd864df83f1d674b4fd1cd1a112305",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v13 implies = v13 v14 v15 implies not = 0 S v25 implies = v26 v27 iff v28 implies implies v17 v16 v16",
+      "index": 22,
+      "hint_steps": 3,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "8b81b20ea950c6549878918b43475a98",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v7 implies = v7 v8 v9 implies iff exists v5 v6 not forall v5 not v6 positive v2",
+      "index": 5,
+      "hint_steps": 15,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "28aeb2c4c2559d698bd43e9543ea9883",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff forall v9 forall v10 v27 implies not iff ratsub v14 v15 v16 v17 v18 v19 = S + v20 v21 + v20 S v21 not implies forall v22 forall v23 implies = v22 v23 iff v24 v25 iff v26 v22 v24 v26 v23 v25",
+      "index": 11,
+      "hint_steps": 2,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "4581b6e75aa4b8bdeafa58475b690c8c",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff or = 0 S v3 implies = v4 v4 implies = S v4 S v4 v0 implies = v1 v2 = v2 v1",
+      "index": 3,
+      "hint_steps": 22,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "3bc9933fbdca4496026f8c030b43db46",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff implies not iff implies implies v11 implies v12 v13 implies implies v11 v12 implies v11 v13 positive v2 not iff pellsolution v14 v15 v16 = * v15 v15 + S 0 * v14 * v16 v16 forall v9 v10",
+      "index": 4,
+      "hint_steps": 18,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "24a06d27e68a19ee815ea39a9ed48f14",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff < * v4 * v6 v6 * v5 v5 < * v4 * v6 v6 * + v5 0 v27",
+      "index": 6,
+      "hint_steps": 21,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "73ec0354528f8cb96edff79a0f567d9f",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff implies not or < v10 v11 = v10 v11 not iff sumtwosquares v7 exists v8 exists v9 = v7 + * v8 v8 * v9 v9 implies not iff sumtwosquares v7 exists v8 exists v9 = v7 + * v8 v8 * v9 v9 implies not or < v10 v11 = v10 v11 not iff sumtwosquares v7 exists v8 exists v9 = v7 + * v8 v8 * v9 v9",
+      "index": 18,
+      "hint_steps": 7,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "6fcd11bfcea825f0bf2b014b5b1c6892",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies not = v21 v22 not iff and = 0 0 = 0 0 not implies = 0 0 not = 0 0",
+      "index": 5,
+      "hint_steps": 24,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "78ca76838627c40a7cb1b588aa05b1fd",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v22 implies = v22 v23 v24 iff < S 0 v8 = 0 * v25 0",
+      "index": 7,
+      "hint_steps": 17,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "d5c2bd85fb3196a45b982d3a66bdf004",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v4 implies = v4 v5 v6 or = 0 S v23 iff iff maxrel v24 v25 v26 or and le v24 v25 = v26 v25 and le v25 v24 = v26 v24 or = 0 S v27 implies v18 v20",
+      "index": 9,
+      "hint_steps": 10,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "ef678fb8c16d73a984ddbcd8b39990fc",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies implies v19 implies v20 v19 forall v0 forall v6 implies = v0 v6 iff implies forall v1 implies = v1 v0 v2 forall v1 implies = v1 S v0 v2 v7",
+      "index": 5,
+      "hint_steps": 28,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "9ee40dd1d314507946a10309e7c4b40f",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "or = 0 S v14 iff forall v7 implies forall v8 implies = v8 v7 v9 forall v8 implies = v8 S v7 v9 iff qvalid v15 v16 v17 positive v17",
+      "index": 12,
+      "hint_steps": 18,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "537fc2e4a6af6ae6af3fceebc47cea35",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff iff iff intlt v13 v14 v15 v16 < + v13 v16 + v15 v14 implies = v17 v18 iff v19 = 0 v1 iff perfectpower v20 exists v21 exists v22 and < S 0 v21 and < S 0 v22 pow v21 v22 v20",
+      "index": 7,
+      "hint_steps": 20,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "67b55af70dffef09fc0a4f18a4587c68",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff = * v7 S v8 v9 iff seqat v25 v26 v27 v28 beta v25 v26 v27 v28",
+      "index": 12,
+      "hint_steps": 15,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "1a7b2d7db4f4aa9b464bdf55fc68941d",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff = v14 v14 or = 0 S v7 implies not v8 v9 v10 not iff minrel v11 v12 v13 or and le v11 v12 = v13 v11 and le v12 v11 = v13 v12",
+      "index": 21,
+      "hint_steps": 3,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "5ed84e3fc58970344b019c35f7b7f8f4",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff implies iff v15 v16 implies v16 v15 iff forall v17 forall v18 implies = v17 v18 iff v19 v20 iff fermatnumber v21 v22 exists v23 exists v24 and pow S S 0 v22 v23 and pow S S 0 v23 v24 = v21 S v24",
+      "index": 5,
+      "hint_steps": 17,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "a57b55fbbb745ba4358c8a114ac0f266",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v9 implies = v9 v10 v11 implies not iff iff sumtwosquares v13 exists v14 exists v15 = v13 + * v14 v14 * v15 v15 implies = v16 v17 iff v18 positive v3 not iff intadd v19 v20 v21 v22 v23 v24 inteq v23 v24 + v19 v21 + v20 v22",
+      "index": 7,
+      "hint_steps": 10,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "7e23f9b8b560916413acecd90f36db85",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v9 implies = v9 v10 iff properdivides v11 v12 and divides v11 v12 < v11 v12 = v0 v13",
+      "index": 7,
+      "hint_steps": 18,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "83cbbf54d61b34785c60a8ef94a51d44",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v17 implies = v17 v18 v19 iff implies not implies implies implies v20 v21 implies implies v21 v20 iff v20 v21 < S 0 v4 not iff arithterm v22 v23 v24 v25 = v25 + v22 * v23 v24 iff divides v26 v27 exists v28 = v27 * v26 v28",
+      "index": 17,
+      "hint_steps": 6,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "5fc2bb1cfa555ef3579cdfb7709821fa",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff implies not implies = v4 v5 iff v6 v7 not iff positive v8 < 0 v8 iff divides v1 v2 exists v3 = v2 * v1 v3",
+      "index": 18,
+      "hint_steps": 5,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "9fe2b8ad546c4ab32c676b6e2aa7f1d9",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff = 0 0 = + v19 * v20 v21 0",
+      "index": 12,
+      "hint_steps": 13,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "6cc2827775fb7200261d5b0dd12c9fc4",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff implies = v16 v17 iff v18 iff iff divides v19 v20 exists v21 = v20 * v19 v21 implies v4 v3 deficientnumber v10",
+      "index": 8,
+      "hint_steps": 3,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "2829dc753a7951124a1ddc9433f0bd18",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff natdiff v0 v1 v2 iff sqrtinterval v20 v21 v22 v23 v24 and sqrtlower v20 v21 v22 sqrtupper v20 v23 v24",
+      "index": 3,
+      "hint_steps": 22,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "a0087fad7e69bbf6ff502f7716304bd9",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "= + * v2 v3 v2 + S + v0 v1 v2",
+      "index": 1,
+      "hint_steps": 25,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 5
+      },
+      "wins": [
+        "oracle"
+      ]
+    },
+    {
+      "id": "7725cf4b706fb4978ec36bf79cba6198",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff forall v20 iff v21 v22 v13 v21 v22 v14 iff intneg v9 v10 v11 v12 inteq v11 v12 v10 v9",
+      "index": 18,
+      "hint_steps": 4,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "9ee781d9242fa6f224886eb79c5166ea",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v18 implies = v18 v19 v20 or = 0 S v21 implies not exists v22 and divisorsum v0 v22 = v22 + v0 v0 not implies and = v23 v24 = v25 v26 iff v27 v23 v25 v27 v24 v26",
+      "index": 6,
+      "hint_steps": 17,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "8fa55377a0a593929dc245bb9709b4f5",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff implies iff pellsolution v23 v24 v25 = * v24 v24 + S 0 * v23 * v25 v25 qvalid v26 v27 v4 forall v21 v22",
+      "index": 8,
+      "hint_steps": 13,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "2eaf17953e974af0ff27a5a979710f37",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v6 implies = v6 v7 v8 or iff congruent v16 v9 v10 iff divides v17 v18 exists v19 = v18 * v17 v19 not iff exists v20 v21 not forall v20 not v21",
+      "index": 12,
+      "hint_steps": 13,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "cb44d6739be4deacea5b2a7af2547f14",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff iff exists v24 v25 not forall v24 not v25 implies not = 0 S v23 implies = v6 v7 iff v12 v14",
+      "index": 19,
+      "hint_steps": 7,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "6ec270e7306b0beb865c8c4589613571",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v6 implies = v6 v7 v8 iff implies implies not v9 not v10 implies v10 v9 implies = v11 v11 iff v4 v12",
+      "index": 5,
+      "hint_steps": 27,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "603ba872b196ad498a61f3aaea5f10e2",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff implies iff remainder v9 v10 v11 and < v11 v10 congruent v9 v11 v10 implies not iff iff nthrootexact v12 v13 v14 v15 and positive v13 and positive v15 exists v16 exists v17 and pow v14 v13 v16 and pow v15 v13 v17 = v16 * v12 v17 or = 0 S v18 implies = v19 + v19 0 iff v20 v21 not iff between v22 v23 v24 and le v22 v23 le v23 v24 implies implies v7 v8 implies implies v8 v7 iff v7 v8",
+      "index": 13,
+      "hint_steps": 8,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "a9034928dd1f0a1d2a43c77828172c22",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff or = 0 S v6 implies not implies = v7 v8 iff v9 implies not divides v10 v11 not iff sqrtlower v12 v13 v14 and positive v14 < * v13 v13 * v12 * v14 v14 not implies = v15 v16 = v16 v15 iff or v17 v18 implies not v17 v18",
+      "index": 15,
+      "hint_steps": 7,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "b84919f3f520f1f6676d97e0acacef75",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff iff v1 v2 v3 v1 v2 v4 implies iff cube v5 exists v6 = v5 * * v6 v6 v6 iff v7 v8",
+      "index": 9,
+      "hint_steps": 9,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "29c40ad466809acbd5eeeb31e5922f37",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v9 implies = v9 v10 v11 iff or = 0 S v20 iff iff exists v21 v22 not forall v21 not v22 implies iff perfectnumber v23 and positive v23 exists v24 and divisorsum v23 v24 = v24 + v23 v23 implies not < v2 v1 not iff inteq v25 v26 v27 v28 = + v25 v28 + v27 v26 implies v29 implies v30 v29",
+      "index": 9,
+      "hint_steps": 18,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "f5acdb6da43ed26a3e25ffa8d0d254d9",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v22 implies = v22 v23 v24 iff iff = v27 + v27 0 implies implies v9 iff v13 v14 = S + v15 v16 + v15 S v16 iff qvalid v28 v29 v30 positive v30",
+      "index": 15,
+      "hint_steps": 8,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "11089f235053c2af071682e4c5c20a29",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff iff positive v16 < 0 v16 implies iff exists v14 v15 not forall v14 not v15 positive v1",
+      "index": 6,
+      "hint_steps": 13,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "8c46f4cd1cd123a1797993c225cb9f9b",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v2 implies = v2 v3 v4 iff iff properdivides v5 v6 and divides v5 v6 < v5 v6 or = 0 S v7 iff divides v0 v1 iff mersenne v8 v9 exists v10 and pow S S 0 v9 v10 = v10 S v8",
+      "index": 6,
+      "hint_steps": 18,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "e184b62dbdbbc200ea405c2c2495b169",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies not implies iff liupper v10 v11 v12 exists v13 exists v14 exists v15 and licertupper v10 v13 v14 v15 ratlt v14 v15 v11 v12 iff iff properdivides v6 v7 and divides v6 v7 < v6 v7 divides v8 v9 not iff mersenne v3 v4 exists v5 and pow S S 0 v4 v5 = v5 S v3",
+      "index": 8,
+      "hint_steps": 14,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "8851b30dbf1deecc5ffebbcb7a6f85f4",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff iff v11 v12 between v13 v14 v15 v11 v12 and le v13 v14 le v14 v15 implies = v16 v16 iff v7 v8",
+      "index": 11,
+      "hint_steps": 12,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "802ed49365d66bc727aecdf537f11eb4",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v5 implies = v5 v6 v7 implies iff gt v10 v11 < v11 v10 implies = v8 v9 = v9 v8",
+      "index": 8,
+      "hint_steps": 15,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "5f289555ecfb55221d4bf5e33f49f5da",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v3 implies = v3 v4 v5 implies = v6 v6 implies not implies implies v7 v8 iff v8 v7 not implies and = v9 v10 = v11 v12 = v13 v9 v11 v13 v10 v12",
+      "index": 14,
+      "hint_steps": 6,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "1edc65013e6f335c33078eb18efd3b9e",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff iff deficientnumber v24 and positive v24 exists v25 and divisorsum v24 v25 < v25 + v24 v24 implies v21 iff deficientnumber v24 and positive v24 exists v25 and divisorsum v24 v25 < v25 + v24 v24",
+      "index": 21,
+      "hint_steps": 3,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "f5026ba867cd66695a76a28a46bd2a9b",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v10 implies = v10 v11 v12 iff positive v4 iff seqat v13 v14 v15 v16 beta v13 v14 v15 v16",
+      "index": 11,
+      "hint_steps": 19,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "48ab592eb379ba3179e42fdcf9c2c860",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v3 implies = v3 v4 v5 or = 0 S v6 implies not or = 0 S v7 iff implies iff deficientnumber v8 and positive v8 exists v9 and divisorsum v8 v9 < v9 + v8 v8 le v1 v2 iff properdivides v10 v11 and divides v10 v11 < v10 v11 not iff positive v12 < 0 v12",
+      "index": 10,
+      "hint_steps": 8,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "b3123034233b94d47c8b288cb2095634",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff iff remainder v20 v21 v22 and < v22 v21 congruent v20 v22 v21 implies not or v6 iff v9 v10 not iff natne v18 v19 not = v18 v19",
+      "index": 11,
+      "hint_steps": 15,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "9208dee90cf0f0c9ed87fecc74a204dd",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff or = 0 S v9 forall v10 v11 iff squarefree v7 forall v8 implies divides * v8 v8 v7 = v8 S 0",
+      "index": 16,
+      "hint_steps": 15,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "b0c763c0b2af1c781a7e205fed397f06",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v8 implies = v8 v9 v10 or = 0 S v17 iff implies not or = 0 S v18 implies = v19 v20 iff v21 v22 not implies v23 implies v24 v23 iff deficientnumber v25 and positive v25 exists v26 and divisorsum v25 v26 < v26 + v25 v25",
+      "index": 16,
+      "hint_steps": 5,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "c6945d5ea0ae1c2b8ef9263689a701ac",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v6 implies = v6 v7 v8 iff implies v12 implies v13 v12 implies iff pythagorean v14 v15 v16 = + * v14 v14 * v15 v15 * v16 v16 implies not < v0 v1 not iff minrel v17 v18 v19 or and le v17 v18 = v19 v17 and le v18 v17 = v19 v18",
+      "index": 8,
+      "hint_steps": 17,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "221a08e55140cdb001b2f45ee0f32557",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff implies iff exists v27 v28 not forall v27 not v28 exists v8 v9 = 0 * v26 0",
+      "index": 29,
+      "hint_steps": 3,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "21ea6254f74123e47c7cd97699fda687",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "iff iff v9 v10 v11 v9 v10 v12 implies not not v13 not iff qneg v14 v15 v16 v17 v18 v19 qeq v17 v18 v19 v15 v14 v16",
+      "index": 8,
+      "hint_steps": 11,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "35ee239084a2c5c4d45b630378e4203b",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v7 implies = v7 v8 v9 iff iff lilower v10 v11 v12 exists v13 exists v14 exists v15 and licertlower v10 v13 v14 v15 ratlt v11 v12 v14 v15 implies iff exists v16 v17 not forall v16 not v17 = v18 + * v19 v20 v19",
+      "index": 10,
+      "hint_steps": 12,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "2df29e0d4d833170f138026e1a592e3a",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v5 implies = v5 v6 v7 or = 0 S v22 implies iff natdiff v23 v24 v25 = v23 + v24 v25 properdivides v26 v27",
+      "index": 24,
+      "hint_steps": 4,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    },
+    {
+      "id": "726982208e25527ef6df66c8a4059ab5",
+      "panel": "deep",
+      "family": "pa",
+      "formula": "implies forall v4 implies = v4 v5 v6 iff iff intneg v7 v8 v9 v10 inteq v9 v10 v8 v7 or = 0 S v11 implies = v12 v13 iff v14 iff iff exists v15 v16 not forall v15 not v16 or = 0 S v17 iff implies not implies implies v18 not v19 not v19 not iff ratle v20 v21 v22 v23 and < 0 v21 and < 0 v23 le * v20 v23 * v22 v21 iff and v24 v25 not implies v24 not v25",
+      "index": 20,
+      "hint_steps": 7,
+      "one_step_finish": false,
+      "expanded": {
+        "ordinary": 48,
+        "reflexive": 48,
+        "oracle": 48
+      },
+      "wins": []
+    }
+  ],
+  "eligible": 302,
+  "source": "e115fb5b0d16749728a59a31845252122461aa4d20740842345b5ce375739904",
+  "audit": "c8bcccbf2bca9582dd499aa3195c7f8dbeaaf374cd56ec3e0cf473f6083b75b1",
+  "comparison": "8e8f21225105fa1c3bb924bf511ddd3d64f6c8585b47f99cbac51f7ed7852960"
+}

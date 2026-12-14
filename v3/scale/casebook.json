@@ -1,0 +1,1056 @@
+{
+  "cases": [
+    {
+      "id": "9d8019ddee2257ad6e63183d2b1ed923",
+      "family": "pa",
+      "observation": {
+        "goal": "v0 v1 0 0 v2",
+        "premises": [
+          "= v1 * v3 0 * v4 0 v5 * v6 0 * v7 0",
+          "= + v8 0 v5 0 0",
+          "= v9 v2",
+          "v0 v8 v9"
+        ],
+        "proved_intermediates": [],
+        "variable_types": {
+          "v0": "BINPRED",
+          "v1": "BINOP",
+          "v2": "term",
+          "v3": "var",
+          "v4": "var",
+          "v5": "BINOP",
+          "v6": "var",
+          "v7": "var",
+          "v8": "var",
+          "v9": "term"
+        },
+        "disjoints": []
+      },
+      "panel": "primary",
+      "group": "deep",
+      "cap": [
+        24,
+        16000
+      ],
+      "reference_depth": 5,
+      "method": "model.reserve10",
+      "controls": [
+        "hand.order",
+        "hand.support",
+        "hand.focus",
+        "hand.hardest",
+        "hand.lookahead",
+        "plain.short",
+        "plain.match",
+        "legacy.direct",
+        "legacy.copy",
+        "legacy.automatic",
+        "legacy.alignment"
+      ],
+      "answer": {
+        "program": [
+          "xr-eq-congr-reverse",
+          "xr-eq-congr-reverse",
+          "xr-eq-binop-imp",
+          "pa_ax5",
+          "pa_ax5",
+          "xr-eq-congr-forward",
+          "ax-mp",
+          "pa_ax3",
+          "eq-sym",
+          "xr-eq-binop-imp",
+          "pa_ax5",
+          "pa_ax5",
+          "@1",
+          "@0",
+          "ax-mp",
+          "@2",
+          "eq-sym",
+          "@3"
+        ],
+        "depth": 5,
+        "expanded": 18,
+        "work": 80,
+        "proof": "b82ff549caf75dda8128b47d",
+        "steps": [
+          "xr-eq-congr-reverse",
+          "xr-eq-congr-reverse",
+          "xr-eq-binop-imp",
+          "pa_ax5",
+          "pa_ax5",
+          "xr-eq-congr-forward",
+          "ax-mp",
+          "pa_ax3",
+          "eq-sym",
+          "xr-eq-binop-imp",
+          "pa_ax5",
+          "pa_ax5",
+          "ax-mp",
+          "eq-sym"
+        ],
+        "won": true
+      },
+      "claim": {
+        "formula": "= v1 0 0 v8",
+        "index": 1,
+        "steps": 11,
+        "rule": "xr-eq-congr-reverse",
+        "used": [
+          0,
+          1
+        ],
+        "signature": "1be22716ac70a4abe4d20afeff6d21ec",
+        "dimensions": [
+          5,
+          [
+            7,
+            15
+          ]
+        ],
+        "reference": false,
+        "trained_in": [],
+        "reference_mod_rename": false,
+        "formula_in_training": true
+      },
+      "example": "short"
+    },
+    {
+      "id": "6f1af0335bd02245d66bb857e99e6b56",
+      "family": "pa",
+      "observation": {
+        "goal": "iff v0 v1",
+        "premises": [
+          "iff = 0 * v2 0 implies not implies = v3 v3 iff v4 v5 not = v6 v6",
+          "implies iff = v7 v8 = S v7 S v8 = v9 0",
+          "implies forall v10 iff v11 v12 v13 v14 v15 v16 v17 v18 v4 v11 v12 v13 v14 v15 v16 v17 v18 v5 = v3 v3",
+          "iff forall v10 iff v11 v12 v13 v14 v15 v16 v17 v18 v4 v11 v12 v13 v14 v15 v16 v17 v18 v5 or = 0 S v19 = v7 v8",
+          "implies not or = 0 S v20 iff iff ge v21 v22 le v22 v21 iff implies = v23 + v23 0 v24 = 0 * v25 0 not = v9 * v26 0",
+          "implies forall v27 v24 = v23 + v23 0",
+          "implies not iff or = 0 S v28 iff v0 v1 iff natne v29 v30 not = v29 v30 not forall v27 v24"
+        ],
+        "proved_intermediates": [],
+        "variable_types": {
+          "v0": "wff",
+          "v1": "wff",
+          "v2": "var",
+          "v3": "var",
+          "v4": "wff",
+          "v5": "wff",
+          "v6": "term",
+          "v7": "term",
+          "v8": "term",
+          "v9": "term",
+          "v10": "var",
+          "v11": "QUANT",
+          "v12": "var",
+          "v13": "QUANT",
+          "v14": "var",
+          "v15": "QUANT",
+          "v16": "var",
+          "v17": "QUANT",
+          "v18": "var",
+          "v19": "var",
+          "v20": "var",
+          "v21": "term",
+          "v22": "term",
+          "v23": "var",
+          "v24": "wff",
+          "v25": "var",
+          "v26": "var",
+          "v27": "var",
+          "v28": "var",
+          "v29": "term",
+          "v30": "term"
+        },
+        "disjoints": [
+          [
+            "v10",
+            "v3"
+          ],
+          [
+            "v12",
+            "v3"
+          ],
+          [
+            "v14",
+            "v3"
+          ],
+          [
+            "v16",
+            "v3"
+          ],
+          [
+            "v18",
+            "v3"
+          ],
+          [
+            "v23",
+            "v27"
+          ]
+        ]
+      },
+      "panel": "far",
+      "group": "further",
+      "cap": [
+        64,
+        48000
+      ],
+      "reference_depth": 26,
+      "method": "model.reserve10",
+      "controls": [
+        "hand.order",
+        "hand.support",
+        "hand.focus",
+        "hand.hardest",
+        "hand.lookahead"
+      ],
+      "answer": {
+        "program": [
+          "xr-ax-2-imp",
+          "ax-1",
+          "bi1",
+          "xr-df-or-forward",
+          "xr-bi2-imp",
+          "xr-ax-3-imp",
+          "@6",
+          "xr-bi1-imp",
+          "xr-bi3-imp",
+          "alpha_2",
+          "xr-bi2-imp",
+          "xr-bi1-imp",
+          "xr-df-or-forward",
+          "xr-ax-3-imp",
+          "@4",
+          "xr-eq-trans-imp",
+          "ax-mp",
+          "xr-bi3-imp",
+          "eq-suc",
+          "ax-mp",
+          "xr-df-or-forward",
+          "xr-bi1-imp",
+          "@3",
+          "xr-bi2-imp",
+          "xr-bi3-imp",
+          "@2",
+          "alpha_2",
+          "alpha_1",
+          "all_elim2",
+          "alpha_1",
+          "all_elim2",
+          "xr-ax-3-imp",
+          "xr-bi1-imp",
+          "@0",
+          "pa_ax5",
+          "eq-refl",
+          "eq-refl",
+          "pa_ax1",
+          "ax-1",
+          "@1",
+          "pa_ax5",
+          "pa_ax1",
+          "df-ge",
+          "pa_ax5",
+          "@5",
+          "pa_ax3",
+          "df-natne",
+          "pa_ax1"
+        ],
+        "depth": 27,
+        "expanded": 52,
+        "work": 759,
+        "proof": "4fda1716629838b867151249",
+        "steps": [
+          "xr-ax-2-imp",
+          "ax-1",
+          "bi1",
+          "xr-df-or-forward",
+          "xr-bi2-imp",
+          "xr-ax-3-imp",
+          "xr-bi1-imp",
+          "xr-bi3-imp",
+          "alpha_2",
+          "xr-bi2-imp",
+          "xr-bi1-imp",
+          "xr-df-or-forward",
+          "xr-ax-3-imp",
+          "xr-eq-trans-imp",
+          "ax-mp",
+          "xr-bi3-imp",
+          "eq-suc",
+          "ax-mp",
+          "xr-df-or-forward",
+          "xr-bi1-imp",
+          "xr-bi2-imp",
+          "xr-bi3-imp",
+          "alpha_2",
+          "alpha_1",
+          "all_elim2",
+          "alpha_1",
+          "all_elim2",
+          "xr-ax-3-imp",
+          "xr-bi1-imp",
+          "pa_ax5",
+          "eq-refl",
+          "eq-refl",
+          "pa_ax1",
+          "ax-1",
+          "pa_ax5",
+          "pa_ax1",
+          "df-ge",
+          "pa_ax5",
+          "pa_ax3",
+          "df-natne",
+          "pa_ax1"
+        ],
+        "won": true
+      },
+      "claim": {
+        "formula": "iff = v23 + v23 0 forall v27 v24",
+        "index": 8,
+        "steps": 31,
+        "rule": "xr-bi3-imp",
+        "used": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "signature": "91dd063d1a2f4774d83616bc6390217d",
+        "dimensions": [
+          9,
+          [
+            9,
+            13,
+            19,
+            25,
+            30,
+            34
+          ]
+        ],
+        "reference": false,
+        "trained_in": [],
+        "reference_mod_rename": false,
+        "formula_in_training": true
+      },
+      "example": "deepest"
+    },
+    {
+      "id": "0a7442b023020bdb8b91f806314db949",
+      "family": "pa",
+      "observation": {
+        "goal": "lcmrel v0 v1 v2",
+        "premises": [
+          "forall v3 v4",
+          "implies forall v3 v4 iff implies = S v5 S v6 = v5 v6 divides v1 v2",
+          "divides v0 v2",
+          "forall v7 implies and divides v0 v7 divides v1 v7 divides v2 v7",
+          "implies implies implies v8 v9 implies implies v9 v8 iff v8 v9 v10",
+          "implies not implies iff implies = S v5 S v6 = v5 v6 divides v1 v2 v4 not forall v11 v10"
+        ],
+        "proved_intermediates": [],
+        "variable_types": {
+          "v0": "term",
+          "v1": "term",
+          "v2": "term",
+          "v3": "var",
+          "v4": "wff",
+          "v5": "var",
+          "v6": "var",
+          "v7": "var",
+          "v8": "wff",
+          "v9": "wff",
+          "v10": "wff",
+          "v11": "var"
+        },
+        "disjoints": [
+          [
+            "v0",
+            "v7"
+          ],
+          [
+            "v1",
+            "v3"
+          ],
+          [
+            "v1",
+            "v7"
+          ],
+          [
+            "v11",
+            "v8"
+          ],
+          [
+            "v11",
+            "v9"
+          ],
+          [
+            "v2",
+            "v3"
+          ],
+          [
+            "v2",
+            "v7"
+          ],
+          [
+            "v3",
+            "v5"
+          ],
+          [
+            "v3",
+            "v6"
+          ]
+        ]
+      },
+      "panel": "joined",
+      "group": "medium",
+      "cap": [
+        24,
+        16000
+      ],
+      "reference_depth": 7,
+      "method": "model.reserve10",
+      "controls": [
+        "hand.order",
+        "hand.support",
+        "hand.focus",
+        "hand.hardest",
+        "hand.lookahead",
+        "plain.short",
+        "plain.match",
+        "legacy.direct",
+        "legacy.copy",
+        "legacy.automatic",
+        "legacy.alignment"
+      ],
+      "answer": {
+        "program": [
+          "xr-df-lcmrel-reverse",
+          "@2",
+          "xr-bi1-imp",
+          "xr-bi2-imp",
+          "xr-bi3-imp",
+          "alpha_2",
+          "xr-ax-3-imp",
+          "@5",
+          "xr-alpha_2-imp",
+          "@4",
+          "bi3",
+          "@1",
+          "@0",
+          "pa_ax2",
+          "@3"
+        ],
+        "depth": 8,
+        "expanded": 15,
+        "work": 57,
+        "proof": "584082851877d35715006e92",
+        "steps": [
+          "xr-df-lcmrel-reverse",
+          "xr-bi1-imp",
+          "xr-bi2-imp",
+          "xr-bi3-imp",
+          "alpha_2",
+          "xr-ax-3-imp",
+          "xr-alpha_2-imp",
+          "bi3",
+          "pa_ax2"
+        ],
+        "won": true
+      },
+      "claim": {
+        "formula": "iff iff implies = S v5 S v6 = v5 v6 divides v1 v2 forall v3 v4",
+        "index": 4,
+        "steps": 5,
+        "rule": "xr-bi3-imp",
+        "used": [
+          1,
+          4,
+          5
+        ],
+        "signature": "1b00275d3fbd8e2d25c3e7e57ac2cc46",
+        "dimensions": [
+          17,
+          [
+            13,
+            17,
+            21
+          ]
+        ],
+        "reference": false,
+        "trained_in": [],
+        "reference_mod_rename": false,
+        "formula_in_training": false
+      },
+      "example": "unseen"
+    },
+    {
+      "id": "f5e8381f2a414cdbd8a6bcb31cb79e85",
+      "family": "k2",
+      "observation": {
+        "goal": "= S v0 S S 0",
+        "premises": [
+          "v1",
+          "implies v1 = S * v2 0 v0"
+        ],
+        "proved_intermediates": [],
+        "variable_types": {
+          "v0": "term",
+          "v1": "wff",
+          "v2": "var"
+        },
+        "disjoints": []
+      },
+      "panel": "primary",
+      "group": "branch",
+      "cap": [
+        24,
+        16000
+      ],
+      "reference_depth": 4,
+      "method": "model.reserve10",
+      "controls": [
+        "hand.order",
+        "hand.support",
+        "hand.focus",
+        "hand.hardest",
+        "hand.lookahead",
+        "plain.short",
+        "plain.match",
+        "legacy.direct",
+        "legacy.copy",
+        "legacy.automatic",
+        "legacy.alignment"
+      ],
+      "answer": {
+        "program": [
+          "xr-eq-trans-imp",
+          "rl-d401-g43",
+          "rl-d401-g103",
+          "@0",
+          "@1",
+          "rl-d401-g103",
+          "rl-d401-g43",
+          "pa_ax5",
+          "eq-suc"
+        ],
+        "depth": 4,
+        "expanded": 9,
+        "work": 53,
+        "proof": "6ce06e20ec5b262becef0825",
+        "steps": [
+          "xr-eq-trans-imp",
+          "rl-d401-g43",
+          "rl-d401-g103",
+          "rl-d401-g103",
+          "rl-d401-g43",
+          "pa_ax5",
+          "eq-suc"
+        ],
+        "won": true
+      },
+      "claim": {
+        "formula": "= S v0 S S * v2 0",
+        "index": 1,
+        "steps": 2,
+        "rule": "rl-d401-g43",
+        "used": [
+          0,
+          1
+        ],
+        "signature": "13e75b516b94815924914e8098ceea98",
+        "dimensions": [
+          8,
+          [
+            1,
+            8
+          ]
+        ],
+        "reference": false,
+        "trained_in": [],
+        "reference_mod_rename": false,
+        "formula_in_training": true
+      },
+      "example": "short"
+    },
+    {
+      "id": "00ad6e72b4f888b35f1b0f1faa286090",
+      "family": "k2",
+      "observation": {
+        "goal": "= v0 + v0 v1",
+        "premises": [
+          "implies = * v2 0 v3 iff iff v4 v5 v6",
+          "iff implies iff or v7 v8 implies not v7 v8 = 0 v1 implies v6 iff v9 v10 v4 v9 v10 v5",
+          "iff implies not iff v11 iff implies iff v12 v13 implies v13 v12 implies not or = 0 S v14 implies implies implies not v15 not v16 implies v16 v15 or = 0 S v17 = v18 v19 not implies v20 implies v21 v20 not = v22 v23 = S v24 S 0",
+          "iff = v19 v18 le v25 v26",
+          "forall v22 implies = v22 v23 v11",
+          "le v26 v27",
+          "= * v28 0 v24",
+          "iff or = 0 S v29 = 0 v3 between v25 v26 v27"
+        ],
+        "proved_intermediates": [],
+        "variable_types": {
+          "v0": "var",
+          "v1": "term",
+          "v2": "var",
+          "v3": "term",
+          "v4": "wff",
+          "v5": "wff",
+          "v6": "wff",
+          "v7": "wff",
+          "v8": "wff",
+          "v9": "QUANT",
+          "v10": "var",
+          "v11": "wff",
+          "v12": "wff",
+          "v13": "wff",
+          "v14": "var",
+          "v15": "wff",
+          "v16": "wff",
+          "v17": "var",
+          "v18": "term",
+          "v19": "term",
+          "v20": "wff",
+          "v21": "wff",
+          "v22": "var",
+          "v23": "term",
+          "v24": "term",
+          "v25": "term",
+          "v26": "term",
+          "v27": "term",
+          "v28": "var",
+          "v29": "var"
+        },
+        "disjoints": [
+          [
+            "v10",
+            "v6"
+          ],
+          [
+            "v12",
+            "v22"
+          ],
+          [
+            "v13",
+            "v22"
+          ],
+          [
+            "v14",
+            "v22"
+          ],
+          [
+            "v15",
+            "v22"
+          ],
+          [
+            "v16",
+            "v22"
+          ],
+          [
+            "v17",
+            "v22"
+          ],
+          [
+            "v18",
+            "v22"
+          ],
+          [
+            "v19",
+            "v22"
+          ],
+          [
+            "v20",
+            "v22"
+          ],
+          [
+            "v21",
+            "v22"
+          ],
+          [
+            "v22",
+            "v23"
+          ]
+        ]
+      },
+      "panel": "far",
+      "group": "further",
+      "cap": [
+        64,
+        48000
+      ],
+      "reference_depth": 27,
+      "method": "model.reserve10",
+      "controls": [
+        "hand.order",
+        "hand.support",
+        "hand.focus",
+        "hand.hardest",
+        "hand.lookahead"
+      ],
+      "answer": {
+        "program": [
+          "xr-eq-congr-reverse",
+          "eq-refl",
+          "rl-d401-g43",
+          "xr-eq-binop-imp",
+          "eq-refl",
+          "ax-mp",
+          "df-or",
+          "xr-bi2-imp",
+          "@1",
+          "rl-d307-g53",
+          "ax-mp",
+          "rl-d401-g43",
+          "xr-eq-trans-imp",
+          "rl-d401-g43",
+          "xr-df-or-forward",
+          "xr-bi2-imp",
+          "@7",
+          "xr-df-between-reverse",
+          "xr-bi1-imp",
+          "@3",
+          "rl-d401-g43",
+          "xr-df-or-forward",
+          "ax-mp",
+          "ax-3",
+          "xr-df-or-forward",
+          "xr-ax-3-imp",
+          "xr-bi1-imp",
+          "ax-mp",
+          "@4",
+          "rl-d401-g113",
+          "xr-bi2-imp",
+          "@2",
+          "rl-d401-g43",
+          "rl-d401-g103",
+          "rl-d401-g43",
+          "xr-eq-trans-imp",
+          "pa_ax5",
+          "@6",
+          "eq-sym",
+          "bi2",
+          "ax-1",
+          "pa_ax1",
+          "pa_ax1",
+          "@5",
+          "pa_ax1",
+          "pa_ax5",
+          "@0",
+          "pa_ax3"
+        ],
+        "depth": 28,
+        "expanded": 64,
+        "work": 2533,
+        "proof": "d4e3e5a85fd64b3b2644ff5d",
+        "steps": [
+          "xr-eq-congr-reverse",
+          "eq-refl",
+          "rl-d401-g43",
+          "xr-eq-binop-imp",
+          "eq-refl",
+          "ax-mp",
+          "df-or",
+          "xr-bi2-imp",
+          "rl-d307-g53",
+          "ax-mp",
+          "rl-d401-g43",
+          "xr-eq-trans-imp",
+          "rl-d401-g43",
+          "xr-df-or-forward",
+          "xr-bi2-imp",
+          "xr-df-between-reverse",
+          "xr-bi1-imp",
+          "rl-d401-g43",
+          "xr-df-or-forward",
+          "ax-mp",
+          "ax-3",
+          "xr-df-or-forward",
+          "xr-ax-3-imp",
+          "xr-bi1-imp",
+          "ax-mp",
+          "rl-d401-g113",
+          "xr-bi2-imp",
+          "rl-d401-g43",
+          "rl-d401-g103",
+          "rl-d401-g43",
+          "xr-eq-trans-imp",
+          "pa_ax5",
+          "eq-sym",
+          "bi2",
+          "ax-1",
+          "pa_ax1",
+          "pa_ax1",
+          "pa_ax1",
+          "pa_ax5",
+          "pa_ax3"
+        ],
+        "won": true
+      },
+      "claim": {
+        "formula": "= + v0 v1 + v0 0",
+        "index": 2,
+        "steps": 37,
+        "rule": "rl-d401-g43",
+        "used": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "signature": "1d9dd1ae6d09f00ad95d4b29a1eeef07",
+        "dimensions": [
+          7,
+          [
+            3,
+            5,
+            7,
+            7,
+            11,
+            13,
+            22,
+            53
+          ]
+        ],
+        "reference": false,
+        "trained_in": [],
+        "reference_mod_rename": false,
+        "formula_in_training": true
+      },
+      "example": "deepest"
+    },
+    {
+      "id": "cee2419b17104c4a420e4cca9a49fb4b",
+      "family": "k2",
+      "observation": {
+        "goal": "= S S v0 v1 S S v2 v3",
+        "premises": [
+          "= v0 v4",
+          "= v1 S S v5 + v3 0 S S v4",
+          "= v5 v2"
+        ],
+        "proved_intermediates": [],
+        "variable_types": {
+          "v0": "term",
+          "v1": "BINOP",
+          "v2": "term",
+          "v3": "var",
+          "v4": "term",
+          "v5": "term"
+        },
+        "disjoints": []
+      },
+      "panel": "primary",
+      "group": "main",
+      "cap": [
+        24,
+        16000
+      ],
+      "reference_depth": 5,
+      "method": "model.reserve10",
+      "controls": [
+        "hand.order",
+        "hand.support",
+        "hand.focus",
+        "hand.hardest",
+        "hand.lookahead",
+        "plain.short",
+        "plain.match",
+        "legacy.direct",
+        "legacy.copy",
+        "legacy.automatic",
+        "legacy.alignment"
+      ],
+      "answer": {
+        "program": [
+          "rl-d401-g43",
+          "xr-eq-congr-reverse",
+          "xr-eq-binop-imp",
+          "rl-d401-g103",
+          "rl-d401-g43",
+          "@2",
+          "eq-suc",
+          "pa_ax3",
+          "rl-d401-g103",
+          "@0",
+          "eq-suc",
+          "@1"
+        ],
+        "depth": 5,
+        "expanded": 12,
+        "work": 101,
+        "proof": "6f81746494043a35a0d1a5e5",
+        "steps": [
+          "rl-d401-g43",
+          "xr-eq-congr-reverse",
+          "xr-eq-binop-imp",
+          "rl-d401-g103",
+          "rl-d401-g43",
+          "eq-suc",
+          "pa_ax3",
+          "rl-d401-g103",
+          "eq-suc"
+        ],
+        "won": true
+      },
+      "claim": {
+        "formula": "= v1 S S v2 v3 S S v0",
+        "index": 1,
+        "steps": 8,
+        "rule": "xr-eq-congr-reverse",
+        "used": [
+          0,
+          1,
+          2
+        ],
+        "signature": "b3324cc4e1226d446837a47ea9cfd782",
+        "dimensions": [
+          9,
+          [
+            3,
+            3,
+            11
+          ]
+        ],
+        "reference": false,
+        "trained_in": [],
+        "reference_mod_rename": false,
+        "formula_in_training": false
+      },
+      "example": "unseen"
+    }
+  ],
+  "verified": {
+    "pa_primary": {
+      "verification": {
+        "sha256": "5a20b6348a0210f35e558ef056756c58ea770b07e5572aef1abd602df75d4bbe",
+        "logs": [
+          [
+            "verification-0.log",
+            "19f9b634d506e01499bc9865a2ffad9c4116aa68e8b0aa67d6c4e828637fcd5a",
+            true
+          ]
+        ],
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+      },
+      "traces": 1,
+      "outcomes": "5827c2cd3e0299c3e63bfd96dcb05775077ae53b52b5bea41034accd79f48071",
+      "caps": {
+        "model.reserve10": [
+          24,
+          16000
+        ]
+      },
+      "questions": 1,
+      "wins": {
+        "model.reserve10": 1
+      }
+    },
+    "pa_far": {
+      "verification": {
+        "sha256": "fca478edfd81614db76b81f1600dcc235ae9684cce5a57ef6b9ad7e380ae9b11",
+        "logs": [
+          [
+            "verification-0.log",
+            "fde724a767dd6f27d4eac3246835d411dd74a524611700e831bf5df1e1ac0eb6",
+            true
+          ]
+        ],
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+      },
+      "traces": 1,
+      "outcomes": "0488b7df539f525153aba1c583c485e4379a0e35403f0d906f06dfbe6070ac59",
+      "caps": {
+        "model.reserve10": [
+          64,
+          48000
+        ]
+      },
+      "questions": 1,
+      "wins": {
+        "model.reserve10": 1
+      }
+    },
+    "pa_joined": {
+      "verification": {
+        "sha256": "b6c30908941e806e89dc5c10d9c772272bd660c58d31ad470d259588e0d4ec9d",
+        "logs": [
+          [
+            "verification-0.log",
+            "97dbe3dcca4cb8a38a4638572a4f69bac18fddf3bc6339c3ce1695244240f545",
+            true
+          ]
+        ],
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+      },
+      "traces": 1,
+      "outcomes": "396a8b1ed6ddb5962e5001e22d50ae58b763e501414440cacd888d3d73c3da2e",
+      "caps": {
+        "model.reserve10": [
+          24,
+          16000
+        ]
+      },
+      "questions": 1,
+      "wins": {
+        "model.reserve10": 1
+      }
+    },
+    "k2_primary": {
+      "verification": {
+        "sha256": "443f3a34924b0a0f8b14c71df4b75fb39e72fd24556e46bda97db285803bb653",
+        "logs": [
+          [
+            "verification-0.log",
+            "d45ce31b3e33f7174d91a1ad1aba67e17d4ac71b5823675e5dfb9def8c2289cc",
+            true
+          ]
+        ],
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+      },
+      "traces": 2,
+      "outcomes": "fc05bce577a639b39953608e9ec960d49d92257f2f0e6be94bb60f1dfbbcaae2",
+      "caps": {
+        "model.reserve10": [
+          24,
+          16000
+        ]
+      },
+      "questions": 2,
+      "wins": {
+        "model.reserve10": 2
+      }
+    },
+    "k2_far": {
+      "verification": {
+        "sha256": "fa8b1ae06d10e704f4b793e2ffec22c4ef90a896b8db9b10134b7fa2f8767b73",
+        "logs": [
+          [
+            "verification-0.log",
+            "06ce8c537921087332555ffd80ebc81b3692a8c25ab120dae51e4f31dc843a6a",
+            true
+          ]
+        ],
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+      },
+      "traces": 1,
+      "outcomes": "08583fab45abab323e07a88c5bfd945213c1966ab45dda27c2f947ad4483d785",
+      "caps": {
+        "model.reserve10": [
+          64,
+          48000
+        ]
+      },
+      "questions": 1,
+      "wins": {
+        "model.reserve10": 1
+      }
+    }
+  },
+  "scores": "8e8f21225105fa1c3bb924bf511ddd3d64f6c8585b47f99cbac51f7ed7852960",
+  "claims": "c8bcccbf2bca9582dd499aa3195c7f8dbeaaf374cd56ec3e0cf473f6083b75b1"
+}
