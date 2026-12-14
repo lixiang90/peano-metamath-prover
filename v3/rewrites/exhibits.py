@@ -42,7 +42,12 @@ def limits(root, split, items, answers):
     for i, row in enumerate(items):
         q = question(row)
         raw = lower(q)
-        if row["required"] != raw:
+        # Unlike the panels selected by a lower bound, fully expanded
+        # squares are sampled by width alone. Compute their bounds here.
+        if split == "limitTest" and "required" not in row:
+            if q.kind != "square" or len(q.start) != 95 or row["leaves"] != 48:
+                raise ValueError("incorrect full-width challenge")
+        elif row["required"] != raw:
             raise ValueError("incorrect supplied bound")
         level = strengthened(q)
         rows.append(dict(id=q.key(), kind=q.kind, raw=raw, limit=level))

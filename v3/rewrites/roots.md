@@ -45,3 +45,14 @@ python -m v3.rewrites.recover $a "$r/root_lock.json" square_primary_hand2
 python -m v3.scale.trial $a "$r/root_lock.json" --metamath "$r/mm64" --wsl
 python -m v3.scale.score $a "$r/root_lock.json" "$r/root_results.json"
 ```
+
+## 检查乘积子问题的训练重叠
+
+[扫描程序](product_audit.py)在读取新测试解之前，先从三种实际训练标签中逐个重放动作。每一步都取当前状态和当时的目标，构成一道等式，把变量按出现顺序编号，并把交换等式两边视作等价。三套监督分别含 1,851,032、1,633,309 和 1,679,112 对不同的状态与终点。双向训练的终点随搜索而变化。
+
+[对照程序](product_report.py)取每种权重最终选择的平方根，把题面和候选平方的和式对齐，逐项提取不相同的乘积。只要四份权重中的任意一份提出的任一乘积等式匹配三套微调训练过程中的任一对，就从共同子集中排除整道题。这一分析覆盖了计划中的全部非平凡乘积，即使搜索提前结束。它没有检查预训练的所有子树，也不排除更小片段的迁移。子集由模型选出的终点决定，只用于诊断。
+
+```powershell
+python -m v3.rewrites.product_audit $a "$a/equality_index"
+python -m v3.rewrites.product_report $a "$a/equality_index" "$a/product_report.json"
+```
