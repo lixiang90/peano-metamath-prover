@@ -1,0 +1,1575 @@
+{
+  "panels": {
+    "noiseDev": {
+      "base": "validation",
+      "n": 1024,
+      "public": "b142d4c3d51adc9f00a18099b5be5c81ac0443066840ea7bfd04cab489057180",
+      "verification": {
+        "pa": {
+          "sha256": "68c8045383bee8daa91b22a1adf449fb8bbc5ebc0c43753abd37b7dbdb3fbe9e",
+          "logs": [
+            [
+              "verification-0.log",
+              "7e17bd04b705681f09caf7b67a2b30ecf736dbf28290536a5e2243fefc887e67",
+              true
+            ]
+          ],
+          "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+        },
+        "k2": {
+          "sha256": "15b75f363903a572b254393d8e5fcc6d802c76bd0078a2166c666b0e7fe377f6",
+          "logs": [
+            [
+              "verification-0.log",
+              "57bb007d11ff6cf264be65452b911a0b51fced9ea17fe7394b13051a041b3e43",
+              true
+            ]
+          ],
+          "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+        }
+      },
+      "evidence": "b7a884a59bca133c3c1167ef040587a18499ecf8e9754eeff54dd669079588af",
+      "added": {
+        "2": 989,
+        "1": 27,
+        "0": 8
+      }
+    },
+    "sideDev": {
+      "base": "validation",
+      "n": 1024,
+      "public": "3a3ddb0dc8cadb12ddcc12fca45952f84417241494d0f29c4f1bdb93c8125669",
+      "verification": {
+        "pa": {
+          "sha256": "38c0f5d4b31e7dbdb82b4f1bd01255b4901bf25816ef8e01b98e2b8ce909c6a9",
+          "logs": [
+            [
+              "verification-0.log",
+              "7a65d7de8d57c736730f46e1962d5798126fb65d6c776d110f9960ccceee67e4",
+              true
+            ]
+          ],
+          "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+        },
+        "k2": {
+          "sha256": "b4341c2c28d5b6de22cbea88901314d9ac1ac006335c2a59eee9b97da8e92a2f",
+          "logs": [
+            [
+              "verification-0.log",
+              "90e5bd28c21dea9255fb355ea384dad0b8c63ae86e59384a8344db2b9cd10f73",
+              true
+            ]
+          ],
+          "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+        }
+      },
+      "evidence": "bd372b103db3a8021b75964a33693a01d82ffdfc893742f411303b7bc4f0cf34",
+      "added": {
+        "2": 837,
+        "0": 115,
+        "1": 72
+      },
+      "derived": true
+    }
+  },
+  "runs": {
+    "perm9": {
+      "plan": {
+        "split": "shuffled",
+        "caps": {
+          "greedy": [
+            24,
+            16000
+          ],
+          "finish": [
+            24,
+            16000
+          ],
+          "guided": [
+            24,
+            16000
+          ],
+          "tight": [
+            24,
+            16000
+          ]
+        },
+        "strategies": {
+          "greedy": {
+            "kind": "neural",
+            "width": 1,
+            "action_cost": 0.08,
+            "pending": 0.0,
+            "mask": 0.0,
+            "length": 0.0,
+            "feasible": false,
+            "commit_facts": false
+          },
+          "finish": {
+            "kind": "neural",
+            "width": 8,
+            "action_cost": 0.08,
+            "pending": 0.25,
+            "mask": 0.8,
+            "length": 0.65,
+            "feasible": false,
+            "commit_facts": false
+          },
+          "guided": {
+            "kind": "neural",
+            "width": 8,
+            "action_cost": 0.04,
+            "pending": 0.25,
+            "mask": 0.75,
+            "length": 0.7,
+            "feasible": true,
+            "commit_facts": true
+          },
+          "tight": {
+            "kind": "neural",
+            "width": 5,
+            "action_cost": 0.035,
+            "pending": 0.65,
+            "mask": 0.85,
+            "length": 0.82,
+            "feasible": true,
+            "commit_facts": true
+          }
+        },
+        "weights": "7ee697d49b1c0ecfdc3116f9cd0008ddea2900af100b819bb3de6b634845fece",
+        "strip": false,
+        "batch": 192,
+        "seconds": 5.401035799994133,
+        "calls": 144,
+        "prefixes": 9927,
+        "public": "0a08790541bddd5bf8ed6c89f47ff20c21840fc6232ea02d33f31962954249ca",
+        "predictions": "ca6cce6438a5a33970f25f5aa5785ac90256d6b4d76e87d0cd92f5f31eac7cbd"
+      },
+      "results": {
+        "greedy": {
+          "wins": 1007,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 23592,
+          "expanded": 9244
+        },
+        "finish": {
+          "wins": 1015,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 408546,
+          "expanded": 9128
+        },
+        "guided": {
+          "wins": 1016,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 366381,
+          "expanded": 9118
+        },
+        "tight": {
+          "wins": 1014,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 184698,
+          "expanded": 9135
+        }
+      },
+      "certificates": {
+        "pa": {
+          "verification": {
+            "sha256": "724358d84b2f0b920fd77140222074297b35ef794c4a7ebb2851a14de6e7b61c",
+            "logs": [
+              [
+                "verification-0.log",
+                "0a3b831ffa032b1b59772c9bba9c48443419629c388da5c68bfc9888e72dde72",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 523,
+          "outcomes": "eb35c648cf7c5cf147b4ecf539a565f72c43f670f1d0134ffcda440e75766ff0",
+          "caps": {
+            "greedy": [
+              24,
+              16000
+            ],
+            "finish": [
+              24,
+              16000
+            ],
+            "guided": [
+              24,
+              16000
+            ],
+            "tight": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "greedy": 507,
+            "finish": 508,
+            "guided": 508,
+            "tight": 508
+          }
+        },
+        "k2": {
+          "verification": {
+            "sha256": "fb577269eef52f13a2e10bc2f9af80e8cc1eaf91e88ee48f72986f38cfffb3f7",
+            "logs": [
+              [
+                "verification-0.log",
+                "117bd795a146c3e921224fbd12409aafbf0cda395ce7749b207f64cf2d64589d",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 548,
+          "outcomes": "69b123e773d2bac9b7e0f87b539a52d9140d0891c28218eca39bc1b1607832d5",
+          "caps": {
+            "greedy": [
+              24,
+              16000
+            ],
+            "finish": [
+              24,
+              16000
+            ],
+            "guided": [
+              24,
+              16000
+            ],
+            "tight": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "greedy": 500,
+            "finish": 507,
+            "guided": 508,
+            "tight": 506
+          }
+        }
+      }
+    },
+    "noise9": {
+      "plan": {
+        "split": "noiseDev",
+        "caps": {
+          "finish": [
+            24,
+            16000
+          ],
+          "guided": [
+            24,
+            16000
+          ]
+        },
+        "strategies": {
+          "finish": {
+            "kind": "neural",
+            "width": 8,
+            "action_cost": 0.08,
+            "pending": 0.25,
+            "mask": 0.8,
+            "length": 0.65,
+            "feasible": false,
+            "commit_facts": false
+          },
+          "guided": {
+            "kind": "neural",
+            "width": 8,
+            "action_cost": 0.04,
+            "pending": 0.25,
+            "mask": 0.75,
+            "length": 0.7,
+            "feasible": true,
+            "commit_facts": true
+          }
+        },
+        "weights": "7ee697d49b1c0ecfdc3116f9cd0008ddea2900af100b819bb3de6b634845fece",
+        "strip": false,
+        "batch": 192,
+        "seconds": 8.403641100012464,
+        "calls": 144,
+        "prefixes": 19782,
+        "public": "b142d4c3d51adc9f00a18099b5be5c81ac0443066840ea7bfd04cab489057180",
+        "predictions": "58722c50ff4990ce14d2cb6dde59297885103876920484d08b789535f8d19a56"
+      },
+      "results": {
+        "finish": {
+          "wins": 592,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 702741,
+          "expanded": 16307
+        },
+        "guided": {
+          "wins": 665,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 983634,
+          "expanded": 15879
+        }
+      },
+      "certificates": {
+        "pa": {
+          "verification": {
+            "sha256": "e8789a0aaa578e72d387045400842a6697671d457fe1c61871cdbfd0d3a20da9",
+            "logs": [
+              [
+                "verification-0.log",
+                "863768ea24f84dd31db47cc943d1b1915ddcfeb976335f5d84dc8c5969d6e7ab",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 339,
+          "outcomes": "c09b2dd2cd1124fa01e2ba8d0f91dfae6fac6f3e2b30ab58eeac607b96b47a88",
+          "caps": {
+            "finish": [
+              24,
+              16000
+            ],
+            "guided": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "finish": 298,
+            "guided": 333
+          }
+        },
+        "k2": {
+          "verification": {
+            "sha256": "88d2c4ff69c4e68ea793549103e6e358072334428719dc84f91eaa34cbef4368",
+            "logs": [
+              [
+                "verification-0.log",
+                "05fe8c51c6c682d4f41c3e4a979737cce72cc0ea76ebed4c8b874de79984dbe7",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 338,
+          "outcomes": "28612e6eedf3c20a3d4e364bf4244631afb500810a24a61f30dc2616f9c837d8",
+          "caps": {
+            "finish": [
+              24,
+              16000
+            ],
+            "guided": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "finish": 294,
+            "guided": 332
+          }
+        }
+      }
+    },
+    "side9": {
+      "plan": {
+        "split": "sideDev",
+        "caps": {
+          "finish": [
+            24,
+            16000
+          ],
+          "guided": [
+            24,
+            16000
+          ]
+        },
+        "strategies": {
+          "finish": {
+            "kind": "neural",
+            "width": 8,
+            "action_cost": 0.08,
+            "pending": 0.25,
+            "mask": 0.8,
+            "length": 0.65,
+            "feasible": false,
+            "commit_facts": false
+          },
+          "guided": {
+            "kind": "neural",
+            "width": 8,
+            "action_cost": 0.04,
+            "pending": 0.25,
+            "mask": 0.75,
+            "length": 0.7,
+            "feasible": true,
+            "commit_facts": true
+          }
+        },
+        "weights": "7ee697d49b1c0ecfdc3116f9cd0008ddea2900af100b819bb3de6b634845fece",
+        "strip": false,
+        "batch": 192,
+        "seconds": 8.744434099993668,
+        "calls": 144,
+        "prefixes": 21436,
+        "public": "3a3ddb0dc8cadb12ddcc12fca45952f84417241494d0f29c4f1bdb93c8125669",
+        "predictions": "4e95e6d5edb39d40cc8a126991a7694c25d5573e3bc00997e4bf56298963132f"
+      },
+      "results": {
+        "finish": {
+          "wins": 507,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 701514,
+          "expanded": 17211
+        },
+        "guided": {
+          "wins": 652,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 1029693,
+          "expanded": 15898
+        }
+      },
+      "certificates": {
+        "pa": {
+          "verification": {
+            "sha256": "09771ad9cee82e2dcc7903df1f2c749125ab9d5a18c0552ec5656f7d4ff1a73b",
+            "logs": [
+              [
+                "verification-0.log",
+                "3a2233fa50112176f4d655c7e4348626b3d74c0ac4981eae982b6034cfec2513",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 329,
+          "outcomes": "e8e150ecf6efe286e54be18ed18d3f78622f4e8bb99b8bc8a1048c442fd06263",
+          "caps": {
+            "finish": [
+              24,
+              16000
+            ],
+            "guided": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "finish": 249,
+            "guided": 322
+          }
+        },
+        "k2": {
+          "verification": {
+            "sha256": "d552a0c68a95f3bc198e58cf03dc903377b8710610cc1ac6748bb6b20c6b3d5c",
+            "logs": [
+              [
+                "verification-0.log",
+                "7e409ae509bc7420005c1e2df41b7f0443e431e81518de7ef0cff3e217f7b36b",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 340,
+          "outcomes": "61b619087b9da9eb4d192a2230f17f69f74bf6ab9ca76a29b1f22b6c6674eff7",
+          "caps": {
+            "finish": [
+              24,
+              16000
+            ],
+            "guided": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "finish": 258,
+            "guided": 330
+          }
+        }
+      }
+    },
+    "pm10e": {
+      "plan": {
+        "split": "shuffled",
+        "caps": {
+          "guided": [
+            24,
+            16000
+          ],
+          "first": [
+            24,
+            16000
+          ]
+        },
+        "strategies": {
+          "guided": {
+            "kind": "neural",
+            "width": 8,
+            "action_cost": 0.04,
+            "pending": 0.25,
+            "mask": 0.75,
+            "length": 0.7,
+            "feasible": true,
+            "commit_facts": true,
+            "discrepancy": 0.0
+          },
+          "first": {
+            "kind": "neural",
+            "width": 6,
+            "action_cost": 0,
+            "pending": 0.0,
+            "mask": 0.0,
+            "length": 0.0,
+            "feasible": true,
+            "commit_facts": false,
+            "discrepancy": 1
+          }
+        },
+        "weights": "7a5f24c37c49b9eac6ee4005dbeec7a1b958033546eb56e31451f72cb75d1b89",
+        "strip": false,
+        "batch": 192,
+        "seconds": 6.642038499994669,
+        "calls": 143,
+        "prefixes": 9638,
+        "public": "0a08790541bddd5bf8ed6c89f47ff20c21840fc6232ea02d33f31962954249ca",
+        "predictions": "b6ea1c9a2792013923d881005dfcf1fa8cbb7dddf6e769f64b88109ccf2eb885"
+      },
+      "results": {
+        "guided": {
+          "wins": 1012,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 326926,
+          "expanded": 9145
+        },
+        "first": {
+          "wins": 1005,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 248908,
+          "expanded": 9262
+        }
+      },
+      "certificates": {
+        "pa": {
+          "verification": {
+            "sha256": "61b169404cd244e891f53c453b04959d7121548e07f107a9580621eaf7270acb",
+            "logs": [
+              [
+                "verification-0.log",
+                "2cc7bdb7d45445544259bbbc1140de5a067726cfd1da4ee1ba552b1afa8b5a46",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 514,
+          "outcomes": "a7c87b15c77ad539c9eeb1c3adfb3eeac727b8191e73d3d3e8c5b2415f558240",
+          "caps": {
+            "guided": [
+              24,
+              16000
+            ],
+            "first": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "guided": 508,
+            "first": 506
+          }
+        },
+        "k2": {
+          "verification": {
+            "sha256": "342e1f695c7cc9e7a195bf7c2dc959f710d97beb73453340fc26e5aefea4ca1e",
+            "logs": [
+              [
+                "verification-0.log",
+                "25dd5d2edeff9fe85d83b6438dac8a8dd3809d75c8ce6d2956c3b125f0e944f2",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 519,
+          "outcomes": "fd6842fcb66dfe7cd6912aee070be491201424674716441e305f27c58427615f",
+          "caps": {
+            "guided": [
+              24,
+              16000
+            ],
+            "first": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "guided": 504,
+            "first": 499
+          }
+        }
+      }
+    },
+    "ns10e": {
+      "plan": {
+        "split": "noiseDev",
+        "caps": {
+          "guided": [
+            24,
+            16000
+          ],
+          "first": [
+            24,
+            16000
+          ]
+        },
+        "strategies": {
+          "guided": {
+            "kind": "neural",
+            "width": 8,
+            "action_cost": 0.04,
+            "pending": 0.25,
+            "mask": 0.75,
+            "length": 0.7,
+            "feasible": true,
+            "commit_facts": true,
+            "discrepancy": 0.0
+          },
+          "first": {
+            "kind": "neural",
+            "width": 6,
+            "action_cost": 0,
+            "pending": 0.0,
+            "mask": 0.0,
+            "length": 0.0,
+            "feasible": true,
+            "commit_facts": false,
+            "discrepancy": 1
+          }
+        },
+        "weights": "7a5f24c37c49b9eac6ee4005dbeec7a1b958033546eb56e31451f72cb75d1b89",
+        "strip": false,
+        "batch": 192,
+        "seconds": 7.0858033999975305,
+        "calls": 144,
+        "prefixes": 9728,
+        "public": "b142d4c3d51adc9f00a18099b5be5c81ac0443066840ea7bfd04cab489057180",
+        "predictions": "fd494a72de23d14c6cba9ee468619e560504dd4c31bbd17caaf0e7909b6165ba"
+      },
+      "results": {
+        "guided": {
+          "wins": 1012,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 314900,
+          "expanded": 9170
+        },
+        "first": {
+          "wins": 1003,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 240305,
+          "expanded": 9269
+        }
+      },
+      "certificates": {
+        "pa": {
+          "verification": {
+            "sha256": "f7a7d17eb2bad8fda697a9ab9956bc34c3275aa2137a84c03b237cdf74515c7b",
+            "logs": [
+              [
+                "verification-0.log",
+                "e9b9bddd074f829f70aa171e9383c8982c1a235645c03de6862bda60863f168c",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 514,
+          "outcomes": "653ba22d9326105f21f97f7fea86a0796631d758870dddbda4daefdbca11b151",
+          "caps": {
+            "guided": [
+              24,
+              16000
+            ],
+            "first": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "guided": 508,
+            "first": 505
+          }
+        },
+        "k2": {
+          "verification": {
+            "sha256": "1aa919ddd0ec528b95140dbaf994b6c0e507f91368bf836b8358dc824efb00b6",
+            "logs": [
+              [
+                "verification-0.log",
+                "62f963f02aad185be0536a4cf743f0bafc1a5b005a0fa0d41df71f895e894d0c",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 525,
+          "outcomes": "103273ff0b3556c06b2601989bc1abda42fabece6ac14f08026d37a481e5f158",
+          "caps": {
+            "guided": [
+              24,
+              16000
+            ],
+            "first": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "guided": 504,
+            "first": 498
+          }
+        }
+      }
+    },
+    "sd10e": {
+      "plan": {
+        "split": "sideDev",
+        "caps": {
+          "guided": [
+            24,
+            16000
+          ],
+          "first": [
+            24,
+            16000
+          ]
+        },
+        "strategies": {
+          "guided": {
+            "kind": "neural",
+            "width": 8,
+            "action_cost": 0.04,
+            "pending": 0.25,
+            "mask": 0.75,
+            "length": 0.7,
+            "feasible": true,
+            "commit_facts": true,
+            "discrepancy": 0.0
+          },
+          "first": {
+            "kind": "neural",
+            "width": 6,
+            "action_cost": 0,
+            "pending": 0.0,
+            "mask": 0.0,
+            "length": 0.0,
+            "feasible": true,
+            "commit_facts": false,
+            "discrepancy": 1
+          }
+        },
+        "weights": "7a5f24c37c49b9eac6ee4005dbeec7a1b958033546eb56e31451f72cb75d1b89",
+        "strip": false,
+        "batch": 192,
+        "seconds": 6.909167899997556,
+        "calls": 144,
+        "prefixes": 9951,
+        "public": "3a3ddb0dc8cadb12ddcc12fca45952f84417241494d0f29c4f1bdb93c8125669",
+        "predictions": "f5fc92d3b4302e4c27305b3d57b20b0a9fea569d1ce34cfda48e3d1d2dc23aab"
+      },
+      "results": {
+        "guided": {
+          "wins": 1011,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 293535,
+          "expanded": 8635
+        },
+        "first": {
+          "wins": 1003,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 237411,
+          "expanded": 9027
+        }
+      },
+      "certificates": {
+        "pa": {
+          "verification": {
+            "sha256": "5ad978a23597672e2b2417833c2693d301f33951e6da26a5a4297eef8ad0d54a",
+            "logs": [
+              [
+                "verification-0.log",
+                "6c78a39b5787dd4678653aac16f156f90750e22fe4f2d8ee57e22a81d4d030cc",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 519,
+          "outcomes": "c1a40eb4fd0b1fc06daeed47b455331c7009d3d78e9ddb85704911b5eb9f21a7",
+          "caps": {
+            "guided": [
+              24,
+              16000
+            ],
+            "first": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "guided": 509,
+            "first": 506
+          }
+        },
+        "k2": {
+          "verification": {
+            "sha256": "7203f0f65434417609986a4685f87eb60f80e6b16bfeffb7c46273b267bedd2b",
+            "logs": [
+              [
+                "verification-0.log",
+                "2279ac382ba7af150cb4a0f1ebf3ddcf61bc4adedbc6578642362f0487076047",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 516,
+          "outcomes": "d45fffff3c57c6233ced90a63157c4e8517698c875e665da05816d62bbf5d656",
+          "caps": {
+            "guided": [
+              24,
+              16000
+            ],
+            "first": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "guided": 502,
+            "first": 497
+          }
+        }
+      }
+    },
+    "pm10": {
+      "plan": {
+        "split": "shuffled",
+        "caps": {
+          "guided": [
+            24,
+            16000
+          ],
+          "follow": [
+            24,
+            16000
+          ],
+          "pivot": [
+            24,
+            16000
+          ],
+          "pair": [
+            24,
+            16000
+          ],
+          "prefer": [
+            24,
+            16000
+          ]
+        },
+        "strategies": {
+          "guided": {
+            "kind": "neural",
+            "width": 8,
+            "action_cost": 0.04,
+            "pending": 0.25,
+            "mask": 0.75,
+            "length": 0.7,
+            "feasible": true,
+            "commit_facts": true,
+            "discrepancy": 0.0
+          },
+          "follow": {
+            "kind": "neural",
+            "width": 6,
+            "action_cost": 0,
+            "pending": 0.0,
+            "mask": 0.0,
+            "length": 0.0,
+            "feasible": true,
+            "commit_facts": true,
+            "discrepancy": 1
+          },
+          "pivot": {
+            "kind": "neural",
+            "width": 3,
+            "action_cost": 0.025,
+            "pending": 0.18,
+            "mask": 0.76,
+            "length": 0.75,
+            "feasible": true,
+            "commit_facts": true,
+            "discrepancy": 0.0
+          },
+          "pair": {
+            "kind": "neural",
+            "width": 2,
+            "action_cost": 0,
+            "pending": 0.0,
+            "mask": 0.0,
+            "length": 0.0,
+            "feasible": true,
+            "commit_facts": true,
+            "discrepancy": 1
+          },
+          "prefer": {
+            "kind": "neural",
+            "width": 4,
+            "action_cost": 0.02,
+            "pending": 0.14,
+            "mask": 0.8,
+            "length": 0.68,
+            "feasible": true,
+            "commit_facts": true,
+            "discrepancy": 0.47
+          }
+        },
+        "weights": "5fc24165727aaa5531251a5501b0f45b0aae973a239ed16016c3341e03826e26",
+        "strip": false,
+        "batch": 192,
+        "seconds": 5.48692489998939,
+        "calls": 143,
+        "prefixes": 9824,
+        "public": "0a08790541bddd5bf8ed6c89f47ff20c21840fc6232ea02d33f31962954249ca",
+        "predictions": "387ef1599b5f4cbacc2a6c596d881ec5f93499eac3cfd9950bdbcf6855f91398"
+      },
+      "results": {
+        "guided": {
+          "wins": 1015,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 394985,
+          "expanded": 9117
+        },
+        "follow": {
+          "wins": 1008,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 256325,
+          "expanded": 9181
+        },
+        "pivot": {
+          "wins": 1015,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 91321,
+          "expanded": 9145
+        },
+        "pair": {
+          "wins": 1008,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 61126,
+          "expanded": 9205
+        },
+        "prefer": {
+          "wins": 1012,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 141692,
+          "expanded": 9170
+        }
+      },
+      "certificates": {
+        "pa": {
+          "verification": {
+            "sha256": "44ebdab94dbeb95afb7ef0ff3cb14aaa6d6651e83ccc22ba432615b023f280f4",
+            "logs": [
+              [
+                "verification-0.log",
+                "554b31815acbf5a5fe776d0f298f735956b1769298674bea3e802bf421b1ade9",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 516,
+          "outcomes": "a9e2c230a09d9fc1f7e18585ab2b10145f6512f0064a16adc60f0aaa5efad51c",
+          "caps": {
+            "guided": [
+              24,
+              16000
+            ],
+            "follow": [
+              24,
+              16000
+            ],
+            "pivot": [
+              24,
+              16000
+            ],
+            "pair": [
+              24,
+              16000
+            ],
+            "prefer": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "guided": 509,
+            "follow": 508,
+            "pivot": 509,
+            "pair": 508,
+            "prefer": 508
+          }
+        },
+        "k2": {
+          "verification": {
+            "sha256": "70ede6c4dfe4a18df886aaa0147f97273e9fe2cbae80b460a2a9c778bf250c2e",
+            "logs": [
+              [
+                "verification-0.log",
+                "9c5807368f21845bf038398c6b1f1083b134159327ea390488977b9f34487043",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 527,
+          "outcomes": "0b30c4affdcbfb4452afa818ad60f95151e8409ce318a497053d1da80741e32c",
+          "caps": {
+            "guided": [
+              24,
+              16000
+            ],
+            "follow": [
+              24,
+              16000
+            ],
+            "pivot": [
+              24,
+              16000
+            ],
+            "pair": [
+              24,
+              16000
+            ],
+            "prefer": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "guided": 506,
+            "follow": 500,
+            "pivot": 506,
+            "pair": 500,
+            "prefer": 504
+          }
+        }
+      }
+    },
+    "ns10": {
+      "plan": {
+        "split": "noiseDev",
+        "caps": {
+          "guided": [
+            24,
+            16000
+          ],
+          "follow": [
+            24,
+            16000
+          ],
+          "pivot": [
+            24,
+            16000
+          ],
+          "pair": [
+            24,
+            16000
+          ],
+          "prefer": [
+            24,
+            16000
+          ]
+        },
+        "strategies": {
+          "guided": {
+            "kind": "neural",
+            "width": 8,
+            "action_cost": 0.04,
+            "pending": 0.25,
+            "mask": 0.75,
+            "length": 0.7,
+            "feasible": true,
+            "commit_facts": true,
+            "discrepancy": 0.0
+          },
+          "follow": {
+            "kind": "neural",
+            "width": 6,
+            "action_cost": 0,
+            "pending": 0.0,
+            "mask": 0.0,
+            "length": 0.0,
+            "feasible": true,
+            "commit_facts": true,
+            "discrepancy": 1
+          },
+          "pivot": {
+            "kind": "neural",
+            "width": 3,
+            "action_cost": 0.025,
+            "pending": 0.18,
+            "mask": 0.76,
+            "length": 0.75,
+            "feasible": true,
+            "commit_facts": true,
+            "discrepancy": 0.0
+          },
+          "pair": {
+            "kind": "neural",
+            "width": 2,
+            "action_cost": 0,
+            "pending": 0.0,
+            "mask": 0.0,
+            "length": 0.0,
+            "feasible": true,
+            "commit_facts": true,
+            "discrepancy": 1
+          },
+          "prefer": {
+            "kind": "neural",
+            "width": 4,
+            "action_cost": 0.02,
+            "pending": 0.14,
+            "mask": 0.8,
+            "length": 0.68,
+            "feasible": true,
+            "commit_facts": true,
+            "discrepancy": 0.47
+          }
+        },
+        "weights": "5fc24165727aaa5531251a5501b0f45b0aae973a239ed16016c3341e03826e26",
+        "strip": false,
+        "batch": 192,
+        "seconds": 6.176346500011277,
+        "calls": 144,
+        "prefixes": 9800,
+        "public": "b142d4c3d51adc9f00a18099b5be5c81ac0443066840ea7bfd04cab489057180",
+        "predictions": "eb075407a28405256083b25711f97db61fc0f75ee0de0cf4cbf32d86ea348a1f"
+      },
+      "results": {
+        "guided": {
+          "wins": 1016,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 377997,
+          "expanded": 9151
+        },
+        "follow": {
+          "wins": 1008,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 248623,
+          "expanded": 9232
+        },
+        "pivot": {
+          "wins": 1016,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 87029,
+          "expanded": 9174
+        },
+        "pair": {
+          "wins": 1008,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 58977,
+          "expanded": 9245
+        },
+        "prefer": {
+          "wins": 1013,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 134517,
+          "expanded": 9204
+        }
+      },
+      "certificates": {
+        "pa": {
+          "verification": {
+            "sha256": "91b7a65fa17ea0b50e61a623d08dcc43fff7fcdc2aab9fcc2b2a45e2f7c1a06a",
+            "logs": [
+              [
+                "verification-0.log",
+                "51fb5c2e518bd2080282f426d004342e805f9565ef67033b9bfe36f97c75f1d2",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 518,
+          "outcomes": "f51ccd3f37d8ea7365423ad75b1a46fb86a61e2c0c27fd6675366961d8a65957",
+          "caps": {
+            "guided": [
+              24,
+              16000
+            ],
+            "follow": [
+              24,
+              16000
+            ],
+            "pivot": [
+              24,
+              16000
+            ],
+            "pair": [
+              24,
+              16000
+            ],
+            "prefer": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "guided": 508,
+            "follow": 506,
+            "pivot": 508,
+            "pair": 506,
+            "prefer": 507
+          }
+        },
+        "k2": {
+          "verification": {
+            "sha256": "885e3f4cd07d8751dc35210bd159de105981db2837b906017cc380953d33fd99",
+            "logs": [
+              [
+                "verification-0.log",
+                "0230156d420b48a84679eac05870985320d8c3172cc82c01fd54ceca1ec52ced",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 533,
+          "outcomes": "fd3fe0a683722722aedb73db6cce32ea9246daeaeecc34f6c303fbab4b97d1c2",
+          "caps": {
+            "guided": [
+              24,
+              16000
+            ],
+            "follow": [
+              24,
+              16000
+            ],
+            "pivot": [
+              24,
+              16000
+            ],
+            "pair": [
+              24,
+              16000
+            ],
+            "prefer": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "guided": 508,
+            "follow": 502,
+            "pivot": 508,
+            "pair": 502,
+            "prefer": 506
+          }
+        }
+      }
+    },
+    "sd10": {
+      "plan": {
+        "split": "sideDev",
+        "caps": {
+          "guided": [
+            24,
+            16000
+          ],
+          "follow": [
+            24,
+            16000
+          ],
+          "pivot": [
+            24,
+            16000
+          ],
+          "pair": [
+            24,
+            16000
+          ],
+          "prefer": [
+            24,
+            16000
+          ]
+        },
+        "strategies": {
+          "guided": {
+            "kind": "neural",
+            "width": 8,
+            "action_cost": 0.04,
+            "pending": 0.25,
+            "mask": 0.75,
+            "length": 0.7,
+            "feasible": true,
+            "commit_facts": true,
+            "discrepancy": 0.0
+          },
+          "follow": {
+            "kind": "neural",
+            "width": 6,
+            "action_cost": 0,
+            "pending": 0.0,
+            "mask": 0.0,
+            "length": 0.0,
+            "feasible": true,
+            "commit_facts": true,
+            "discrepancy": 1
+          },
+          "pivot": {
+            "kind": "neural",
+            "width": 3,
+            "action_cost": 0.025,
+            "pending": 0.18,
+            "mask": 0.76,
+            "length": 0.75,
+            "feasible": true,
+            "commit_facts": true,
+            "discrepancy": 0.0
+          },
+          "pair": {
+            "kind": "neural",
+            "width": 2,
+            "action_cost": 0,
+            "pending": 0.0,
+            "mask": 0.0,
+            "length": 0.0,
+            "feasible": true,
+            "commit_facts": true,
+            "discrepancy": 1
+          },
+          "prefer": {
+            "kind": "neural",
+            "width": 4,
+            "action_cost": 0.02,
+            "pending": 0.14,
+            "mask": 0.8,
+            "length": 0.68,
+            "feasible": true,
+            "commit_facts": true,
+            "discrepancy": 0.47
+          }
+        },
+        "weights": "5fc24165727aaa5531251a5501b0f45b0aae973a239ed16016c3341e03826e26",
+        "strip": false,
+        "batch": 192,
+        "seconds": 5.937785899994196,
+        "calls": 144,
+        "prefixes": 9563,
+        "public": "3a3ddb0dc8cadb12ddcc12fca45952f84417241494d0f29c4f1bdb93c8125669",
+        "predictions": "d52272695c7cfa4620d5d50738e64b6e098bb3fae2395e15cd539201395fe937"
+      },
+      "results": {
+        "guided": {
+          "wins": 1013,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 352521,
+          "expanded": 8629
+        },
+        "follow": {
+          "wins": 1000,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 242822,
+          "expanded": 8795
+        },
+        "pivot": {
+          "wins": 1013,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 84126,
+          "expanded": 8680
+        },
+        "pair": {
+          "wins": 1001,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 64875,
+          "expanded": 8833
+        },
+        "prefer": {
+          "wins": 1009,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 131112,
+          "expanded": 8709
+        }
+      },
+      "certificates": {
+        "pa": {
+          "verification": {
+            "sha256": "0e7554f1ff6f7a8117d80602df96015ebada0189bec116709fa3b1abbe2bdcc6",
+            "logs": [
+              [
+                "verification-0.log",
+                "e64a9863c3937104be4552530fa434fa3bfad2c4553407267681d0dcf34d599e",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 521,
+          "outcomes": "6537cf81ab319a703610bb20fbb4b15d8da8e92ead7f09175aa973289b6fd85e",
+          "caps": {
+            "guided": [
+              24,
+              16000
+            ],
+            "follow": [
+              24,
+              16000
+            ],
+            "pivot": [
+              24,
+              16000
+            ],
+            "pair": [
+              24,
+              16000
+            ],
+            "prefer": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "guided": 509,
+            "follow": 503,
+            "pivot": 509,
+            "pair": 504,
+            "prefer": 507
+          }
+        },
+        "k2": {
+          "verification": {
+            "sha256": "cf90ed12addbf0de655fa8c88c67dfc3dca783a754a206d88602a7a3a5c5e26f",
+            "logs": [
+              [
+                "verification-0.log",
+                "4eb4328ee10ff362c37fac059f05040a5c358f1050a7f0e148b93a1f1b555774",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 538,
+          "outcomes": "6938568b364e3007ec9ab7d4b3e6966613437a6c5976e51a2816ea2b24eea97f",
+          "caps": {
+            "guided": [
+              24,
+              16000
+            ],
+            "follow": [
+              24,
+              16000
+            ],
+            "pivot": [
+              24,
+              16000
+            ],
+            "pair": [
+              24,
+              16000
+            ],
+            "prefer": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "guided": 504,
+            "follow": 497,
+            "pivot": 504,
+            "pair": 497,
+            "prefer": 502
+          }
+        }
+      }
+    }
+  }
+}
