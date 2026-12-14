@@ -1,0 +1,1805 @@
+{
+  "original": "14c1b3d15fb46b1172a4a809cb26fd150a01a4e8316584c92ab28c872890c685",
+  "expanded": "2793f31ca36b57f1dde65f93ec173f2c159e4cf8c59016f4137b39b211dafcb4",
+  "policy": "paired.parts",
+  "controls": 19,
+  "groups": {
+    "all": {
+      "n": 128,
+      "original": {
+        "individual": {
+          "n": 128,
+          "clusters": 32,
+          "bootstrap_seed": 2026121412,
+          "replicates": 10000,
+          "policy": "model",
+          "wins": 79,
+          "rate_pct": 61.71875,
+          "ci_pct": [
+            53.90625,
+            69.53125
+          ],
+          "best_fixed": "hand.moving",
+          "best_ties": [
+            "hand.moving"
+          ],
+          "vs_best": {
+            "wins": 43,
+            "policy_only": 45,
+            "control_only": 9,
+            "both": 34,
+            "neither": 40,
+            "difference_pp": 28.125,
+            "ci_pp": [
+              16.40625,
+              39.84375
+            ]
+          },
+          "reselected_best_ci_pp": [
+            15.60547,
+            35.9375
+          ],
+          "comparisons": {
+            "hand.moving": {
+              "wins": 43,
+              "policy_only": 45,
+              "control_only": 9,
+              "both": 34,
+              "neither": 40,
+              "difference_pp": 28.125,
+              "ci_pp": [
+                16.40625,
+                39.84375
+              ]
+            },
+            "hand.retain": {
+              "wins": 40,
+              "policy_only": 52,
+              "control_only": 13,
+              "both": 27,
+              "neither": 36,
+              "difference_pp": 30.46875,
+              "ci_pp": [
+                19.53125,
+                40.625
+              ]
+            },
+            "hand.peel": {
+              "wins": 40,
+              "policy_only": 52,
+              "control_only": 13,
+              "both": 27,
+              "neither": 36,
+              "difference_pp": 30.46875,
+              "ci_pp": [
+                19.53125,
+                40.625
+              ]
+            },
+            "hand.left": {
+              "wins": 40,
+              "policy_only": 52,
+              "control_only": 13,
+              "both": 27,
+              "neither": 36,
+              "difference_pp": 30.46875,
+              "ci_pp": [
+                19.53125,
+                40.625
+              ]
+            },
+            "hand.cut": {
+              "wins": 40,
+              "policy_only": 52,
+              "control_only": 13,
+              "both": 27,
+              "neither": 36,
+              "difference_pp": 30.46875,
+              "ci_pp": [
+                19.53125,
+                40.625
+              ]
+            },
+            "hand2.factor": {
+              "wins": 40,
+              "policy_only": 52,
+              "control_only": 13,
+              "both": 27,
+              "neither": 36,
+              "difference_pp": 30.46875,
+              "ci_pp": [
+                19.53125,
+                40.625
+              ]
+            },
+            "hand2.stage": {
+              "wins": 40,
+              "policy_only": 52,
+              "control_only": 13,
+              "both": 27,
+              "neither": 36,
+              "difference_pp": 30.46875,
+              "ci_pp": [
+                19.53125,
+                40.625
+              ]
+            },
+            "hand2.regroup": {
+              "wins": 40,
+              "policy_only": 52,
+              "control_only": 13,
+              "both": 27,
+              "neither": 36,
+              "difference_pp": 30.46875,
+              "ci_pp": [
+                19.53125,
+                40.625
+              ]
+            },
+            "hand2.abstract": {
+              "wins": 42,
+              "policy_only": 51,
+              "control_only": 14,
+              "both": 28,
+              "neither": 35,
+              "difference_pp": 28.90625,
+              "ci_pp": [
+                17.1875,
+                39.84375
+              ]
+            },
+            "hand2.canonical": {
+              "wins": 0,
+              "policy_only": 79,
+              "control_only": 0,
+              "both": 0,
+              "neither": 49,
+              "difference_pp": 61.71875,
+              "ci_pp": [
+                53.90625,
+                69.53125
+              ]
+            },
+            "hand2.context": {
+              "wins": 12,
+              "policy_only": 70,
+              "control_only": 3,
+              "both": 9,
+              "neither": 46,
+              "difference_pp": 52.34375,
+              "ci_pp": [
+                42.1875,
+                61.71875
+              ]
+            },
+            "hand3.align": {
+              "wins": 8,
+              "policy_only": 71,
+              "control_only": 0,
+              "both": 8,
+              "neither": 49,
+              "difference_pp": 55.46875,
+              "ci_pp": [
+                46.09375,
+                64.0625
+              ]
+            },
+            "hand3.two": {
+              "wins": 3,
+              "policy_only": 76,
+              "control_only": 0,
+              "both": 3,
+              "neither": 49,
+              "difference_pp": 59.375,
+              "ci_pp": [
+                50.78125,
+                67.96875
+              ]
+            },
+            "hand3.blend": {
+              "wins": 8,
+              "policy_only": 71,
+              "control_only": 0,
+              "both": 8,
+              "neither": 49,
+              "difference_pp": 55.46875,
+              "ci_pp": [
+                46.09375,
+                64.0625
+              ]
+            },
+            "hand3.match": {
+              "wins": 0,
+              "policy_only": 79,
+              "control_only": 0,
+              "both": 0,
+              "neither": 49,
+              "difference_pp": 61.71875,
+              "ci_pp": [
+                53.90625,
+                69.53125
+              ]
+            },
+            "hand3.counts": {
+              "wins": 32,
+              "policy_only": 52,
+              "control_only": 5,
+              "both": 27,
+              "neither": 44,
+              "difference_pp": 36.71875,
+              "ci_pp": [
+                25.78125,
+                47.65625
+              ]
+            },
+            "hand4.sameParts": {
+              "wins": 0,
+              "policy_only": 79,
+              "control_only": 0,
+              "both": 0,
+              "neither": 49,
+              "difference_pp": 61.71875,
+              "ci_pp": [
+                53.90625,
+                69.53125
+              ]
+            },
+            "hand4.sameFirst": {
+              "wins": 0,
+              "policy_only": 79,
+              "control_only": 0,
+              "both": 0,
+              "neither": 49,
+              "difference_pp": 61.71875,
+              "ci_pp": [
+                53.90625,
+                69.53125
+              ]
+            },
+            "hand4.sameBalance": {
+              "wins": 0,
+              "policy_only": 79,
+              "control_only": 0,
+              "both": 0,
+              "neither": 49,
+              "difference_pp": 61.71875,
+              "ci_pp": [
+                53.90625,
+                69.53125
+              ]
+            }
+          },
+          "all_controls_union": 77,
+          "policy_beyond_union": 21
+        },
+        "union": {
+          "wins": 77,
+          "policy_only": 21,
+          "control_only": 19,
+          "both": 58,
+          "neither": 30,
+          "difference_pp": 1.5625,
+          "ci_pp": [
+            -9.375,
+            11.71875
+          ]
+        },
+        "overflows": 5,
+        "optimistic": {
+          "wins": 78,
+          "policy_only": 20,
+          "control_only": 19,
+          "both": 59,
+          "neither": 30,
+          "difference_pp": 0.78125,
+          "ci_pp": [
+            -10.15625,
+            10.9375
+          ]
+        }
+      },
+      "expanded": {
+        "individual": {
+          "n": 128,
+          "clusters": 32,
+          "bootstrap_seed": 2026121412,
+          "replicates": 10000,
+          "policy": "model",
+          "wins": 124,
+          "rate_pct": 96.875,
+          "ci_pct": [
+            93.75,
+            99.21875
+          ],
+          "best_fixed": "hand.moving",
+          "best_ties": [
+            "hand.moving"
+          ],
+          "vs_best": {
+            "wins": 43,
+            "policy_only": 81,
+            "control_only": 0,
+            "both": 43,
+            "neither": 4,
+            "difference_pp": 63.28125,
+            "ci_pp": [
+              55.46875,
+              70.3125
+            ]
+          },
+          "reselected_best_ci_pp": [
+            53.90625,
+            67.96875
+          ],
+          "comparisons": {
+            "hand.moving": {
+              "wins": 43,
+              "policy_only": 81,
+              "control_only": 0,
+              "both": 43,
+              "neither": 4,
+              "difference_pp": 63.28125,
+              "ci_pp": [
+                55.46875,
+                70.3125
+              ]
+            },
+            "hand.retain": {
+              "wins": 40,
+              "policy_only": 84,
+              "control_only": 0,
+              "both": 40,
+              "neither": 4,
+              "difference_pp": 65.625,
+              "ci_pp": [
+                57.03125,
+                74.21875
+              ]
+            },
+            "hand.peel": {
+              "wins": 40,
+              "policy_only": 84,
+              "control_only": 0,
+              "both": 40,
+              "neither": 4,
+              "difference_pp": 65.625,
+              "ci_pp": [
+                57.03125,
+                74.21875
+              ]
+            },
+            "hand.left": {
+              "wins": 40,
+              "policy_only": 84,
+              "control_only": 0,
+              "both": 40,
+              "neither": 4,
+              "difference_pp": 65.625,
+              "ci_pp": [
+                57.03125,
+                74.21875
+              ]
+            },
+            "hand.cut": {
+              "wins": 40,
+              "policy_only": 84,
+              "control_only": 0,
+              "both": 40,
+              "neither": 4,
+              "difference_pp": 65.625,
+              "ci_pp": [
+                57.03125,
+                74.21875
+              ]
+            },
+            "hand2.factor": {
+              "wins": 40,
+              "policy_only": 84,
+              "control_only": 0,
+              "both": 40,
+              "neither": 4,
+              "difference_pp": 65.625,
+              "ci_pp": [
+                57.03125,
+                74.21875
+              ]
+            },
+            "hand2.stage": {
+              "wins": 40,
+              "policy_only": 84,
+              "control_only": 0,
+              "both": 40,
+              "neither": 4,
+              "difference_pp": 65.625,
+              "ci_pp": [
+                57.03125,
+                74.21875
+              ]
+            },
+            "hand2.regroup": {
+              "wins": 40,
+              "policy_only": 84,
+              "control_only": 0,
+              "both": 40,
+              "neither": 4,
+              "difference_pp": 65.625,
+              "ci_pp": [
+                57.03125,
+                74.21875
+              ]
+            },
+            "hand2.abstract": {
+              "wins": 42,
+              "policy_only": 82,
+              "control_only": 0,
+              "both": 42,
+              "neither": 4,
+              "difference_pp": 64.0625,
+              "ci_pp": [
+                55.46875,
+                72.65625
+              ]
+            },
+            "hand2.canonical": {
+              "wins": 0,
+              "policy_only": 124,
+              "control_only": 0,
+              "both": 0,
+              "neither": 4,
+              "difference_pp": 96.875,
+              "ci_pp": [
+                93.75,
+                99.21875
+              ]
+            },
+            "hand2.context": {
+              "wins": 12,
+              "policy_only": 112,
+              "control_only": 0,
+              "both": 12,
+              "neither": 4,
+              "difference_pp": 87.5,
+              "ci_pp": [
+                81.25,
+                92.96875
+              ]
+            },
+            "hand3.align": {
+              "wins": 8,
+              "policy_only": 116,
+              "control_only": 0,
+              "both": 8,
+              "neither": 4,
+              "difference_pp": 90.625,
+              "ci_pp": [
+                85.9375,
+                95.3125
+              ]
+            },
+            "hand3.two": {
+              "wins": 3,
+              "policy_only": 121,
+              "control_only": 0,
+              "both": 3,
+              "neither": 4,
+              "difference_pp": 94.53125,
+              "ci_pp": [
+                90.625,
+                97.65625
+              ]
+            },
+            "hand3.blend": {
+              "wins": 8,
+              "policy_only": 116,
+              "control_only": 0,
+              "both": 8,
+              "neither": 4,
+              "difference_pp": 90.625,
+              "ci_pp": [
+                85.9375,
+                95.3125
+              ]
+            },
+            "hand3.match": {
+              "wins": 0,
+              "policy_only": 124,
+              "control_only": 0,
+              "both": 0,
+              "neither": 4,
+              "difference_pp": 96.875,
+              "ci_pp": [
+                93.75,
+                99.21875
+              ]
+            },
+            "hand3.counts": {
+              "wins": 32,
+              "policy_only": 92,
+              "control_only": 0,
+              "both": 32,
+              "neither": 4,
+              "difference_pp": 71.875,
+              "ci_pp": [
+                64.0625,
+                78.90625
+              ]
+            },
+            "hand4.sameParts": {
+              "wins": 0,
+              "policy_only": 124,
+              "control_only": 0,
+              "both": 0,
+              "neither": 4,
+              "difference_pp": 96.875,
+              "ci_pp": [
+                93.75,
+                99.21875
+              ]
+            },
+            "hand4.sameFirst": {
+              "wins": 0,
+              "policy_only": 124,
+              "control_only": 0,
+              "both": 0,
+              "neither": 4,
+              "difference_pp": 96.875,
+              "ci_pp": [
+                93.75,
+                99.21875
+              ]
+            },
+            "hand4.sameBalance": {
+              "wins": 0,
+              "policy_only": 124,
+              "control_only": 0,
+              "both": 0,
+              "neither": 4,
+              "difference_pp": 96.875,
+              "ci_pp": [
+                93.75,
+                99.21875
+              ]
+            }
+          },
+          "all_controls_union": 77,
+          "policy_beyond_union": 47
+        },
+        "union": {
+          "wins": 77,
+          "policy_only": 47,
+          "control_only": 0,
+          "both": 77,
+          "neither": 4,
+          "difference_pp": 36.71875,
+          "ci_pp": [
+            29.6875,
+            43.75
+          ]
+        },
+        "overflows": 5,
+        "optimistic": {
+          "wins": 78,
+          "policy_only": 46,
+          "control_only": 0,
+          "both": 78,
+          "neither": 4,
+          "difference_pp": 35.9375,
+          "ci_pp": [
+            28.125,
+            42.96875
+          ]
+        }
+      },
+      "gain": {
+        "wins": 79,
+        "policy_only": 45,
+        "control_only": 0,
+        "both": 79,
+        "neither": 4,
+        "difference_pp": 35.15625,
+        "ci_pp": [
+          27.34375,
+          43.75
+        ]
+      }
+    },
+    "at_least_40": {
+      "n": 64,
+      "original": {
+        "individual": {
+          "n": 64,
+          "clusters": 32,
+          "bootstrap_seed": 2026121412,
+          "replicates": 10000,
+          "policy": "model",
+          "wins": 25,
+          "rate_pct": 39.0625,
+          "ci_pct": [
+            26.5625,
+            51.5625
+          ],
+          "best_fixed": "hand2.abstract",
+          "best_ties": [
+            "hand2.abstract"
+          ],
+          "vs_best": {
+            "wins": 20,
+            "policy_only": 14,
+            "control_only": 9,
+            "both": 11,
+            "neither": 30,
+            "difference_pp": 7.8125,
+            "ci_pp": [
+              -7.8125,
+              23.4375
+            ]
+          },
+          "reselected_best_ci_pp": [
+            -7.8125,
+            21.875
+          ],
+          "comparisons": {
+            "hand.moving": {
+              "wins": 12,
+              "policy_only": 19,
+              "control_only": 6,
+              "both": 6,
+              "neither": 33,
+              "difference_pp": 20.3125,
+              "ci_pp": [
+                3.125,
+                37.5
+              ]
+            },
+            "hand.retain": {
+              "wins": 19,
+              "policy_only": 14,
+              "control_only": 8,
+              "both": 11,
+              "neither": 31,
+              "difference_pp": 9.375,
+              "ci_pp": [
+                -4.6875,
+                23.4375
+              ]
+            },
+            "hand.peel": {
+              "wins": 19,
+              "policy_only": 14,
+              "control_only": 8,
+              "both": 11,
+              "neither": 31,
+              "difference_pp": 9.375,
+              "ci_pp": [
+                -4.6875,
+                23.4375
+              ]
+            },
+            "hand.left": {
+              "wins": 19,
+              "policy_only": 14,
+              "control_only": 8,
+              "both": 11,
+              "neither": 31,
+              "difference_pp": 9.375,
+              "ci_pp": [
+                -4.6875,
+                23.4375
+              ]
+            },
+            "hand.cut": {
+              "wins": 19,
+              "policy_only": 14,
+              "control_only": 8,
+              "both": 11,
+              "neither": 31,
+              "difference_pp": 9.375,
+              "ci_pp": [
+                -4.6875,
+                23.4375
+              ]
+            },
+            "hand2.factor": {
+              "wins": 19,
+              "policy_only": 14,
+              "control_only": 8,
+              "both": 11,
+              "neither": 31,
+              "difference_pp": 9.375,
+              "ci_pp": [
+                -4.6875,
+                23.4375
+              ]
+            },
+            "hand2.stage": {
+              "wins": 19,
+              "policy_only": 14,
+              "control_only": 8,
+              "both": 11,
+              "neither": 31,
+              "difference_pp": 9.375,
+              "ci_pp": [
+                -4.6875,
+                23.4375
+              ]
+            },
+            "hand2.regroup": {
+              "wins": 19,
+              "policy_only": 14,
+              "control_only": 8,
+              "both": 11,
+              "neither": 31,
+              "difference_pp": 9.375,
+              "ci_pp": [
+                -4.6875,
+                23.4375
+              ]
+            },
+            "hand2.abstract": {
+              "wins": 20,
+              "policy_only": 14,
+              "control_only": 9,
+              "both": 11,
+              "neither": 30,
+              "difference_pp": 7.8125,
+              "ci_pp": [
+                -7.8125,
+                23.4375
+              ]
+            },
+            "hand2.canonical": {
+              "wins": 0,
+              "policy_only": 25,
+              "control_only": 0,
+              "both": 0,
+              "neither": 39,
+              "difference_pp": 39.0625,
+              "ci_pp": [
+                26.5625,
+                51.5625
+              ]
+            },
+            "hand2.context": {
+              "wins": 4,
+              "policy_only": 23,
+              "control_only": 2,
+              "both": 2,
+              "neither": 37,
+              "difference_pp": 32.8125,
+              "ci_pp": [
+                18.75,
+                46.875
+              ]
+            },
+            "hand3.align": {
+              "wins": 1,
+              "policy_only": 24,
+              "control_only": 0,
+              "both": 1,
+              "neither": 39,
+              "difference_pp": 37.5,
+              "ci_pp": [
+                25.0,
+                50.0
+              ]
+            },
+            "hand3.two": {
+              "wins": 0,
+              "policy_only": 25,
+              "control_only": 0,
+              "both": 0,
+              "neither": 39,
+              "difference_pp": 39.0625,
+              "ci_pp": [
+                26.5625,
+                51.5625
+              ]
+            },
+            "hand3.blend": {
+              "wins": 1,
+              "policy_only": 24,
+              "control_only": 0,
+              "both": 1,
+              "neither": 39,
+              "difference_pp": 37.5,
+              "ci_pp": [
+                25.0,
+                50.0
+              ]
+            },
+            "hand3.match": {
+              "wins": 0,
+              "policy_only": 25,
+              "control_only": 0,
+              "both": 0,
+              "neither": 39,
+              "difference_pp": 39.0625,
+              "ci_pp": [
+                26.5625,
+                51.5625
+              ]
+            },
+            "hand3.counts": {
+              "wins": 9,
+              "policy_only": 18,
+              "control_only": 2,
+              "both": 7,
+              "neither": 37,
+              "difference_pp": 25.0,
+              "ci_pp": [
+                10.9375,
+                39.0625
+              ]
+            },
+            "hand4.sameParts": {
+              "wins": 0,
+              "policy_only": 25,
+              "control_only": 0,
+              "both": 0,
+              "neither": 39,
+              "difference_pp": 39.0625,
+              "ci_pp": [
+                26.5625,
+                51.5625
+              ]
+            },
+            "hand4.sameFirst": {
+              "wins": 0,
+              "policy_only": 25,
+              "control_only": 0,
+              "both": 0,
+              "neither": 39,
+              "difference_pp": 39.0625,
+              "ci_pp": [
+                26.5625,
+                51.5625
+              ]
+            },
+            "hand4.sameBalance": {
+              "wins": 0,
+              "policy_only": 25,
+              "control_only": 0,
+              "both": 0,
+              "neither": 39,
+              "difference_pp": 39.0625,
+              "ci_pp": [
+                26.5625,
+                51.5625
+              ]
+            }
+          },
+          "all_controls_union": 31,
+          "policy_beyond_union": 7
+        },
+        "union": {
+          "wins": 31,
+          "policy_only": 7,
+          "control_only": 13,
+          "both": 18,
+          "neither": 26,
+          "difference_pp": -9.375,
+          "ci_pp": [
+            -25.0,
+            6.25
+          ]
+        },
+        "overflows": 1,
+        "optimistic": {
+          "wins": 31,
+          "policy_only": 7,
+          "control_only": 13,
+          "both": 18,
+          "neither": 26,
+          "difference_pp": -9.375,
+          "ci_pp": [
+            -25.0,
+            6.25
+          ]
+        }
+      },
+      "expanded": {
+        "individual": {
+          "n": 64,
+          "clusters": 32,
+          "bootstrap_seed": 2026121412,
+          "replicates": 10000,
+          "policy": "model",
+          "wins": 60,
+          "rate_pct": 93.75,
+          "ci_pct": [
+            87.5,
+            98.4375
+          ],
+          "best_fixed": "hand2.abstract",
+          "best_ties": [
+            "hand2.abstract"
+          ],
+          "vs_best": {
+            "wins": 20,
+            "policy_only": 40,
+            "control_only": 0,
+            "both": 20,
+            "neither": 4,
+            "difference_pp": 62.5,
+            "ci_pp": [
+              50.0,
+              75.0
+            ]
+          },
+          "reselected_best_ci_pp": [
+            50.0,
+            73.4375
+          ],
+          "comparisons": {
+            "hand.moving": {
+              "wins": 12,
+              "policy_only": 48,
+              "control_only": 0,
+              "both": 12,
+              "neither": 4,
+              "difference_pp": 75.0,
+              "ci_pp": [
+                62.5,
+                85.9375
+              ]
+            },
+            "hand.retain": {
+              "wins": 19,
+              "policy_only": 41,
+              "control_only": 0,
+              "both": 19,
+              "neither": 4,
+              "difference_pp": 64.0625,
+              "ci_pp": [
+                51.5625,
+                75.0
+              ]
+            },
+            "hand.peel": {
+              "wins": 19,
+              "policy_only": 41,
+              "control_only": 0,
+              "both": 19,
+              "neither": 4,
+              "difference_pp": 64.0625,
+              "ci_pp": [
+                51.5625,
+                75.0
+              ]
+            },
+            "hand.left": {
+              "wins": 19,
+              "policy_only": 41,
+              "control_only": 0,
+              "both": 19,
+              "neither": 4,
+              "difference_pp": 64.0625,
+              "ci_pp": [
+                51.5625,
+                75.0
+              ]
+            },
+            "hand.cut": {
+              "wins": 19,
+              "policy_only": 41,
+              "control_only": 0,
+              "both": 19,
+              "neither": 4,
+              "difference_pp": 64.0625,
+              "ci_pp": [
+                51.5625,
+                75.0
+              ]
+            },
+            "hand2.factor": {
+              "wins": 19,
+              "policy_only": 41,
+              "control_only": 0,
+              "both": 19,
+              "neither": 4,
+              "difference_pp": 64.0625,
+              "ci_pp": [
+                51.5625,
+                75.0
+              ]
+            },
+            "hand2.stage": {
+              "wins": 19,
+              "policy_only": 41,
+              "control_only": 0,
+              "both": 19,
+              "neither": 4,
+              "difference_pp": 64.0625,
+              "ci_pp": [
+                51.5625,
+                75.0
+              ]
+            },
+            "hand2.regroup": {
+              "wins": 19,
+              "policy_only": 41,
+              "control_only": 0,
+              "both": 19,
+              "neither": 4,
+              "difference_pp": 64.0625,
+              "ci_pp": [
+                51.5625,
+                75.0
+              ]
+            },
+            "hand2.abstract": {
+              "wins": 20,
+              "policy_only": 40,
+              "control_only": 0,
+              "both": 20,
+              "neither": 4,
+              "difference_pp": 62.5,
+              "ci_pp": [
+                50.0,
+                75.0
+              ]
+            },
+            "hand2.canonical": {
+              "wins": 0,
+              "policy_only": 60,
+              "control_only": 0,
+              "both": 0,
+              "neither": 4,
+              "difference_pp": 93.75,
+              "ci_pp": [
+                87.5,
+                98.4375
+              ]
+            },
+            "hand2.context": {
+              "wins": 4,
+              "policy_only": 56,
+              "control_only": 0,
+              "both": 4,
+              "neither": 4,
+              "difference_pp": 87.5,
+              "ci_pp": [
+                78.125,
+                95.3125
+              ]
+            },
+            "hand3.align": {
+              "wins": 1,
+              "policy_only": 59,
+              "control_only": 0,
+              "both": 1,
+              "neither": 4,
+              "difference_pp": 92.1875,
+              "ci_pp": [
+                85.9375,
+                98.4375
+              ]
+            },
+            "hand3.two": {
+              "wins": 0,
+              "policy_only": 60,
+              "control_only": 0,
+              "both": 0,
+              "neither": 4,
+              "difference_pp": 93.75,
+              "ci_pp": [
+                87.5,
+                98.4375
+              ]
+            },
+            "hand3.blend": {
+              "wins": 1,
+              "policy_only": 59,
+              "control_only": 0,
+              "both": 1,
+              "neither": 4,
+              "difference_pp": 92.1875,
+              "ci_pp": [
+                85.9375,
+                98.4375
+              ]
+            },
+            "hand3.match": {
+              "wins": 0,
+              "policy_only": 60,
+              "control_only": 0,
+              "both": 0,
+              "neither": 4,
+              "difference_pp": 93.75,
+              "ci_pp": [
+                87.5,
+                98.4375
+              ]
+            },
+            "hand3.counts": {
+              "wins": 9,
+              "policy_only": 51,
+              "control_only": 0,
+              "both": 9,
+              "neither": 4,
+              "difference_pp": 79.6875,
+              "ci_pp": [
+                68.75,
+                89.0625
+              ]
+            },
+            "hand4.sameParts": {
+              "wins": 0,
+              "policy_only": 60,
+              "control_only": 0,
+              "both": 0,
+              "neither": 4,
+              "difference_pp": 93.75,
+              "ci_pp": [
+                87.5,
+                98.4375
+              ]
+            },
+            "hand4.sameFirst": {
+              "wins": 0,
+              "policy_only": 60,
+              "control_only": 0,
+              "both": 0,
+              "neither": 4,
+              "difference_pp": 93.75,
+              "ci_pp": [
+                87.5,
+                98.4375
+              ]
+            },
+            "hand4.sameBalance": {
+              "wins": 0,
+              "policy_only": 60,
+              "control_only": 0,
+              "both": 0,
+              "neither": 4,
+              "difference_pp": 93.75,
+              "ci_pp": [
+                87.5,
+                98.4375
+              ]
+            }
+          },
+          "all_controls_union": 31,
+          "policy_beyond_union": 29
+        },
+        "union": {
+          "wins": 31,
+          "policy_only": 29,
+          "control_only": 0,
+          "both": 31,
+          "neither": 4,
+          "difference_pp": 45.3125,
+          "ci_pp": [
+            32.8125,
+            57.8125
+          ]
+        },
+        "overflows": 1,
+        "optimistic": {
+          "wins": 31,
+          "policy_only": 29,
+          "control_only": 0,
+          "both": 31,
+          "neither": 4,
+          "difference_pp": 45.3125,
+          "ci_pp": [
+            32.8125,
+            57.8125
+          ]
+        }
+      },
+      "gain": {
+        "wins": 25,
+        "policy_only": 35,
+        "control_only": 0,
+        "both": 25,
+        "neither": 4,
+        "difference_pp": 54.6875,
+        "ci_pp": [
+          40.625,
+          68.75
+        ]
+      }
+    },
+    "30_to_34": {
+      "n": 64,
+      "original": {
+        "individual": {
+          "n": 64,
+          "clusters": 32,
+          "bootstrap_seed": 2026121412,
+          "replicates": 10000,
+          "policy": "model",
+          "wins": 54,
+          "rate_pct": 84.375,
+          "ci_pct": [
+            75.0,
+            92.1875
+          ],
+          "best_fixed": "hand.moving",
+          "best_ties": [
+            "hand.moving"
+          ],
+          "vs_best": {
+            "wins": 31,
+            "policy_only": 26,
+            "control_only": 3,
+            "both": 28,
+            "neither": 7,
+            "difference_pp": 35.9375,
+            "ci_pp": [
+              21.875,
+              50.0
+            ]
+          },
+          "reselected_best_ci_pp": [
+            21.875,
+            48.4375
+          ],
+          "comparisons": {
+            "hand.moving": {
+              "wins": 31,
+              "policy_only": 26,
+              "control_only": 3,
+              "both": 28,
+              "neither": 7,
+              "difference_pp": 35.9375,
+              "ci_pp": [
+                21.875,
+                50.0
+              ]
+            },
+            "hand.retain": {
+              "wins": 21,
+              "policy_only": 38,
+              "control_only": 5,
+              "both": 16,
+              "neither": 5,
+              "difference_pp": 51.5625,
+              "ci_pp": [
+                35.9375,
+                67.1875
+              ]
+            },
+            "hand.peel": {
+              "wins": 21,
+              "policy_only": 38,
+              "control_only": 5,
+              "both": 16,
+              "neither": 5,
+              "difference_pp": 51.5625,
+              "ci_pp": [
+                35.9375,
+                67.1875
+              ]
+            },
+            "hand.left": {
+              "wins": 21,
+              "policy_only": 38,
+              "control_only": 5,
+              "both": 16,
+              "neither": 5,
+              "difference_pp": 51.5625,
+              "ci_pp": [
+                35.9375,
+                67.1875
+              ]
+            },
+            "hand.cut": {
+              "wins": 21,
+              "policy_only": 38,
+              "control_only": 5,
+              "both": 16,
+              "neither": 5,
+              "difference_pp": 51.5625,
+              "ci_pp": [
+                35.9375,
+                67.1875
+              ]
+            },
+            "hand2.factor": {
+              "wins": 21,
+              "policy_only": 38,
+              "control_only": 5,
+              "both": 16,
+              "neither": 5,
+              "difference_pp": 51.5625,
+              "ci_pp": [
+                35.9375,
+                67.1875
+              ]
+            },
+            "hand2.stage": {
+              "wins": 21,
+              "policy_only": 38,
+              "control_only": 5,
+              "both": 16,
+              "neither": 5,
+              "difference_pp": 51.5625,
+              "ci_pp": [
+                35.9375,
+                67.1875
+              ]
+            },
+            "hand2.regroup": {
+              "wins": 21,
+              "policy_only": 38,
+              "control_only": 5,
+              "both": 16,
+              "neither": 5,
+              "difference_pp": 51.5625,
+              "ci_pp": [
+                35.9375,
+                67.1875
+              ]
+            },
+            "hand2.abstract": {
+              "wins": 22,
+              "policy_only": 37,
+              "control_only": 5,
+              "both": 17,
+              "neither": 5,
+              "difference_pp": 50.0,
+              "ci_pp": [
+                34.375,
+                65.625
+              ]
+            },
+            "hand2.canonical": {
+              "wins": 0,
+              "policy_only": 54,
+              "control_only": 0,
+              "both": 0,
+              "neither": 10,
+              "difference_pp": 84.375,
+              "ci_pp": [
+                75.0,
+                92.1875
+              ]
+            },
+            "hand2.context": {
+              "wins": 8,
+              "policy_only": 47,
+              "control_only": 1,
+              "both": 7,
+              "neither": 9,
+              "difference_pp": 71.875,
+              "ci_pp": [
+                59.375,
+                82.8125
+              ]
+            },
+            "hand3.align": {
+              "wins": 7,
+              "policy_only": 47,
+              "control_only": 0,
+              "both": 7,
+              "neither": 10,
+              "difference_pp": 73.4375,
+              "ci_pp": [
+                60.9375,
+                84.375
+              ]
+            },
+            "hand3.two": {
+              "wins": 3,
+              "policy_only": 51,
+              "control_only": 0,
+              "both": 3,
+              "neither": 10,
+              "difference_pp": 79.6875,
+              "ci_pp": [
+                70.3125,
+                89.0625
+              ]
+            },
+            "hand3.blend": {
+              "wins": 7,
+              "policy_only": 47,
+              "control_only": 0,
+              "both": 7,
+              "neither": 10,
+              "difference_pp": 73.4375,
+              "ci_pp": [
+                60.9375,
+                84.375
+              ]
+            },
+            "hand3.match": {
+              "wins": 0,
+              "policy_only": 54,
+              "control_only": 0,
+              "both": 0,
+              "neither": 10,
+              "difference_pp": 84.375,
+              "ci_pp": [
+                75.0,
+                92.1875
+              ]
+            },
+            "hand3.counts": {
+              "wins": 23,
+              "policy_only": 34,
+              "control_only": 3,
+              "both": 20,
+              "neither": 7,
+              "difference_pp": 48.4375,
+              "ci_pp": [
+                35.9375,
+                60.9375
+              ]
+            },
+            "hand4.sameParts": {
+              "wins": 0,
+              "policy_only": 54,
+              "control_only": 0,
+              "both": 0,
+              "neither": 10,
+              "difference_pp": 84.375,
+              "ci_pp": [
+                75.0,
+                92.1875
+              ]
+            },
+            "hand4.sameFirst": {
+              "wins": 0,
+              "policy_only": 54,
+              "control_only": 0,
+              "both": 0,
+              "neither": 10,
+              "difference_pp": 84.375,
+              "ci_pp": [
+                75.0,
+                92.1875
+              ]
+            },
+            "hand4.sameBalance": {
+              "wins": 0,
+              "policy_only": 54,
+              "control_only": 0,
+              "both": 0,
+              "neither": 10,
+              "difference_pp": 84.375,
+              "ci_pp": [
+                75.0,
+                92.1875
+              ]
+            }
+          },
+          "all_controls_union": 46,
+          "policy_beyond_union": 14
+        },
+        "union": {
+          "wins": 46,
+          "policy_only": 14,
+          "control_only": 6,
+          "both": 40,
+          "neither": 4,
+          "difference_pp": 12.5,
+          "ci_pp": [
+            -1.5625,
+            26.5625
+          ]
+        },
+        "overflows": 4,
+        "optimistic": {
+          "wins": 47,
+          "policy_only": 13,
+          "control_only": 6,
+          "both": 41,
+          "neither": 4,
+          "difference_pp": 10.9375,
+          "ci_pp": [
+            -3.125,
+            25.0
+          ]
+        }
+      },
+      "expanded": {
+        "individual": {
+          "n": 64,
+          "clusters": 32,
+          "bootstrap_seed": 2026121412,
+          "replicates": 10000,
+          "policy": "model",
+          "wins": 64,
+          "rate_pct": 100.0,
+          "ci_pct": [
+            100.0,
+            100.0
+          ],
+          "best_fixed": "hand.moving",
+          "best_ties": [
+            "hand.moving"
+          ],
+          "vs_best": {
+            "wins": 31,
+            "policy_only": 33,
+            "control_only": 0,
+            "both": 31,
+            "neither": 0,
+            "difference_pp": 51.5625,
+            "ci_pp": [
+              40.625,
+              62.5
+            ]
+          },
+          "reselected_best_ci_pp": [
+            40.625,
+            60.9375
+          ],
+          "comparisons": {
+            "hand.moving": {
+              "wins": 31,
+              "policy_only": 33,
+              "control_only": 0,
+              "both": 31,
+              "neither": 0,
+              "difference_pp": 51.5625,
+              "ci_pp": [
+                40.625,
+                62.5
+              ]
+            },
+            "hand.retain": {
+              "wins": 21,
+              "policy_only": 43,
+              "control_only": 0,
+              "both": 21,
+              "neither": 0,
+              "difference_pp": 67.1875,
+              "ci_pp": [
+                54.6875,
+                79.6875
+              ]
+            },
+            "hand.peel": {
+              "wins": 21,
+              "policy_only": 43,
+              "control_only": 0,
+              "both": 21,
+              "neither": 0,
+              "difference_pp": 67.1875,
+              "ci_pp": [
+                54.6875,
+                79.6875
+              ]
+            },
+            "hand.left": {
+              "wins": 21,
+              "policy_only": 43,
+              "control_only": 0,
+              "both": 21,
+              "neither": 0,
+              "difference_pp": 67.1875,
+              "ci_pp": [
+                54.6875,
+                79.6875
+              ]
+            },
+            "hand.cut": {
+              "wins": 21,
+              "policy_only": 43,
+              "control_only": 0,
+              "both": 21,
+              "neither": 0,
+              "difference_pp": 67.1875,
+              "ci_pp": [
+                54.6875,
+                79.6875
+              ]
+            },
+            "hand2.factor": {
+              "wins": 21,
+              "policy_only": 43,
+              "control_only": 0,
+              "both": 21,
+              "neither": 0,
+              "difference_pp": 67.1875,
+              "ci_pp": [
+                54.6875,
+                79.6875
+              ]
+            },
+            "hand2.stage": {
+              "wins": 21,
+              "policy_only": 43,
+              "control_only": 0,
+              "both": 21,
+              "neither": 0,
+              "difference_pp": 67.1875,
+              "ci_pp": [
+                54.6875,
+                79.6875
+              ]
+            },
+            "hand2.regroup": {
+              "wins": 21,
+              "policy_only": 43,
+              "control_only": 0,
+              "both": 21,
+              "neither": 0,
+              "difference_pp": 67.1875,
+              "ci_pp": [
+                54.6875,
+                79.6875
+              ]
+            },
+            "hand2.abstract": {
+              "wins": 22,
+              "policy_only": 42,
+              "control_only": 0,
+              "both": 22,
+              "neither": 0,
+              "difference_pp": 65.625,
+              "ci_pp": [
+                51.5625,
+                78.125
+              ]
+            },
+            "hand2.canonical": {
+              "wins": 0,
+              "policy_only": 64,
+              "control_only": 0,
+              "both": 0,
+              "neither": 0,
+              "difference_pp": 100.0,
+              "ci_pp": [
+                100.0,
+                100.0
+              ]
+            },
+            "hand2.context": {
+              "wins": 8,
+              "policy_only": 56,
+              "control_only": 0,
+              "both": 8,
+              "neither": 0,
+              "difference_pp": 87.5,
+              "ci_pp": [
+                78.125,
+                95.3125
+              ]
+            },
+            "hand3.align": {
+              "wins": 7,
+              "policy_only": 57,
+              "control_only": 0,
+              "both": 7,
+              "neither": 0,
+              "difference_pp": 89.0625,
+              "ci_pp": [
+                81.25,
+                95.3125
+              ]
+            },
+            "hand3.two": {
+              "wins": 3,
+              "policy_only": 61,
+              "control_only": 0,
+              "both": 3,
+              "neither": 0,
+              "difference_pp": 95.3125,
+              "ci_pp": [
+                89.0625,
+                100.0
+              ]
+            },
+            "hand3.blend": {
+              "wins": 7,
+              "policy_only": 57,
+              "control_only": 0,
+              "both": 7,
+              "neither": 0,
+              "difference_pp": 89.0625,
+              "ci_pp": [
+                81.25,
+                95.3125
+              ]
+            },
+            "hand3.match": {
+              "wins": 0,
+              "policy_only": 64,
+              "control_only": 0,
+              "both": 0,
+              "neither": 0,
+              "difference_pp": 100.0,
+              "ci_pp": [
+                100.0,
+                100.0
+              ]
+            },
+            "hand3.counts": {
+              "wins": 23,
+              "policy_only": 41,
+              "control_only": 0,
+              "both": 23,
+              "neither": 0,
+              "difference_pp": 64.0625,
+              "ci_pp": [
+                54.6875,
+                73.4375
+              ]
+            },
+            "hand4.sameParts": {
+              "wins": 0,
+              "policy_only": 64,
+              "control_only": 0,
+              "both": 0,
+              "neither": 0,
+              "difference_pp": 100.0,
+              "ci_pp": [
+                100.0,
+                100.0
+              ]
+            },
+            "hand4.sameFirst": {
+              "wins": 0,
+              "policy_only": 64,
+              "control_only": 0,
+              "both": 0,
+              "neither": 0,
+              "difference_pp": 100.0,
+              "ci_pp": [
+                100.0,
+                100.0
+              ]
+            },
+            "hand4.sameBalance": {
+              "wins": 0,
+              "policy_only": 64,
+              "control_only": 0,
+              "both": 0,
+              "neither": 0,
+              "difference_pp": 100.0,
+              "ci_pp": [
+                100.0,
+                100.0
+              ]
+            }
+          },
+          "all_controls_union": 46,
+          "policy_beyond_union": 18
+        },
+        "union": {
+          "wins": 46,
+          "policy_only": 18,
+          "control_only": 0,
+          "both": 46,
+          "neither": 0,
+          "difference_pp": 28.125,
+          "ci_pp": [
+            17.1875,
+            39.0625
+          ]
+        },
+        "overflows": 4,
+        "optimistic": {
+          "wins": 47,
+          "policy_only": 17,
+          "control_only": 0,
+          "both": 47,
+          "neither": 0,
+          "difference_pp": 26.5625,
+          "ci_pp": [
+            15.625,
+            39.0625
+          ]
+        }
+      },
+      "gain": {
+        "wins": 54,
+        "policy_only": 10,
+        "control_only": 0,
+        "both": 54,
+        "neither": 0,
+        "difference_pp": 15.625,
+        "ci_pp": [
+          7.8125,
+          25.0
+        ]
+      }
+    }
+  }
+}
