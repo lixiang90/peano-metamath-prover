@@ -1,0 +1,302 @@
+{
+  "degree": 9,
+  "modulus": 30,
+  "label": "delta_binomial_9",
+  "assertion": "|- forall x0 forall x2 exists x1 = * + x0 x2 * + x0 x2 * + x0 x2 * + x0 x2 * + x0 x2 * + x0 x2 * + x0 x2 * + x0 x2 + x0 x2 + + * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 x0 * x2 * x2 * x2 * x2 * x2 * x2 * x2 * x2 x2 * * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 x1",
+  "proof_nodes": 238291,
+  "body_bytes": 5787719,
+  "contexts": [
+    {
+      "degree": 8,
+      "modulus": 30,
+      "coefficients": [
+        [],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          9
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          36
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          84
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          126
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          126
+        ],
+        [
+          0,
+          0,
+          0,
+          84
+        ],
+        [
+          0,
+          0,
+          36
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "border": [
+        0,
+        9,
+        36,
+        84,
+        126,
+        126,
+        84,
+        36,
+        9
+      ],
+      "factor": 6,
+      "remainder": 5,
+      "boundary_moduli": [
+        30,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "degree": 7,
+      "modulus": 5,
+      "coefficients": [
+        [],
+        [
+          0,
+          12,
+          42,
+          84,
+          105,
+          84,
+          42,
+          12
+        ],
+        [
+          0,
+          42,
+          126,
+          210,
+          210,
+          126,
+          42
+        ],
+        [
+          0,
+          84,
+          210,
+          280,
+          210,
+          84
+        ],
+        [
+          0,
+          105,
+          210,
+          210,
+          105
+        ],
+        [
+          0,
+          84,
+          126,
+          84
+        ],
+        [
+          0,
+          42,
+          42
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "border": [
+        0,
+        381,
+        756,
+        868,
+        630,
+        294,
+        84,
+        12
+      ],
+      "factor": 1,
+      "remainder": 5,
+      "boundary_moduli": [
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "degree": 6,
+      "modulus": 5,
+      "coefficients": [
+        [],
+        [
+          0,
+          1512,
+          2604,
+          2520,
+          1470,
+          504,
+          84
+        ],
+        [
+          0,
+          2604,
+          3780,
+          2940,
+          1260,
+          252
+        ],
+        [
+          0,
+          2520,
+          2940,
+          1680,
+          420
+        ],
+        [
+          0,
+          1470,
+          1260,
+          420
+        ],
+        [
+          0,
+          504,
+          252
+        ],
+        [
+          0,
+          84
+        ]
+      ],
+      "border": [
+        0,
+        8694,
+        10836,
+        7560,
+        3150,
+        756,
+        84
+      ],
+      "factor": 1,
+      "remainder": 5,
+      "boundary_moduli": [
+        5,
+        5
+      ]
+    },
+    {
+      "degree": 5,
+      "modulus": 5,
+      "coefficients": [
+        [],
+        [
+          0,
+          21672,
+          22680,
+          12600,
+          3780,
+          504
+        ],
+        [
+          0,
+          22680,
+          18900,
+          7560,
+          1260
+        ],
+        [
+          0,
+          12600,
+          7560,
+          1680
+        ],
+        [
+          0,
+          3780,
+          1260
+        ],
+        [
+          0,
+          504
+        ]
+      ],
+      "border": [
+        0,
+        61236,
+        50400,
+        21840,
+        5040,
+        504
+      ],
+      "factor": 5,
+      "remainder": 1,
+      "boundary_moduli": [
+        5
+      ]
+    }
+  ],
+  "verification": {
+    "sha256": "9adaa303cf654fdc9f58c547268284b9cc086972f701844eca3b6cbbf7f82990",
+    "log": "8a398d3a2b858381ef2bf11435e1274a4ea1fec1bf204ccb12f1fd8b5bafeae0",
+    "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+    "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+    "verification": "passed"
+  },
+  "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+  "lemmas": {
+    "collect": "depth_rewrite_e2f412d04a95f831fa0c097664c6adab_ea363570d1aea666030e",
+    "swap": "depth_rewrite_8ef434f28b82058f6385bd51a10ca84a_4fb86e315ba7ae776bf6",
+    "spread": "depth_rewrite_ccbf6107219dd914ee668f52d551a29c_43798f103a9757601c90",
+    "plus": "depth_rewrite_ccb591d488f0f5e9de8f18c8ca489ac6_e384eec5ba10e1540d34",
+    "times": "depth_rewrite_8ec6dceddf24882dc9217de2300a32f4_31da7d7145d3b210fc04",
+    "assoc": "depth_rewrite_f02d40ab49f252da9581ff9f1e11f931_b107a7e89c874afafbb4",
+    "scale": "depth_rewrite_7cf0f31c76961b566691b689370e07e4_1844f7ea4c8a175cb094",
+    "merge": "depth_rewrite_1d2ec1f233e0bcd35c6bcfd64e5f3a72_8e94dccc9272c92f2e13",
+    "top": "depth_rewrite_410c7af41db14c1cd560ff560e0a82ad_a473a09da4223e6f2a4d",
+    "edge": "depth_rewrite_0bcf12fe0a0edf78646ecffaca57b06a_cfac5817d8ff44dceca7",
+    "mul_assoc": "depth_rewrite_13153ec360f6dbe6986b7e4c3f0ae238_9f6ebfa73f997c375876",
+    "mul_step": "depth_rewrite_d68d137d8011e6cf9471dec495c43431_ebcee7557daf86d8c156"
+  }
+}
