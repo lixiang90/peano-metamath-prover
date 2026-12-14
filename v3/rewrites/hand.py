@@ -11,6 +11,7 @@ from time import perf_counter
 from v3.generic.study import save
 from v3.reuse.assets import checksum, write
 from .algebra import expanded, target
+from .abstraction import solve as abstract
 from .generate import load, question
 from .normalize import solve
 from .regroup import solve as regroup
@@ -135,7 +136,19 @@ def bidirectional(q, budget, limit):
     return {"path": None, "expanded": steps, "edges": edges}
 
 
+def prefer_regroup(q, budget, limit=95):
+    """Give a symbolic portfolio the same public layout information as routing."""
+    size = sum(map(len, expanded(q.start)))
+    if 2 * size - 1 > limit:
+        return False
+    return len(q.start) == 2 * size - 1 and budget >= 3 * size
+
+
 def search(q, method, budget, limit):
+    if method == "abstract":
+        return abstract(q, budget, limit)
+    if method == "portfolio":
+        method = "regroup" if prefer_regroup(q, budget, limit) else "blend"
     if method == "regroup":
         return regroup(q, budget, limit)
     if method == "two":
@@ -223,6 +236,8 @@ if __name__ == "__main__":
         "blend",
         "counts",
         "regroup",
+        "portfolio",
+        "abstract",
     ]
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("root", type=Path)

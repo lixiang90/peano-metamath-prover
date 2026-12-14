@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>PA+ · 证明回放</title>
+<style>
+:root {color-scheme: light dark; --ink: CanvasText; --paper: Canvas;
+  --muted: color-mix(in srgb, var(--ink) 67%, var(--paper));
+  --edge: color-mix(in srgb, var(--ink) 18%, var(--paper));
+  --key: light-dark(#006557, #89e3ce);
+  --wash: color-mix(in srgb, var(--key) 14%, var(--paper));}
+body {margin:0; font: 1rem/1.55 system-ui, "Microsoft YaHei", sans-serif; background:var(--paper); color:var(--ink)}
+main {max-width:52rem; padding:clamp(1rem,5vw,3rem); margin:auto;}
+header,.row {display:flex; flex-wrap:wrap; align-items:center; gap:.7rem; justify-content:space-between}
+header {padding-bottom:1rem; border-bottom:1px solid var(--edge)}
+.brand {font-weight:500; letter-spacing:.06em}
+.verified {color:var(--key)}
+h1 {margin:1.3rem 0 .5rem; font-weight:500; font-size:clamp(1.25rem,4vw,1.9rem)}
+p {margin:.4rem 0}
+select,button {font:inherit; border:1px solid var(--edge); border-radius:.55rem; min-height:2.75rem; color:var(--ink); background:var(--paper); padding:.4rem .85rem; max-width:100%}
+button:enabled:hover, select:hover {background:var(--wash)}
+button:disabled {opacity:.45}
+button:enabled, select, input {cursor:pointer}
+output,.muted,summary {color:var(--muted); font-variant-numeric:tabular-nums}
+#proof-controls {display:grid;grid-template-columns:auto minmax(5rem,1fr) auto; gap:.85rem;align-items:center;margin:1rem 0}
+input {accent-color:var(--key);width:100%;min-height:2.75rem;margin:0}
+#identity,.formula {font-family:Cambria, "Times New Roman", serif; overflow-wrap:anywhere; font-size:clamp(1.12rem,3vw,1.45rem);line-height:1.85}
+#identity {margin-bottom:1.1rem}
+#stage {border-block:1px solid var(--edge);margin:1rem 0;padding:1rem 0}
+#stage .formula {min-height:3.8em}
+mark {background:var(--wash);color:var(--key);border-radius:.2em;box-decoration-break:clone}
+#change {margin:.5rem 0 .9rem;font-weight:500}
+#after {margin-bottom:.5rem}
+#rule {font-weight:500;color:var(--key)}
+#claim {overflow-wrap:anywhere;font-family:ui-monospace,monospace}
+summary {cursor:pointer}
+@media(max-width:420px) {#proof-controls {gap:.4rem} button {padding:.3rem .55rem}}
+</style>
+</head>
+<body>
+<main id="pa-proof-inspector">
+<header><span class="brand">PA+　/　证明回放</span><span class="verified">Metamath 已核验</span>
+<select id="case" aria-label="选择定理">
+<option value="fifth_difference">五次幂差</option>
+<option value="euclid_triple">勾股数组</option>
+<option value="sum_of_cubes">立方和的整除性</option>
+<option value="even_cyclic">循环和的偶性</option>
+<option value="cyclic_square">隐藏的完全平方</option>
+</select></header>
+<h1 id="title"></h1>
+<div id="identity"></div>
+<p class="muted" id="source"></p>
+<section id="stage" aria-label="一步改写">
+<div class="row"><span id="rule"></span><output id="position" for="step"></output></div>
+<div id="proof-controls">
+<button id="back" type="button">上一步</button>
+<input type="range" min="1" value="1" id="step" aria-label="改写步骤">
+<button id="next" type="button">下一步</button>
+</div>
+<div id="change" aria-live="polite"></div>
+<div class="muted">改写前</div>
+<div class="formula" id="before"></div>
+<div class="muted">改写后</div>
+<div class="formula" id="after"></div>
+</section>
+<details><summary>核验记录</summary><p id="claim"></p><p class="muted" id="counts"></p>
+<p class="muted">记录中的步数按公开算术律计算。每一步都展开为基础库中的等式证明，整除、偶数、平方和勾股数组的定义由证明编译器处理。</p></details>
+</main>
+<script type="application/json" id="proof-data">{"fifth_difference":{"expression":"*+ab*+ab*+ab*+ab+ab","terminal":"+*b*b*b*bb*a++++*+ab*+ab*+ab+ab**+ab*+ab+abb**+ab+ab*bb*+ab*b*bb*b*b*bb","path":[1,6,0,14,181,0,188,3,17,341,325,321,324,328,3,17,464,508,466,471,474,491,568,463,477,499,446,3,0,588,541,544,107,548,123,554,594,641],"method":"joint","conclusion":"depth_example_fifth_difference_397d51af3491816db845","expanded":58},"euclid_triple":{"expression":"+**a+a+bb*a+a+bb**+bb+ab*+bb+ab","terminal":"*+*a+a+bb+*bb*bb+*a+a+bb+*bb*bb","path":[171,164,201,211,204,165,178,186,256,172,261,213,173,227,187,168,258,176,266,186,496,416,688,646,696,656,846,806,172,162,282,402,411,520,532,522,602,680,691,523,403,163,3,807,687,537,417,409,177,17,9],"method":"abstract","conclusion":"depth_example_euclid_triple_abfa8c4df34e01f1ef9c","expanded":51},"sum_of_cubes":{"expression":"+*+ab*+ab+ab*b*bb","terminal":"*+a+bb+*a+ab*bb","path":[18,48,26,56,36,166,146,278,256,286,266,396,376,22,12,2,72,62,140,132,122,182,191,194,260,252,242,300,451,363,183,183,3,3,377,397,367,207,227,197,189,27,47,17,9],"method":"regroup","conclusion":"depth_example_sum_of_cubes_820d21cb9b96adbec5a5","expanded":45},"even_cyclic":{"expression":"++**aa*+bc+bc**bb*+ca+ca**cc*+ab+ab","terminal":"+++++*a*b*ca+*a*b*cb*a*b*cc*a*b*ab*a*a*cc*b*b*cc++++*a*b*ca+*a*b*cb*a*b*cc*a*b*ab*a*a*cc*b*b*cc","path":[68,26,76,36,226,186,378,336,386,346,536,496,688,646,696,656,846,806,30,22,12,2,14,31,34,90,110,102,92,82,91,101,94,111,114,131,160,180,172,162,171,174,240,260,270,262,252,242,251,254,271,274,291,330,340,350,342,332,322,334,410,420,412,402,414,490,492,482,494,511,521,514,570,562,571,574,591,594,611,640,650,652,642,651,661,654,720,734,751,754,771,800,811,814,881,884,563,483,483,483,83,3,3,3,3],"method":"regroup","conclusion":"depth_example_even_cyclic_bbe396eee9c4eab20377","expanded":123},"cyclic_square":{"expression":"+++**ab*ab**bc*bc**ca*ca*+**abc**abc++abc","terminal":"*+*a+bc*bc+*a+bc*bc","path":[248,256,266,486,496,12,2,80,102,92,82,91,121,114,95,170,182,172,162,171,191,175,240,250,242,261,291,320,332,322,344,334,351,335,402,424,414,431,415,482,491,511,495,591,584,574,591,575,483,323,163,3,3,3,497,537,487,339,347,187,227,37,77,29,37,17,9],"method":"regroup","conclusion":"depth_example_cyclic_square_b66dbd6f3ecd698dd990","expanded":67}}</script>
+<script>
+"use strict";
+const data=JSON.parse(document.getElementById("proof-data").textContent);
+const el=id=>document.getElementById(id);
+const titles={
+  fifth_difference:["五次幂的因式分解","x = a + b，　x⁵ = b⁵ + a · (x⁴ + x³b + x²b² + xb³ + b⁴)"],
+  euclid_triple:["自然数参数给出的勾股数组","u = a(a + 2b)，　v = 2b(a + b)，　w = u + 2b²，　u² + v² = w²"],
+  sum_of_cubes:["立方和的整除性","(a + 2b) ∣ ((a + b)³ + b³)"],
+  even_cyclic:["循环和总是偶数","2 ∣ (a²(b + c)² + b²(c + a)² + c²(a + b)²)"],
+  cyclic_square:["从展开式恢复平方根","a²b² + b²c² + c²a² + 2abc(a + b + c) = (ab + bc + ca)²"]
+};
+const owners={joint:"模型选择改写位置和方向，结合符号对齐",abstract:"符号搜索把重复子式当作辅助变量",regroup:"符号搜索按目标次序重排操作数"};
+const laws=["加法交换律","乘法交换律","加法结合律","加法结合律（反向）","乘法结合律","乘法结合律（反向）","左分配律","提取左公因子","右分配律","提取右公因子"];
+const op=(s,a,b)=>s+a+b;
+const add=(a,b)=>op("+",a,b);
+const mul=(a,b)=>op("*",a,b);
+function parse(text) {
+  let i=0;
+  const nodes=[];
+  function walk(){
+    const index=i++, symbol=text[index], n={index,symbol};
+    nodes.push(n);
+    if(symbol==="+" || symbol==="*"){n.left=walk();n.right=walk()}
+    else if(!symbol || !/^[a-p]$/.test(symbol)) throw Error("无效变量");
+    n.end=i;n.raw=text.slice(index,i);
+    return n;
+  }
+  const root=walk();
+  if(i!==text.length) throw Error("符号未读完");
+  return {root,nodes,text};
+}
+function rewrite(state, code){
+  const i=Math.floor(code/10), rule=code%10, n=state.nodes[i], a=n.left, b=n.right;
+  let s;
+  switch(rule) {
+    case 0:case 1:s=op(n.symbol,b.raw,a.raw);break;
+    case 2:case 4:s=op(n.symbol,a.left.raw,op(n.symbol,a.right.raw,b.raw));break;
+    case 3:case 5:s=op(n.symbol,op(n.symbol,a.raw,b.left.raw),b.right.raw);break;
+    case 6:s=add(mul(a.raw,b.left.raw),mul(a.raw,b.right.raw));break;
+    case 7:s=mul(a.left.raw,add(a.right.raw,b.right.raw));break;
+    case 8:s=add(mul(a.left.raw,b.raw),mul(a.right.raw,b.raw));break;
+    case 9:s=mul(add(a.left.raw,b.left.raw),a.right.raw);break;
+  }
+  return parse(state.text.slice(0,i)+s+state.text.slice(n.end));
+}
+function display(n,k=-1) {
+  const s=n.left?"("+display(n.left,k)+(n.symbol==="+"?" + ":" · ")+display(n.right,k)+")":n.symbol;
+  return n.index===k?"<mark>"+s+"</mark>":s;
+}
+let frames=[];
+function draw() {
+  const i=Number(el("step").value)-1;
+  const row=data[el("case").value], code=row.path[i], site=Math.floor(code/10);
+  const a=frames[i], b=frames[i+1];
+  el("before").innerHTML=display(a.root,site);
+  el("after").innerHTML=display(b.root,site);
+  el("rule").textContent=laws[code%10];
+  el("position").textContent=(i+1)+" / "+row.path.length;
+  el("change").textContent="局部变化　"+display(a.nodes[site])+" → "+display(b.nodes[site]);
+  el("back").disabled=i===0;
+  el("next").disabled=i+1===row.path.length;
+}
+function select() {
+  const name=el("case").value, row=data[name];
+  el("title").textContent=titles[name][0];
+  el("identity").textContent=titles[name][1];
+  el("source").textContent=owners[row.method]+"　·　"+row.path.length+" 次改写";
+  el("claim").textContent=row.conclusion;
+  el("counts").textContent="消耗 "+row.expanded+" 次展开，证明采用 "+row.path.length+" 次改写。";
+  frames=[parse(row.expression)];
+  for(const code of row.path) frames.push(rewrite(frames[frames.length-1],code));
+  if(frames[frames.length-1].text!==row.terminal) throw Error("终点不匹配");
+  el("step").max=row.path.length;el("step").value=1;draw();
+}
+el("case").addEventListener("change",select);
+el("step").addEventListener("input",draw);
+el("back").addEventListener("click",()=>{el("step").stepDown();draw()});
+el("next").addEventListener("click",()=>{el("step").stepUp();draw()});
+select();
+</script>
+</body>
+</html>
