@@ -38,6 +38,7 @@ def range_for(panel):
         "curriculum": (8, 16),
         "far": (21, 24),
         "further": (25, 28),
+        "compact": (13, 20),
     }[panel]
 
 
@@ -60,19 +61,21 @@ def make(job):
             "stress": "stretch" if len(rows) < n // 2 else "extreme",
             "hard": "curriculum",
             "frontier": "far" if len(rows) < n // 2 else "further",
+            "compact": "compact",
         }[mode]
         lo, hi = range_for(panel)
         depth = rng.randint(lo, hi)
-        limit = 56 if mode == "frontier" else 40 if mode in ("stress", "hard") else 24
+        compact = mode in ("frontier", "compact")
+        limit = 56 if compact else 40 if mode in ("stress", "hard") else 24
         plan = (
             Target(
                 depth,
                 limit,
                 8,
-                max_tokens=244 if mode == "frontier" else 224,
+                max_tokens=244 if compact else 224,
                 max_variables=31,
                 close_sides=True,
-                compact=mode == "frontier",
+                compact=compact,
             )
             if limit > 24
             else Target(depth, limit, rng.choice([5, 6, 7, 8, 8, 8]))
@@ -157,7 +160,7 @@ def generate(a):
         "verifier": checksum(a.metamath),
         "source": checksum(a.root / "warm/plan.json"),
     }
-    if a.mode == "frontier":
+    if a.mode in ("frontier", "compact"):
         plan["compact"] = True
     if (folder / "plan.json").exists() and read(folder / "plan.json") != plan:
         raise ValueError("use a new folder")
@@ -203,7 +206,7 @@ def generate(a):
 def assemble(root, out, role, previous, take=None):
     src = root / out
     plan = read(src / "plan.json")
-    restricted = plan["mode"] in ("train", "hard")
+    restricted = plan["mode"] in ("train", "hard", "compact")
     if restricted and not {"composedDev", "composedTest"} <= set(previous):
         raise ValueError("long training must also exclude long evaluation panels")
     if plan["mode"] == "hard" and not {"stressDev", "stressTest"} <= set(previous):
@@ -239,8 +242,18 @@ def assemble(root, out, role, previous, take=None):
         raise ValueError("wrong proof collection")
     data = root / "data"
     block = historical()
-    if plan["mode"] == "frontier":
+    if plan["mode"] in ("compact", "frontier"):
         from .context import excluded
+
+        if not plan.get("compact"):
+            raise ValueError("expected compact generation")
+        if restricted and not {
+            "stressDev",
+            "stressTest",
+            "frontierDev",
+            "frontierTest",
+        } <= set(previous):
+            raise ValueError("exclude all stress and frontier panels")
 
         if not {
             "bulk",
@@ -300,7 +313,7 @@ if __name__ == "__main__":
     p.add_argument("--size", type=int, default=32)
     p.add_argument(
         "--mode",
-        choices=["eval", "train", "stress", "hard", "frontier"],
+        choices=["eval", "train", "stress", "hard", "frontier", "compact"],
         default="eval",
     )
     p.add_argument("--workers", type=int, default=5)
