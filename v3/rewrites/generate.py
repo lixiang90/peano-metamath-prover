@@ -204,7 +204,7 @@ def read_shards(out):
             yield row
 
 
-def assemble(root, name, source, per_cell=None, previous=()):
+def assemble(root, name, source, per_cell=None, previous=(), *, exclude_named=False):
     data = root / "data"
     data.mkdir(parents=True, exist_ok=True)
     split = read(source / "plan.json")["split"]
@@ -212,15 +212,21 @@ def assemble(root, name, source, per_cell=None, previous=()):
         raise ValueError("use a new output and specify held-out counts")
     blocked = set()
     ids = set()
+    reserved = set()
     for tag in previous:
-        ids.update(q["id"] for q in load(data, tag))
+        for old in load(data, tag):
+            ids.add(old["id"])
+            if split != "train":
+                reserved.add(old["group"])
+    if exclude_named:
+        reserved.update(group(q["start"]) for q in load(data, "named", visible=True))
     rows, count = [], Counter()
     for row in read_shards(source):
         cell = row["kind"] + "/" + row["panel"]
         tag = row["group"]
         if row["id"] in ids or (per_cell and count[cell] >= per_cell):
             continue
-        if split != "train" and tag in blocked:
+        if split != "train" and (tag in blocked or tag in reserved):
             continue
         rows.append(row)
         count[cell] += 1

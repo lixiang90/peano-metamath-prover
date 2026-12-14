@@ -1,0 +1,237 @@
+{
+  "cases": {
+    "n": 20,
+    "split": "illustrations",
+    "labels": [
+      "square_of_sum",
+      "binomial_cube",
+      "binomial_fourth",
+      "trinomial_square",
+      "trinomial_cube",
+      "parallelogram",
+      "dot_product",
+      "euclid_triple",
+      "germain",
+      "cubic_difference",
+      "fifth_difference",
+      "sixth_difference",
+      "cyclotomic",
+      "sum_of_cubes",
+      "sum_of_fifths",
+      "even_cyclic",
+      "even_square",
+      "hidden_square",
+      "cyclic_square",
+      "hidden_fourth"
+    ],
+    "public": "9ef0344f2af976f2faf36ab0dfa7fa44ddb3d4c1cbd1ee13eb03924744ad70da",
+    "overlap": {
+      "dev": {
+        "same_group": [],
+        "same_problem": []
+      },
+      "test": {
+        "same_group": [],
+        "same_problem": []
+      },
+      "flatDev": {
+        "same_group": [],
+        "same_problem": []
+      },
+      "flatTest": {
+        "same_group": [],
+        "same_problem": []
+      },
+      "raw": {
+        "same_group": [
+          "square_of_sum",
+          "binomial_cube",
+          "trinomial_square",
+          "parallelogram",
+          "euclid_triple",
+          "cubic_difference",
+          "even_square",
+          "hidden_square",
+          "cyclic_square"
+        ],
+        "same_problem": []
+      },
+      "broad": {
+        "same_group": [
+          "euclid_triple"
+        ],
+        "same_problem": []
+      },
+      "dense": {
+        "same_group": [
+          "binomial_cube",
+          "parallelogram",
+          "cubic_difference",
+          "even_square",
+          "hidden_square",
+          "cyclic_square"
+        ],
+        "same_problem": []
+      }
+    },
+    "skipped": []
+  },
+  "runs": {
+    "cutCases": {
+      "plan": {
+        "split": "named",
+        "methods": [
+          "cut",
+          "peel",
+          "left",
+          "factor",
+          "stage"
+        ],
+        "budget": 256,
+        "limit": 95,
+        "workers": 6,
+        "seconds": 0.4415521000046283,
+        "public": "9ef0344f2af976f2faf36ab0dfa7fa44ddb3d4c1cbd1ee13eb03924744ad70da",
+        "predictions": "ba00b7fcca22ca7d0b4d175ae580cd6d9033a33760241acf97e52938a9f387d4"
+      },
+      "verified": {
+        "sha256": "8e013ad285d2ecce5d27dc7fb76d51f9adff955e63d1e5d66bd5d35756044b3d",
+        "log": "52719719f419269d4dcf865a6d8a91844e7f1a5231cf86eb76eecca0925ac995",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed",
+        "programs": "994014f234756f777561facc3cb4e517a3603aec21926e176200345cae700663",
+        "proofs": 63,
+        "hits": {
+          "cut": 14,
+          "peel": 16,
+          "left": 16,
+          "factor": 15,
+          "stage": 17
+        },
+        "n": 20,
+        "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+        "outcomes": "3c1abbc4708ab4ce110ea17d0606bad8954f68f76c87fc794dbc18896b169a1b",
+        "plan": "133d7311e0acd74c331cd85a2a0143b0362b23bd107779df675ce09fa1e44c40"
+      },
+      "lengths": {
+        "square_of_sum": {
+          "cut": 10,
+          "peel": 6,
+          "left": 6,
+          "factor": 6,
+          "stage": 8
+        },
+        "binomial_cube": {
+          "cut": 45,
+          "peel": 34,
+          "left": 34,
+          "factor": 34,
+          "stage": 38
+        },
+        "binomial_fourth": {
+          "peel": 130,
+          "left": 130,
+          "stage": 133
+        },
+        "trinomial_square": {
+          "cut": 34,
+          "peel": 33,
+          "left": 33,
+          "factor": 38,
+          "stage": 42
+        },
+        "trinomial_cube": {},
+        "parallelogram": {
+          "cut": 31,
+          "peel": 26,
+          "left": 26,
+          "factor": 28,
+          "stage": 28
+        },
+        "dot_product": {
+          "cut": 55,
+          "peel": 54,
+          "left": 54,
+          "factor": 49,
+          "stage": 49
+        },
+        "euclid_triple": {
+          "cut": 102,
+          "peel": 50,
+          "left": 50,
+          "stage": 93
+        },
+        "germain": {
+          "peel": 114,
+          "left": 118
+        },
+        "cubic_difference": {
+          "cut": 32,
+          "peel": 30,
+          "left": 30,
+          "factor": 18,
+          "stage": 18
+        },
+        "fifth_difference": {
+          "factor": 56,
+          "stage": 56
+        },
+        "sixth_difference": {
+          "factor": 34,
+          "stage": 36
+        },
+        "cyclotomic": {
+          "cut": 80,
+          "peel": 58,
+          "left": 54,
+          "factor": 86,
+          "stage": 70
+        },
+        "sum_of_cubes": {
+          "cut": 23,
+          "peel": 26,
+          "left": 26,
+          "factor": 29,
+          "stage": 26
+        },
+        "sum_of_fifths": {},
+        "even_cyclic": {
+          "cut": 125,
+          "peel": 120,
+          "left": 122,
+          "factor": 128,
+          "stage": 127
+        },
+        "even_square": {
+          "cut": 15,
+          "peel": 9,
+          "left": 9,
+          "factor": 15,
+          "stage": 9
+        },
+        "hidden_square": {
+          "cut": 12,
+          "peel": 8,
+          "left": 8,
+          "factor": 8,
+          "stage": 8
+        },
+        "cyclic_square": {
+          "cut": 55,
+          "peel": 70,
+          "left": 70,
+          "factor": 60,
+          "stage": 71
+        },
+        "hidden_fourth": {
+          "cut": 69,
+          "peel": 92,
+          "left": 92,
+          "factor": 68,
+          "stage": 96
+        }
+      }
+    }
+  }
+}

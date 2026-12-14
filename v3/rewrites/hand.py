@@ -12,6 +12,7 @@ from v3.generic.study import save
 from v3.reuse.assets import checksum, write
 from .algebra import expanded, target
 from .abstraction import solve as abstract
+from .cut import ORDERS, solve as cut
 from .generate import load, question
 from .normalize import solve
 from .regroup import solve as regroup
@@ -145,6 +146,8 @@ def prefer_regroup(q, budget, limit=95):
 
 
 def search(q, method, budget, limit):
+    if method in ORDERS:
+        return cut(q, budget, limit, method)
     if method == "abstract":
         return abstract(q, budget, limit)
     if method == "portfolio":
@@ -238,6 +241,7 @@ if __name__ == "__main__":
         "regroup",
         "portfolio",
         "abstract",
+        *ORDERS,
     ]
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("root", type=Path)

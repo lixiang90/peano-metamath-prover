@@ -1,0 +1,197 @@
+{
+  "splits": {
+    "distantTrain": {
+      "manifest": "214f36281f6d582c5aa2c2d405c43c177a80fbcaf30ffa2529497a1a2e17d9ef",
+      "split": "train",
+      "n": 81920,
+      "groups": 81831,
+      "previous": [
+        "raw",
+        "broad",
+        "dense"
+      ],
+      "cells": {
+        "equal/large": 10240,
+        "divides/large": 10240,
+        "even/large": 10240,
+        "square/large": 10240,
+        "equal/fork": 10240,
+        "divides/fork": 10240,
+        "even/fork": 10240,
+        "square/fork": 10240
+      },
+      "rewrites": 2704314,
+      "lengths": {
+        "37": 5237,
+        "24": 2745,
+        "28": 4021,
+        "33": 6044,
+        "32": 5506,
+        "35": 6332,
+        "36": 6126,
+        "38": 4795,
+        "30": 4805,
+        "34": 6279,
+        "31": 5262,
+        "27": 3558,
+        "42": 1081,
+        "29": 4398,
+        "26": 3261,
+        "39": 3691,
+        "25": 2915,
+        "40": 3046,
+        "41": 1509,
+        "43": 774,
+        "44": 414,
+        "45": 84,
+        "46": 37
+      },
+      "sha256": "556ab08fc5c7e7b6ba3ca8a3ad5288212ec2234df587d21ba3f4518981f80efa",
+      "generation": {
+        "draws": 147645,
+        "length": 2704314,
+        "large": 40960,
+        "fork": 40960
+      }
+    },
+    "distantDev": {
+      "manifest": "b4cb4c7864e864c35594a21dbb27b3028af277690398140c311978c5020a7357",
+      "split": "dev",
+      "n": 512,
+      "groups": 512,
+      "previous": [
+        "dev",
+        "flatDev"
+      ],
+      "cells": {
+        "equal/large": 64,
+        "divides/large": 64,
+        "even/large": 64,
+        "square/large": 64,
+        "equal/fork": 64,
+        "divides/fork": 64,
+        "even/fork": 64,
+        "square/fork": 64
+      },
+      "rewrites": 16907,
+      "lengths": {
+        "26": 24,
+        "40": 23,
+        "25": 15,
+        "35": 31,
+        "34": 39,
+        "41": 8,
+        "37": 40,
+        "28": 29,
+        "33": 33,
+        "30": 40,
+        "39": 31,
+        "38": 25,
+        "36": 30,
+        "31": 25,
+        "44": 4,
+        "32": 40,
+        "24": 20,
+        "29": 23,
+        "27": 20,
+        "43": 7,
+        "42": 5
+      },
+      "sha256": "fa4af7e6bda3449cb2108e222d18ad8818cb74cc6adc405bc50479aa142b3266",
+      "public": "453c6f40e48323950053cc8246ac9ea8c12dc2cbc04771d554b19c618103929c",
+      "generation": {
+        "draws": 8998,
+        "length": 21082,
+        "large": 320,
+        "fork": 320
+      }
+    },
+    "distantTest": {
+      "manifest": "13f2fb7f6ac1b4207bc060541533a3cf986abee635bb1c16ee34d429416a8503",
+      "split": "test",
+      "n": 1024,
+      "groups": 1024,
+      "previous": [
+        "test",
+        "flatTest"
+      ],
+      "cells": {
+        "equal/large": 128,
+        "divides/large": 128,
+        "even/large": 128,
+        "square/large": 128,
+        "equal/fork": 128,
+        "divides/fork": 128,
+        "even/fork": 128,
+        "square/fork": 128
+      },
+      "rewrites": 33992,
+      "lengths": {
+        "29": 60,
+        "32": 67,
+        "28": 44,
+        "25": 41,
+        "40": 42,
+        "36": 88,
+        "31": 56,
+        "34": 87,
+        "27": 48,
+        "33": 78,
+        "30": 55,
+        "26": 39,
+        "39": 33,
+        "35": 77,
+        "38": 66,
+        "37": 58,
+        "41": 26,
+        "43": 12,
+        "24": 24,
+        "42": 16,
+        "44": 6,
+        "45": 1
+      },
+      "sha256": "ac8252b47eec8bc87cdcf06abd71fc7e9fbf942b0ad510430b8361a0d3d7a1aa",
+      "public": "18328a829ab46f2efb3536b8cd4cce0edce0b4fe6e039e0f01706fb69b35d526",
+      "generation": {
+        "draws": 18105,
+        "length": 42467,
+        "large": 640,
+        "fork": 640
+      }
+    }
+  },
+  "certificates": {
+    "distantDev": {
+      "sha256": "dca33071bc50caf349ffb9e60ab9a5bd1fcaf403176e21b000bbb177ba5ac202",
+      "log": "14bcf2d330b266e83b6111b3d9b67361f814328d89b1cbf0b6043e5c332c1a7e",
+      "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+      "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+      "verification": "passed",
+      "programs": "0d8f06b5ef8d7d0cdf4ebdcac93a6df89f2b2c8abf838ac8e89a766accd94e5f",
+      "proofs": 512,
+      "hits": {
+        "reference": 512
+      },
+      "n": 512,
+      "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+      "outcomes": "b657f6e9c7fa4cd45292ad392913d654e5ff4464206ab0b93d4c75bc834bc49f",
+      "plan": "a066bd744f806598a0f0d8afe3222d0c84ae71cac10834c681e75d1dc31b2aa4"
+    },
+    "distantTest": {
+      "sha256": "fdcc21de2dc8371b0b9682eb7d296e2b4b10380c9229f43de9ee749df0ef4ab1",
+      "log": "6d1f0a3cd3d86b66a74b49964933a25e82f19673f70ff4a9d5e258d1bb4012d5",
+      "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+      "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+      "verification": "passed",
+      "programs": "95987cb23797ae7648be0dee03dc9be8ce65b6d2dc0cc508580618e7cc2bfd24",
+      "proofs": 1024,
+      "hits": {
+        "reference": 1024
+      },
+      "n": 1024,
+      "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+      "outcomes": "ce9a0c501d3114afd6b17a823cc33c85435c1cd89037f76fb7c5127d12ac5609",
+      "plan": "7fafee785e333c0ed5b98e331da7a8c5b950da89e96b1c5f254f29cee6cab12a"
+    }
+  }
+}

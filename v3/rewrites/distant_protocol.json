@@ -1,0 +1,35 @@
+{
+  "role": "supplementary",
+  "question": "Can the solver complete longer walks, including paired independent transformations, when full expansion exceeds the working size?",
+  "generator": "v3.rewrites.distant",
+  "development": "distantDev",
+  "held_out": "distantTest",
+  "development_public": "453c6f40e48323950053cc8246ac9ea8c12dc2cbc04771d554b19c618103929c",
+  "held_out_public": "18328a829ab46f2efb3536b8cd4cce0edce0b4fe6e039e0f01706fb69b35d526",
+  "panels": [
+    "large",
+    "fork"
+  ],
+  "kinds": [
+    "equal",
+    "divides",
+    "even",
+    "square"
+  ],
+  "minimum_reference_moves": 24,
+  "minimum_expanded_size": 97,
+  "development_per_cell": 64,
+  "test_per_cell": 128,
+  "limit": 95,
+  "budget": 64,
+  "selection": "development_only",
+  "prior": {
+    "checkpoint": "broadB/last",
+    "sha256": "5b64aa3366baf3339f453469844c4b75c955274f3e7bb1824a606aefb5e518b6",
+    "method": "first"
+  },
+  "bootstrap_seed": 2026121431,
+  "bootstrap_replicates": 10000,
+  "cluster": "seed",
+  "score": "verified_metamath_solutions"
+}

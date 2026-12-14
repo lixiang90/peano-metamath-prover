@@ -76,6 +76,6 @@ if __name__ == "__main__":
     p.add_argument("out", type=Path)
     p.add_argument("--runs", nargs="+", required=True)
     p.add_argument("--models", nargs="*", default=[])
-    p.add_argument("--split", default="dev", choices=["dev", "flatDev"])
+    p.add_argument("--split", default="dev", choices=["dev", "flatDev", "distantDev"])
     a = p.parse_args()
     report(a.root, a.out, a.runs, a.models, a.split)
