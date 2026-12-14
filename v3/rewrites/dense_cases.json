@@ -1,0 +1,734 @@
+{
+  "cases": {
+    "n": 20,
+    "split": "illustrations",
+    "labels": [
+      "square_of_sum",
+      "binomial_cube",
+      "binomial_fourth",
+      "trinomial_square",
+      "trinomial_cube",
+      "parallelogram",
+      "dot_product",
+      "euclid_triple",
+      "germain",
+      "cubic_difference",
+      "fifth_difference",
+      "sixth_difference",
+      "cyclotomic",
+      "sum_of_cubes",
+      "sum_of_fifths",
+      "even_cyclic",
+      "even_square",
+      "hidden_square",
+      "cyclic_square",
+      "hidden_fourth"
+    ],
+    "public": "9ef0344f2af976f2faf36ab0dfa7fa44ddb3d4c1cbd1ee13eb03924744ad70da",
+    "overlap": {
+      "dev": {
+        "same_group": [],
+        "same_problem": []
+      },
+      "test": {
+        "same_group": [],
+        "same_problem": []
+      },
+      "flatDev": {
+        "same_group": [],
+        "same_problem": []
+      },
+      "flatTest": {
+        "same_group": [],
+        "same_problem": []
+      },
+      "raw": {
+        "same_group": [
+          "square_of_sum",
+          "binomial_cube",
+          "trinomial_square",
+          "parallelogram",
+          "euclid_triple",
+          "cubic_difference",
+          "even_square",
+          "hidden_square",
+          "cyclic_square"
+        ],
+        "same_problem": []
+      },
+      "broad": {
+        "same_group": [
+          "euclid_triple"
+        ],
+        "same_problem": []
+      },
+      "dense": {
+        "same_group": [
+          "binomial_cube",
+          "parallelogram",
+          "cubic_difference",
+          "even_square",
+          "hidden_square",
+          "cyclic_square"
+        ],
+        "same_problem": []
+      }
+    },
+    "skipped": []
+  },
+  "runs": {
+    "classic5": {
+      "plan": {
+        "split": "named",
+        "methods": [
+          "greedy",
+          "first",
+          "deeper",
+          "joint",
+          "guide"
+        ],
+        "budget": 256,
+        "limit": 95,
+        "strategies": {
+          "greedy": {
+            "width": 1,
+            "length": 0.72,
+            "value": 0.0,
+            "align": 0.0,
+            "match": 0.0,
+            "policy": 1.0,
+            "path": 0.0,
+            "cost": 0.0,
+            "relative": 0.0,
+            "reverse_every": 0
+          },
+          "first": {
+            "width": 24,
+            "length": 0.0,
+            "value": 0.0,
+            "align": 0.0,
+            "match": 0.0,
+            "policy": 1.0,
+            "path": 0.0,
+            "cost": 0.0,
+            "relative": 1.0,
+            "reverse_every": 0
+          },
+          "deeper": {
+            "width": 24,
+            "length": 1.0,
+            "value": 0.6,
+            "align": 0.0,
+            "match": 0.0,
+            "policy": 1.0,
+            "path": 0.0,
+            "cost": 0.0,
+            "relative": 0.0,
+            "reverse_every": 0
+          },
+          "joint": {
+            "width": 24,
+            "length": 0.72,
+            "value": 0.0,
+            "align": 0.6,
+            "match": 0.15,
+            "policy": 1,
+            "path": 0.3,
+            "cost": 0.06,
+            "relative": 0.0,
+            "reverse_every": 0
+          },
+          "guide": {
+            "width": 24,
+            "length": 0.68,
+            "value": 0.4,
+            "align": 0.28,
+            "match": 0.05,
+            "policy": 1,
+            "path": 0.15,
+            "cost": 0.04,
+            "relative": 0.0,
+            "reverse_every": 0
+          }
+        },
+        "batch": 256,
+        "weights": "d10dca74b8fe68f5f1c270bc3a4c52119e315e544435f3a69770528ebaee6868",
+        "seconds": 11.553790900012245,
+        "calls": 256,
+        "nodes": 19556,
+        "public": "9ef0344f2af976f2faf36ab0dfa7fa44ddb3d4c1cbd1ee13eb03924744ad70da",
+        "predictions": "570efd6e2fb288ebbfecfae265e5e783bb006b73c0e778f28261ee8343c59189"
+      },
+      "verified": {
+        "sha256": "94a2778e607a094c57522cc0d6a1fe904c50250aa13f06c2a7e53f9305ce1d46",
+        "log": "626c18732651663ae917407128615f8a7f9a551f3531cd92888058dae4f40dac",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed",
+        "programs": "30edc94db9fe7e1c6537d4ddc9b54edc243a4eacda5f696f44ce33042c4071ed",
+        "proofs": 26,
+        "hits": {
+          "greedy": 6,
+          "first": 6,
+          "deeper": 6,
+          "joint": 7,
+          "guide": 6
+        },
+        "n": 20,
+        "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+        "outcomes": "1aa59a8c40c4059a9c60dd9dd3f95c77a01b1c50bbc7ca9a4efbbe7a2110ea41",
+        "plan": "ab92e67a604f7ec765b0831fca7b63879cac0dc3d83c67c0e8dfdb345af2f68d"
+      },
+      "lengths": {
+        "square_of_sum": {
+          "greedy": 6,
+          "first": 6,
+          "deeper": 6,
+          "joint": 6,
+          "guide": 6
+        },
+        "binomial_cube": {
+          "greedy": 100,
+          "first": 47,
+          "joint": 41,
+          "guide": 38
+        },
+        "binomial_fourth": {},
+        "trinomial_square": {
+          "greedy": 83,
+          "first": 89,
+          "joint": 37,
+          "guide": 36
+        },
+        "trinomial_cube": {},
+        "parallelogram": {
+          "greedy": 65,
+          "first": 71,
+          "deeper": 40
+        },
+        "dot_product": {},
+        "euclid_triple": {},
+        "germain": {},
+        "cubic_difference": {
+          "greedy": 221,
+          "first": 23,
+          "deeper": 23,
+          "joint": 16,
+          "guide": 16
+        },
+        "fifth_difference": {
+          "joint": 65
+        },
+        "sixth_difference": {},
+        "cyclotomic": {},
+        "sum_of_cubes": {
+          "first": 248,
+          "deeper": 20
+        },
+        "sum_of_fifths": {},
+        "even_cyclic": {},
+        "even_square": {
+          "greedy": 66,
+          "deeper": 18,
+          "joint": 13,
+          "guide": 14
+        },
+        "hidden_square": {
+          "deeper": 13,
+          "joint": 13,
+          "guide": 13
+        },
+        "cyclic_square": {},
+        "hidden_fourth": {}
+      }
+    },
+    "bidCases3e": {
+      "plan": {
+        "split": "named",
+        "methods": [
+          "meet",
+          "bridge",
+          "cross",
+          "third",
+          "meetDeep"
+        ],
+        "budget": 256,
+        "limit": 95,
+        "strategies": {
+          "meet": {
+            "width": 24,
+            "length": 0.0,
+            "value": 0.0,
+            "align": 0.0,
+            "match": 0.0,
+            "policy": 1.0,
+            "path": 0.0,
+            "cost": 0.0,
+            "relative": 1.0,
+            "reverse_every": 2
+          },
+          "bridge": {
+            "width": 24,
+            "length": 0.72,
+            "value": 0.0,
+            "align": 0.6,
+            "match": 0.15,
+            "policy": 1,
+            "path": 0.3,
+            "cost": 0.06,
+            "relative": 0.0,
+            "reverse_every": 2
+          },
+          "cross": {
+            "width": 24,
+            "length": 0.68,
+            "value": 0.4,
+            "align": 0.28,
+            "match": 0.05,
+            "policy": 1,
+            "path": 0.15,
+            "cost": 0.04,
+            "relative": 0.0,
+            "reverse_every": 2
+          },
+          "third": {
+            "width": 24,
+            "length": 0.0,
+            "value": 0.0,
+            "align": 0.0,
+            "match": 0.0,
+            "policy": 1.0,
+            "path": 0.0,
+            "cost": 0.0,
+            "relative": 1.0,
+            "reverse_every": 3
+          },
+          "meetDeep": {
+            "width": 24,
+            "length": 1.0,
+            "value": 0.6,
+            "align": 0.0,
+            "match": 0.0,
+            "policy": 1.0,
+            "path": 0.0,
+            "cost": 0.0,
+            "relative": 0.0,
+            "reverse_every": 2
+          }
+        },
+        "batch": 256,
+        "weights": "da9731122e524876e0ec0c6953927defd9ff8771fff5185c5e1467560b79e872",
+        "seconds": 12.118932000012137,
+        "calls": 256,
+        "nodes": 19948,
+        "public": "9ef0344f2af976f2faf36ab0dfa7fa44ddb3d4c1cbd1ee13eb03924744ad70da",
+        "predictions": "19b38658fc0860d4c901674160731bb99e8d9419b0b1ee384726a2f06f4ca5da"
+      },
+      "verified": {
+        "sha256": "b212a6dbcc81fbce124d434899dd75539ef196644fcfb3b8f46e33e56d6fcbd3",
+        "log": "98d8d4aaac590d5bfe1fb5e0cb8466762a4ae7001f7c5a5aedb31c412ba8a86f",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed",
+        "programs": "070608769fe0bb7d72a654c7d2fc7e2c064f1b8a9a8a0ec8c9661e356078eb6d",
+        "proofs": 20,
+        "hits": {
+          "meet": 5,
+          "bridge": 6,
+          "cross": 6,
+          "third": 4,
+          "meetDeep": 6
+        },
+        "n": 20,
+        "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+        "outcomes": "01bfe397ee4d820cb856492a001f3f55462e66941d3dc3df2f139a46bcfe6c8e",
+        "plan": "c6bebc5974eda19c9eab90b5f7d23e411815c6513e49829adb0a30a9f1639e2c"
+      },
+      "lengths": {
+        "square_of_sum": {
+          "meet": 6,
+          "bridge": 6,
+          "cross": 6,
+          "third": 6,
+          "meetDeep": 6
+        },
+        "binomial_cube": {},
+        "binomial_fourth": {},
+        "trinomial_square": {},
+        "trinomial_cube": {},
+        "parallelogram": {
+          "meet": 89,
+          "cross": 27,
+          "meetDeep": 26
+        },
+        "dot_product": {},
+        "euclid_triple": {},
+        "germain": {},
+        "cubic_difference": {
+          "meet": 35,
+          "bridge": 13,
+          "cross": 14,
+          "third": 35,
+          "meetDeep": 15
+        },
+        "fifth_difference": {
+          "bridge": 38
+        },
+        "sixth_difference": {},
+        "cyclotomic": {},
+        "sum_of_cubes": {
+          "meet": 39,
+          "bridge": 19,
+          "cross": 20,
+          "third": 113,
+          "meetDeep": 16
+        },
+        "sum_of_fifths": {},
+        "even_cyclic": {},
+        "even_square": {
+          "bridge": 14,
+          "cross": 14,
+          "meetDeep": 17
+        },
+        "hidden_square": {
+          "meet": 20,
+          "bridge": 11,
+          "cross": 15,
+          "third": 20,
+          "meetDeep": 14
+        },
+        "cyclic_square": {},
+        "hidden_fourth": {}
+      }
+    },
+    "bidCases4": {
+      "plan": {
+        "split": "named",
+        "methods": [
+          "meet",
+          "bridge",
+          "cross",
+          "third",
+          "meetDeep"
+        ],
+        "budget": 256,
+        "limit": 95,
+        "strategies": {
+          "meet": {
+            "width": 24,
+            "length": 0.0,
+            "value": 0.0,
+            "align": 0.0,
+            "match": 0.0,
+            "policy": 1.0,
+            "path": 0.0,
+            "cost": 0.0,
+            "relative": 1.0,
+            "reverse_every": 2
+          },
+          "bridge": {
+            "width": 24,
+            "length": 0.72,
+            "value": 0.0,
+            "align": 0.6,
+            "match": 0.15,
+            "policy": 1,
+            "path": 0.3,
+            "cost": 0.06,
+            "relative": 0.0,
+            "reverse_every": 2
+          },
+          "cross": {
+            "width": 24,
+            "length": 0.68,
+            "value": 0.4,
+            "align": 0.28,
+            "match": 0.05,
+            "policy": 1,
+            "path": 0.15,
+            "cost": 0.04,
+            "relative": 0.0,
+            "reverse_every": 2
+          },
+          "third": {
+            "width": 24,
+            "length": 0.0,
+            "value": 0.0,
+            "align": 0.0,
+            "match": 0.0,
+            "policy": 1.0,
+            "path": 0.0,
+            "cost": 0.0,
+            "relative": 1.0,
+            "reverse_every": 3
+          },
+          "meetDeep": {
+            "width": 24,
+            "length": 1.0,
+            "value": 0.6,
+            "align": 0.0,
+            "match": 0.0,
+            "policy": 1.0,
+            "path": 0.0,
+            "cost": 0.0,
+            "relative": 0.0,
+            "reverse_every": 2
+          }
+        },
+        "batch": 256,
+        "weights": "5b64aa3366baf3339f453469844c4b75c955274f3e7bb1824a606aefb5e518b6",
+        "seconds": 12.143964000002597,
+        "calls": 256,
+        "nodes": 19104,
+        "public": "9ef0344f2af976f2faf36ab0dfa7fa44ddb3d4c1cbd1ee13eb03924744ad70da",
+        "predictions": "22fa47af062a654350c4939fcf5e7bc8f00f2d6af75adc4ea5d82113edbff286"
+      },
+      "verified": {
+        "sha256": "577e52adf7ce74ebbfd1e6663357bc230bbba83d781dcfd551c6e4fa17bcb768",
+        "log": "4664ddc5667d1277f8948d0fdbf75cc7a5110a481ee2ef07fda03dbd35a9af35",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed",
+        "programs": "e7181a9c4e2948fb42214a093d75c35b2f450aec8dd79d642d469b263b826b31",
+        "proofs": 24,
+        "hits": {
+          "meet": 6,
+          "bridge": 6,
+          "cross": 5,
+          "third": 7,
+          "meetDeep": 6
+        },
+        "n": 20,
+        "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+        "outcomes": "a2d0951989ef00d6219e9f61febca8dfb57eff2f42c0f1c24853a049ec3250ab",
+        "plan": "80cb673c18117005a0750f059685911c9afc955f4f789512a6e55a4c7f40cf22"
+      },
+      "lengths": {
+        "square_of_sum": {
+          "meet": 8,
+          "bridge": 8,
+          "cross": 6,
+          "third": 6,
+          "meetDeep": 8
+        },
+        "binomial_cube": {
+          "bridge": 39,
+          "third": 132
+        },
+        "binomial_fourth": {},
+        "trinomial_square": {},
+        "trinomial_cube": {},
+        "parallelogram": {
+          "meet": 60,
+          "third": 60,
+          "meetDeep": 26
+        },
+        "dot_product": {},
+        "euclid_triple": {},
+        "germain": {},
+        "cubic_difference": {
+          "meet": 18,
+          "bridge": 16,
+          "cross": 16,
+          "third": 18,
+          "meetDeep": 15
+        },
+        "fifth_difference": {},
+        "sixth_difference": {},
+        "cyclotomic": {},
+        "sum_of_cubes": {
+          "meet": 23,
+          "bridge": 19,
+          "cross": 19,
+          "third": 23,
+          "meetDeep": 15
+        },
+        "sum_of_fifths": {},
+        "even_cyclic": {},
+        "even_square": {
+          "meet": 36,
+          "bridge": 11,
+          "cross": 11,
+          "third": 36,
+          "meetDeep": 19
+        },
+        "hidden_square": {
+          "meet": 13,
+          "bridge": 10,
+          "cross": 10,
+          "third": 24,
+          "meetDeep": 14
+        },
+        "cyclic_square": {},
+        "hidden_fourth": {}
+      }
+    },
+    "bidCases5": {
+      "plan": {
+        "split": "named",
+        "methods": [
+          "meet",
+          "bridge",
+          "cross",
+          "third",
+          "meetDeep"
+        ],
+        "budget": 256,
+        "limit": 95,
+        "strategies": {
+          "meet": {
+            "width": 24,
+            "length": 0.0,
+            "value": 0.0,
+            "align": 0.0,
+            "match": 0.0,
+            "policy": 1.0,
+            "path": 0.0,
+            "cost": 0.0,
+            "relative": 1.0,
+            "reverse_every": 2
+          },
+          "bridge": {
+            "width": 24,
+            "length": 0.72,
+            "value": 0.0,
+            "align": 0.6,
+            "match": 0.15,
+            "policy": 1,
+            "path": 0.3,
+            "cost": 0.06,
+            "relative": 0.0,
+            "reverse_every": 2
+          },
+          "cross": {
+            "width": 24,
+            "length": 0.68,
+            "value": 0.4,
+            "align": 0.28,
+            "match": 0.05,
+            "policy": 1,
+            "path": 0.15,
+            "cost": 0.04,
+            "relative": 0.0,
+            "reverse_every": 2
+          },
+          "third": {
+            "width": 24,
+            "length": 0.0,
+            "value": 0.0,
+            "align": 0.0,
+            "match": 0.0,
+            "policy": 1.0,
+            "path": 0.0,
+            "cost": 0.0,
+            "relative": 1.0,
+            "reverse_every": 3
+          },
+          "meetDeep": {
+            "width": 24,
+            "length": 1.0,
+            "value": 0.6,
+            "align": 0.0,
+            "match": 0.0,
+            "policy": 1.0,
+            "path": 0.0,
+            "cost": 0.0,
+            "relative": 0.0,
+            "reverse_every": 2
+          }
+        },
+        "batch": 256,
+        "weights": "d10dca74b8fe68f5f1c270bc3a4c52119e315e544435f3a69770528ebaee6868",
+        "seconds": 14.974336500003119,
+        "calls": 256,
+        "nodes": 18879,
+        "public": "9ef0344f2af976f2faf36ab0dfa7fa44ddb3d4c1cbd1ee13eb03924744ad70da",
+        "predictions": "517a4f4dbd5c12a617414cc39ff3862691667b2d583781db1bb5f7f9e433fc19"
+      },
+      "verified": {
+        "sha256": "e16a04079a49d91784a9af7b75b178d7a4dc3294093ed645f6756b1dbbd33be8",
+        "log": "046443f1a644802d06e4ee222282d8070347c63372c126195f146f312a41c270",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed",
+        "programs": "174b5cea795d1f72bfc08a601c36437a4a95bbfc9b0fe4f95301a81d9ae6d141",
+        "proofs": 24,
+        "hits": {
+          "meet": 7,
+          "bridge": 7,
+          "cross": 7,
+          "third": 7,
+          "meetDeep": 6
+        },
+        "n": 20,
+        "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+        "outcomes": "e536e660d6f1e39e311ce5530b41f091af1ae53ca04a85235f2d2ee842b3f1c0",
+        "plan": "7e3f7b3c48c30a51d110881e3c268364803bd4e527d77e4b0b76c5a01cce2e33"
+      },
+      "lengths": {
+        "square_of_sum": {
+          "meet": 7,
+          "bridge": 7,
+          "cross": 7,
+          "third": 7,
+          "meetDeep": 7
+        },
+        "binomial_cube": {
+          "meet": 47,
+          "bridge": 42,
+          "cross": 37,
+          "third": 47
+        },
+        "binomial_fourth": {},
+        "trinomial_square": {
+          "meet": 89,
+          "bridge": 37,
+          "cross": 36,
+          "third": 89
+        },
+        "trinomial_cube": {},
+        "parallelogram": {
+          "meet": 59,
+          "third": 71,
+          "meetDeep": 21
+        },
+        "dot_product": {},
+        "euclid_triple": {},
+        "germain": {},
+        "cubic_difference": {
+          "meet": 20,
+          "bridge": 16,
+          "cross": 16,
+          "third": 20,
+          "meetDeep": 13
+        },
+        "fifth_difference": {},
+        "sixth_difference": {},
+        "cyclotomic": {},
+        "sum_of_cubes": {
+          "meet": 34,
+          "bridge": 23,
+          "cross": 23,
+          "third": 34,
+          "meetDeep": 30
+        },
+        "sum_of_fifths": {},
+        "even_cyclic": {},
+        "even_square": {
+          "bridge": 13,
+          "cross": 13,
+          "meetDeep": 18
+        },
+        "hidden_square": {
+          "meet": 14,
+          "bridge": 10,
+          "cross": 15,
+          "third": 14,
+          "meetDeep": 14
+        },
+        "cyclic_square": {},
+        "hidden_fourth": {}
+      }
+    }
+  }
+}

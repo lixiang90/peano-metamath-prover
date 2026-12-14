@@ -118,10 +118,28 @@ def train(a):
     for tag in a.extra:
         training.extend(tensors(a.root, tag, "train", device))
     dev = tensors(a.root, "monitor", "dev", device)
-    cfg = Config(a.width, a.heads, a.layers, a.dropout, positional=a.positional)
+    cfg = Config(
+        a.width,
+        a.heads,
+        a.layers,
+        a.dropout,
+        positional=a.positional,
+        children=a.children,
+    )
     model = Policy(cfg).to(device)
     if a.initial:
-        model.load_state_dict(load_policy(a.initial, device).state_dict())
+        parent = load_policy(a.initial, device)
+        if a.children and not parent.config.children:
+            missing, unexpected = model.load_state_dict(
+                parent.state_dict(), strict=False
+            )
+            if unexpected or set(missing) != {
+                "operands." + k for k in model.operands.state_dict()
+            }:
+                raise ValueError("only the operand messages may be new")
+        else:
+            model.load_state_dict(parent.state_dict())
+        del parent
     out = a.root / "models" / a.name
     out.mkdir(parents=True, exist_ok=False)
     updates = a.updates
@@ -231,6 +249,7 @@ if __name__ == "__main__":
         "--mix", action="store_true", help="permute variable tokens per batch"
     )
     p.add_argument("--positional", action="store_true")
+    p.add_argument("--children", action="store_true")
     p.add_argument("--device", default="cuda")
     a = p.parse_args()
     if min(a.every, a.batch, a.updates) < 1 or a.width % a.heads:

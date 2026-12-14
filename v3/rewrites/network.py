@@ -26,6 +26,42 @@ class Config:
     dropout: float = 0.10
     mlp: int = 3
     positional: bool = False
+    children: bool = False
+
+
+def branches(x):
+    """Locate both children using prefix subtree lengths, ignoring separators."""
+    marker, spans = x[:, :, 0], x[:, :, 2]
+    internal = (marker == TOKENS["+"]) | (marker == TOKENS["*"])
+    positions = torch.arange(x.size(1), device=x.device)
+    left = torch.where(internal, positions + 1, 0)
+    right = torch.where(internal, left + spans.gather(1, left), 0)
+    return left, right, internal.unsqueeze(-1)
+
+
+class Children(nn.Module):
+    """An ordered, local message from the two operands to the operator."""
+
+    def __init__(self, width):
+        super().__init__()
+        self.norm = nn.LayerNorm(width)
+        self.mix = nn.Sequential(
+            nn.Linear(2 * width, width),
+            nn.GELU(approximate="tanh"),
+            nn.Linear(width, width, bias=False),
+        )
+        # Exact functional continuation of a pretrained, sequential policy.
+        nn.init.zeros_(self.mix[-1].weight)
+
+    def forward(self, x, links):
+        left, right, internal = links
+        z = self.norm(x)
+
+        def operand(index):
+            return z.gather(1, index.unsqueeze(-1).expand_as(z))
+
+        delta = self.mix(torch.cat((operand(left), operand(right)), -1))
+        return x + delta * internal
 
 
 class Policy(nn.Module):
@@ -47,6 +83,11 @@ class Policy(nn.Module):
         for layer in self.modules():
             if isinstance(layer, nn.Embedding):
                 nn.init.normal_(layer.weight, std=0.10)
+        if config.children:
+            with torch.random.fork_rng(devices=[]):
+                self.operands = nn.ModuleList(
+                    Children(d) for _ in range((config.layers + 1) // 2)
+                )
 
     def forward(self, x):
         x = x.int()
@@ -57,7 +98,10 @@ class Policy(nn.Module):
         if self.config.positional:
             z = z + self.place.weight[: x.size(1)]
         z = self.drop(z)
-        for block in self.blocks:
+        links = branches(x) if self.config.children else None
+        for i, block in enumerate(self.blocks):
+            if links is not None and i % 2 == 0:
+                z = self.operands[i // 2](z, links)
             z = block(z, mask)
         z = self.norm(z)
         logits = self.move(z[:, 1:])

@@ -38,3 +38,44 @@ def test_permitted_actions_and_close():
         assert 1 <= answer["expanded"] <= 12
         if answer["path"] is not None:
             harder.replay(answer["path"])
+
+
+def test_shared_meeting_budget():
+    from v3.rewrites.network import Config, Policy
+    from v3.rewrites.predict import Inference, solve
+    from v3.rewrites.terms import Question
+
+    q = Question("equal", "*a+bc", "+*ba*ac")
+    oracle = Inference(Policy(Config(32, 4, 2, 0)), "cpu")
+    for budget in (1, 2):
+        rows = solve([q], ["meet", "bridge", "cross"], budget, oracle)
+        for v in rows[0]["results"].values():
+            assert v["expanded"] == budget
+            assert v["reverse"] == budget - 1
+            if budget == 1:
+                assert v["path"] is None
+            else:
+                assert len(v["path"]) == 2
+                q.replay(v["path"])
+
+
+def test_child_edges_stay_in_their_term_and_preserve_warm_start():
+    from v3.rewrites.features import encode, FEATURES
+    from v3.rewrites.network import Config, Policy, branches
+    from v3.rewrites.terms import Question
+
+    q = Question("equal", "*+aba", "+*aa*ba")
+    x = torch.tensor(list(encode(q, q.start))).reshape(1, -1, FEATURES)
+    x = torch.nn.functional.pad(x, (0, 0, 0, 5))
+    left, right, internal = branches(x)
+    assert list(
+        zip(left[internal.squeeze(-1)].tolist(), right[internal.squeeze(-1)].tolist())
+    ) == [(2, 5), (3, 4), (8, 11), (9, 10), (12, 13)]
+    a = Policy(Config(32, 4, 3, 0))
+    b = Policy(Config(32, 4, 3, 0, children=True))
+    b.load_state_dict(a.state_dict(), strict=False)
+    torch.testing.assert_close(a(x), b(x), rtol=0, atol=0)
+    p, v = b(x)
+    (v.sum() + p.max()).backward()
+    for block in b.operands:
+        assert block.mix[-1].weight.grad.abs().sum() > 0

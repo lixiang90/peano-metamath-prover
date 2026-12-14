@@ -2,7 +2,7 @@
 
 import argparse
 from collections import Counter
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, replace
 from heapq import heappop, heappush
 from pathlib import Path
 from time import perf_counter
@@ -17,7 +17,7 @@ from .features import encode, FEATURES
 from .generate import load, question
 from .hand import distance
 from .network import load_policy
-from .terms import moves
+from .terms import Question, inverse, moves
 
 
 @dataclass(frozen=True)
@@ -31,6 +31,7 @@ class Strategy:
     path: float = 0.0
     cost: float = 0.0
     relative: float = 0.0
+    reverse_every: int = 0
 
 
 METHODS = {
@@ -60,6 +61,15 @@ METHODS = {
     ),
 }
 
+for _name, _strategy, _period in (
+    ("meet", "first", 2),
+    ("bridge", "joint", 2),
+    ("cross", "guide", 2),
+    ("third", "first", 3),
+    ("meetDeep", "deeper", 2),
+):
+    METHODS[_name] = replace(METHODS[_strategy], reverse_every=_period)
+
 
 class Frontier:
     def __init__(self, q, strategy, budget):
@@ -75,6 +85,9 @@ class Frontier:
     @property
     def live(self):
         return self.path is None and self.expanded < self.budget and bool(self.queue)
+
+    def query(self):
+        return self.q, self.queue[0][-1]
 
     def expand(self, options, logp, remaining):
         if not self.live:
@@ -136,6 +149,85 @@ class Frontier:
         return {"path": self.path, "expanded": self.expanded, "edges": self.edges}
 
 
+class Meeting:
+    """Grow two learned searches with a shared *total* expansion allowance.
+
+    The right-hand goal is derived from the public polynomial. For existential
+    tasks, the forward search may still end at a different valid witness.
+    """
+
+    def __init__(self, q, config, budget, end):
+        self.sides = (
+            Frontier(q, config, budget),
+            Frontier(Question("equal", end, q.start), config, budget),
+        )
+        self.routes = [{q.start: ()}, {end: ()}]
+        self.period = config.reverse_every
+        self.budget = budget
+        self.path = None
+
+    @property
+    def expanded(self):
+        return sum(f.expanded for f in self.sides)
+
+    @property
+    def live(self):
+        return (
+            self.path is None
+            and self.expanded < self.budget
+            and any(f.live for f in self.sides)
+        )
+
+    def direction(self):
+        i = int((self.expanded + 1) % self.period == 0)
+        return i if self.sides[i].live else 1 - i
+
+    def query(self):
+        return self.sides[self.direction()].query()
+
+    def expand(self, options, logp, remaining):
+        if not self.live:
+            raise ValueError("finished search")
+        i = self.direction()
+        current = self.sides[i]
+        path = current.queue[0][-2]
+        # Keep paths to all generated neighbors, including ones discarded
+        # from the ranking. Check connections before pruning either queue.
+        for j, (action, term) in enumerate(options, 1):
+            route = self.routes[i].setdefault(term, path + (action,))
+            if term in self.routes[1 - i]:
+                left, right = (d[term] for d in self.routes)
+                self.path = [*left, *map(inverse, reversed(right))]
+            elif i == 0 and current.q.done(term):
+                self.path = list(route)
+            if self.path is not None:
+                current.expanded += 1
+                current.edges += j
+                return
+        current.expand(options, logp, remaining)
+        if current.path is not None:
+            raise ValueError("missed a terminal path")
+
+    def result(self):
+        if self.live or self.expanded > self.budget:
+            raise ValueError("unfinished or over budget")
+        left, right = self.sides
+        return {
+            "path": self.path,
+            "expanded": self.expanded,
+            "reverse": right.expanded,
+            "edges": left.edges + right.edges,
+        }
+
+
+def frontier(q, config, budget, limit):
+    if config.reverse_every:
+        end = target(q)
+        if len(end) <= limit:
+            return Meeting(q, config, budget, end)
+    return Frontier(q, config, budget)
+
+
 class Inference:
     def __init__(self, net, device):
         self.net = net.eval()
@@ -167,21 +259,20 @@ class Inference:
 
 
 def solve(batch, methods, budget, model, limit=95, max_batch=512):
-    work = [{k: Frontier(q, METHODS[k], budget) for k in methods} for q in batch]
+    work = [{k: frontier(q, METHODS[k], budget, limit) for k in methods} for q in batch]
     while True:
         active = {}
-        for i, group in enumerate(work):
+        for group in work:
             for f in group.values():
                 if f.live:
-                    active.setdefault((i, f.queue[0][-1]), []).append(f)
+                    active.setdefault(f.query(), []).append(f)
         if not active:
             break
         keys = list(active)
         for start in range(0, len(active), max_batch):
             chunk = keys[start : start + max_batch]
-            queries = [(batch[i], t) for i, t in chunk]
             options = [list(moves(t, limit)) for _, t in chunk]
-            scores, values = model.evaluate(queries, options)
+            scores, values = model.evaluate(chunk, options)
             for key, neighbors, logp, v in zip(
                 chunk, options, scores, values, strict=True
             ):
