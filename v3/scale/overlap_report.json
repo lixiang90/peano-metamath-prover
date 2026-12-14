@@ -1,0 +1,168 @@
+{
+  "take": null,
+  "training": {
+    "warm": {
+      "sha256": "b2c862b180d68bf62bcd908901a8d5a0451862ba7fe0944386e296a81d124efb",
+      "counts": {
+        "roots": 23132,
+        "programs_reconstructed": 23132,
+        "candidate_claims": 62940,
+        "internal_matches": 114
+      }
+    },
+    "bulk": {
+      "sha256": "437b6ca122bdceeb9a0c6934e16ebb63e91c53824ed3132fb0b2f9f3db91e46f",
+      "counts": {
+        "roots": 137535,
+        "programs_reconstructed": 137535,
+        "candidate_claims": 387139,
+        "internal_matches": 1413,
+        "used_context_matches": 1
+      }
+    },
+    "composeTrain": {
+      "sha256": "8ee67ca870a91b05d98baab452f905bb130a37987adc80a008c87a6572acfb6a",
+      "counts": {
+        "roots": 98183,
+        "programs_reconstructed": 98183,
+        "candidate_claims": 215899,
+        "internal_matches": 378
+      }
+    },
+    "composeMore": {
+      "sha256": "0fcda431a94f10fe65e204b8bdc4905ec6259b0e24e881123ca431a6fd3664b5",
+      "counts": {
+        "roots": 261738,
+        "programs_reconstructed": 261738,
+        "candidate_claims": 578365,
+        "internal_matches": 990
+      }
+    },
+    "composeHard": {
+      "sha256": "431f537aaa29a1ffbdeac96d02244135332980f556a720d9e9204c234f3219c8",
+      "counts": {
+        "roots": 65536,
+        "programs_reconstructed": 65536,
+        "candidate_claims": 214484,
+        "internal_matches": 279
+      }
+    },
+    "contextual": {
+      "sha256": "50836d21e92f1d8d06c2cafdf3b697953ecadccc9adba9d3852a93333c631cfe",
+      "counts": {
+        "roots": 146233,
+        "programs_reconstructed": 146233,
+        "candidate_claims": 358844,
+        "internal_matches": 839,
+        "used_context_matches": 36
+      }
+    },
+    "composeCompact": {
+      "sha256": "59903839dd3a741c2c2965d3c91659089b50cca91bfebf5b60fa5a5effbd92bb",
+      "counts": {
+        "roots": 98304,
+        "programs_reconstructed": 98304,
+        "candidate_claims": 373050,
+        "internal_matches": 591
+      }
+    }
+  },
+  "n": 830661,
+  "protected": 22175,
+  "hits": 0,
+  "labels": "5ed964cfa20b9117f14c4795b5dadfd4a04eadf89cc42c75f5b664d71c7af740",
+  "evaluation": {
+    "test": {
+      "sha256": "4d4cd9d8ba10500f67759d113ac6be77f466e73a2bd5dc3829deb3dbc05eba97",
+      "panels": {
+        "main": {
+          "n": 2048,
+          "goal_shape": 1807,
+          "proof_shape": 334,
+          "shape": 1226,
+          "used_context": 16,
+          "internal": 219
+        },
+        "deep": {
+          "n": 1024,
+          "goal_shape": 747,
+          "proof_shape": 100,
+          "shape": 257,
+          "used_context": 4,
+          "internal": 38
+        },
+        "branch": {
+          "n": 512,
+          "goal_shape": 436,
+          "proof_shape": 20,
+          "shape": 201,
+          "used_context": 1,
+          "internal": 33
+        }
+      }
+    },
+    "composedTest": {
+      "sha256": "35876813075df764d43dcc738379acf1bf1fc5c9afed989baaa11b10897e9faa",
+      "panels": {
+        "medium": {
+          "n": 1024,
+          "goal_shape": 1005,
+          "proof_shape": 0,
+          "shape": 0,
+          "used_context": 0,
+          "internal": 0
+        },
+        "long": {
+          "n": 1024,
+          "goal_shape": 1006,
+          "proof_shape": 0,
+          "shape": 0,
+          "used_context": 0,
+          "internal": 0
+        }
+      }
+    },
+    "stressTest": {
+      "sha256": "62b7ee43d4ce2832d51d358cd42b76b97b5b1e4d97c85a0e7082566d60822a72",
+      "panels": {
+        "stretch": {
+          "n": 1024,
+          "goal_shape": 1007,
+          "proof_shape": 0,
+          "shape": 0,
+          "used_context": 0,
+          "internal": 0
+        },
+        "extreme": {
+          "n": 1024,
+          "goal_shape": 993,
+          "proof_shape": 0,
+          "shape": 0,
+          "used_context": 0,
+          "internal": 0
+        }
+      }
+    },
+    "frontierTest": {
+      "sha256": "1514e6ce7de056b948c9eed5b71d5adbf45ed69566eebd100369f2a57efaa605",
+      "panels": {
+        "far": {
+          "n": 512,
+          "goal_shape": 500,
+          "proof_shape": 0,
+          "shape": 0,
+          "used_context": 0,
+          "internal": 0
+        },
+        "further": {
+          "n": 512,
+          "goal_shape": 500,
+          "proof_shape": 0,
+          "shape": 0,
+          "used_context": 0,
+          "internal": 0
+        }
+      }
+    }
+  }
+}

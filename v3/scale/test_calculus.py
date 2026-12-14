@@ -44,6 +44,35 @@ def problem(pa, goal, assumptions, types=None, d=()):
     return Problem(lib, public_state(obs, parser, "theorem")), obs
 
 
+def test_overlap_rebuilds_used_hypotheses(pa):
+    from v3.scale.data import identity
+    from v3.scale.overlap import dimensions, familiar, project, subclaims
+
+    types = {f"v{i}": "wff" for i in range(4)}
+    facts = ["v1", "implies v1 v2", "implies v2 v0", "v3"]
+    p, obs = problem(pa, "v0", facts, types)
+    path = ["ax-mp", "ax-mp", "@0", "@1", "@2"]
+    sub = project(["v2"], facts[:2], types)
+    full = project(["v0"], facts[:3], types)
+    dims = {dimensions(r) for r in (sub, full)}
+    assert subclaims(p, obs, path, dims) == [
+        ("internal", identity(sub)),
+        ("used_context", identity(full)),
+    ]
+    assert subclaims(p, obs, path, set()) == []
+    assert subclaims(p, obs, path[:-1], dims) is None
+    assert identity(full) != identity(obs)
+    assert familiar(["implies", "v1", "v0"], types) == familiar(
+        ["implies", "v2", "v3"], types
+    )
+    assert familiar(["implies", "v0", "v0"], types) != familiar(
+        ["implies", "v0", "v3"], types
+    )
+    assert project(["=", "scale-dummy-1", "scale-dummy-1"], [], types)[
+        "variable_types"
+    ] == {"scale-dummy-1": "var"}
+
+
 def test_unification(pa):
     p, _ = problem(pa, "v0", ["v1", "implies v1 v0"])
     t = {1: "term", 2: "var", 3: "BINPRED", 4: "wff"}
