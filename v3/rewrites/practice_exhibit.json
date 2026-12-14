@@ -1,0 +1,195 @@
+{
+  "theorems": {
+    "practiceTest_equal": {
+      "public": {
+        "kind": "equal",
+        "start": "***j****ccci**pjni***p*****+an+*o*al**lkab*gc***gji**+*a*bp*ba*kkabi*g***ffib",
+        "target": "****f*gf**ibp****n*pj**c*icc*iij****gbc***al+ko+an*b*+**bpa*ba**j*gi**kka",
+        "id": "526e4f54b14bcb2ec4419066d40b1eac"
+      },
+      "path": [
+        14,
+        11,
+        31,
+        41,
+        104,
+        94,
+        114,
+        11,
+        194,
+        181,
+        185,
+        224,
+        185,
+        334,
+        181,
+        401,
+        451,
+        351,
+        501,
+        504,
+        551,
+        721,
+        591,
+        225,
+        235,
+        231,
+        224,
+        5,
+        564,
+        554,
+        651,
+        521,
+        360,
+        341,
+        324,
+        415,
+        541,
+        407,
+        345,
+        225,
+        634,
+        14,
+        11,
+        121,
+        101,
+        114,
+        24,
+        5,
+        11,
+        24
+      ],
+      "label": "depth_rewrite_526e4f54b14bcb2ec4419066d40b1eac_64c30306cae8aa07e94e",
+      "policy": "model.parts",
+      "expanded": 50,
+      "cap": 64,
+      "reference_length": 62,
+      "reference_different": true,
+      "training_free_solved": [],
+      "training_free_count": 19,
+      "overflow": false,
+      "raw": {
+        "add_swap": 0,
+        "add_rotation": 0,
+        "mul_swap": 8,
+        "mul_rotation": 18,
+        "expand": 0,
+        "factor": 1
+      },
+      "bound": 27,
+      "actual": {
+        "add_swap": 1,
+        "add_rotation": 0,
+        "mul_swap": 22,
+        "mul_rotation": 26,
+        "expand": 0,
+        "factor": 1
+      },
+      "terminal": "****f*gf**ibp****n*pj**c*icc*iij****gbc***al+ko+an*b*+**bpa*ba**j*gi**kka",
+      "assertion": "= * * * rw_j * * * * rw_c rw_c rw_c rw_i * * rw_p rw_j rw_n rw_i * * * rw_p * * * * * + rw_a rw_n + * rw_o * rw_a rw_l * * rw_l rw_k rw_a rw_b * rw_g rw_c * * * rw_g rw_j rw_i * * + * rw_a * rw_b rw_p * rw_b rw_a * rw_k rw_k rw_a rw_b rw_i * rw_g * * * rw_f rw_f rw_i rw_b * * * * rw_f * rw_g rw_f * * rw_i rw_b rw_p * * * * rw_n * rw_p rw_j * * rw_c * rw_i rw_c rw_c * rw_i rw_i rw_j * * * * rw_g rw_b rw_c * * * rw_a rw_l + rw_k rw_o + rw_a rw_n * rw_b * + * * rw_b rw_p rw_a * rw_b rw_a * * rw_j * rw_g rw_i * * rw_k rw_k rw_a",
+      "witness": null
+    }
+  },
+  "verification": {
+    "sha256": "ae12a7f79f89a436accd4ea1017b6131fee408e180889734f9b78d68fe07dd30",
+    "log": "88efda926b59d381ca21fc2a84051658541c3bd9431b11695f7f997588bc141e",
+    "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+    "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+    "verification": "passed"
+  },
+  "laws": [
+    "add_comm",
+    "mul_comm",
+    "add_assoc",
+    "add_assoc_rev",
+    "mul_assoc",
+    "mul_assoc_rev",
+    "distribute",
+    "factor",
+    "distribute_right",
+    "factor_right"
+  ],
+  "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+  "panels": {
+    "practice_primary": {
+      "n": 256,
+      "hist": {
+        "16": 36,
+        "14": 29,
+        "20": 39,
+        "22": 25,
+        "21": 35,
+        "15": 29,
+        "17": 33,
+        "24": 11,
+        "25": 6,
+        "23": 9,
+        "26": 2,
+        "27": 1,
+        "18": 1
+      },
+      "checked": {
+        "reference": 256,
+        "model.parts": 226,
+        "random.parts": 236,
+        "prior.parts": 224,
+        "hand.moving": 91,
+        "hand3.align": 59,
+        "hand3.two": 14,
+        "hand3.blend": 61,
+        "hand3.counts": 35,
+        "hand3.match": 2,
+        "hand.retain": 1,
+        "hand2.factor": 2,
+        "hand2.stage": 1,
+        "hand.peel": 1,
+        "hand.left": 1,
+        "hand.cut": 1,
+        "hand2.regroup": 1,
+        "hand2.abstract": 1
+      },
+      "overflow_ids": [],
+      "control_count": 19,
+      "by_bound": {
+        "all": {
+          "n": 256,
+          "solved": 226,
+          "best": "hand.moving",
+          "best_score": 91,
+          "any_control": 110,
+          "model_only": 117,
+          "control_only": 1,
+          "neither": 29,
+          "model_only_even_if_overflows_solved": 117
+        },
+        "8+": {
+          "n": 256,
+          "solved": 226,
+          "best": "hand.moving",
+          "best_score": 91,
+          "any_control": 110,
+          "model_only": 117,
+          "control_only": 1,
+          "neither": 29,
+          "model_only_even_if_overflows_solved": 117
+        }
+      },
+      "by_kind": {
+        "equal": {
+          "n": 256,
+          "solved": 226,
+          "best": "hand.moving",
+          "best_score": 91,
+          "any_control": 110,
+          "model_only": 117,
+          "control_only": 1,
+          "neither": 29,
+          "model_only_even_if_overflows_solved": 117
+        }
+      }
+    }
+  },
+  "locks": {
+    "practice_lock.json": "863d2aebf9e435a2758e103c71f301981dd671470f339b1fff87c1b2aee11b35"
+  }
+}

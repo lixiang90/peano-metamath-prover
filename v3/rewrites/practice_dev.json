@@ -1,0 +1,400 @@
+{
+  "panel": {
+    "split": "dev",
+    "n": 128,
+    "groups": 128,
+    "stats": {
+      "draws": 5770,
+      "walks": 471,
+      "14_to_17": 64,
+      "actions": 6805,
+      "at_least_20": 64
+    },
+    "sha256": "e128980bdab065d1e283648d5268f186be5cb176b424705d027b62d951d3ebac",
+    "required": {
+      "14": 17,
+      "15": 16,
+      "17": 16,
+      "22": 14,
+      "21": 15,
+      "20": 29,
+      "16": 15,
+      "26": 2,
+      "23": 1,
+      "25": 2,
+      "24": 1
+    },
+    "laws": {
+      "8": 117,
+      "1": 3042,
+      "5": 1436,
+      "6": 111,
+      "4": 1396,
+      "0": 382,
+      "7": 134,
+      "9": 136,
+      "3": 28,
+      "2": 23
+    },
+    "public": "62a655a79b45a64eac80a7c2e239ec810bf14fb2a7d2ed0096c57bb5308e74a4"
+  },
+  "models": {
+    "originalOrder": {
+      "torch": "2.10.0+cu130",
+      "device": "NVIDIA GeForce RTX 3090",
+      "data": "practiceWalk",
+      "pack": "c21c0fd1a08457ca39f3eb75aecaa7ab5278ffcd05f10cf945c79a9fd9742b3d",
+      "extra": {
+        "distSelf": "74149de89f9fe055f55717b0547aaf048ff873e2ae3861df26f65d45ac1dbb15"
+      },
+      "dev": "dc753995e84665d77d5047b26b347370c8eec7df305e06eddbd586ce42082aa8",
+      "initial": "43623f3977b787fe32b6cb6b855a99b596802f392940bd68acb1573eb4825b22",
+      "seed": 71270,
+      "config": {
+        "width": 192,
+        "heads": 3,
+        "layers": 6,
+        "dropout": 0.12,
+        "mlp": 3,
+        "positional": false,
+        "children": true
+      },
+      "updates": 10000,
+      "batch": 320,
+      "warmup": 520,
+      "lr": 0.00018,
+      "mix": true,
+      "value": 0.35,
+      "params": 2635211,
+      "examples": 2708380,
+      "best": 1000,
+      "seconds": 489.61,
+      "peak_allocated_mib": 5555,
+      "weights": {
+        "best": "2c5b0bb67fd506cd22ffcc0306f8b4e9514ac23974f4a72778b3fbacbdaab9aa",
+        "last": "acce3b200ba178ed391f9c4760c45c500ab9871845f36163530eca57977f7b56"
+      },
+      "best_validation": {
+        "step": 1000,
+        "train": {
+          "policy": 2.286022,
+          "distance": 0.027082,
+          "accuracy": 0.3868,
+          "law": 0.501528,
+          "mae": 3.512772,
+          "random": 0.018789,
+          "n": 320000
+        },
+        "dev": {
+          "policy": 2.354652,
+          "distance": 0.042618,
+          "accuracy": 0.357781,
+          "law": 0.46438,
+          "mae": 1.813594,
+          "random": 0.034578,
+          "n": 13321
+        },
+        "seconds": 49.32
+      },
+      "last": {
+        "step": 10000,
+        "train": {
+          "policy": 2.17666,
+          "distance": 0.021618,
+          "accuracy": 0.407172,
+          "law": 0.521742,
+          "mae": 2.998891,
+          "random": 0.018808,
+          "n": 319867
+        },
+        "dev": {
+          "policy": 2.459944,
+          "distance": 0.044447,
+          "accuracy": 0.358682,
+          "law": 0.465055,
+          "mae": 1.849529,
+          "random": 0.034578,
+          "n": 13321
+        },
+        "seconds": 489.59
+      }
+    },
+    "leftOrder": {
+      "torch": "2.10.0+cu130",
+      "device": "NVIDIA GeForce RTX 3090",
+      "data": "practiceOrder",
+      "pack": "c3b9a145189124a4b5c50f9dd02adba46fd531da674760e64278c73acd051a20",
+      "extra": {
+        "distSelf": "74149de89f9fe055f55717b0547aaf048ff873e2ae3861df26f65d45ac1dbb15"
+      },
+      "dev": "dc753995e84665d77d5047b26b347370c8eec7df305e06eddbd586ce42082aa8",
+      "initial": "43623f3977b787fe32b6cb6b855a99b596802f392940bd68acb1573eb4825b22",
+      "seed": 71270,
+      "config": {
+        "width": 192,
+        "heads": 3,
+        "layers": 6,
+        "dropout": 0.12,
+        "mlp": 3,
+        "positional": false,
+        "children": true
+      },
+      "updates": 10000,
+      "batch": 320,
+      "warmup": 520,
+      "lr": 0.00018,
+      "mix": true,
+      "value": 0.35,
+      "params": 2635211,
+      "examples": 2708380,
+      "best": 1000,
+      "seconds": 536.41,
+      "peak_allocated_mib": 5559,
+      "weights": {
+        "best": "ca959251f5676bd2808ac1c9d82b6e29d444dfbc2c8360c0aeebdadb245b368f",
+        "last": "69c6d6626d91fc027470e281ba9f99ceca03b46f66ff761a26da509e6b4addd9"
+      },
+      "best_validation": {
+        "step": 1000,
+        "train": {
+          "policy": 2.244297,
+          "distance": 0.027929,
+          "accuracy": 0.402059,
+          "law": 0.517952,
+          "mae": 3.496069,
+          "random": 0.018817,
+          "n": 319570
+        },
+        "dev": {
+          "policy": 2.325839,
+          "distance": 0.040084,
+          "accuracy": 0.357706,
+          "law": 0.46483,
+          "mae": 1.771812,
+          "random": 0.034578,
+          "n": 13321
+        },
+        "seconds": 51.37
+      },
+      "last": {
+        "step": 10000,
+        "train": {
+          "policy": 2.162345,
+          "distance": 0.022091,
+          "accuracy": 0.418659,
+          "law": 0.533992,
+          "mae": 3.048602,
+          "random": 0.018736,
+          "n": 319795
+        },
+        "dev": {
+          "policy": 2.444639,
+          "distance": 0.046807,
+          "accuracy": 0.357556,
+          "law": 0.463103,
+          "mae": 1.870444,
+          "random": 0.034578,
+          "n": 13321
+        },
+        "seconds": 536.37
+      }
+    }
+  },
+  "runs": {
+    "dev_selfTree": {
+      "plan": {
+        "split": "practiceDev",
+        "methods": [
+          "parts"
+        ],
+        "budget": 64,
+        "limit": 95,
+        "strategies": {
+          "parts": {
+            "width": 24,
+            "length": 0.0,
+            "value": 0.0,
+            "align": 0.0,
+            "match": 0.0,
+            "policy": 1.0,
+            "path": 0.0,
+            "cost": 0.0,
+            "relative": 1.0,
+            "reverse_every": 2,
+            "interaction": "balance",
+            "scope": "all"
+          }
+        },
+        "batch": 128,
+        "weights": "43623f3977b787fe32b6cb6b855a99b596802f392940bd68acb1573eb4825b22",
+        "seconds": 3.9682433999842033,
+        "calls": 64,
+        "nodes": 5357,
+        "public": "62a655a79b45a64eac80a7c2e239ec810bf14fb2a7d2ed0096c57bb5308e74a4",
+        "predictions": "afa5c243a936052f4849e2751e7a2b277f4450fed5fe953f7e0f396b2a9e365a"
+      },
+      "verification": {
+        "sha256": "022b19bc479bf4ce118c998a8d2f7da51f0a995e3f7a3298f3f41aac64487c5b",
+        "log": "7785be783a26390ea456baa835a4e1c056930bb7434e79a08925f64557b62dba",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed",
+        "programs": "e4db0003859e42030f8142bf11b27fed77ec2ac4e1ccd4a6a0fadd0a6548b75e",
+        "proofs": 108,
+        "hits": {
+          "parts": 108
+        },
+        "n": 128,
+        "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+        "outcomes": "8cc5f4400ac9f30c895596e5a6c9d7550443cb3baf3e74dadb7699b6924690ea",
+        "plan": "148589ba9e3efe77927b0f20a932e4121459421ddacda53990399371aa2d49ac"
+      },
+      "results": {
+        "parts": {
+          "wins": 108,
+          "n": 128,
+          "cells": {
+            "equal/14_to_17": 56,
+            "equal/at_least_20": 52
+          },
+          "expanded": 5357,
+          "edges": 344353,
+          "mean_length": 37.75,
+          "longest": 63,
+          "shorter": 102,
+          "different": 108
+        }
+      }
+    },
+    "dev_originalOrder": {
+      "plan": {
+        "split": "practiceDev",
+        "methods": [
+          "parts"
+        ],
+        "budget": 64,
+        "limit": 95,
+        "strategies": {
+          "parts": {
+            "width": 24,
+            "length": 0.0,
+            "value": 0.0,
+            "align": 0.0,
+            "match": 0.0,
+            "policy": 1.0,
+            "path": 0.0,
+            "cost": 0.0,
+            "relative": 1.0,
+            "reverse_every": 2,
+            "interaction": "balance",
+            "scope": "all"
+          }
+        },
+        "batch": 128,
+        "weights": "acce3b200ba178ed391f9c4760c45c500ab9871845f36163530eca57977f7b56",
+        "seconds": 3.7372395000129472,
+        "calls": 64,
+        "nodes": 5105,
+        "public": "62a655a79b45a64eac80a7c2e239ec810bf14fb2a7d2ed0096c57bb5308e74a4",
+        "predictions": "aae407a3e37031f43207622be6c77844c19124f9de2ad6a403fb7c29281d0476"
+      },
+      "verification": {
+        "sha256": "1ea45baca214c138b99a2ea273568436d1422f9b56687fc8accc1948259fdfe1",
+        "log": "580d36b30f44e01ba43acb4373ccac45c1618b0307ed2fe99427f15d1428b981",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed",
+        "programs": "ce85c3ca26270d8d0a8ff42ebe307cc8cf3f3cccc9bebbe23730f858699ebb49",
+        "proofs": 117,
+        "hits": {
+          "parts": 117
+        },
+        "n": 128,
+        "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+        "outcomes": "bcd82c74a8e42128db9953affe09e15fd2756ea995e292c5100cb6be5a2329e0",
+        "plan": "3eb6003a2bada53d4c7818b3b5fd4ef82df3965919bea4a23edf2565e4fa02ce"
+      },
+      "results": {
+        "parts": {
+          "wins": 117,
+          "n": 128,
+          "cells": {
+            "equal/14_to_17": 62,
+            "equal/at_least_20": 55
+          },
+          "expanded": 5105,
+          "edges": 327348,
+          "mean_length": 37.615,
+          "longest": 62,
+          "shorter": 112,
+          "different": 117
+        }
+      }
+    },
+    "dev_leftOrder": {
+      "plan": {
+        "split": "practiceDev",
+        "methods": [
+          "parts"
+        ],
+        "budget": 64,
+        "limit": 95,
+        "strategies": {
+          "parts": {
+            "width": 24,
+            "length": 0.0,
+            "value": 0.0,
+            "align": 0.0,
+            "match": 0.0,
+            "policy": 1.0,
+            "path": 0.0,
+            "cost": 0.0,
+            "relative": 1.0,
+            "reverse_every": 2,
+            "interaction": "balance",
+            "scope": "all"
+          }
+        },
+        "batch": 128,
+        "weights": "69c6d6626d91fc027470e281ba9f99ceca03b46f66ff761a26da509e6b4addd9",
+        "seconds": 5.113753699988592,
+        "calls": 64,
+        "nodes": 5215,
+        "public": "62a655a79b45a64eac80a7c2e239ec810bf14fb2a7d2ed0096c57bb5308e74a4",
+        "predictions": "a863db599cab3f47ac2a765ac557b9235759eba1cffc5cafa2be46165317839d"
+      },
+      "verification": {
+        "sha256": "e18130999d8b5affdf17aeaa53b60500b9d156bf78153a55241658a80be5213c",
+        "log": "ff7d42f57fb47a7c43f6807e3ae9f8e1ca426db1ccc98dbab447091bb902c0e0",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed",
+        "programs": "1677566423803ce94a0a622bf49720c963049bc3d166def635329cdf6c7fb239",
+        "proofs": 115,
+        "hits": {
+          "parts": 115
+        },
+        "n": 128,
+        "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+        "outcomes": "56b31f7f38dbf20c1a0139119b60c3d775d5b9aeca98108752a0d3ca2e18ead8",
+        "plan": "35fcbbe1ea23e9fae761674f7da195d354888e45d054a0a4eeb3f7ffe3c29b1b"
+      },
+      "results": {
+        "parts": {
+          "wins": 115,
+          "n": 128,
+          "cells": {
+            "equal/14_to_17": 61,
+            "equal/at_least_20": 54
+          },
+          "expanded": 5215,
+          "edges": 336364,
+          "mean_length": 38.113,
+          "longest": 63,
+          "shorter": 110,
+          "different": 115
+        }
+      }
+    }
+  }
+}
