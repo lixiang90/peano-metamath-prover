@@ -10,7 +10,7 @@ torch = pytest.importorskip("torch")
 def test_permitted_actions_and_close():
     from v3.rewrites.features import encode, FEATURES, legal_codes
     from v3.rewrites.network import Config, Policy
-    from v3.rewrites.predict import Inference, solve
+    from v3.rewrites.predict import Inference, solve, METHODS
     from v3.rewrites.terms import Question
     from v3.rewrites.train import Meter, forward
 
@@ -29,6 +29,12 @@ def test_permitted_actions_and_close():
     loss = forward(net, y, torch.tensor([[7, 1]]), meter, 0.35, mix=True)
     loss.backward()
     assert meter.stats()["n"] == 1
-    out = solve([q], ["neural", "hybrid", "greedy"], 1, Inference(net, "cpu"))
+    out = solve([q], list(METHODS), 1, Inference(net, "cpu"))
     for answer in out[0]["results"].values():
         assert answer["expanded"] == 1 and answer["path"] == [7]
+    harder = Question("equal", "*a+bc", "+*ca*ba")
+    out = solve([harder], list(METHODS), 12, Inference(net, "cpu"))
+    for answer in out[0]["results"].values():
+        assert 1 <= answer["expanded"] <= 12
+        if answer["path"] is not None:
+            harder.replay(answer["path"])

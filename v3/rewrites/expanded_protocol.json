@@ -1,0 +1,26 @@
+{
+  "objective": "Transfer beyond random walks to a fresh ordering and bracketing of every monomial and factor",
+  "type": "supplementary",
+  "generator": "v3.rewrites.expansion",
+  "training_groups": "train",
+  "development": "flatDev",
+  "test": "flatTest",
+  "development_public": "0ed94cdf593d2cb28559f61f08a34167f904fc935c0bc4e71242368c13f5cae0",
+  "test_public": "ae349c84027855d33c3a10430e7c2a9dfb9f15904748b6ad093f5c4d2283bb5a",
+  "test_per_kind": 256,
+  "monomials": [
+    4,
+    14
+  ],
+  "leaves": [
+    10,
+    47
+  ],
+  "expansions": 128,
+  "limit": 95,
+  "score": "verified_metamath_solutions",
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 2026121420,
+  "cluster": "seed",
+  "selection": "development_only"
+}

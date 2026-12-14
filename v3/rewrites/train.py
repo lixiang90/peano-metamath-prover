@@ -112,7 +112,11 @@ def train(a):
     device = torch.device(a.device)
     cuda = device.type == "cuda"
     gpu = torch.cuda.get_device_name(device) if cuda else "cpu"
+    if len(set([a.data, *a.extra])) != 1 + len(a.extra):
+        raise ValueError("duplicated training pack")
     training = tensors(a.root, a.data, "train", device)
+    for tag in a.extra:
+        training.extend(tensors(a.root, tag, "train", device))
     dev = tensors(a.root, "monitor", "dev", device)
     cfg = Config(a.width, a.heads, a.layers, a.dropout, positional=a.positional)
     model = Policy(cfg).to(device)
@@ -130,6 +134,9 @@ def train(a):
         "device": gpu,
         "data": a.data,
         "pack": checksum(a.root / "packs" / a.data / "manifest.json"),
+        "extra": {
+            tag: checksum(a.root / "packs" / tag / "manifest.json") for tag in a.extra
+        },
         "dev": checksum(a.root / "packs" / "monitor" / "manifest.json"),
         "initial": checksum(a.initial) if a.initial else None,
         "seed": a.seed,
@@ -206,6 +213,7 @@ if __name__ == "__main__":
     p.add_argument("root", type=Path)
     p.add_argument("data")
     p.add_argument("name")
+    p.add_argument("--extra", nargs="*", default=[])
     p.add_argument("--width", type=int, default=192)
     p.add_argument("--heads", type=int, default=3)
     p.add_argument("--layers", type=int, default=6)

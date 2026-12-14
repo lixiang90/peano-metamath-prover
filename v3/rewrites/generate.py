@@ -136,7 +136,7 @@ def draw(rng, panel, kind, split, seen, blocked, stats):
 
 
 def build(job):
-    split, seed, n, directory = job
+    split, seed, n, directory, train_panel = job
     path = directory / f"{seed}.jsonl"
     if path.with_suffix(".json").is_file():
         header = read(path.with_suffix(".json"))
@@ -147,7 +147,7 @@ def build(job):
     seen, blocked = set(), set()
     rows = []
     stats = Counter()
-    panels = ["train"] if split == "train" else ["regular", "wide"]
+    panels = [train_panel] if split == "train" else ["regular", "wide"]
     for _ in range(n):
         for panel in panels:
             for kind in KINDS:
@@ -163,13 +163,19 @@ def build(job):
     return header
 
 
-def generate(out, split, start, count, size, workers):
+def generate(out, split, start, count, size, workers, train_panel="train"):
     out.mkdir(parents=True, exist_ok=True)
     plan = dict(split=split, seed=start, count=count, size=size, panels=list(PANELS))
+    if train_panel != "train":
+        if split != "train" or train_panel not in PANELS:
+            raise ValueError("only the training curriculum can change")
+        plan.update(train_panel=train_panel, ranges=list(PANELS[train_panel]))
     if (out / "plan.json").exists() and read(out / "plan.json") != plan:
         raise ValueError("mismatched sampling settings")
     save(out / "plan.json", plan)
-    jobs = [(split, seed, size, out) for seed in range(start, start + count)]
+    jobs = [
+        (split, seed, size, out, train_panel) for seed in range(start, start + count)
+    ]
     stats, shards = Counter(), {}
     with ProcessPoolExecutor(workers) as pool:
         for i, header in enumerate(pool.map(build, jobs), 1):
@@ -263,11 +269,12 @@ if __name__ == "__main__":
     p.add_argument("--count", type=int, required=True)
     p.add_argument("--size", type=int, default=64)
     p.add_argument("--workers", type=int, default=5)
+    p.add_argument("--train-panel", choices=list(PANELS), default="train")
     p.add_argument("--per-cell", type=int)
     p.add_argument("--previous", nargs="*", default=[])
     a = p.parse_args()
     source = a.root / "graphs" / a.name
     if min(a.start, a.count, a.size, a.workers) < 1:
         p.error("require positive shard settings")
-    generate(source, a.split, a.start, a.count, a.size, a.workers)
+    generate(source, a.split, a.start, a.count, a.size, a.workers, a.train_panel)
     assemble(a.root, a.name, source, a.per_cell, a.previous)

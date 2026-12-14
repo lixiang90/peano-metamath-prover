@@ -16,6 +16,9 @@ from .terms import group
 
 
 def reference(root, tag):
+    split = read(root / "data" / (tag + ".json"))["split"]
+    if split not in ("dev", "test"):
+        raise ValueError("expected evaluation data")
     rows = load(root / "data", tag)
     preds = []
     seen = set()
@@ -24,7 +27,7 @@ def reference(root, tag):
         signature = group(q.start)
         if (
             row["group"] != signature
-            or partition(signature) != tag
+            or partition(signature) != split
             or signature in seen
         ):
             raise ValueError("cross-split or repeated polynomial group")
@@ -183,8 +186,6 @@ if __name__ == "__main__":
         p.error("provide runs with --metamath, or --manifest")
     for name in a.runs:
         if a.reference:
-            if name not in ("dev", "test"):
-                p.error("expected named evaluation panels")
             audit(a.root, "reference_" + name, a.metamath, a.wsl, name)
         else:
             audit(a.root, name, a.metamath, a.wsl)

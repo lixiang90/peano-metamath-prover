@@ -30,6 +30,7 @@ class Strategy:
     policy: float = 1.0
     path: float = 0.0
     cost: float = 0.0
+    relative: float = 0.0
 
 
 METHODS = {
@@ -39,6 +40,24 @@ METHODS = {
     "hybrid": Strategy(align=1, policy=0.65, cost=0.10, path=0.18),
     "joint": Strategy(align=0.6, match=0.15, policy=1, cost=0.06, path=0.3),
     "strong": Strategy(align=1, policy=0.22, cost=0.15, path=0.03),
+    "first": Strategy(length=0.0, relative=1.0),
+    "relax": Strategy(length=0.58, relative=0.92, value=0.21),
+    "near": Strategy(
+        length=0.5, relative=0.9, value=0.36, match=0.09, policy=0.5, path=0.55
+    ),
+    "blend": Strategy(
+        length=0.49,
+        relative=0.85,
+        align=0.43,
+        match=0.07,
+        value=0.23,
+        policy=0.68,
+        cost=0.036,
+        path=0.4,
+    ),
+    "guide": Strategy(
+        length=0.68, align=0.28, match=0.05, value=0.40, policy=1, cost=0.04, path=0.15
+    ),
 }
 
 
@@ -64,6 +83,16 @@ class Frontier:
         self.expanded += 1
         config = self.s
         ranked = []
+        best = 0.0
+        if config.relative:
+            best = max(
+                (
+                    float(logp[i])
+                    for i, (_, t) in enumerate(options)
+                    if t not in self.seen
+                ),
+                default=0.0,
+            )
         for i, (code, term) in enumerate(options):
             self.edges += 1
             if term in self.seen:
@@ -73,11 +102,15 @@ class Frontier:
                 return
             if self.expanded >= self.budget:
                 continue
-            score = -float(logp[i])
+            score = config.relative * best - float(logp[i])
             total = previous + score
             depth = len(path) + 1
             if config.align or config.match:
-                h = config.align * distance(self.q, term, "align", self.goal)
+                h = (
+                    config.align * distance(self.q, term, "align", self.goal)
+                    if config.align
+                    else 0.0
+                )
                 if config.match:
                     h += config.match * distance(self.q, term, "match")
                 rank = (

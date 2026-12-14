@@ -13,7 +13,8 @@ from v3.reuse.assets import checksum, write
 from .algebra import expanded, target
 from .generate import load, question
 from .normalize import solve
-from .terms import ends, moves, parts
+from .regroup import solve as regroup
+from .terms import ends, inverse, moves, parts
 
 
 @lru_cache(maxsize=65536)
@@ -52,6 +53,19 @@ def alignment(a, b):
 def distance(q, t, method, goal=None):
     if method == "fifo":
         return 0
+    if method == "blend":
+        return distance(q, t, "align", goal) + 0.25 * distance(q, t, "match")
+    if method == "counts":
+        if q.kind == "equal":
+            return mismatch(t, q.target)
+        x, y = parts(t)
+        if q.kind == "divides":
+            delta = min(mismatch(x, q.target), mismatch(y, q.target) + 1)
+            op = "*"
+        else:
+            delta = mismatch(x, y)
+            op = "+" if q.kind == "even" else "*"
+        return delta + 2 * (t[0] != op) + 0.25 * distance(q, t, "align", goal)
     if method == "align":
         if t[0] == goal[0] and q.kind != "equal":
             a, b = parts(t)
@@ -73,13 +87,65 @@ def distance(q, t, method, goal=None):
     return difference(x, y) + 3 * (t[0] != ("+" if q.kind == "even" else "*"))
 
 
+@lru_cache(maxsize=65536)
+def fragments(t):
+    """Multiset of literal and polynomial subtrees, counting repeats."""
+    raw = [t[i:k] for i, k in enumerate(ends(t)) if k > i + 1]
+    return Counter(raw), Counter(map(expanded, raw))
+
+
+@lru_cache(maxsize=65536)
+def mismatch(a, b):
+    x, y = fragments(a)
+    u, v = fragments(b)
+    return (
+        (len(a) + len(b) - 2) / 2
+        - 2 * sum((x & u).values())
+        + 0.4 * ((len(a) + len(b) - 2) / 2 - 2 * sum((y & v).values()))
+    )
+
+
+def bidirectional(q, budget, limit):
+    """Meet a rendered goal in the middle. Count expansions on both sides."""
+    start, end = q.start, target(q)
+    if len(end) > limit:
+        return search(q, "align", budget, limit)
+    queues = [[(0, 0, t)] for t in (start, end)]
+    routes = [{start: ()}, {end: ()}]
+    steps = edges = 0
+    while steps < budget and all(queues):
+        i = steps % 2
+        _, _, t = heappop(queues[i])
+        steps += 1
+        path = routes[i][t]
+        for code, y in moves(t, limit):
+            edges += 1
+            if y in routes[i]:
+                continue
+            new = path + (code,)
+            routes[i][y] = new
+            if not i and q.done(y):
+                return {"path": list(new), "expanded": steps, "edges": edges}
+            if y in routes[1 - i]:
+                left, right = (side[y] for side in routes)
+                found = [*left, *map(inverse, reversed(right))]
+                return {"path": found, "expanded": steps, "edges": edges}
+            h = alignment(y, start if i else end)
+            heappush(queues[i], (h + 0.17 * len(new), edges, y))
+    return {"path": None, "expanded": steps, "edges": edges}
+
+
 def search(q, method, budget, limit):
+    if method == "regroup":
+        return regroup(q, budget, limit)
+    if method == "two":
+        return bidirectional(q, budget, limit)
     if method in ("canonical", "context"):
         return solve(q, budget, limit, local=(method == "context"))
     start = q.start
     seen = {start}
     queue = [(0, 0, start, ())]
-    goal = target(q) if method == "align" else None
+    goal = target(q) if method in ("align", "blend", "counts") else None
     probes = count = 0
     while count < budget and queue:
         _, _, t, path = heappop(queue)
@@ -147,7 +213,17 @@ def launch(a):
 
 
 if __name__ == "__main__":
-    methods = ["fifo", "match", "align", "canonical", "context"]
+    methods = [
+        "fifo",
+        "match",
+        "align",
+        "canonical",
+        "context",
+        "two",
+        "blend",
+        "counts",
+        "regroup",
+    ]
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("root", type=Path)
     p.add_argument("split")

@@ -31,16 +31,18 @@ def summarize(items, answers, k):
     }
 
 
-def report(root, out, runs, models):
-    items = load(root / "data", "dev")
-    manifest = read(root / "data" / "dev.json")
+def report(root, out, runs, models, split="dev"):
+    items = load(root / "data", split)
+    manifest = read(root / "data" / (split + ".json"))
+    if manifest["split"] != "dev":
+        raise ValueError("expected a development panel")
     runs_info = {}
     weights = {}
     for name in runs:
         base = root / "runs" / name
         plan = read(base / "plan.json")
         if (
-            plan["split"] != "dev"
+            plan["split"] != split
             or plan["public"] != manifest["public"]
             or plan["predictions"] != checksum(base / "predictions.jsonl")
         ):
@@ -74,5 +76,6 @@ if __name__ == "__main__":
     p.add_argument("out", type=Path)
     p.add_argument("--runs", nargs="+", required=True)
     p.add_argument("--models", nargs="*", default=[])
+    p.add_argument("--split", default="dev", choices=["dev", "flatDev"])
     a = p.parse_args()
-    report(a.root, a.out, a.runs, a.models)
+    report(a.root, a.out, a.runs, a.models, a.split)
