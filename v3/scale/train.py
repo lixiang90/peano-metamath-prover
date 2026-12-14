@@ -165,7 +165,10 @@ def train(a):
         ):
             raise ValueError(f"overlap with protected split {tag}")
     del training_keys
-    validations = ["pilot", "composedDev"] if a.dev == "joint" else [a.dev]
+    validations = {
+        "joint": ["pilot", "composedDev"],
+        "extended": ["pilot", "composedDev", "stressDev"],
+    }.get(a.dev, [a.dev])
     dev = [q for tag in validations for q in load(folder, tag)]
     if {q["key"] for q in rows} & {q["key"] for q in dev}:
         raise ValueError("development question found in training")
@@ -284,7 +287,7 @@ if __name__ == "__main__":
     p.add_argument("--sets", nargs="+", default=["warm"])
     p.add_argument(
         "--dev",
-        choices=["pilot", "validation", "composedDev", "joint"],
+        choices=["pilot", "validation", "composedDev", "joint", "extended"],
         default="pilot",
     )
     p.add_argument("--device", default="cuda")
