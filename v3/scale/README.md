@@ -1,5 +1,7 @@
 # 用完整随机证明树训练 PA+ 证明器
 
+[第十五轮和独立测试配置](all_data.md) · [配对实验结果](replication.md) · [无前提算术的独立结果](../rewrites/results.md)
+
 [配对训练和重复实验的约定](replication.md)
 
 [常见动作的频率能解释多少成绩](frequency.md) · [生成最终对照配置](experiment.py)
