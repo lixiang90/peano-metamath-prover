@@ -113,18 +113,22 @@ class Normalizer(Binary):
         if len(q) == 1:
             if not p[0]:
                 return b.refl(self.h(plus(p, q)))
-            first = self.use("assoc", a=mul(x, s), b=literal(p[0]), c=literal(q[0]))
+            first = self.use(
+                "assoc", a=mul(x, s), b=self.literal(p[0]), c=self.literal(q[0])
+            )
             return b.trans(first, b.same("+", b.refl(mul(x, s)), self.plus(p[0], q[0])))
         tail = b.same("*", b.refl(x), self.merge_pair(p[1:], q[1:]))
         if p[0] and q[0]:
-            first = self.use("merge", a=x, b=s, c=literal(p[0]), d=t, e=literal(q[0]))
+            first = self.use(
+                "merge", a=x, b=s, c=self.literal(p[0]), d=t, e=self.literal(q[0])
+            )
             return b.trans(first, b.same("+", tail, self.plus(p[0], q[0])))
         if p[0]:
-            first = self.use("edge", a=x, b=s, c=literal(p[0]), d=t)
-            return b.trans(first, b.same("+", tail, b.refl(literal(p[0]))))
+            first = self.use("edge", a=x, b=s, c=self.literal(p[0]), d=t)
+            return b.trans(first, b.same("+", tail, b.refl(self.literal(p[0]))))
         if q[0]:
-            first = self.use("top", a=x, b=s, c=t, d=literal(q[0]))
-            return b.trans(first, b.same("+", tail, b.refl(literal(q[0]))))
+            first = self.use("top", a=x, b=s, c=t, d=self.literal(q[0]))
+            return b.trans(first, b.same("+", tail, b.refl(self.literal(q[0]))))
         return b.trans(b.sym(self.use("spread", a=x, b=s, c=t)), tail)
 
     def multiply_pair(self, p, q):
@@ -135,17 +139,17 @@ class Normalizer(Binary):
         if len(p) == len(q) == 1:
             return self.times(p[0], q[0])
         if len(p) == 1:
-            a, k, t = literal(p[0]), q[0], self.h(q[1:])
+            a, k, t = self.literal(p[0]), q[0], self.h(q[1:])
             tail = b.same("*", b.refl(x), self.multiply_pair(p, q[1:]))
             if k:
-                first = self.use("scale", a=a, b=x, c=t, d=literal(k))
+                first = self.use("scale", a=a, b=x, c=t, d=self.literal(k))
                 return b.trans(first, b.same("+", tail, self.times(p[0], k)))
             return b.trans(self.use("swap", a=a, b=x, c=t), tail)
         s, d = self.h(p[1:]), self.h(q)
         tail = b.same("*", b.refl(x), self.multiply_pair(p[1:], q))
         if not p[0]:
             return b.trans(self.use("mul_assoc", a=x, b=s, c=d), tail)
-        first = self.use("mul_step", a=x, b=s, c=literal(p[0]), d=d)
+        first = self.use("mul_step", a=x, b=s, c=self.literal(p[0]), d=d)
         h0 = (p[0],)
         step = b.same("+", tail, self.multiply_pair(h0, q))
         return b.chain(

@@ -1,0 +1,58 @@
+{
+  "degree": 3,
+  "modulus": 6,
+  "label": "delta_binomial_3",
+  "assertion": "|- forall x0 forall x2 exists x1 = * + x0 x2 * + x0 x2 + x0 x2 + + * x0 * x0 x0 * x2 * x2 x2 * * + S 0 S 0 + * + S 0 S 0 S 0 S 0 x1",
+  "proof_nodes": 12438,
+  "body_bytes": 230157,
+  "contexts": [
+    {
+      "degree": 2,
+      "modulus": 6,
+      "coefficients": [
+        [],
+        [
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "border": [
+        0,
+        3,
+        3
+      ],
+      "factor": 6,
+      "remainder": 1,
+      "boundary_moduli": [
+        6
+      ]
+    }
+  ],
+  "verification": {
+    "sha256": "f3a2c398df382fefd993368393b63aebc290bd02e929d43e1053c322596bd5fe",
+    "log": "97f1bc2eac59493934f4a89df34b12f1fa4151b1405f6b837abea2f6a5e6691a",
+    "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+    "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+    "verification": "passed"
+  },
+  "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+  "lemmas": {
+    "collect": "depth_rewrite_e2f412d04a95f831fa0c097664c6adab_ea363570d1aea666030e",
+    "swap": "depth_rewrite_8ef434f28b82058f6385bd51a10ca84a_4fb86e315ba7ae776bf6",
+    "spread": "depth_rewrite_ccbf6107219dd914ee668f52d551a29c_43798f103a9757601c90",
+    "plus": "depth_rewrite_ccb591d488f0f5e9de8f18c8ca489ac6_e384eec5ba10e1540d34",
+    "times": "depth_rewrite_8ec6dceddf24882dc9217de2300a32f4_31da7d7145d3b210fc04",
+    "assoc": "depth_rewrite_f02d40ab49f252da9581ff9f1e11f931_b107a7e89c874afafbb4",
+    "scale": "depth_rewrite_7cf0f31c76961b566691b689370e07e4_1844f7ea4c8a175cb094",
+    "merge": "depth_rewrite_1d2ec1f233e0bcd35c6bcfd64e5f3a72_8e94dccc9272c92f2e13",
+    "top": "depth_rewrite_410c7af41db14c1cd560ff560e0a82ad_a473a09da4223e6f2a4d",
+    "edge": "depth_rewrite_0bcf12fe0a0edf78646ecffaca57b06a_cfac5817d8ff44dceca7",
+    "mul_assoc": "depth_rewrite_13153ec360f6dbe6986b7e4c3f0ae238_9f6ebfa73f997c375876",
+    "mul_step": "depth_rewrite_d68d137d8011e6cf9471dec495c43431_ebcee7557daf86d8c156"
+  }
+}
