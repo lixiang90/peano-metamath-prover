@@ -16,6 +16,7 @@ class Strategy:
     length: float = 0.0
     feasible: bool = False
     commit_facts: bool = False
+    discrepancy: float = 0.0
 
 
 STRATEGIES = {
@@ -26,6 +27,26 @@ STRATEGIES = {
     "depth": Strategy("neural", mask=0.5, length=0.8, action_cost=0.03),
     "narrow": Strategy("neural", width=4, mask=0.7, length=0.6, action_cost=0.08),
     "finish": Strategy("neural", width=8, mask=0.8, length=0.65, pending=0.25),
+    "first": Strategy("neural", width=6, action_cost=0, feasible=True, discrepancy=1),
+    "follow": Strategy(
+        "neural",
+        width=6,
+        action_cost=0,
+        feasible=True,
+        commit_facts=True,
+        discrepancy=1,
+    ),
+    "margin": Strategy(
+        "neural",
+        width=6,
+        mask=0.85,
+        action_cost=0.012,
+        length=0.5,
+        pending=0.12,
+        feasible=True,
+        commit_facts=True,
+        discrepancy=0.84,
+    ),
     "feasible": Strategy(
         "neural", width=8, mask=0.8, length=0.65, pending=0.25, feasible=True
     ),
@@ -179,9 +200,14 @@ class Frontier:
             )
         else:
             proposals.sort(key=lambda x: -x[1])
-        for child, score in proposals[: c.width]:
+        for rank, (child, score) in enumerate(proposals[: c.width]):
             if neural:
                 g = cost - score + c.mask * z + c.action_cost
+                if c.discrepancy:
+                    # Charge departures from the first legal prediction. When
+                    # the weight is one, the preferred continuation is free.
+                    gap = proposals[0][1] - score + 0.05 * rank
+                    g = (1 - c.discrepancy) * g + c.discrepancy * (cost + gap)
                 priority = (g + c.pending * len(child.goals)) / (
                     len(child.path) ** c.length
                 )
