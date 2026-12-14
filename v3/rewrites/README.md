@@ -1,5 +1,9 @@
 # 无开放前提的 PA+ 算术题
 
+[独立测试锁定配置与运行方法](locked.md)
+
+[第十、十一轮与两种缩短路径的方法](teachers.md)
+
 [如何选择见证](witness.md) · [用中间式证明三项式立方与五次幂和整除](bridge.md) · [独立评测前的选型规则](../scale/selection.md)
 
 [第九轮与训练路径缩短](self.md) · [九个素数的费马小定理实例](../fermat/README.md)

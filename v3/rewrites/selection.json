@@ -1,0 +1,307 @@
+{
+  "protocol": "7b94610c59340a283c1d4b3bddce0637af64755a7d12eb1d8cadb1afb4f86c19",
+  "main": {
+    "selection": {
+      "index": 10,
+      "model": "selfTree/last",
+      "sha256": "43623f3977b787fe32b6cb6b855a99b596802f392940bd68acb1573eb4825b22",
+      "mean_rate": 0.97998046875
+    },
+    "results": [
+      {
+        "index": 7,
+        "model": "longWalk/last",
+        "sha256": "293ead00759678e502713c13337bba3d1367621e91d9c7d4c8723d929c72e3cd",
+        "runs": [
+          {
+            "name": "wide7",
+            "split": "dev",
+            "n": 1024,
+            "method": "parts",
+            "wins": 1010,
+            "certificates": {
+              "all": "9931a06ee45d124fefd0c9d6cfb20aa245fe215f1a8757226320cfb5ed1bcdb0"
+            }
+          },
+          {
+            "name": "distant7",
+            "split": "distantDev",
+            "n": 512,
+            "method": "parts",
+            "wins": 492,
+            "certificates": {
+              "all": "6cca85b7dce8edc05fbeb9c09a0ad2552a1c12ef5f7078413c679e1b2421fb64"
+            }
+          }
+        ],
+        "mean_rate": 0.9736328125
+      },
+      {
+        "index": 8,
+        "model": "longPair/last",
+        "sha256": "0a5ffb167982bb7673519ddb40e334e2e8b0c18ba49e6f079efc292685633416",
+        "runs": [
+          {
+            "name": "wide8",
+            "split": "dev",
+            "n": 1024,
+            "method": "parts",
+            "wins": 1006,
+            "certificates": {
+              "all": "82cfee9d97389985f34fc91b42254d81e27b0f49d0c01017f76f5bda80ff04c4"
+            }
+          },
+          {
+            "name": "distant8",
+            "split": "distantDev",
+            "n": 512,
+            "method": "parts",
+            "wins": 493,
+            "certificates": {
+              "all": "10a9c6304329eaf5f7dc9bfb6947e5cc7f3adf38978ae38c36de09a63e317af8"
+            }
+          }
+        ],
+        "mean_rate": 0.97265625
+      },
+      {
+        "index": 9,
+        "model": "longSelf/last",
+        "sha256": "059ccc65352fa8960b5edb380350f21a2eba1bb07154afd31c91dbf06b08fc95",
+        "runs": [
+          {
+            "name": "wide9",
+            "split": "dev",
+            "n": 1024,
+            "method": "parts",
+            "wins": 1012,
+            "certificates": {
+              "all": "270fb900e02fbf9acfae0c41c513bc8e16a9481da63fb636d617a95925c647dd"
+            }
+          },
+          {
+            "name": "distant9",
+            "split": "distantDev",
+            "n": 512,
+            "method": "parts",
+            "wins": 488,
+            "certificates": {
+              "all": "c444f27789d928a740efca28a4d05516dc92988b9528d2f080ccc805120869f8"
+            }
+          }
+        ],
+        "mean_rate": 0.970703125
+      },
+      {
+        "index": 10,
+        "model": "selfTree/last",
+        "sha256": "43623f3977b787fe32b6cb6b855a99b596802f392940bd68acb1573eb4825b22",
+        "runs": [
+          {
+            "name": "wide10",
+            "split": "dev",
+            "n": 1024,
+            "method": "parts",
+            "wins": 1017,
+            "certificates": {
+              "all": "86eea9d718bfa14325585329353bb8ba4d6677075b0662626c9033a607789d9e"
+            }
+          },
+          {
+            "name": "distant10",
+            "split": "distantDev",
+            "n": 512,
+            "method": "parts",
+            "wins": 495,
+            "certificates": {
+              "all": "e53874e60cdcf626b79ac8c53d956bcbb548cb290786b958f4a9a8e30664df95"
+            }
+          }
+        ],
+        "mean_rate": 0.97998046875
+      },
+      {
+        "index": 11,
+        "model": "cutTree/last",
+        "sha256": "c65fd89ffc771700d91a6b23463edf2499168cd759c604ae7c9adbb264eb0091",
+        "runs": [
+          {
+            "name": "wide11",
+            "split": "dev",
+            "n": 1024,
+            "method": "parts",
+            "wins": 1010,
+            "certificates": {
+              "all": "1387115976cd960d61eaa68b4188531e234344078b8c1092621c907e83c63464"
+            }
+          },
+          {
+            "name": "distant11",
+            "split": "distantDev",
+            "n": 512,
+            "method": "parts",
+            "wins": 479,
+            "certificates": {
+              "all": "8b1ff1cfeefab0a9037ea403f26ed6739a9ad4aee2697a5224ca8dede7093a9c"
+            }
+          }
+        ],
+        "mean_rate": 0.9609375
+      }
+    ]
+  },
+  "flat_expert": {
+    "selection": {
+      "index": 6,
+      "model": "treeA/last",
+      "sha256": "7722bb88414ce612274293a7b3f0d6f2ef4cdb10d7abdd6027b27d8118afda39",
+      "mean_rate": 0.580078125
+    },
+    "results": [
+      {
+        "index": 4,
+        "model": "broadB/last",
+        "sha256": "5b64aa3366baf3339f453469844c4b75c955274f3e7bb1824a606aefb5e518b6",
+        "runs": [
+          {
+            "name": "flat4",
+            "split": "flatDev",
+            "n": 512,
+            "method": "first",
+            "wins": 204,
+            "certificates": {
+              "all": "c11cbc572453562a7292df933d11e26b86f306cdea237a5187f06bceb412c3c1"
+            }
+          }
+        ],
+        "mean_rate": 0.3984375
+      },
+      {
+        "index": 5,
+        "model": "denseA/last",
+        "sha256": "d10dca74b8fe68f5f1c270bc3a4c52119e315e544435f3a69770528ebaee6868",
+        "runs": [
+          {
+            "name": "flat5",
+            "split": "flatDev",
+            "n": 512,
+            "method": "first",
+            "wins": 262,
+            "certificates": {
+              "all": "62e366e49d1c57dc35e8ca83a51c3134991ef27a7ccbd06e640bcc5d655ea4d2"
+            }
+          }
+        ],
+        "mean_rate": 0.51171875
+      },
+      {
+        "index": 6,
+        "model": "treeA/last",
+        "sha256": "7722bb88414ce612274293a7b3f0d6f2ef4cdb10d7abdd6027b27d8118afda39",
+        "runs": [
+          {
+            "name": "flat6",
+            "split": "flatDev",
+            "n": 512,
+            "method": "first",
+            "wins": 297,
+            "certificates": {
+              "all": "d714f2b467c15f26d5416c5912e0fe482dee09d69b6977504ac59b6e7a8553e1"
+            }
+          }
+        ],
+        "mean_rate": 0.580078125
+      },
+      {
+        "index": 7,
+        "model": "longWalk/last",
+        "sha256": "293ead00759678e502713c13337bba3d1367621e91d9c7d4c8723d929c72e3cd",
+        "runs": [
+          {
+            "name": "flat7",
+            "split": "flatDev",
+            "n": 512,
+            "method": "first",
+            "wins": 229,
+            "certificates": {
+              "all": "52f0ace1cdfd9e5c1d3c1d842a0850d7d341ffb602ca7e55d7ccd88f458e2021"
+            }
+          }
+        ],
+        "mean_rate": 0.447265625
+      },
+      {
+        "index": 8,
+        "model": "longPair/last",
+        "sha256": "0a5ffb167982bb7673519ddb40e334e2e8b0c18ba49e6f079efc292685633416",
+        "runs": [
+          {
+            "name": "flat8",
+            "split": "flatDev",
+            "n": 512,
+            "method": "first",
+            "wins": 208,
+            "certificates": {
+              "all": "0a36a20c67ba1288c105ec27b385024219ae57f19bd8ac040a9eeb470fa5e1bb"
+            }
+          }
+        ],
+        "mean_rate": 0.40625
+      },
+      {
+        "index": 9,
+        "model": "longSelf/last",
+        "sha256": "059ccc65352fa8960b5edb380350f21a2eba1bb07154afd31c91dbf06b08fc95",
+        "runs": [
+          {
+            "name": "flat9",
+            "split": "flatDev",
+            "n": 512,
+            "method": "first",
+            "wins": 227,
+            "certificates": {
+              "all": "ff2274817b265228001e4b195aeaaa2f3d34c6f4ea40272fbc628282e57121fc"
+            }
+          }
+        ],
+        "mean_rate": 0.443359375
+      },
+      {
+        "index": 10,
+        "model": "selfTree/last",
+        "sha256": "43623f3977b787fe32b6cb6b855a99b596802f392940bd68acb1573eb4825b22",
+        "runs": [
+          {
+            "name": "flat10",
+            "split": "flatDev",
+            "n": 512,
+            "method": "first",
+            "wins": 242,
+            "certificates": {
+              "all": "b8941874990d691b107b272a33780c7ec13021af7f32533bf82bfde9d24013d3"
+            }
+          }
+        ],
+        "mean_rate": 0.47265625
+      },
+      {
+        "index": 11,
+        "model": "cutTree/last",
+        "sha256": "c65fd89ffc771700d91a6b23463edf2499168cd759c604ae7c9adbb264eb0091",
+        "runs": [
+          {
+            "name": "flat11",
+            "split": "flatDev",
+            "n": 512,
+            "method": "first",
+            "wins": 288,
+            "certificates": {
+              "all": "d76f23391f44ead7fa56fbc2eba64174f03ceb705beaf1e8172801931f336bc2"
+            }
+          }
+        ],
+        "mean_rate": 0.5625
+      }
+    ]
+  }
+}
