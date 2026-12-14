@@ -1,5 +1,7 @@
 # 用完整随机证明树训练 PA+ 证明器
 
+[配对训练和重复实验的约定](replication.md)
+
 [常见动作的频率能解释多少成绩](frequency.md) · [生成最终对照配置](experiment.py)
 
 [第十四轮与变量代换训练](instances.md) · [独立评测前的选型规则](selection.md)
