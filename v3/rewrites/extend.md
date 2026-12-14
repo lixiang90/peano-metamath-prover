@@ -78,3 +78,24 @@ python -m v3.scale.trial $a $l --metamath "$r/mm64" --wsl
 python -m v3.scale.score $a $l "$r/effort_results.json"
 python -m v3.rewrites.effort $a "$r/effort_comparison.json"
 ```
+
+### 最后四题卡在哪里
+
+[逐题结果和验证器摘要](retries.json) · [原路径与缩短路径](retry_proofs.json)
+
+将 512 次时 AR18 没有解出的四道题全部取出。从单独解压的 models.zip 中按编号读取公开题面，用[单题入口](solve.md)的 long 配置，为每题分别重新分配 2,048 次展开给 AR18 和 moving。结果仅用于诊断。题目是按 AR18 的失败筛选出来的，这组胜率不能用来比较两种方法的总体能力。
+
+| 题目 ID 前缀 | 必要步数下界 | AR18 展开次数 / 证明步数 | moving 展开次数 / 证明步数 |
+|---|---:|---:|---:|
+| fc374e6b | 41 | 1,742 / 1,742 | 1,626 / 112 |
+| d8a71e46 | 40 | 未解 | 543 / 98 |
+| 8b4802cc | 42 | 992 / 992 | 未解 |
+| 21e544d2 | 40 | 未解 | 未解 |
+
+模型给出的两条长路径都没有重复状态。只允许在各自走过的状态之间加一条合法改写边，再用[现有路径缩短程序](imitate.py)做广度优先搜索，分别得到 1,585 和 668 步。这一步使用额外计算，未计入任何求解分数，也没有查询参考解。第一题有手写方法给出的 112 步证明，说明即使把原路线上的捷径都找出来，仍可能错过更好的路线。对下一轮训练，更有价值的做法是在训练题上从多个方向获取不同路径，再让网络学习哪些中间式能更快地接通两端。
+
+四条原始证明和两条缩短证明可在同一数据库中重放。下列命令只需要公共库、Git 中的动作和验证器。
+
+```powershell
+python -m v3.rewrites.exhibits $a "$a/replayRetries" --replay v3/rewrites/retry_proofs.json --metamath "$r/mm64" --wsl
+```
