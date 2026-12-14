@@ -1,0 +1,53 @@
+{
+  "name": "instanceMixed",
+  "take": 32768,
+  "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+  "sources": {
+    "bulk": "437b6ca122bdceeb9a0c6934e16ebb63e91c53824ed3132fb0b2f9f3db91e46f",
+    "composeTrain": "8ee67ca870a91b05d98baab452f905bb130a37987adc80a008c87a6572acfb6a",
+    "composeHard": "431f537aaa29a1ffbdeac96d02244135332980f556a720d9e9204c234f3219c8",
+    "composeCompact": "59903839dd3a741c2c2965d3c91659089b50cca91bfebf5b60fa5a5effbd92bb"
+  },
+  "n": 124821,
+  "depth": {
+    "4": 14997,
+    "2": 3452,
+    "5": 7544,
+    "3": 16801,
+    "6": 6117,
+    "7": 5046,
+    "10": 6237,
+    "8": 7381,
+    "9": 7192,
+    "11": 5111,
+    "14": 7277,
+    "13": 7809,
+    "12": 3951,
+    "16": 5592,
+    "15": 6527,
+    "17": 4201,
+    "18": 3711,
+    "19": 3152,
+    "20": 2723
+  },
+  "family": {
+    "pa": 63225,
+    "k2": 61596
+  },
+  "arm": {
+    "balanced": 14607,
+    "feedback": 15931,
+    "compose": 94283
+  },
+  "goals": 99319,
+  "trees": 122591,
+  "shapes": 114290,
+  "length": 2348404,
+  "sha256": "60e0b29555db665297ecf1ee526558a62262b8d670c181212f68066a90d9a895",
+  "manifest": "28075899fda83e213def8a4f97822f9e7f6aa8f28a223e546694e62808166c39",
+  "filters": {
+    "skipped": 5762,
+    "shape_block": 481,
+    "duplicate": 8
+  }
+}

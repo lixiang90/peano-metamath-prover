@@ -150,7 +150,38 @@ def prefer_regroup(q, budget, limit=95):
     return len(q.start) == 2 * size - 1 and budget >= 3 * size
 
 
+@lru_cache(maxsize=4096)
+def destination(q):
+    return target(q)
+
+
+class Symbolic:
+    """Only replace the action scores in the exact same two-frontier search."""
+
+    def evaluate(self, queries, options):
+        scores = []
+        for (q, t), choices in zip(queries, options, strict=True):
+            # After focusing, neighbor strings still belong to the global
+            # expression. Reconstruct each candidate in the local coordinates.
+            candidates = dict(moves(t))
+            end = destination(q)
+            scores.append(
+                [-distance(q, candidates[code], "blend", end) for code, _ in choices]
+            )
+        return scores, [0.0] * len(scores)
+
+
+SHARED = {"sameFirst": "first", "sameBalance": "balance", "sameParts": "parts"}
+
+
 def search(q, method, budget, limit):
+    if method in SHARED:
+        from .predict import solve as guided
+
+        strategy = SHARED[method]
+        return guided([q], [strategy], budget, Symbolic(), limit)[0]["results"][
+            strategy
+        ]
     if method == "moving":
         if q.kind == "equal":
             return bidirectional(q, budget, limit, moving=True)
@@ -252,6 +283,7 @@ if __name__ == "__main__":
         "portfolio",
         "abstract",
         *ORDERS,
+        *SHARED,
     ]
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("root", type=Path)

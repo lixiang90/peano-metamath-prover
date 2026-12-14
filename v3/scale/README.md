@@ -1,6 +1,6 @@
 # 用完整随机证明树训练 PA+ 证明器
 
-[检查训练重叠与子证明复用](overlap.md)
+[第十三轮与变量代入实验](compact.md) · [检查训练重叠与子证明复用](overlap.md)
 
 [第十二轮与 21 至 28 层的补充评测](frontier.md) · [第十一轮估计证明长度](horizon.md) · [补充测试设计](frontier_protocol.json)
 

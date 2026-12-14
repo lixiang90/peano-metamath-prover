@@ -65,6 +65,17 @@ def test_dynamic_targets_and_both_directions():
     ]
 
 
+def test_symbolic_policy_uses_the_same_local_coordinates():
+    from v3.rewrites.hand import SHARED, search
+
+    q = Question("equal", "+d*a+bc", "+d+*ba*ac")
+    for method in SHARED:
+        answer = search(q, method, 8, 95)
+        assert 0 < len(answer["path"]) <= answer["expanded"] <= 8
+        q.replay(answer["path"])
+        assert search(q, method, 1, 95)["path"] is None
+
+
 def test_compile_unique_within_a_question():
     q = Question("divides", "+*ab*ac", "a")
     data = [public(q)]
