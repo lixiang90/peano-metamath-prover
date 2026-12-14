@@ -1,0 +1,163 @@
+"""One proof prefix per expansion. Only the ordering and selection of legal moves vary."""
+
+from dataclasses import dataclass
+from heapq import heappush, heappop
+from math import exp, log
+from .calculus import resolve, symbols
+
+
+@dataclass(frozen=True)
+class Strategy:
+    kind: str
+    width: int = 10
+    action_cost: float = 0.08
+    pending: float = 0.0
+    mask: float = 0.0
+    length: float = 0.0
+
+
+STRATEGIES = {
+    "greedy": Strategy("neural", width=1),
+    "policy": Strategy("neural"),
+    "legal": Strategy("neural", mask=1.0),
+    "hybrid": Strategy("neural", mask=0.55, length=0.3),
+    "short": Strategy("short", width=16),
+    "match": Strategy("match", width=16),
+}
+
+
+class Limit(Exception):
+    pass
+
+
+def head(t):
+    return t[0] if isinstance(t, tuple) else t
+
+
+def estimate(problem, state, kind):
+    """Training-free estimate of remaining obligations.
+
+    A rigid head with matching facts is cheaper than an unrelated head. Exact
+    hypotheses cost less still. A completely unspecified goal is penalized.
+    """
+    total = 0.0
+    for goal in state.goals:
+        expr = resolve(goal, state.env)
+        if expr in problem.fact_set:
+            total += 0.1
+            continue
+        root = head(expr)
+        size = sum(1 for _ in symbols(expr, {}))
+        if kind == "short":
+            total += 1.0 + 0.02 * size
+        elif isinstance(expr, int):
+            total += 1.7
+        else:
+            matched = any(head(f) == root for f in problem.facts)
+            free = sum(isinstance(a, int) for a in symbols(expr, {}))
+            total += (0.8 if matched else 1.45) + 0.05 * size + 0.08 * free
+    return total
+
+
+class Frontier:
+    def __init__(self, problem, config, cap):
+        self.p = problem
+        self.config = config
+        self.cap = cap
+        self.queue = [(0.0, 0, 0.0, problem.root)]
+        self.counter = 0
+        self.expanded = self.checks = self.instances = 0
+        self.solution = None
+        self.limited = False
+
+    @property
+    def work(self):
+        return self.checks + self.instances
+
+    @property
+    def live(self):
+        return (
+            bool(self.queue)
+            and self.solution is None
+            and not self.limited
+            and self.expanded < self.cap[0]
+            and self.work < self.cap[1]
+        )
+
+    def spend(self, inst=True):
+        if self.work >= self.cap[1]:
+            raise Limit
+        if inst:
+            self.instances += 1
+        else:
+            self.checks += 1
+
+    def expand(self, ranking=None):
+        if not self.live:
+            raise ValueError("closed search")
+        self.expanded += 1
+        _, _, cost, state = heappop(self.queue)
+        c = self.config
+        neural = c.kind == "neural"
+        if neural != (ranking is not None):
+            raise ValueError("missing or extraneous policy")
+        if not neural:
+            ranking = ((label, 0.0) for label in (*self.p.hyp, *self.p.lib.labels))
+        proposals = []
+        try:
+            for label, score in ranking:
+                self.spend(False)
+                child = self.p.apply(state, label)
+                if child is None:
+                    continue
+                self.spend()
+                if not child.goals:
+                    if self.p.materialize(child, self.spend):
+                        self.solution = child
+                        return
+                    continue
+                if len(child.path) + len(child.goals) > self.cap[0]:
+                    continue
+                if not neural:
+                    score = -(
+                        estimate(self.p, child, c.kind) + 0.15 * label.startswith("@")
+                    )
+                proposals.append((child, score))
+                if neural and len(proposals) >= c.width:
+                    break
+        except Limit:
+            self.limited = True
+            return
+        if not proposals:
+            return
+        if neural:
+            # If mask > 0, discount probability placed on an impossible continuation.
+            z = proposals[0][1] + log(
+                sum(exp(x - proposals[0][1]) for _, x in proposals)
+            )
+        else:
+            proposals.sort(key=lambda x: -x[1])
+        for child, score in proposals[: c.width]:
+            if neural:
+                g = cost - score + c.mask * z + c.action_cost
+                priority = (g + c.pending * len(child.goals)) / (
+                    len(child.path) ** c.length
+                )
+            else:
+                g = cost + (0.06 if child.path[-1].startswith("@") else 0.38)
+                priority = g - score
+            self.counter += 1
+            heappush(self.queue, (priority, self.counter, g, child))
+
+    def result(self):
+        if self.live or self.expanded > self.cap[0] or self.work > self.cap[1]:
+            raise ValueError("invalid or unfinished search")
+        return {
+            "won": self.solution is not None,
+            "program": list(self.solution.path) if self.solution else [],
+            "expanded": self.expanded,
+            "checks": self.checks,
+            "instances": self.instances,
+            "work": self.work,
+            "limited": self.limited,
+        }

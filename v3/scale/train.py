@@ -1,0 +1,253 @@
+"""Mini-batched teacher forcing, with a fixed development set and versioned weights."""
+
+import argparse
+from collections import defaultdict
+from dataclasses import asdict
+import json
+import math
+from pathlib import Path
+from random import Random
+from time import perf_counter
+
+import numpy as np
+import torch
+from torch.nn import functional as F
+
+from v3.generic.study import save
+from v3.reuse.assets import checksum
+from .data import load
+from .model import Codec, Config, Policy, PAD, BOS
+from .permutation import reorder, SEED
+
+
+def lr_factor(step, total, warmup):
+    if step < warmup:
+        return (step + 1) / warmup
+    t = (step - warmup) / max(1, total - warmup - 1)
+    return 0.1 + 0.45 * (1 + math.cos(math.pi * t))
+
+
+def packed(rows, codec, device):
+    """Length bucketing accelerates attention without truncating a statement or a proof."""
+    groups = defaultdict(list)
+    for row in rows:
+        x, y = codec.state(row), codec.program(row)
+        groups[((len(x) + 31) // 32 * 32, (len(y) + 15) // 16 * 16)].append((x, y))
+    packs = []
+    for (n, m), group in sorted(groups.items()):
+        states = np.zeros((len(group), n, 4), dtype=np.int32)
+        targets = np.zeros((len(group), m + 1), dtype=np.int32)
+        targets[:, 0] = BOS
+        for i, (x, y) in enumerate(group):
+            states[i, : len(x)] = x
+            targets[i, 1 : len(y) + 1] = y
+        packs.append(
+            (torch.from_numpy(states).to(device), torch.from_numpy(targets).to(device))
+        )
+    return packs
+
+
+def batches(packs, size, randomize=True):
+    batches = []
+    for x, y in packs:
+        device = x.device
+        idx = (
+            torch.randperm(len(x), device=device)
+            if randomize
+            else torch.arange(len(x), device=device)
+        )
+        batches.extend((x, y, ix) for ix in idx.split(size))
+    for j in (
+        torch.randperm(len(batches)).tolist() if randomize else range(len(batches))
+    ):
+        x, y, take = batches[j]
+        t = y.index_select(0, take)
+        yield x.index_select(0, take), t[:, :-1], t[:, 1:].long()
+
+
+def run(net, packs, size, opt=None, *, args=None, offset=0, total=0, warm=0):
+    train = opt is not None
+    net.train(train)
+    device = next(net.parameters()).device
+    stat = torch.zeros(6, device=device)
+    with torch.set_grad_enabled(train):
+        for i, (x, p, y) in enumerate(batches(packs, size, train)):
+            if train:
+                lr = args.lr * lr_factor(offset + i, total, warm)
+                opt.param_groups[0]["lr"] = lr
+                opt.zero_grad(set_to_none=True)
+            with torch.autocast(
+                device.type, dtype=torch.bfloat16, enabled=device.type == "cuda"
+            ):
+                logits = net(x, p)
+                loss = F.cross_entropy(
+                    logits.flatten(0, 1), y.flatten(), ignore_index=PAD
+                )
+            if train:
+                loss.backward()
+                torch.nn.utils.clip_grad_norm_(net.parameters(), 1.0)
+                opt.step()
+            with torch.no_grad():
+                truth = y != PAD
+                hit = logits.argmax(-1) == y
+                n = truth.sum()
+                stat += torch.stack(
+                    [
+                        loss.detach() * n,
+                        n,
+                        (hit & truth).sum(),
+                        (hit | ~truth).all(-1).sum(),
+                        hit[:, 0].sum(),
+                        truth[:, 0].sum(),
+                    ]
+                )
+    loss, n, correct, exact, root, count = stat.tolist()
+    if not math.isfinite(loss):
+        raise ValueError("non-finite training or eval loss")
+    return {
+        "loss": round(loss / n, 6),
+        "token": round(correct / n, 6),
+        "exact": round(exact / count, 6),
+        "root": round(root / count, 6),
+        "tokens": int(n),
+        "examples": int(count),
+    }
+
+
+def train(a):
+    torch.manual_seed(a.seed)
+    torch.set_num_threads(2)
+    torch.set_float32_matmul_precision("high")
+    device = torch.device(a.device)
+    gpu = torch.cuda.get_device_name() if device.type == "cuda" else "cpu"
+    codec = Codec(a.root / "warm")
+    print(gpu, "actions", len(codec.actions), flush=True)
+    cfg = Config(
+        codec.size, len(codec.actions), a.width, a.heads, a.enc, a.dec, a.dropout
+    )
+    net = Policy(cfg)
+    if a.initial:
+        model = torch.load(a.initial, map_location="cpu", weights_only=True)
+        if model["codec"] != codec.spec:
+            raise ValueError("incompatible initial weights")
+        net.load_state_dict(model["weights"])
+    net = net.to(device)
+    n_params = sum(p.numel() for p in net.parameters())
+    folder = a.root / "data"
+    rows = [q for name in a.sets for q in load(folder, name)]
+    dev = load(folder, a.dev)
+    if {q["key"] for q in rows} & {q["key"] for q in dev}:
+        raise ValueError("development question found in training")
+    if a.views:
+        rng = Random(a.seed + 10000)
+        rows = [reorder(q, rng) for q in rows for _ in range(a.views)]
+    if a.shuffle_dev:
+        dev = [reorder(q, Random(f"{SEED}/{q['id']}")) for q in dev]
+    print("tensorizing", len(rows), len(dev), flush=True)
+    trainset = packed(rows, codec, device)
+    validation = packed(dev, codec, device)
+    del rows, dev
+    steps = sum(math.ceil(len(x) / a.batch) for x, _ in trainset)
+    total = steps * a.epochs
+    warm = min(a.warmup, total // 5)
+    opt = torch.optim.AdamW(
+        net.parameters(),
+        lr=a.lr,
+        weight_decay=0.025,
+        betas=(0.9, 0.96),
+        fused=device.type == "cuda",
+    )
+    out = a.root / "models" / a.name
+    out.mkdir(parents=True, exist_ok=False)
+    info = {
+        "params": n_params,
+        "config": asdict(cfg),
+        "torch": str(torch.__version__),
+        "device": gpu,
+        "batch": a.batch,
+        "seed": a.seed,
+        "epochs": a.epochs,
+        "steps": total,
+        "lr": a.lr,
+        "warmup": warm,
+        "train": {n: checksum(folder / (n + ".jsonl")) for n in a.sets},
+        "development": {a.dev: checksum(folder / (a.dev + ".jsonl"))},
+        "initial": checksum(a.initial) if a.initial else None,
+        "trace": [],
+        "views": a.views,
+        "shuffle_dev": a.shuffle_dev,
+    }
+    save(out / "plan.json", info)
+    print("parameters", n_params, "updates", total, flush=True)
+    best = float("inf")
+    before = perf_counter()
+    for epoch in range(1, a.epochs + 1):
+        tic = perf_counter()
+        t = run(
+            net,
+            trainset,
+            a.batch,
+            opt,
+            args=a,
+            offset=steps * (epoch - 1),
+            total=total,
+            warm=warm,
+        )
+        d = run(net, validation, a.batch)
+        row = {
+            "epoch": epoch,
+            "steps": steps * epoch,
+            "train": t,
+            "dev": d,
+            "seconds": round(perf_counter() - tic, 2),
+        }
+        if d["loss"] < best:
+            best = d["loss"]
+            temp = out / "saving.pt"
+            torch.save(net.export(codec), temp)
+            temp.replace(out / "best.pt")
+            info["best"] = epoch
+        info["trace"].append(row)
+        if epoch in a.keep:
+            torch.save(net.export(codec), out / f"epoch{epoch}.pt")
+        save(out / "progress.json", info)
+        print(json.dumps(row), flush=True)
+    info["seconds"] = round(perf_counter() - before, 2)
+    info["peak_allocated_mib"] = (
+        round(torch.cuda.max_memory_allocated() / 2**20) if device.type == "cuda" else 0
+    )
+    torch.save(net.export(codec), out / "last.pt")
+    info["weights"] = {k: checksum(out / (k + ".pt")) for k in ("best", "last")}
+    save(out / "results.json", info)
+    print(
+        "done",
+        a.name,
+        info["best"],
+        info["seconds"],
+        info["weights"]["best"],
+        flush=True,
+    )
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("root", type=Path)
+    p.add_argument("name")
+    p.add_argument("--sets", nargs="+", default=["warm"])
+    p.add_argument("--dev", choices=["pilot", "validation"], default="pilot")
+    p.add_argument("--device", default="cuda")
+    p.add_argument("--initial", type=Path)
+    p.add_argument("--seed", type=int, default=41201)
+    p.add_argument("--batch", type=int, default=256)
+    p.add_argument("--width", type=int, default=256)
+    p.add_argument("--heads", type=int, default=4)
+    p.add_argument("--enc", type=int, default=4)
+    p.add_argument("--dec", type=int, default=3)
+    p.add_argument("--warmup", type=int, default=250)
+    p.add_argument("--epochs", type=int, default=32)
+    p.add_argument("--lr", type=float, default=0.0007)
+    p.add_argument("--dropout", type=float, default=0.1)
+    p.add_argument("--views", type=int, default=0)
+    p.add_argument("--shuffle-dev", action="store_true")
+    p.add_argument("--keep", type=int, nargs="*", default=[])
+    train(p.parse_args())

@@ -10,6 +10,8 @@ from v3.reuse.assets import checksum
 
 def verify(file, exe, *, repeat=1, timeout=30):
     file = Path(file)
+    if repeat < 1:
+        raise ValueError("at least one verification pass is required")
     digest = checksum(file)
     success = 0
     failures = 0
@@ -23,7 +25,9 @@ def verify(file, exe, *, repeat=1, timeout=30):
                 cwd=file.parent,
                 timeout=timeout,
                 capture_output=True,
-                input=f"read {file.name}\nverify proof *\nexit\n".encode("ascii"),
+                input=f"set scroll continuous\nread {file.name}\nverify proof *\nexit\n".encode(
+                    "ascii"
+                ),
             )
             log = run.stdout + run.stderr
             ok = (

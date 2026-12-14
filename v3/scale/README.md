@@ -16,3 +16,49 @@
 [随机图生成和证明树导出](generate.py) · [串行复验](verify.py)
 
 并行生成、串行调用官方验证器，只有通过内部与外部验证的图才可以使用。试跑有一次验证进程报错和一次超时，原文件分别连续重放三次全部通过，试跑批次整体弃用。正式流程保留失败日志，若一次报错，要求同一文件的两个新进程连续通过，再次出错会中止该批。
+
+## 前两轮开发实验
+
+首批 256 张图、153600 次尝试，产生 64226 个判断。前 52 个种子用于训练。去掉一步深度、重复、上一轮评测题后，留下 23132 题、20805 种带规则名的证明树。其余种子留出 1024 题作为训练时的损失监控集。另用 48 个种子的 192 张图抽取 1024 道开发题。最终评测的 3584 道题来自另 640 张图，已冻结，未参与开发成绩。
+
+| 开发集策略 | 原顺序 / 1024 | 乱序 / 1024 | 乱序普通 / 512 | 乱序深题 / 256 | 乱序分支 / 256 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 全程直接搜索 | 106 | 105 | 71 | 14 | 20 |
+| 先搜再复制 | 136 | 134 | 96 | 16 | 22 |
+| 首轮规则预测 | 840 | 410 | 229 | 93 | 88 |
+| 第二轮乱序训练 | 838 | 837 | 450 | 180 | 207 |
+
+[训练记录、验证器和证明指纹](early.json) · [模型](model.py) · [训练](train.py) · [合一](calculus.py) · [搜索](search.py) · [证书](certify.py)
+
+开发集里 1016 题的前提编号恰好是参考证明按前序遍历的引用顺序。多前提题 770 道，打乱后有 620 题的公开观察发生变化。打乱后重新对变量按出现次序编号，避免旧变量名透露前提顺序。第二轮对每道训练题抽四个排列，标签中的引用位置同步变化。重复的不增加独立题数。两次训练的实际更新数不同，属于迭代开发。主要收获是同一模型对题面排列的敏感性显著降低。
+
+首两轮都用 RTX 3090，从随机权重开始训练 5841636 个参数。编码器 4 层，解码器 3 层，隐藏宽度 256，每层 4 头。每个数学符号占一个输入位置。固定的 218 个源规则名和 8 个题面引用位置参与输出，另有起始和填充符。选损失最低的权重，分别在第 15 和第 8 轮。每次展开一个证明前缀，按条件概率选规则，合一检查后至多保留 10 个可继续分支。若规则需要选择隐藏的中间式，可先保留未知量，待其余前提确定代入。最后恢复成原有证明动作并复查。所有相异约束由符号程序和内核检查。证明用的局部变量只在证书内部声明，复核导出题面指纹。
+
+首轮手写排序尝试按待证项长度和与前提首符号的匹配数排序，原顺序分别解出 46 和 90 道，仍有改进空间。开发集分数用于下一轮选型。
+
+## 复现前两轮
+
+在装有本项目和支持 CUDA 的 PyTorch 的仓库根目录运行。下列命令使用新目录。生成器可以用原命令恢复已验证的进度。
+
+```powershell
+$r = "outputs/scale-repro"
+$mm = "outputs/tools/metamath/metamath.exe"
+python -m v3.scale.generate "$r/warm" --start 1000000 --count 64 --metamath $mm
+python -m v3.scale.generate "$r/validationGraphs" --start 2000000 --count 48 --metamath $mm
+python -m v3.scale.generate "$r/testGraphs" --start 3000000 --count 160 --metamath $mm
+python -m v3.scale.data "$r/data" warm "$r/warm"
+python -m v3.scale.data "$r/data" validation "$r/validationGraphs" --previous warm pilot
+python -m v3.scale.data "$r/data" test "$r/testGraphs" --previous warm pilot validation
+python -m v3.scale.permutation $r validation shuffled
+python -m v3.scale.train $r pilot1
+python -m v3.scale.train $r random4 --views 4 --shuffle-dev --epochs 22 --keep 8 --warmup 360
+python -m v3.scale.predict $r validation first --weights "$r/models/pilot1/best.pt" --methods greedy policy legal hybrid --batch 128
+python -m v3.scale.predict $r validation hand1 --methods short match --batch 64
+python -m v3.scale.predict $r shuffled perm1 --weights "$r/models/pilot1/best.pt" --methods hybrid
+python -m v3.scale.predict $r validation second --weights "$r/models/random4/epoch8.pt" --methods hybrid
+python -m v3.scale.predict $r shuffled perm2e8 --weights "$r/models/random4/epoch8.pt" --methods hybrid
+python -m v3.scale.certify $r first hand1 perm1 second perm2e8 --metamath $mm
+python -m v3.scale.baseline $r validation validation_legacy --double --metamath $mm
+python -m v3.scale.baseline $r shuffled shuffled_legacy --metamath $mm
+python -m v3.scale.development $r "$r/early.json" --runs validation_legacy hand1 first shuffled_legacy perm1 second perm2e8 --models pilot1 random4
+```
