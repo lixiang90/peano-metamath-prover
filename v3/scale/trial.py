@@ -16,7 +16,7 @@ from v3.reuse.assets import checksum
 
 HERE = Path(__file__).parent
 SOURCES = {
-    "scale": "abstract augment baseline calculus certify data filter hand model ordering permutation predict robust search verify",
+    "scale": "abstract augment baseline calculus certify data filter frequency hand model ordering permutation predict robust search verify",
     "rewrites": "abstraction algebra audit bridge cut features generate hand library network normalize planned predict proof rank regroup subgoal terms witnesses",
 }
 LEGACY = ["direct", "copy", "automatic", "alignment"]
@@ -32,7 +32,13 @@ def source_state(track):
     files = [folder / (m + ".py") for m in SOURCES[track].split()]
     files.extend([folder / "protocol.json", HERE / "trial.py", HERE / "comparison.py"])
     if track == "rewrites":
-        files.extend([folder / "distant_protocol.json", HERE / "model.py"])
+        files.extend(
+            [
+                folder / "distant_protocol.json",
+                folder / "expanded_protocol.json",
+                HERE / "model.py",
+            ]
+        )
     else:
         files.append(folder / "frontier_protocol.json")
     return {p.relative_to(HERE.parent).as_posix(): fingerprint(p) for p in files}
@@ -46,6 +52,8 @@ def check_name(name):
 
 def engine(key, spec):
     if key in spec["weights"]:
+        if spec["track"] == "scale" and key == "counts":
+            return "frequency"
         if spec["track"] == "rewrites" and key == "adaptive":
             return "planned"
         return "predict"
@@ -105,6 +113,11 @@ def freeze(root, spec):
         / track
         / ("frontier_protocol.json" if track == "scale" else "distant_protocol.json")
     )
+    flat = (
+        read(HERE.parent / track / "expanded_protocol.json")
+        if track == "rewrites"
+        else None
+    )
     meta = read(root / ("warm/plan.json" if track == "scale" else "library.json"))
     out = dict(
         spec=spec,
@@ -113,6 +126,11 @@ def freeze(root, spec):
         inputs={},
         verifier=meta["verifier"],
     )
+    if "selection" in spec and (
+        spec["selection"] != fingerprint(HERE.parent / track / "selection.json")
+        or spec["design"] != fingerprint(HERE / "experiment.py")
+    ):
+        raise ValueError("changed declared evaluation choice")
     if track == "rewrites":
         out["library"] = meta["sha256"]
         if out["library"] != checksum(root / "library.mm"):
@@ -170,6 +188,17 @@ def freeze(root, spec):
                 or other["runs"].get("legacy") != LEGACY
             ):
                 raise ValueError("wrong doubled comparison")
+        if (
+            flat
+            and cfg["split"] == flat["test"]
+            and (
+                out["inputs"][cfg["split"]]["public"] != flat["test_public"]
+                or cfg["cap"] != flat["expansions"]
+                or flat["limit"] != 95
+                or out["inputs"][cfg["split"]]["n"] != 4 * flat["test_per_kind"]
+            )
+        ):
+            raise ValueError("changed polynomial challenge")
         if cfg["split"] == prior["held_out"]:
             if (
                 out["inputs"][cfg["split"]]["public"] != prior["held_out_public"]
@@ -216,7 +245,10 @@ def validate_plan(root, lock, job):
         or plan.get("confidence", False) != job["confidence"]
     ):
         raise ValueError("different split, public bytes, weights or filtering")
-    if job["kind"] in ("predict", "planned") and plan["batch"] != job["batch"]:
+    if (
+        job["kind"] in ("predict", "planned", "frequency")
+        and plan["batch"] != job["batch"]
+    ):
         raise ValueError("unexpected inference batch")
     if spec["track"] == "scale":
         if plan["caps"] != expected_caps(job):

@@ -1,0 +1,23 @@
+{
+  "model": "conditional frequencies",
+  "train": {
+    "warm": "b2c862b180d68bf62bcd908901a8d5a0451862ba7fe0944386e296a81d124efb",
+    "bulk": "437b6ca122bdceeb9a0c6934e16ebb63e91c53824ed3132fb0b2f9f3db91e46f",
+    "composeTrain": "8ee67ca870a91b05d98baab452f905bb130a37987adc80a008c87a6572acfb6a",
+    "composeMore": "0fcda431a94f10fe65e204b8bdc4905ec6259b0e24e881123ca431a6fd3664b5",
+    "composeHard": "431f537aaa29a1ffbdeac96d02244135332980f556a720d9e9204c234f3219c8",
+    "contextual": "50836d21e92f1d8d06c2cafdf3b697953ecadccc9adba9d3852a93333c631cfe",
+    "composeCompact": "59903839dd3a741c2c2965d3c91659089b50cca91bfebf5b60fa5a5effbd92bb",
+    "instanceMixed": "60e0b29555db665297ecf1ee526558a62262b8d670c181212f68066a90d9a895"
+  },
+  "counts": {
+    "tokens": 15572406,
+    "rows": 955482,
+    "pa_keys": 95363,
+    "k2_keys": 100627
+  },
+  "seconds": 63.82,
+  "weights": {
+    "last": "ab3c48dd25c6ea0e074e0ea2cb4812fdb8736804a2cf3f9f8bdff1e1badd18d1"
+  }
+}

@@ -99,6 +99,6 @@ if __name__ == "__main__":
     p.add_argument("root", type=Path)
     p.add_argument("output", type=Path)
     p.add_argument("--runs", nargs="+", required=True)
-    p.add_argument("--models", nargs="+", required=True)
+    p.add_argument("--models", nargs="+", default=[])
     a = p.parse_args()
     report(a.root, a.output, a.runs, a.models)

@@ -55,6 +55,11 @@ def details(items, results, arithmetic):
     if "us" in results[0]:
         costs["cpu_worker_seconds"] = round(sum(r["us"] for r in results) / 1e6, 4)
     summary = dict(n=len(results), wins=len(successful), costs=costs)
+    if arithmetic and any(r.get("branch") for r in results):
+        summary["routes"] = Counter(r.get("branch", "other") for r in results)
+        summary["routes_solved"] = Counter(
+            r.get("branch", "other") for _, r in successful
+        )
     if not successful:
         return summary
     if arithmetic:
@@ -193,6 +198,8 @@ def score(root, lock, panel, overlap=None):
     protocol = read(HERE.parent / track / "protocol.json")
     if split in ("frontierTest", "distantTest"):
         protocol = read(HERE.parent / track / split.replace("Test", "_protocol.json"))
+    elif split == "flatTest":
+        protocol = read(HERE.parent / track / "expanded_protocol.json")
     if any(not (len(items) == len(row)) for row in data.values()) or policy not in data:
         raise ValueError("unpaired policy")
     main, other = groups(items, arithmetic)
@@ -228,8 +235,18 @@ def score(root, lock, panel, overlap=None):
         flags = {k: list(map(status, rows)) for k, rows in data.items()}
         for key in data.keys() - set(controls) - {policy}:
             comparisons[key] = paired(seeds, flags, policy, [key], protocol)["vs_best"]
+    # Secondary candidates were explicitly designated before test inference.
+    # They never enter the selection of a training-free baseline or replace the
+    # ordinary model, including on the fully distributed polynomial panel.
+    alternate = {}
+    for k in ("adaptive.planned", "expert.first"):
+        if k in data:
+            alternate[k] = metric(
+                items, data, main["all"], k, controls, protocol, False, False
+            )
     summary = dict(
         policy=policy,
+        secondary_vs_controls=alternate,
         controls=controls,
         cap=config["cap"],
         split=split,

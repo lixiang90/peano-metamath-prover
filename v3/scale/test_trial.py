@@ -201,3 +201,41 @@ def test_additional_inference_modes(tmp_path):
     job = next(jobs(other))
     command = driver(tmp_path, job, other, "mm", 3)
     assert "v3.rewrites.planned" in command and "--budget" in command
+
+
+def test_planner_charges_every_route_including_failures():
+    sample = [dict(path=[0, 1])] * 3
+    rows = [
+        dict(proof="checked", path=[3], branch="stage", expanded=1, edges=2),
+        dict(path=None, branch="factor", expanded=32, edges=11),
+        dict(proof="other", path=[2, 3], branch="parts", expanded=4, edges=8),
+    ]
+    info = details(sample, rows, True)
+    assert info["routes"] == {"stage": 1, "factor": 1, "parts": 1}
+    assert info["routes_solved"] == {"stage": 1, "parts": 1}
+    assert info["costs"]["expanded"]["total"] == 37
+    assert info["costs"]["expanded"]["solved"] == 5
+
+
+def test_planner_never_becomes_its_own_control():
+    items = [dict(seed=k, kind="even") for k in range(3)]
+    yes = dict(proof="ok", path=[2])
+    no = dict(path=None)
+    answers = {
+        "model.parts": [no, yes, no],
+        "adaptive.planned": [yes, yes, yes],
+        "hand.similar": [yes, no, no],
+    }
+    for key, delta in (("model.parts", 0), ("adaptive.planned", 66.66667)):
+        summary = metric(
+            items,
+            answers,
+            range(3),
+            key,
+            ["hand.similar"],
+            dict(bootstrap_seed=1, bootstrap_replicates=50),
+            False,
+            False,
+        )
+        assert summary["best_fixed"] == "hand.similar"
+        assert summary["delta_pp"] == delta
