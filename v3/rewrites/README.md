@@ -1,5 +1,7 @@
 # 无开放前提的 PA+ 算术题
 
+[独立实验结果与失败分析](results.md) · [有步数下界的证明](minimum.md) · [验证过的难题路径](exhibits.json) · [大等式的配对训练](practice.md)
+
 [局部改写的步数下界](bounds.md) · [任何路径都至少要 20 步的补充挑战](minimum.md)
 
 [独立测试锁定配置与运行方法](locked.md)
