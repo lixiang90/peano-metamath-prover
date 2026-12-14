@@ -1,0 +1,1671 @@
+{
+  "delta_power_3": {
+    "problem": "power",
+    "degree": 3,
+    "modulus": 6,
+    "assertion": "|- forall x0 exists x1 = * x0 * x0 x0 + x0 * * + S 0 S 0 + * + S 0 S 0 S 0 S 0 x1",
+    "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+    "lemmas": {
+      "collect": "depth_rewrite_e2f412d04a95f831fa0c097664c6adab_ea363570d1aea666030e",
+      "swap": "depth_rewrite_8ef434f28b82058f6385bd51a10ca84a_4fb86e315ba7ae776bf6",
+      "spread": "depth_rewrite_ccbf6107219dd914ee668f52d551a29c_43798f103a9757601c90",
+      "plus": "depth_rewrite_ccb591d488f0f5e9de8f18c8ca489ac6_e384eec5ba10e1540d34",
+      "times": "depth_rewrite_8ec6dceddf24882dc9217de2300a32f4_31da7d7145d3b210fc04",
+      "assoc": "depth_rewrite_f02d40ab49f252da9581ff9f1e11f931_b107a7e89c874afafbb4",
+      "scale": "depth_rewrite_7cf0f31c76961b566691b689370e07e4_1844f7ea4c8a175cb094",
+      "merge": "depth_rewrite_1d2ec1f233e0bcd35c6bcfd64e5f3a72_8e94dccc9272c92f2e13",
+      "top": "depth_rewrite_410c7af41db14c1cd560ff560e0a82ad_a473a09da4223e6f2a4d",
+      "edge": "depth_rewrite_0bcf12fe0a0edf78646ecffaca57b06a_cfac5817d8ff44dceca7",
+      "mul_assoc": "depth_rewrite_13153ec360f6dbe6986b7e4c3f0ae238_9f6ebfa73f997c375876",
+      "mul_step": "depth_rewrite_d68d137d8011e6cf9471dec495c43431_ebcee7557daf86d8c156"
+    },
+    "plans": [
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              1,
+              1
+            ],
+            "modulus": 2,
+            "carry": false
+          },
+          "factor": 2,
+          "remainder": 1,
+          "quotient": [
+            1,
+            1
+          ],
+          "shift": 0,
+          "auxiliary": null
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 S 0 S 0 * * + S 0 S 0 S 0 x1",
+        "increment": "= * S zzv0 + * S zzv0 S 0 S 0 + * zzv0 + * zzv0 S 0 S 0 * * + S 0 S 0 S 0 + * zzv0 S 0 S 0",
+        "statements": 4575,
+        "dependency": null,
+        "label": "delta_power_3_aux1"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "modulus": 6,
+            "carry": true
+          },
+          "factor": 3,
+          "remainder": 2,
+          "quotient": [
+            0,
+            1,
+            1
+          ],
+          "shift": 0,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              1,
+              1
+            ],
+            "modulus": 2,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 * x0 x0 + x0 * * + S 0 S 0 + * + S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv0 * S zzv0 S zzv0 + + * zzv0 * zzv0 zzv0 S 0 * + * + S 0 S 0 S 0 S 0 * zzv0 + * zzv0 S 0 S 0",
+        "statements": 6152,
+        "dependency": "delta_power_3_aux1",
+        "label": "delta_power_3"
+      }
+    ],
+    "verified": {
+      "sha256": "d571f1016669fb70f5449fdf99ec0c810635c0b501b80b41be6204fb09243f99",
+      "log": "3c39bd2ee62a9efba51ad1ed503279727572357a128f91fb922c7a3f660be192",
+      "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+      "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+      "verification": "passed"
+    },
+    "statements": 10727,
+    "bytes": 346352093,
+    "label": "delta_power_3"
+  },
+  "packed_power_3": {
+    "problem": "power",
+    "degree": 3,
+    "modulus": 6,
+    "assertion": "|- forall x0 exists x1 = * x0 * x0 x0 + x0 * * + S 0 S 0 + * + S 0 S 0 S 0 S 0 x1",
+    "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+    "lemmas": {
+      "collect": "depth_rewrite_e2f412d04a95f831fa0c097664c6adab_ea363570d1aea666030e",
+      "swap": "depth_rewrite_8ef434f28b82058f6385bd51a10ca84a_4fb86e315ba7ae776bf6",
+      "spread": "depth_rewrite_ccbf6107219dd914ee668f52d551a29c_43798f103a9757601c90",
+      "plus": "depth_rewrite_ccb591d488f0f5e9de8f18c8ca489ac6_e384eec5ba10e1540d34",
+      "times": "depth_rewrite_8ec6dceddf24882dc9217de2300a32f4_31da7d7145d3b210fc04",
+      "assoc": "depth_rewrite_f02d40ab49f252da9581ff9f1e11f931_b107a7e89c874afafbb4",
+      "scale": "depth_rewrite_7cf0f31c76961b566691b689370e07e4_1844f7ea4c8a175cb094",
+      "merge": "depth_rewrite_1d2ec1f233e0bcd35c6bcfd64e5f3a72_8e94dccc9272c92f2e13",
+      "top": "depth_rewrite_410c7af41db14c1cd560ff560e0a82ad_a473a09da4223e6f2a4d",
+      "edge": "depth_rewrite_0bcf12fe0a0edf78646ecffaca57b06a_cfac5817d8ff44dceca7",
+      "mul_assoc": "depth_rewrite_13153ec360f6dbe6986b7e4c3f0ae238_9f6ebfa73f997c375876",
+      "mul_step": "depth_rewrite_d68d137d8011e6cf9471dec495c43431_ebcee7557daf86d8c156"
+    },
+    "plans": [
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              1,
+              1
+            ],
+            "modulus": 2,
+            "carry": false
+          },
+          "factor": 2,
+          "remainder": 1,
+          "quotient": [
+            1,
+            1
+          ],
+          "shift": 0,
+          "auxiliary": null
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 S 0 S 0 * * + S 0 S 0 S 0 x1",
+        "increment": "= * S zzv0 + * S zzv0 S 0 S 0 + * zzv0 + * zzv0 S 0 S 0 * * + S 0 S 0 S 0 + * zzv0 S 0 S 0",
+        "statements": 4575,
+        "dependency": null,
+        "label": "delta_power_3_aux1"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "modulus": 6,
+            "carry": true
+          },
+          "factor": 3,
+          "remainder": 2,
+          "quotient": [
+            0,
+            1,
+            1
+          ],
+          "shift": 0,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              1,
+              1
+            ],
+            "modulus": 2,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 * x0 x0 + x0 * * + S 0 S 0 + * + S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv0 * S zzv0 S zzv0 + + * zzv0 * zzv0 zzv0 S 0 * + * + S 0 S 0 S 0 S 0 * zzv0 + * zzv0 S 0 S 0",
+        "statements": 6152,
+        "dependency": "delta_power_3_aux1",
+        "label": "delta_power_3"
+      }
+    ],
+    "verified": {
+      "sha256": "d4eb05942c570425216c81020d92a7702ce6676d828e150234650419cdfe27a6",
+      "log": "4b0072a21336bc0d3cab1d70ded1806c283882bf00ec860226175d099d8abd90",
+      "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+      "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+      "verification": "passed"
+    },
+    "statements": 10727,
+    "bytes": 326431666,
+    "label": "delta_power_3",
+    "format": "compressed"
+  },
+  "delta_power_5": {
+    "problem": "power",
+    "degree": 5,
+    "modulus": 30,
+    "assertion": "|- forall x0 exists x1 = * x0 * x0 * x0 * x0 x0 + x0 * * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 x1",
+    "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+    "lemmas": {
+      "collect": "depth_rewrite_e2f412d04a95f831fa0c097664c6adab_ea363570d1aea666030e",
+      "swap": "depth_rewrite_8ef434f28b82058f6385bd51a10ca84a_4fb86e315ba7ae776bf6",
+      "spread": "depth_rewrite_ccbf6107219dd914ee668f52d551a29c_43798f103a9757601c90",
+      "plus": "depth_rewrite_ccb591d488f0f5e9de8f18c8ca489ac6_e384eec5ba10e1540d34",
+      "times": "depth_rewrite_8ec6dceddf24882dc9217de2300a32f4_31da7d7145d3b210fc04",
+      "assoc": "depth_rewrite_f02d40ab49f252da9581ff9f1e11f931_b107a7e89c874afafbb4",
+      "scale": "depth_rewrite_7cf0f31c76961b566691b689370e07e4_1844f7ea4c8a175cb094",
+      "merge": "depth_rewrite_1d2ec1f233e0bcd35c6bcfd64e5f3a72_8e94dccc9272c92f2e13",
+      "top": "depth_rewrite_410c7af41db14c1cd560ff560e0a82ad_a473a09da4223e6f2a4d",
+      "edge": "depth_rewrite_0bcf12fe0a0edf78646ecffaca57b06a_cfac5817d8ff44dceca7",
+      "mul_assoc": "depth_rewrite_13153ec360f6dbe6986b7e4c3f0ae238_9f6ebfa73f997c375876",
+      "mul_step": "depth_rewrite_d68d137d8011e6cf9471dec495c43431_ebcee7557daf86d8c156"
+    },
+    "plans": [
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              7,
+              6,
+              2
+            ],
+            "modulus": 3,
+            "carry": false
+          },
+          "factor": 3,
+          "remainder": 1,
+          "quotient": [
+            5,
+            6,
+            2
+          ],
+          "shift": 0,
+          "auxiliary": null
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 + * x0 * + S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * + * + S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv0 + * S zzv0 + * S zzv0 * + S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 + * zzv0 + * zzv0 + * zzv0 * + S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * + * + S 0 S 0 S 0 S 0 + * zzv0 + * zzv0 * + S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              1,
+              2,
+              2,
+              1
+            ],
+            "modulus": 6,
+            "carry": false
+          },
+          "factor": 2,
+          "remainder": 3,
+          "quotient": [
+            0,
+            7,
+            6,
+            2
+          ],
+          "shift": 1,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              7,
+              6,
+              2
+            ],
+            "modulus": 3,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 + * x0 + * x0 S 0 * + S 0 S 0 S 0 * + S 0 S 0 S 0 S 0 * * + S 0 S 0 + * + S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv28 + * S zzv28 + * S zzv28 + * S zzv28 S 0 * + S 0 S 0 S 0 * + S 0 S 0 S 0 S 0 + * zzv28 + * zzv28 + * zzv28 + * zzv28 S 0 * + S 0 S 0 S 0 * + S 0 S 0 S 0 S 0 + * * + S 0 S 0 S 0 * zzv28 + * zzv28 + * zzv28 * + S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "modulus": 30,
+            "carry": true
+          },
+          "factor": 5,
+          "remainder": 6,
+          "quotient": [
+            0,
+            1,
+            2,
+            2,
+            1
+          ],
+          "shift": 0,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              1,
+              2,
+              2,
+              1
+            ],
+            "modulus": 6,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 * x0 * x0 * x0 x0 + x0 * * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv39 * S zzv39 * S zzv39 * S zzv39 S zzv39 + + * zzv39 * zzv39 * zzv39 * zzv39 zzv39 S 0 * + * + S 0 S 0 * + S 0 S 0 S 0 S 0 * zzv39 + * zzv39 + * zzv39 + * zzv39 S 0 * + S 0 S 0 S 0 * + S 0 S 0 S 0 S 0"
+      }
+    ],
+    "verified": {
+      "sha256": "297fa1c632c27af9b5ee11a3f46889c7108a1078f3c2351a4cc052b532b81171",
+      "log": "07dbe2098883d1caf5e147b53b3c39d033f1c78c7e02037ff36120e7b2e0f96c",
+      "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+      "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+      "verification": "passed"
+    },
+    "statements": 18595,
+    "bytes": 391230673,
+    "label": "delta_power_5"
+  },
+  "delta_power_7": {
+    "problem": "power",
+    "degree": 7,
+    "modulus": 42,
+    "assertion": "|- forall x0 exists x1 = * x0 * x0 * x0 * x0 * x0 * x0 x0 + x0 * * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 x1",
+    "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+    "lemmas": {
+      "collect": "depth_rewrite_e2f412d04a95f831fa0c097664c6adab_ea363570d1aea666030e",
+      "swap": "depth_rewrite_8ef434f28b82058f6385bd51a10ca84a_4fb86e315ba7ae776bf6",
+      "spread": "depth_rewrite_ccbf6107219dd914ee668f52d551a29c_43798f103a9757601c90",
+      "plus": "depth_rewrite_ccb591d488f0f5e9de8f18c8ca489ac6_e384eec5ba10e1540d34",
+      "times": "depth_rewrite_8ec6dceddf24882dc9217de2300a32f4_31da7d7145d3b210fc04",
+      "assoc": "depth_rewrite_f02d40ab49f252da9581ff9f1e11f931_b107a7e89c874afafbb4",
+      "scale": "depth_rewrite_7cf0f31c76961b566691b689370e07e4_1844f7ea4c8a175cb094",
+      "merge": "depth_rewrite_1d2ec1f233e0bcd35c6bcfd64e5f3a72_8e94dccc9272c92f2e13",
+      "top": "depth_rewrite_410c7af41db14c1cd560ff560e0a82ad_a473a09da4223e6f2a4d",
+      "edge": "depth_rewrite_0bcf12fe0a0edf78646ecffaca57b06a_cfac5817d8ff44dceca7",
+      "mul_assoc": "depth_rewrite_13153ec360f6dbe6986b7e4c3f0ae238_9f6ebfa73f997c375876",
+      "mul_step": "depth_rewrite_d68d137d8011e6cf9471dec495c43431_ebcee7557daf86d8c156"
+    },
+    "plans": [
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              31,
+              45,
+              35,
+              15,
+              3
+            ],
+            "modulus": 3,
+            "carry": false
+          },
+          "factor": 3,
+          "remainder": 1,
+          "quotient": [
+            43,
+            90,
+            75,
+            30,
+            5
+          ],
+          "shift": 0,
+          "auxiliary": null
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 + * x0 + * x0 + * x0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + * + S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + * + S 0 S 0 S 0 S 0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              1,
+              3,
+              5,
+              5,
+              3,
+              1
+            ],
+            "modulus": 6,
+            "carry": false
+          },
+          "factor": 2,
+          "remainder": 3,
+          "quotient": [
+            0,
+            31,
+            45,
+            35,
+            15,
+            3
+          ],
+          "shift": 3,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              31,
+              45,
+              35,
+              15,
+              3
+            ],
+            "modulus": 3,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 + * x0 + * x0 + * x0 + * x0 S 0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 + * + S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv32 + * S zzv32 + * S zzv32 + * S zzv32 + * S zzv32 + * S zzv32 S 0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 + * zzv32 + * zzv32 + * zzv32 + * zzv32 + * zzv32 + * zzv32 S 0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 + * * + S 0 S 0 S 0 * zzv32 + * zzv32 + * zzv32 + * zzv32 + * zzv32 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 S 0 S 0"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "modulus": 42,
+            "carry": true
+          },
+          "factor": 7,
+          "remainder": 6,
+          "quotient": [
+            0,
+            1,
+            3,
+            5,
+            5,
+            3,
+            1
+          ],
+          "shift": 0,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              1,
+              3,
+              5,
+              5,
+              3,
+              1
+            ],
+            "modulus": 6,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 * x0 * x0 * x0 * x0 * x0 x0 + x0 * * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv47 * S zzv47 * S zzv47 * S zzv47 * S zzv47 * S zzv47 S zzv47 + + * zzv47 * zzv47 * zzv47 * zzv47 * zzv47 * zzv47 zzv47 S 0 * + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * zzv47 + * zzv47 + * zzv47 + * zzv47 + * zzv47 + * zzv47 S 0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0"
+      }
+    ],
+    "verified": {
+      "sha256": "9795c59163d535399c4116079aa1e40820d2c9e13b6f5c6848a98c3546016368",
+      "log": "9f2048153e3e0906af03ad4abbedcdc040291dd54e5b082454b9df09c1710b5d",
+      "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+      "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+      "verification": "passed"
+    },
+    "statements": 28236,
+    "bytes": 474934925,
+    "label": "delta_power_7"
+  },
+  "delta_power_9": {
+    "problem": "power",
+    "degree": 9,
+    "modulus": 30,
+    "assertion": "|- forall x0 exists x1 = * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 x0 + x0 * * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 x1",
+    "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+    "lemmas": {
+      "collect": "depth_rewrite_e2f412d04a95f831fa0c097664c6adab_ea363570d1aea666030e",
+      "swap": "depth_rewrite_8ef434f28b82058f6385bd51a10ca84a_4fb86e315ba7ae776bf6",
+      "spread": "depth_rewrite_ccbf6107219dd914ee668f52d551a29c_43798f103a9757601c90",
+      "plus": "depth_rewrite_ccb591d488f0f5e9de8f18c8ca489ac6_e384eec5ba10e1540d34",
+      "times": "depth_rewrite_8ec6dceddf24882dc9217de2300a32f4_31da7d7145d3b210fc04",
+      "assoc": "depth_rewrite_f02d40ab49f252da9581ff9f1e11f931_b107a7e89c874afafbb4",
+      "scale": "depth_rewrite_7cf0f31c76961b566691b689370e07e4_1844f7ea4c8a175cb094",
+      "merge": "depth_rewrite_1d2ec1f233e0bcd35c6bcfd64e5f3a72_8e94dccc9272c92f2e13",
+      "top": "depth_rewrite_410c7af41db14c1cd560ff560e0a82ad_a473a09da4223e6f2a4d",
+      "edge": "depth_rewrite_0bcf12fe0a0edf78646ecffaca57b06a_cfac5817d8ff44dceca7",
+      "mul_assoc": "depth_rewrite_13153ec360f6dbe6986b7e4c3f0ae238_9f6ebfa73f997c375876",
+      "mul_step": "depth_rewrite_d68d137d8011e6cf9471dec495c43431_ebcee7557daf86d8c156"
+    },
+    "plans": [
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              61236,
+              50400,
+              21840,
+              5040,
+              504
+            ],
+            "modulus": 5,
+            "carry": false
+          },
+          "factor": 5,
+          "remainder": 1,
+          "quotient": [
+            27804,
+            37800,
+            20160,
+            5040,
+            504
+          ],
+          "shift": 0,
+          "auxiliary": null
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 + * x0 + * x0 + * x0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + * + S 0 S 0 * + S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              8694,
+              10836,
+              7560,
+              3150,
+              756,
+              84
+            ],
+            "modulus": 5,
+            "carry": false
+          },
+          "factor": 1,
+          "remainder": 5,
+          "quotient": [
+            0,
+            61236,
+            50400,
+            21840,
+            5040,
+            504
+          ],
+          "shift": 6216,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              61236,
+              50400,
+              21840,
+              5040,
+              504
+            ],
+            "modulus": 5,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 + * x0 + * x0 + * x0 + * x0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + * + S 0 S 0 * + S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv33 + * S zzv33 + * S zzv33 + * S zzv33 + * S zzv33 + * S zzv33 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * zzv33 + * zzv33 + * zzv33 + * zzv33 + * zzv33 + * zzv33 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * S 0 * zzv33 + * zzv33 + * zzv33 + * zzv33 + * zzv33 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + * + S 0 S 0 * + S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              381,
+              756,
+              868,
+              630,
+              294,
+              84,
+              12
+            ],
+            "modulus": 5,
+            "carry": false
+          },
+          "factor": 1,
+          "remainder": 5,
+          "quotient": [
+            0,
+            8694,
+            10836,
+            7560,
+            3150,
+            756,
+            84
+          ],
+          "shift": 605,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              8694,
+              10836,
+              7560,
+              3150,
+              756,
+              84
+            ],
+            "modulus": 5,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + * + S 0 S 0 * + S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv53 + * S zzv53 + * S zzv53 + * S zzv53 + * S zzv53 + * S zzv53 + * S zzv53 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * zzv53 + * zzv53 + * zzv53 + * zzv53 + * zzv53 + * zzv53 + * zzv53 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * S 0 * zzv53 + * zzv53 + * zzv53 + * zzv53 + * zzv53 + * zzv53 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              3,
+              12,
+              28,
+              42,
+              42,
+              28,
+              12,
+              3
+            ],
+            "modulus": 10,
+            "carry": false
+          },
+          "factor": 2,
+          "remainder": 5,
+          "quotient": [
+            0,
+            381,
+            756,
+            868,
+            630,
+            294,
+            84,
+            12
+          ],
+          "shift": 17,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              381,
+              756,
+              868,
+              630,
+              294,
+              84,
+              12
+            ],
+            "modulus": 5,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * + S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 S 0 S 0 * * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv72 + * S zzv72 + * S zzv72 + * S zzv72 + * S zzv72 + * S zzv72 + * S zzv72 + * S zzv72 + * + S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 S 0 S 0 + * zzv72 + * zzv72 + * zzv72 + * zzv72 + * zzv72 + * zzv72 + * zzv72 + * zzv72 + * + S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 S 0 S 0 + * * + S 0 S 0 S 0 * zzv72 + * zzv72 + * zzv72 + * zzv72 + * zzv72 + * zzv72 + * zzv72 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "modulus": 30,
+            "carry": true
+          },
+          "factor": 3,
+          "remainder": 10,
+          "quotient": [
+            0,
+            3,
+            12,
+            28,
+            42,
+            42,
+            28,
+            12,
+            3
+          ],
+          "shift": 0,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              3,
+              12,
+              28,
+              42,
+              42,
+              28,
+              12,
+              3
+            ],
+            "modulus": 10,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 x0 + x0 * * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv92 * S zzv92 * S zzv92 * S zzv92 * S zzv92 * S zzv92 * S zzv92 * S zzv92 S zzv92 + + * zzv92 * zzv92 * zzv92 * zzv92 * zzv92 * zzv92 * zzv92 * zzv92 zzv92 S 0 * + * + S 0 S 0 S 0 S 0 * zzv92 + * zzv92 + * zzv92 + * zzv92 + * zzv92 + * zzv92 + * zzv92 + * zzv92 + * + S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 S 0 S 0"
+      }
+    ],
+    "verified": {
+      "sha256": "76fb3d856d2d651039fa1bae3359e7f74c31e6ba7edbd1a0de3503ab34f49cc5",
+      "log": "c18a60cb4004cb55d7874a09fc4db9d696163ce0d6a6c84215e923381195eb6c",
+      "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+      "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+      "verification": "passed"
+    },
+    "statements": 95432,
+    "bytes": 1229704184,
+    "label": "delta_power_9"
+  },
+  "delta_product_6": {
+    "problem": "product",
+    "degree": 6,
+    "modulus": 720,
+    "assertion": "|- forall x0 exists x1 = * * * * * x0 + x0 S 0 + x0 S S 0 + x0 S S S 0 + x0 S S S S 0 + x0 S S S S S 0 * * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 x1",
+    "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+    "lemmas": {
+      "collect": "depth_rewrite_e2f412d04a95f831fa0c097664c6adab_ea363570d1aea666030e",
+      "swap": "depth_rewrite_8ef434f28b82058f6385bd51a10ca84a_4fb86e315ba7ae776bf6",
+      "spread": "depth_rewrite_ccbf6107219dd914ee668f52d551a29c_43798f103a9757601c90",
+      "plus": "depth_rewrite_ccb591d488f0f5e9de8f18c8ca489ac6_e384eec5ba10e1540d34",
+      "times": "depth_rewrite_8ec6dceddf24882dc9217de2300a32f4_31da7d7145d3b210fc04",
+      "assoc": "depth_rewrite_f02d40ab49f252da9581ff9f1e11f931_b107a7e89c874afafbb4",
+      "scale": "depth_rewrite_7cf0f31c76961b566691b689370e07e4_1844f7ea4c8a175cb094",
+      "merge": "depth_rewrite_1d2ec1f233e0bcd35c6bcfd64e5f3a72_8e94dccc9272c92f2e13",
+      "top": "depth_rewrite_410c7af41db14c1cd560ff560e0a82ad_a473a09da4223e6f2a4d",
+      "edge": "depth_rewrite_0bcf12fe0a0edf78646ecffaca57b06a_cfac5817d8ff44dceca7",
+      "mul_assoc": "depth_rewrite_13153ec360f6dbe6986b7e4c3f0ae238_9f6ebfa73f997c375876",
+      "mul_step": "depth_rewrite_d68d137d8011e6cf9471dec495c43431_ebcee7557daf86d8c156"
+    },
+    "plans": [
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              9,
+              1
+            ],
+            "modulus": 2,
+            "carry": false
+          },
+          "factor": 2,
+          "remainder": 1,
+          "quotient": [
+            5,
+            1
+          ],
+          "shift": 0,
+          "auxiliary": null
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 * * + S 0 S 0 S 0 x1",
+        "increment": "= * S zzv0 + * S zzv0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * zzv0 + * zzv0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 * * + S 0 S 0 S 0 + * zzv0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              47,
+              12,
+              1
+            ],
+            "modulus": 6,
+            "carry": false
+          },
+          "factor": 3,
+          "remainder": 2,
+          "quotient": [
+            0,
+            9,
+            1
+          ],
+          "shift": 10,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              9,
+              1
+            ],
+            "modulus": 2,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 + * x0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 + * + S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv22 + * S zzv22 + * S zzv22 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * zzv22 + * zzv22 + * zzv22 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + * + S 0 S 0 S 0 S 0 * zzv22 + * zzv22 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 * * + S 0 S 0 + * + S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              154,
+              71,
+              14,
+              1
+            ],
+            "modulus": 24,
+            "carry": false
+          },
+          "factor": 4,
+          "remainder": 6,
+          "quotient": [
+            0,
+            47,
+            12,
+            1
+          ],
+          "shift": 10,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              47,
+              12,
+              1
+            ],
+            "modulus": 6,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 + * x0 + * x0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv43 + * S zzv43 + * S zzv43 + * S zzv43 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 + * zzv43 + * zzv43 + * zzv43 + * zzv43 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 + * * + S 0 S 0 * + S 0 S 0 S 0 * zzv43 + * zzv43 + * zzv43 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              274,
+              225,
+              85,
+              15,
+              1
+            ],
+            "modulus": 120,
+            "carry": false
+          },
+          "factor": 5,
+          "remainder": 24,
+          "quotient": [
+            0,
+            154,
+            71,
+            14,
+            1
+          ],
+          "shift": 5,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              154,
+              71,
+              14,
+              1
+            ],
+            "modulus": 24,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 + * x0 + * x0 + * x0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv66 + * S zzv66 + * S zzv66 + * S zzv66 + * S zzv66 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 + * zzv66 + * zzv66 + * zzv66 + * zzv66 + * zzv66 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 + * + * + S 0 S 0 * + S 0 S 0 S 0 S 0 * zzv66 + * zzv66 + * zzv66 + * zzv66 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              120,
+              274,
+              225,
+              85,
+              15,
+              1
+            ],
+            "modulus": 720,
+            "carry": false
+          },
+          "factor": 6,
+          "remainder": 120,
+          "quotient": [
+            0,
+            274,
+            225,
+            85,
+            15,
+            1
+          ],
+          "shift": 1,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              274,
+              225,
+              85,
+              15,
+              1
+            ],
+            "modulus": 120,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * * * * * x0 + x0 S 0 + x0 S S 0 + x0 S S S 0 + x0 S S S S 0 + x0 S S S S S 0 * * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 x1",
+        "increment": "= * * * * * S zzv91 + S zzv91 S 0 + S zzv91 S S 0 + S zzv91 S S S 0 + S zzv91 S S S S 0 + S zzv91 S S S S S 0 + * * * * * zzv91 + zzv91 S 0 + zzv91 S S 0 + zzv91 S S S 0 + zzv91 S S S S 0 + zzv91 S S S S S 0 + * * + S 0 S 0 + * + S 0 S 0 S 0 S 0 * zzv91 + * zzv91 + * zzv91 + * zzv91 + * zzv91 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0"
+      }
+    ],
+    "verified": {
+      "sha256": "e25d138a6ae265bb718d848966ebee4da7ffffc1b8cb4399fffbf3328a57f142",
+      "log": "573676646d5b154e45085d10db5157c02878d096096bf9df5295f2d4b8d955a8",
+      "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+      "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+      "verification": "passed"
+    },
+    "statements": 48227,
+    "bytes": 606582269,
+    "label": "delta_product_6"
+  },
+  "packed_product_8": {
+    "problem": "product",
+    "degree": 8,
+    "modulus": 40320,
+    "assertion": "|- forall x0 exists x1 = * * * * * * * x0 + x0 S 0 + x0 S S 0 + x0 S S S 0 + x0 S S S S 0 + x0 S S S S S 0 + x0 S S S S S S 0 + x0 S S S S S S S 0 * * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 x1",
+    "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+    "lemmas": {
+      "collect": "depth_rewrite_e2f412d04a95f831fa0c097664c6adab_ea363570d1aea666030e",
+      "swap": "depth_rewrite_8ef434f28b82058f6385bd51a10ca84a_4fb86e315ba7ae776bf6",
+      "spread": "depth_rewrite_ccbf6107219dd914ee668f52d551a29c_43798f103a9757601c90",
+      "plus": "depth_rewrite_ccb591d488f0f5e9de8f18c8ca489ac6_e384eec5ba10e1540d34",
+      "times": "depth_rewrite_8ec6dceddf24882dc9217de2300a32f4_31da7d7145d3b210fc04",
+      "assoc": "depth_rewrite_f02d40ab49f252da9581ff9f1e11f931_b107a7e89c874afafbb4",
+      "scale": "depth_rewrite_7cf0f31c76961b566691b689370e07e4_1844f7ea4c8a175cb094",
+      "merge": "depth_rewrite_1d2ec1f233e0bcd35c6bcfd64e5f3a72_8e94dccc9272c92f2e13",
+      "top": "depth_rewrite_410c7af41db14c1cd560ff560e0a82ad_a473a09da4223e6f2a4d",
+      "edge": "depth_rewrite_0bcf12fe0a0edf78646ecffaca57b06a_cfac5817d8ff44dceca7",
+      "mul_assoc": "depth_rewrite_13153ec360f6dbe6986b7e4c3f0ae238_9f6ebfa73f997c375876",
+      "mul_step": "depth_rewrite_d68d137d8011e6cf9471dec495c43431_ebcee7557daf86d8c156"
+    },
+    "plans": [
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              13,
+              1
+            ],
+            "modulus": 2,
+            "carry": false
+          },
+          "factor": 2,
+          "remainder": 1,
+          "quotient": [
+            7,
+            1
+          ],
+          "shift": 0,
+          "auxiliary": null
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 S 0 x1",
+        "increment": "= * S zzv0 + * S zzv0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 + * zzv0 + * zzv0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 S 0 + * zzv0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0",
+        "statements": 4975,
+        "dependency": null,
+        "label": "delta_product_8_aux6"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              107,
+              18,
+              1
+            ],
+            "modulus": 6,
+            "carry": false
+          },
+          "factor": 3,
+          "remainder": 2,
+          "quotient": [
+            0,
+            13,
+            1
+          ],
+          "shift": 21,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              13,
+              1
+            ],
+            "modulus": 2,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 + * x0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 + * + S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv0 + * S zzv0 + * S zzv0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * zzv0 + * zzv0 + * zzv0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + * + S 0 S 0 S 0 S 0 * zzv0 + * zzv0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0",
+        "statements": 8969,
+        "dependency": "delta_product_8_aux6",
+        "label": "delta_product_8_aux5"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              638,
+              179,
+              22,
+              1
+            ],
+            "modulus": 24,
+            "carry": false
+          },
+          "factor": 4,
+          "remainder": 6,
+          "quotient": [
+            0,
+            107,
+            18,
+            1
+          ],
+          "shift": 35,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              107,
+              18,
+              1
+            ],
+            "modulus": 6,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 + * x0 + * x0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * * + S 0 S 0 * + S 0 S 0 S 0 * zzv0 + * zzv0 + * zzv0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0",
+        "statements": 12188,
+        "dependency": "delta_product_8_aux5",
+        "label": "delta_product_8_aux4"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              2754,
+              1175,
+              245,
+              25,
+              1
+            ],
+            "modulus": 120,
+            "carry": false
+          },
+          "factor": 5,
+          "remainder": 24,
+          "quotient": [
+            0,
+            638,
+            179,
+            22,
+            1
+          ],
+          "shift": 35,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              638,
+              179,
+              22,
+              1
+            ],
+            "modulus": 24,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 + * x0 + * x0 + * x0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + * + S 0 S 0 * + S 0 S 0 S 0 S 0 * zzv0 + * zzv0 + * zzv0 + * zzv0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0",
+        "statements": 18878,
+        "dependency": "delta_product_8_aux4",
+        "label": "delta_product_8_aux3"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              8028,
+              5104,
+              1665,
+              295,
+              27,
+              1
+            ],
+            "modulus": 720,
+            "carry": false
+          },
+          "factor": 6,
+          "remainder": 120,
+          "quotient": [
+            0,
+            2754,
+            1175,
+            245,
+            25,
+            1
+          ],
+          "shift": 21,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              2754,
+              1175,
+              245,
+              25,
+              1
+            ],
+            "modulus": 120,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 + * x0 + * x0 + * x0 + * x0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * * + S 0 S 0 + * + S 0 S 0 S 0 S 0 * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0",
+        "statements": 23983,
+        "dependency": "delta_product_8_aux3",
+        "label": "delta_product_8_aux2"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              13068,
+              13132,
+              6769,
+              1960,
+              322,
+              28,
+              1
+            ],
+            "modulus": 5040,
+            "carry": false
+          },
+          "factor": 7,
+          "remainder": 720,
+          "quotient": [
+            0,
+            8028,
+            5104,
+            1665,
+            295,
+            27,
+            1
+          ],
+          "shift": 7,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              8028,
+              5104,
+              1665,
+              295,
+              27,
+              1
+            ],
+            "modulus": 720,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0",
+        "statements": 33858,
+        "dependency": "delta_product_8_aux2",
+        "label": "delta_product_8_aux1"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              5040,
+              13068,
+              13132,
+              6769,
+              1960,
+              322,
+              28,
+              1
+            ],
+            "modulus": 40320,
+            "carry": false
+          },
+          "factor": 8,
+          "remainder": 5040,
+          "quotient": [
+            0,
+            13068,
+            13132,
+            6769,
+            1960,
+            322,
+            28,
+            1
+          ],
+          "shift": 1,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              13068,
+              13132,
+              6769,
+              1960,
+              322,
+              28,
+              1
+            ],
+            "modulus": 5040,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * * * * * * * x0 + x0 S 0 + x0 S S 0 + x0 S S S 0 + x0 S S S S 0 + x0 S S S S S 0 + x0 S S S S S S 0 + x0 S S S S S S S 0 * * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 x1",
+        "increment": "= * * * * * * * S zzv0 + S zzv0 S 0 + S zzv0 S S 0 + S zzv0 S S S 0 + S zzv0 S S S S 0 + S zzv0 S S S S S 0 + S zzv0 S S S S S S 0 + S zzv0 S S S S S S S 0 + * * * * * * * zzv0 + zzv0 S 0 + zzv0 S S 0 + zzv0 S S S 0 + zzv0 S S S S 0 + zzv0 S S S S S 0 + zzv0 S S S S S S 0 + zzv0 S S S S S S S 0 + * * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0",
+        "statements": 38244,
+        "dependency": "delta_product_8_aux1",
+        "label": "delta_product_8"
+      }
+    ],
+    "verified": {
+      "sha256": "dfd4e92477b3ed4d8bfc3d3294fb06a6e5cc05cb63d833ecd5fb55cc65fb8e0e",
+      "log": "68a75b6d277ae396a670cc9e84b4e32024dd9d8bee86526b5acc4ce65bea2183",
+      "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+      "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+      "verification": "passed"
+    },
+    "statements": 141095,
+    "bytes": 328995115,
+    "label": "delta_product_8",
+    "format": "compressed"
+  },
+  "packed_power_13": {
+    "problem": "power",
+    "degree": 13,
+    "modulus": 2730,
+    "assertion": "|- forall x0 exists x1 = * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 x0 + x0 * * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 x1",
+    "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+    "lemmas": {
+      "collect": "depth_rewrite_e2f412d04a95f831fa0c097664c6adab_ea363570d1aea666030e",
+      "swap": "depth_rewrite_8ef434f28b82058f6385bd51a10ca84a_4fb86e315ba7ae776bf6",
+      "spread": "depth_rewrite_ccbf6107219dd914ee668f52d551a29c_43798f103a9757601c90",
+      "plus": "depth_rewrite_ccb591d488f0f5e9de8f18c8ca489ac6_e384eec5ba10e1540d34",
+      "times": "depth_rewrite_8ec6dceddf24882dc9217de2300a32f4_31da7d7145d3b210fc04",
+      "assoc": "depth_rewrite_f02d40ab49f252da9581ff9f1e11f931_b107a7e89c874afafbb4",
+      "scale": "depth_rewrite_7cf0f31c76961b566691b689370e07e4_1844f7ea4c8a175cb094",
+      "merge": "depth_rewrite_1d2ec1f233e0bcd35c6bcfd64e5f3a72_8e94dccc9272c92f2e13",
+      "top": "depth_rewrite_410c7af41db14c1cd560ff560e0a82ad_a473a09da4223e6f2a4d",
+      "edge": "depth_rewrite_0bcf12fe0a0edf78646ecffaca57b06a_cfac5817d8ff44dceca7",
+      "mul_assoc": "depth_rewrite_13153ec360f6dbe6986b7e4c3f0ae238_9f6ebfa73f997c375876",
+      "mul_step": "depth_rewrite_d68d137d8011e6cf9471dec495c43431_ebcee7557daf86d8c156"
+    },
+    "plans": [
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              31767648,
+              25846128,
+              12052656,
+              3492720,
+              632016,
+              66528,
+              3168
+            ],
+            "modulus": 7,
+            "carry": false
+          },
+          "factor": 7,
+          "remainder": 1,
+          "quotient": [
+            10551552,
+            15057504,
+            9214128,
+            3104640,
+            609840,
+            66528,
+            3168
+          ],
+          "shift": 0,
+          "auxiliary": null
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0",
+        "statements": 62546,
+        "dependency": null,
+        "label": "delta_power_13_aux6"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              5517600,
+              5921520,
+              3742200,
+              1529220,
+              415800,
+              73920,
+              7920,
+              396
+            ],
+            "modulus": 7,
+            "carry": false
+          },
+          "factor": 1,
+          "remainder": 7,
+          "quotient": [
+            0,
+            31767648,
+            25846128,
+            12052656,
+            3492720,
+            632016,
+            66528,
+            3168
+          ],
+          "shift": 2458368,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              31767648,
+              25846128,
+              12052656,
+              3492720,
+              632016,
+              66528,
+              3168
+            ],
+            "modulus": 7,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * S 0 * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0",
+        "statements": 65405,
+        "dependency": "delta_power_13_aux6",
+        "label": "delta_power_13_aux5"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              2446004,
+              3498000,
+              3001240,
+              1709400,
+              673596,
+              184800,
+              34320,
+              3960,
+              220
+            ],
+            "modulus": 35,
+            "carry": false
+          },
+          "factor": 5,
+          "remainder": 7,
+          "quotient": [
+            0,
+            5517600,
+            5921520,
+            3742200,
+            1529220,
+            415800,
+            73920,
+            7920,
+            396
+          ],
+          "shift": 330044,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              5517600,
+              5921520,
+              3742200,
+              1529220,
+              415800,
+              73920,
+              7920,
+              396
+            ],
+            "modulus": 7,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + * + S 0 S 0 * + S 0 S 0 S 0 S 0 * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0",
+        "statements": 81972,
+        "dependency": "delta_power_13_aux5",
+        "label": "delta_power_13_aux4"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              86526,
+              171006,
+              205260,
+              166375,
+              95634,
+              39732,
+              11880,
+              2475,
+              330,
+              22
+            ],
+            "modulus": 35,
+            "carry": false
+          },
+          "factor": 1,
+          "remainder": 35,
+          "quotient": [
+            0,
+            2446004,
+            3498000,
+            3001240,
+            1709400,
+            673596,
+            184800,
+            34320,
+            3960,
+            220
+          ],
+          "shift": 22264,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              2446004,
+              3498000,
+              3001240,
+              1709400,
+              673596,
+              184800,
+              34320,
+              3960,
+              220
+            ],
+            "modulus": 35,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * S 0 * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0",
+        "statements": 78224,
+        "dependency": "delta_power_13_aux4",
+        "label": "delta_power_13_aux3"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              2047,
+              6138,
+              11242,
+              14025,
+              12573,
+              8316,
+              4092,
+              1485,
+              385,
+              66,
+              6
+            ],
+            "modulus": 105,
+            "carry": false
+          },
+          "factor": 3,
+          "remainder": 35,
+          "quotient": [
+            0,
+            86526,
+            171006,
+            205260,
+            166375,
+            95634,
+            39732,
+            11880,
+            2475,
+            330,
+            22
+          ],
+          "shift": 575,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              86526,
+              171006,
+              205260,
+              166375,
+              95634,
+              39732,
+              11880,
+              2475,
+              330,
+              22
+            ],
+            "modulus": 35,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + * + S 0 S 0 S 0 S 0 * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0",
+        "statements": 81429,
+        "dependency": "delta_power_13_aux3",
+        "label": "delta_power_13_aux2"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              1,
+              6,
+              22,
+              55,
+              99,
+              132,
+              132,
+              99,
+              55,
+              22,
+              6,
+              1
+            ],
+            "modulus": 210,
+            "carry": false
+          },
+          "factor": 2,
+          "remainder": 105,
+          "quotient": [
+            0,
+            2047,
+            6138,
+            11242,
+            14025,
+            12573,
+            8316,
+            4092,
+            1485,
+            385,
+            66,
+            6
+          ],
+          "shift": 3,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              2047,
+              6138,
+              11242,
+              14025,
+              12573,
+              8316,
+              4092,
+              1485,
+              385,
+              66,
+              6
+            ],
+            "modulus": 105,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 + * x0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 + * S zzv0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 + * * + S 0 S 0 S 0 * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 S 0 S 0",
+        "statements": 48141,
+        "dependency": "delta_power_13_aux2",
+        "label": "delta_power_13_aux1"
+      },
+      {
+        "plan": {
+          "target": {
+            "polynomial": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "modulus": 2730,
+            "carry": true
+          },
+          "factor": 13,
+          "remainder": 210,
+          "quotient": [
+            0,
+            1,
+            6,
+            22,
+            55,
+            99,
+            132,
+            132,
+            99,
+            55,
+            22,
+            6,
+            1
+          ],
+          "shift": 0,
+          "auxiliary": {
+            "polynomial": [
+              0,
+              1,
+              6,
+              22,
+              55,
+              99,
+              132,
+              132,
+              99,
+              55,
+              22,
+              6,
+              1
+            ],
+            "modulus": 210,
+            "carry": false
+          }
+        },
+        "conclusion": "forall x0 exists x1 = * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 x0 + x0 * * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 x1",
+        "increment": "= * S zzv0 * S zzv0 * S zzv0 * S zzv0 * S zzv0 * S zzv0 * S zzv0 * S zzv0 * S zzv0 * S zzv0 * S zzv0 * S zzv0 S zzv0 + + * zzv0 * zzv0 * zzv0 * zzv0 * zzv0 * zzv0 * zzv0 * zzv0 * zzv0 * zzv0 * zzv0 * zzv0 zzv0 S 0 * + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0",
+        "statements": 22541,
+        "dependency": "delta_power_13_aux1",
+        "label": "delta_power_13"
+      }
+    ],
+    "verified": {
+      "sha256": "572fcf6874f9d0191226d15614929a55d9aa79f0e96741832d11fdf425ac358f",
+      "log": "bc7a61219b6ee06a21ef46bf299b421b3ed3625dafc88175271e384d7089c465",
+      "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+      "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+      "verification": "passed"
+    },
+    "statements": 440258,
+    "bytes": 334618155,
+    "label": "delta_power_13",
+    "format": "compressed"
+  }
+}
