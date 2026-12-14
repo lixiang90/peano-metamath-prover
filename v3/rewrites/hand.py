@@ -175,6 +175,12 @@ SHARED = {"sameFirst": "first", "sameBalance": "balance", "sameParts": "parts"}
 
 
 def search(q, method, budget, limit):
+    if method == "retain":
+        from .bridge import attempt
+
+        if limit != 95:
+            raise ValueError("symbolic bridges require the standard limit")
+        return attempt(q, "route_cut", budget, None)
     if method in ("layoutStage", "similar", "similarFactor", "similarPeel"):
         from .witnesses import plan_first, similar
 
@@ -297,6 +303,7 @@ if __name__ == "__main__":
         "regroup",
         "portfolio",
         "abstract",
+        "retain",
         *ORDERS,
         *SHARED,
         "layoutStage",

@@ -1,0 +1,25 @@
+{
+  "source": "dense",
+  "source_sha256": "74281a1118faf03be2e604b16c7f1b8dddc204991d3b82af1a034d594d225e95",
+  "sha256": "feb34ccd90a97fb841bd7d5e290d39ae89bdd78894f0edff10240a16b880ad46",
+  "n": 75183,
+  "variants": 497305,
+  "features": 62,
+  "cap": 192,
+  "options": [
+    "stage",
+    "factor",
+    "peel"
+  ],
+  "holdout": 3653,
+  "stats": {
+    "equal": 20054,
+    "plans": 1491915,
+    "costs": 3656169,
+    "min": 3020416,
+    "divides": 17828,
+    "even": 20620,
+    "square": 16681
+  },
+  "seconds": 279.93
+}

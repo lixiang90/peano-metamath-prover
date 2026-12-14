@@ -17,7 +17,7 @@ from v3.reuse.assets import checksum
 HERE = Path(__file__).parent
 SOURCES = {
     "scale": "abstract augment baseline calculus certify data filter hand model ordering permutation predict robust search verify",
-    "rewrites": "abstraction algebra audit cut features generate hand library network normalize planned predict proof rank regroup subgoal terms witnesses",
+    "rewrites": "abstraction algebra audit bridge cut features generate hand library network normalize planned predict proof rank regroup subgoal terms witnesses",
 }
 LEGACY = ["direct", "copy", "automatic", "alignment"]
 

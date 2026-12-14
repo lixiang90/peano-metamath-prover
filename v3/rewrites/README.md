@@ -1,5 +1,7 @@
 # 无开放前提的 PA+ 算术题
 
+[如何选择见证](witness.md) · [用中间式证明三项式立方与五次幂和整除](bridge.md) · [独立评测前的选型规则](../scale/selection.md)
+
 [第九轮与训练路径缩短](self.md) · [九个素数的费马小定理实例](../fermat/README.md)
 
 [第七、八轮与同搜索对照](paired.md)

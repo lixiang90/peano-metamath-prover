@@ -1,0 +1,75 @@
+{
+  "panel": {
+    "n": 512,
+    "split": "dev",
+    "panel": "expanded",
+    "per_kind": 128,
+    "first_seed": 7600000,
+    "held_out_from": "44a4a5d8d028dd780fc23baeecd69aaa9e8813726db8900d2fbcaf47ef5424ab",
+    "stats": {
+      "draws": 12330,
+      "length": 117525
+    },
+    "sha256": "c735b11cd99cfc8ddc832eb15903c07efcf1e18077c7dc866cd167f34dede7bf",
+    "public": "0ed94cdf593d2cb28559f61f08a34167f904fc935c0bc4e71242368c13f5cae0",
+    "by_kind": {
+      "equal": 128,
+      "divides": 128,
+      "even": 128,
+      "square": 128
+    },
+    "length_max": 1005,
+    "length_min": 10
+  },
+  "models": {},
+  "runs": {
+    "holdFlat": {
+      "plan": {
+        "split": "flatDev",
+        "methods": [
+          "retain"
+        ],
+        "budget": 128,
+        "limit": 95,
+        "workers": 5,
+        "seconds": 0.39076460000069346,
+        "public": "0ed94cdf593d2cb28559f61f08a34167f904fc935c0bc4e71242368c13f5cae0",
+        "predictions": "9d99aa3c3172f74aa2d39fb4d46375c2fc034a37f58cab71b694e7e5dfd91ba3"
+      },
+      "verification": {
+        "sha256": "ad1a4138be053a56d86263d5054e4f47dd4c51672fdae85fd40a03be78352dc9",
+        "log": "ce81c4f91c6bd36af8cf36eabad034426b6aca6073ae6ee7a73fa3e0d14aa2ea",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed",
+        "programs": "4af57cb3c0549fe7ae0b522d6c3d6a2daceff7713bff02b18710c02ff066d1b5",
+        "proofs": 467,
+        "hits": {
+          "retain": 467
+        },
+        "n": 512,
+        "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+        "outcomes": "9f5a238b411d58d596568e5092249b4da36b7167df1074d4f7437c7fc6f35399",
+        "plan": "4d2c71720e30c303b983b656256a914f17b82cefdf613dce8d2601d3af5d0db1"
+      },
+      "results": {
+        "retain": {
+          "wins": 467,
+          "n": 512,
+          "cells": {
+            "equal/expanded": 128,
+            "divides/expanded": 126,
+            "even/expanded": 128,
+            "square/expanded": 85
+          },
+          "expanded": 32051,
+          "edges": 32051,
+          "mean_length": 55.925,
+          "longest": 128,
+          "shorter": 467,
+          "different": 467
+        }
+      }
+    }
+  }
+}

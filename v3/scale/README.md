@@ -1,5 +1,7 @@
 # 用完整随机证明树训练 PA+ 证明器
 
+[第十四轮与变量代换训练](instances.md) · [独立评测前的选型规则](selection.md)
+
 [简化题面再评分](abstract.md) · [费马小定理的固定素数情形](../fermat/README.md)
 
 [第十三轮与变量代入实验](compact.md) · [检查训练重叠与子证明复用](overlap.md)
