@@ -1,0 +1,1100 @@
+{
+  "search": {
+    "fermat": {
+      "inputs": {
+        "split": "illustrations",
+        "n": 10,
+        "public": "21d1390e3f6d8b0257cb7c6232bac069adf934d30bae1b0b78da8a465a958eae",
+        "labels": [
+          "collect",
+          "power3",
+          "step3",
+          "diff3",
+          "power5",
+          "step5",
+          "diff5",
+          "power7",
+          "step7",
+          "diff7"
+        ],
+        "exposure": {
+          "test": {
+            "shared_group": [],
+            "identical": []
+          },
+          "flatTest": {
+            "shared_group": [],
+            "identical": []
+          },
+          "distantTest": {
+            "shared_group": [],
+            "identical": []
+          },
+          "dev": {
+            "shared_group": [],
+            "identical": []
+          },
+          "flatDev": {
+            "shared_group": [],
+            "identical": []
+          },
+          "distantDev": {
+            "shared_group": [],
+            "identical": []
+          },
+          "raw": {
+            "shared_group": [
+              "collect",
+              "power3",
+              "step3",
+              "diff3"
+            ],
+            "identical": []
+          },
+          "broad": {
+            "shared_group": [],
+            "identical": []
+          },
+          "dense": {
+            "shared_group": [
+              "power3",
+              "step3",
+              "diff3"
+            ],
+            "identical": []
+          },
+          "distantTrain": {
+            "shared_group": [],
+            "identical": []
+          }
+        }
+      },
+      "runs": {
+        "primesHand": {
+          "weights": null,
+          "budget": 256,
+          "methods": [
+            "peel",
+            "cut",
+            "factor",
+            "stage",
+            "left",
+            "align",
+            "moving",
+            "two",
+            "regroup",
+            "abstract"
+          ],
+          "steps": {
+            "collect": {
+              "peel": 5,
+              "cut": 5,
+              "factor": 5,
+              "stage": 5,
+              "left": 5,
+              "align": 5,
+              "moving": 7,
+              "two": 5,
+              "regroup": 6,
+              "abstract": 6
+            },
+            "power3": {
+              "peel": 33,
+              "cut": 34,
+              "factor": 41,
+              "stage": 44,
+              "left": 33,
+              "regroup": 47,
+              "abstract": 47
+            },
+            "step3": {
+              "peel": 31,
+              "cut": 32,
+              "factor": 36,
+              "stage": 39,
+              "left": 31,
+              "regroup": 42,
+              "abstract": 42
+            },
+            "diff3": {
+              "peel": 31,
+              "cut": 32,
+              "factor": 36,
+              "stage": 39,
+              "left": 31,
+              "regroup": 45,
+              "abstract": 45
+            },
+            "power5": {},
+            "step5": {},
+            "diff5": {},
+            "power7": {},
+            "step7": {},
+            "diff7": {}
+          },
+          "proof_file": "e2ad6caa278a2d99ee94f5e9ce7e57129eef036e62d894da34d362f6866593c1"
+        },
+        "primes3e": {
+          "weights": "da9731122e524876e0ec0c6953927defd9ff8771fff5185c5e1467560b79e872",
+          "budget": 256,
+          "methods": [
+            "greedy",
+            "first",
+            "balance",
+            "parts",
+            "joint",
+            "guide",
+            "hybrid",
+            "deeper"
+          ],
+          "steps": {
+            "collect": {
+              "greedy": 5,
+              "first": 5,
+              "balance": 5,
+              "parts": 5,
+              "joint": 5,
+              "guide": 5,
+              "hybrid": 5,
+              "deeper": 5
+            },
+            "power3": {},
+            "step3": {},
+            "diff3": {},
+            "power5": {},
+            "step5": {},
+            "diff5": {},
+            "power7": {},
+            "step7": {},
+            "diff7": {}
+          },
+          "proof_file": "ec4ba76b407acd63ce697ab4ed40d21a0f983d39ccd48016e8a4f214eb317e81"
+        },
+        "primes4": {
+          "weights": "5b64aa3366baf3339f453469844c4b75c955274f3e7bb1824a606aefb5e518b6",
+          "budget": 256,
+          "methods": [
+            "greedy",
+            "first",
+            "balance",
+            "parts",
+            "joint",
+            "guide",
+            "hybrid",
+            "deeper"
+          ],
+          "steps": {
+            "collect": {
+              "greedy": 5,
+              "first": 5,
+              "balance": 5,
+              "parts": 5,
+              "joint": 5,
+              "guide": 5,
+              "hybrid": 5,
+              "deeper": 5
+            },
+            "power3": {},
+            "step3": {},
+            "diff3": {},
+            "power5": {},
+            "step5": {},
+            "diff5": {},
+            "power7": {},
+            "step7": {},
+            "diff7": {}
+          },
+          "proof_file": "656afde48d581c5738aa0f2f0964c6338d5540c51a63f02b3d2b6d0424e1afb8"
+        },
+        "primes6": {
+          "weights": "7722bb88414ce612274293a7b3f0d6f2ef4cdb10d7abdd6027b27d8118afda39",
+          "budget": 256,
+          "methods": [
+            "greedy",
+            "first",
+            "balance",
+            "parts",
+            "joint",
+            "guide",
+            "hybrid",
+            "deeper"
+          ],
+          "steps": {
+            "collect": {
+              "greedy": 6,
+              "first": 6,
+              "balance": 5,
+              "parts": 5,
+              "joint": 6,
+              "guide": 6,
+              "hybrid": 6,
+              "deeper": 6
+            },
+            "power3": {},
+            "step3": {
+              "balance": 149,
+              "parts": 149
+            },
+            "diff3": {
+              "balance": 136,
+              "parts": 136
+            },
+            "power5": {},
+            "step5": {},
+            "diff5": {},
+            "power7": {},
+            "step7": {},
+            "diff7": {}
+          },
+          "proof_file": "d78ee0758a6d09129215b7f9b63a7883bfdca7de7f939d999dffa220873d27b3"
+        },
+        "primes7": {
+          "weights": "293ead00759678e502713c13337bba3d1367621e91d9c7d4c8723d929c72e3cd",
+          "budget": 256,
+          "methods": [
+            "greedy",
+            "first",
+            "balance",
+            "parts",
+            "joint",
+            "guide",
+            "hybrid",
+            "deeper"
+          ],
+          "steps": {
+            "collect": {
+              "greedy": 5,
+              "first": 5,
+              "balance": 5,
+              "parts": 5,
+              "joint": 5,
+              "guide": 5,
+              "hybrid": 5,
+              "deeper": 5
+            },
+            "power3": {},
+            "step3": {},
+            "diff3": {},
+            "power5": {},
+            "step5": {},
+            "diff5": {},
+            "power7": {},
+            "step7": {},
+            "diff7": {}
+          },
+          "proof_file": "656afde48d581c5738aa0f2f0964c6338d5540c51a63f02b3d2b6d0424e1afb8"
+        }
+      }
+    },
+    "pascal": {
+      "inputs": {
+        "split": "illustrations",
+        "n": 11,
+        "labels": [
+          "collect",
+          "grow",
+          "merge",
+          "scale",
+          "swap",
+          "edge",
+          "top",
+          "assoc",
+          "spread",
+          "plus",
+          "times"
+        ],
+        "public": "9ad5fe91e88dc60a84c21c13fa7fc147507bb2562731425bcea3cbf373db7ac7",
+        "exposure": {
+          "test": {
+            "same_group": [],
+            "same_problem": []
+          },
+          "flatTest": {
+            "same_group": [],
+            "same_problem": []
+          },
+          "distantTest": {
+            "same_group": [],
+            "same_problem": []
+          },
+          "dev": {
+            "same_group": [],
+            "same_problem": []
+          },
+          "flatDev": {
+            "same_group": [],
+            "same_problem": []
+          },
+          "distantDev": {
+            "same_group": [],
+            "same_problem": []
+          },
+          "raw": {
+            "same_group": [
+              "collect",
+              "merge",
+              "edge",
+              "top"
+            ],
+            "same_problem": []
+          },
+          "broad": {
+            "same_group": [],
+            "same_problem": []
+          },
+          "dense": {
+            "same_group": [],
+            "same_problem": []
+          },
+          "distantTrain": {
+            "same_group": [],
+            "same_problem": []
+          }
+        }
+      },
+      "runs": {
+        "rowHand": {
+          "weights": null,
+          "budget": 64,
+          "methods": [
+            "peel",
+            "cut",
+            "factor",
+            "stage",
+            "left",
+            "align",
+            "moving",
+            "two",
+            "regroup",
+            "abstract"
+          ],
+          "steps": {
+            "collect": {
+              "peel": 5,
+              "cut": 5,
+              "factor": 5,
+              "stage": 5,
+              "left": 5,
+              "align": 5,
+              "moving": 7,
+              "two": 5,
+              "regroup": 6,
+              "abstract": 6
+            },
+            "grow": {
+              "peel": 8,
+              "cut": 15,
+              "factor": 14,
+              "stage": 8,
+              "left": 8,
+              "align": 7,
+              "moving": 7,
+              "two": 7,
+              "regroup": 12,
+              "abstract": 12
+            },
+            "merge": {
+              "peel": 6,
+              "cut": 6,
+              "factor": 6,
+              "stage": 6,
+              "left": 6,
+              "align": 6,
+              "moving": 9,
+              "two": 6,
+              "regroup": 6,
+              "abstract": 6
+            },
+            "scale": {
+              "peel": 4,
+              "cut": 4,
+              "factor": 4,
+              "stage": 4,
+              "left": 4,
+              "align": 4,
+              "moving": 4,
+              "two": 4,
+              "regroup": 4,
+              "abstract": 4
+            },
+            "swap": {
+              "peel": 3,
+              "cut": 3,
+              "factor": 3,
+              "stage": 3,
+              "left": 3,
+              "align": 3,
+              "moving": 3,
+              "two": 3,
+              "regroup": 3,
+              "abstract": 3
+            },
+            "edge": {
+              "peel": 4,
+              "cut": 4,
+              "factor": 4,
+              "stage": 4,
+              "left": 4,
+              "align": 4,
+              "moving": 4,
+              "two": 4,
+              "regroup": 4,
+              "abstract": 4
+            },
+            "top": {
+              "peel": 2,
+              "cut": 6,
+              "factor": 6,
+              "stage": 6,
+              "left": 2,
+              "align": 2,
+              "moving": 2,
+              "two": 2,
+              "regroup": 2,
+              "abstract": 2
+            },
+            "assoc": {
+              "peel": 1,
+              "cut": 1,
+              "factor": 1,
+              "stage": 1,
+              "left": 1,
+              "align": 1,
+              "moving": 1,
+              "two": 1,
+              "regroup": 1,
+              "abstract": 1
+            },
+            "spread": {
+              "peel": 1,
+              "cut": 1,
+              "factor": 1,
+              "stage": 1,
+              "left": 1,
+              "align": 1,
+              "moving": 1,
+              "two": 1,
+              "regroup": 1,
+              "abstract": 1
+            },
+            "plus": {
+              "peel": 1,
+              "cut": 1,
+              "factor": 1,
+              "stage": 1,
+              "left": 1,
+              "align": 1,
+              "moving": 1,
+              "two": 1,
+              "regroup": 1,
+              "abstract": 1
+            },
+            "times": {
+              "peel": 1,
+              "cut": 1,
+              "factor": 1,
+              "stage": 1,
+              "left": 1,
+              "align": 1,
+              "moving": 1,
+              "two": 1,
+              "regroup": 1,
+              "abstract": 1
+            }
+          },
+          "proof_file": "aec4813f09f9e4e1495e9f7047704eb2f495282584bfb3a1de08950774100b18"
+        },
+        "row6": {
+          "weights": "7722bb88414ce612274293a7b3f0d6f2ef4cdb10d7abdd6027b27d8118afda39",
+          "budget": 64,
+          "methods": [
+            "parts",
+            "first",
+            "greedy",
+            "balance",
+            "guide",
+            "joint"
+          ],
+          "steps": {
+            "collect": {
+              "parts": 5,
+              "first": 6,
+              "greedy": 6,
+              "balance": 5,
+              "guide": 6,
+              "joint": 6
+            },
+            "grow": {
+              "parts": 12,
+              "first": 10,
+              "greedy": 14,
+              "balance": 15,
+              "guide": 10,
+              "joint": 7
+            },
+            "merge": {
+              "parts": 6,
+              "first": 6,
+              "greedy": 6,
+              "balance": 6,
+              "guide": 6,
+              "joint": 6
+            },
+            "scale": {
+              "parts": 6,
+              "first": 6,
+              "greedy": 6,
+              "balance": 6,
+              "guide": 4,
+              "joint": 4
+            },
+            "swap": {
+              "parts": 3,
+              "first": 3,
+              "greedy": 3,
+              "balance": 3,
+              "guide": 3,
+              "joint": 3
+            },
+            "edge": {
+              "parts": 4,
+              "first": 4,
+              "greedy": 4,
+              "balance": 4,
+              "guide": 4,
+              "joint": 4
+            },
+            "top": {
+              "parts": 2,
+              "first": 2,
+              "greedy": 2,
+              "balance": 2,
+              "guide": 2,
+              "joint": 2
+            },
+            "assoc": {
+              "parts": 1,
+              "first": 1,
+              "greedy": 1,
+              "balance": 1,
+              "guide": 1,
+              "joint": 1
+            },
+            "spread": {
+              "parts": 1,
+              "first": 1,
+              "greedy": 1,
+              "balance": 1,
+              "guide": 1,
+              "joint": 1
+            },
+            "plus": {
+              "parts": 1,
+              "first": 1,
+              "greedy": 1,
+              "balance": 1,
+              "guide": 1,
+              "joint": 1
+            },
+            "times": {
+              "parts": 1,
+              "first": 1,
+              "greedy": 1,
+              "balance": 1,
+              "guide": 1,
+              "joint": 1
+            }
+          },
+          "proof_file": "0ea199c0e3d07a54f06bd908c9cd46764468285d45d25dacd2008a69d44e1b8e"
+        },
+        "row7": {
+          "weights": "293ead00759678e502713c13337bba3d1367621e91d9c7d4c8723d929c72e3cd",
+          "budget": 64,
+          "methods": [
+            "parts",
+            "first",
+            "greedy",
+            "balance",
+            "guide",
+            "joint"
+          ],
+          "steps": {
+            "collect": {
+              "parts": 5,
+              "first": 5,
+              "greedy": 5,
+              "balance": 5,
+              "guide": 5,
+              "joint": 5
+            },
+            "grow": {
+              "parts": 8,
+              "first": 7,
+              "greedy": 7,
+              "balance": 8,
+              "guide": 7,
+              "joint": 7
+            },
+            "merge": {
+              "parts": 6,
+              "first": 6,
+              "greedy": 6,
+              "balance": 6,
+              "guide": 6,
+              "joint": 6
+            },
+            "scale": {
+              "parts": 4,
+              "first": 4,
+              "greedy": 4,
+              "balance": 4,
+              "guide": 4,
+              "joint": 4
+            },
+            "swap": {
+              "parts": 3,
+              "first": 3,
+              "greedy": 3,
+              "balance": 3,
+              "guide": 3,
+              "joint": 3
+            },
+            "edge": {
+              "parts": 4,
+              "first": 4,
+              "greedy": 4,
+              "balance": 4,
+              "guide": 4,
+              "joint": 4
+            },
+            "top": {
+              "parts": 2,
+              "first": 2,
+              "greedy": 2,
+              "balance": 2,
+              "guide": 2,
+              "joint": 2
+            },
+            "assoc": {
+              "parts": 1,
+              "first": 1,
+              "greedy": 1,
+              "balance": 1,
+              "guide": 1,
+              "joint": 1
+            },
+            "spread": {
+              "parts": 1,
+              "first": 1,
+              "greedy": 1,
+              "balance": 1,
+              "guide": 1,
+              "joint": 1
+            },
+            "plus": {
+              "parts": 1,
+              "first": 1,
+              "greedy": 1,
+              "balance": 1,
+              "guide": 1,
+              "joint": 1
+            },
+            "times": {
+              "parts": 1,
+              "first": 1,
+              "greedy": 1,
+              "balance": 1,
+              "guide": 1,
+              "joint": 1
+            }
+          },
+          "proof_file": "1390b11a7fa8c98a5ad2440659728fd6d04f71dca0caad71012ccd2e30f9b365"
+        }
+      }
+    }
+  },
+  "proofs": {
+    "cube": {
+      "exponent": 3,
+      "claim": "|- forall x0 exists x1 = * x0 * x0 x0 + x0 * S S S 0 x1",
+      "constraints": [
+        [
+          "x0",
+          "x1"
+        ]
+      ],
+      "witness_increment": "* zzv0 + zzv0 S 0",
+      "steps": 16661,
+      "lemmas": {
+        "collect": "depth_rewrite_e2f412d04a95f831fa0c097664c6adab_c28e4fe3ee93b9dab2a7",
+        "diff3": "depth_rewrite_3b2773164ca97219e61a5e2b50246beb_2eaa69570b9759982a54",
+        "associate": "depth_rewrite_cf86f6b145917d8f526e78d7b6c0f471_a3b2bab904f75ce3d990"
+      },
+      "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+      "verification": {
+        "sha256": "748691e6edf7004bd8ce21d8ab0e70e4fbc71b8a0d6008628148470ddefcf1a1",
+        "log": "51898e3b33b4bfbe3c94c59a2e561a7319a1a218b06e1e5d4349b95ecb1193ff",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed"
+      },
+      "bytes": 363957550
+    },
+    "fermat2": {
+      "exponent": 2,
+      "source": "pascal",
+      "compact": false,
+      "claim": "|- forall x0 exists x1 = * x0 x0 + x0 * S S 0 x1",
+      "constraints": [
+        [
+          "x0",
+          "x1"
+        ]
+      ],
+      "witness_increment": "* zzv0 S 0",
+      "steps": 18409,
+      "lemmas": {
+        "collect": "depth_rewrite_e2f412d04a95f831fa0c097664c6adab_74f76d1a5273be34b9d9",
+        "grow": "depth_rewrite_1d23ce7933ce673430fbd6251da5de84_1bc3ea45d96f5347f8c1",
+        "merge": "depth_rewrite_1d2ec1f233e0bcd35c6bcfd64e5f3a72_8aa2eb36042130d81997",
+        "scale": "depth_rewrite_7cf0f31c76961b566691b689370e07e4_1844f7ea4c8a175cb094",
+        "swap": "depth_rewrite_8ef434f28b82058f6385bd51a10ca84a_da09e7f9983011754fe2",
+        "edge": "depth_rewrite_0bcf12fe0a0edf78646ecffaca57b06a_cfac5817d8ff44dceca7",
+        "top": "depth_rewrite_410c7af41db14c1cd560ff560e0a82ad_a473a09da4223e6f2a4d",
+        "assoc": "depth_rewrite_f02d40ab49f252da9581ff9f1e11f931_b107a7e89c874afafbb4",
+        "spread": "depth_rewrite_ccbf6107219dd914ee668f52d551a29c_43798f103a9757601c90",
+        "plus": "depth_rewrite_ccb591d488f0f5e9de8f18c8ca489ac6_e384eec5ba10e1540d34",
+        "times": "depth_rewrite_8ec6dceddf24882dc9217de2300a32f4_31da7d7145d3b210fc04"
+      },
+      "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+      "verification": {
+        "sha256": "8e8033c86da471dbc529653ad931050a691d704569c29385d0366509326b7dd8",
+        "log": "473a7153db3be10e2261138931fcbe03b826ab0011c86544c14b99e954978c9e",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed"
+      },
+      "bytes": 366498276
+    },
+    "fermat3": {
+      "exponent": 3,
+      "source": "pascal",
+      "compact": false,
+      "claim": "|- forall x0 exists x1 = * x0 * x0 x0 + x0 * S S S 0 x1",
+      "constraints": [
+        [
+          "x0",
+          "x1"
+        ]
+      ],
+      "witness_increment": "* zzv0 + * zzv0 S 0 S 0",
+      "steps": 24057,
+      "lemmas": {
+        "collect": "depth_rewrite_e2f412d04a95f831fa0c097664c6adab_74f76d1a5273be34b9d9",
+        "grow": "depth_rewrite_1d23ce7933ce673430fbd6251da5de84_1bc3ea45d96f5347f8c1",
+        "merge": "depth_rewrite_1d2ec1f233e0bcd35c6bcfd64e5f3a72_8aa2eb36042130d81997",
+        "scale": "depth_rewrite_7cf0f31c76961b566691b689370e07e4_1844f7ea4c8a175cb094",
+        "swap": "depth_rewrite_8ef434f28b82058f6385bd51a10ca84a_da09e7f9983011754fe2",
+        "edge": "depth_rewrite_0bcf12fe0a0edf78646ecffaca57b06a_cfac5817d8ff44dceca7",
+        "top": "depth_rewrite_410c7af41db14c1cd560ff560e0a82ad_a473a09da4223e6f2a4d",
+        "assoc": "depth_rewrite_f02d40ab49f252da9581ff9f1e11f931_b107a7e89c874afafbb4",
+        "spread": "depth_rewrite_ccbf6107219dd914ee668f52d551a29c_43798f103a9757601c90",
+        "plus": "depth_rewrite_ccb591d488f0f5e9de8f18c8ca489ac6_e384eec5ba10e1540d34",
+        "times": "depth_rewrite_8ec6dceddf24882dc9217de2300a32f4_31da7d7145d3b210fc04"
+      },
+      "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+      "verification": {
+        "sha256": "bcd703d409d79f560fa8c33be7dfa99a6b09b6b955ec9679a09333456e72de80",
+        "log": "53d6fe7a3cd43769616d05fc0b2d95ce22fa2e00377f87a0bc0efc4e7671a2d9",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed"
+      },
+      "bytes": 393202297
+    },
+    "fermat5": {
+      "exponent": 5,
+      "claim": "|- forall x0 exists x1 = * x0 * x0 * x0 * x0 x0 + x0 * S S S S S 0 x1",
+      "constraints": [
+        [
+          "x0",
+          "x1"
+        ]
+      ],
+      "witness_increment": "* zzv0 + * zzv0 + * zzv0 + * zzv0 S 0 + S 0 S 0 + S 0 S 0 S 0",
+      "steps": 38962,
+      "lemmas": {
+        "collect": "depth_rewrite_e2f412d04a95f831fa0c097664c6adab_74f76d1a5273be34b9d9",
+        "grow": "depth_rewrite_1d23ce7933ce673430fbd6251da5de84_1bc3ea45d96f5347f8c1",
+        "merge": "depth_rewrite_1d2ec1f233e0bcd35c6bcfd64e5f3a72_8aa2eb36042130d81997",
+        "scale": "depth_rewrite_7cf0f31c76961b566691b689370e07e4_1844f7ea4c8a175cb094",
+        "swap": "depth_rewrite_8ef434f28b82058f6385bd51a10ca84a_da09e7f9983011754fe2",
+        "edge": "depth_rewrite_0bcf12fe0a0edf78646ecffaca57b06a_cfac5817d8ff44dceca7",
+        "top": "depth_rewrite_410c7af41db14c1cd560ff560e0a82ad_a473a09da4223e6f2a4d",
+        "assoc": "depth_rewrite_f02d40ab49f252da9581ff9f1e11f931_b107a7e89c874afafbb4",
+        "spread": "depth_rewrite_ccbf6107219dd914ee668f52d551a29c_43798f103a9757601c90",
+        "plus": "depth_rewrite_ccb591d488f0f5e9de8f18c8ca489ac6_e384eec5ba10e1540d34",
+        "times": "depth_rewrite_8ec6dceddf24882dc9217de2300a32f4_31da7d7145d3b210fc04"
+      },
+      "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+      "verification": {
+        "sha256": "5bfa5295927eb653674c8a751878d51a28dc7dd826377ae162cb9e750994eeb3",
+        "log": "495dcb53358e03f0ef722bad6858b910aa0244f93818bc68fbe11e8e6ed438dd",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed"
+      },
+      "bytes": 533725179
+    },
+    "fermat7": {
+      "exponent": 7,
+      "claim": "|- forall x0 exists x1 = * x0 * x0 * x0 * x0 * x0 * x0 x0 + x0 * S S S S S S S 0 x1",
+      "constraints": [
+        [
+          "x0",
+          "x1"
+        ]
+      ],
+      "witness_increment": "* zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 S 0 + S 0 + S 0 S 0 + S 0 + S 0 + S 0 + S 0 S 0 + S 0 + S 0 + S 0 + S 0 S 0 + S 0 + S 0 S 0 S 0",
+      "steps": 67189,
+      "lemmas": {
+        "collect": "depth_rewrite_e2f412d04a95f831fa0c097664c6adab_74f76d1a5273be34b9d9",
+        "grow": "depth_rewrite_1d23ce7933ce673430fbd6251da5de84_1bc3ea45d96f5347f8c1",
+        "merge": "depth_rewrite_1d2ec1f233e0bcd35c6bcfd64e5f3a72_8aa2eb36042130d81997",
+        "scale": "depth_rewrite_7cf0f31c76961b566691b689370e07e4_1844f7ea4c8a175cb094",
+        "swap": "depth_rewrite_8ef434f28b82058f6385bd51a10ca84a_da09e7f9983011754fe2",
+        "edge": "depth_rewrite_0bcf12fe0a0edf78646ecffaca57b06a_cfac5817d8ff44dceca7",
+        "top": "depth_rewrite_410c7af41db14c1cd560ff560e0a82ad_a473a09da4223e6f2a4d",
+        "assoc": "depth_rewrite_f02d40ab49f252da9581ff9f1e11f931_b107a7e89c874afafbb4",
+        "spread": "depth_rewrite_ccbf6107219dd914ee668f52d551a29c_43798f103a9757601c90",
+        "plus": "depth_rewrite_ccb591d488f0f5e9de8f18c8ca489ac6_e384eec5ba10e1540d34",
+        "times": "depth_rewrite_8ec6dceddf24882dc9217de2300a32f4_31da7d7145d3b210fc04"
+      },
+      "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+      "verification": {
+        "sha256": "348e542885ba6bfad412e6dbd000c691e201b307908718a814784af3712d75e6",
+        "log": "c4e74e84e24ab5f87cf43e61e1f2da2f08327519b85094705797c751cf20486b",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed"
+      },
+      "bytes": 1205419447
+    },
+    "binary7": {
+      "exponent": 7,
+      "source": "binary",
+      "compact": true,
+      "claim": "|- forall x0 exists x1 = * x0 * x0 * x0 * x0 * x0 * x0 x0 + x0 * S S S S S S S 0 x1",
+      "constraints": [
+        [
+          "x0",
+          "x1"
+        ]
+      ],
+      "witness_increment": "* zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 S 0 + * + S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0",
+      "steps": 9021,
+      "lemmas": {
+        "collect": "depth_rewrite_e2f412d04a95f831fa0c097664c6adab_74f76d1a5273be34b9d9",
+        "grow": "depth_rewrite_1d23ce7933ce673430fbd6251da5de84_1bc3ea45d96f5347f8c1",
+        "merge": "depth_rewrite_1d2ec1f233e0bcd35c6bcfd64e5f3a72_8aa2eb36042130d81997",
+        "scale": "depth_rewrite_7cf0f31c76961b566691b689370e07e4_1844f7ea4c8a175cb094",
+        "swap": "depth_rewrite_8ef434f28b82058f6385bd51a10ca84a_da09e7f9983011754fe2",
+        "edge": "depth_rewrite_0bcf12fe0a0edf78646ecffaca57b06a_cfac5817d8ff44dceca7",
+        "top": "depth_rewrite_410c7af41db14c1cd560ff560e0a82ad_a473a09da4223e6f2a4d",
+        "assoc": "depth_rewrite_f02d40ab49f252da9581ff9f1e11f931_b107a7e89c874afafbb4",
+        "spread": "depth_rewrite_ccbf6107219dd914ee668f52d551a29c_43798f103a9757601c90",
+        "plus": "depth_rewrite_ccb591d488f0f5e9de8f18c8ca489ac6_e384eec5ba10e1540d34",
+        "times": "depth_rewrite_8ec6dceddf24882dc9217de2300a32f4_31da7d7145d3b210fc04"
+      },
+      "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+      "verification": {
+        "sha256": "bc9b2a4379bac175f70d5e74bf3434523360d862a2ea20b5ff42a09f808aa8dc",
+        "log": "3a01c8d16bed4e02cc59169f99df2ba29c854625cbb279808816bf610161f75e",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed"
+      },
+      "bytes": 350289791
+    },
+    "binary11": {
+      "exponent": 11,
+      "source": "binary",
+      "compact": true,
+      "claim": "|- forall x0 exists x1 = * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 x0 + x0 * S S S S S S S S S S S 0 x1",
+      "constraints": [
+        [
+          "x0",
+          "x1"
+        ]
+      ],
+      "witness_increment": "* zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0",
+      "steps": 16025,
+      "lemmas": {
+        "collect": "depth_rewrite_e2f412d04a95f831fa0c097664c6adab_74f76d1a5273be34b9d9",
+        "grow": "depth_rewrite_1d23ce7933ce673430fbd6251da5de84_1bc3ea45d96f5347f8c1",
+        "merge": "depth_rewrite_1d2ec1f233e0bcd35c6bcfd64e5f3a72_8aa2eb36042130d81997",
+        "scale": "depth_rewrite_7cf0f31c76961b566691b689370e07e4_1844f7ea4c8a175cb094",
+        "swap": "depth_rewrite_8ef434f28b82058f6385bd51a10ca84a_da09e7f9983011754fe2",
+        "edge": "depth_rewrite_0bcf12fe0a0edf78646ecffaca57b06a_cfac5817d8ff44dceca7",
+        "top": "depth_rewrite_410c7af41db14c1cd560ff560e0a82ad_a473a09da4223e6f2a4d",
+        "assoc": "depth_rewrite_f02d40ab49f252da9581ff9f1e11f931_b107a7e89c874afafbb4",
+        "spread": "depth_rewrite_ccbf6107219dd914ee668f52d551a29c_43798f103a9757601c90",
+        "plus": "depth_rewrite_ccb591d488f0f5e9de8f18c8ca489ac6_e384eec5ba10e1540d34",
+        "times": "depth_rewrite_8ec6dceddf24882dc9217de2300a32f4_31da7d7145d3b210fc04"
+      },
+      "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+      "verification": {
+        "sha256": "e954de7e87cfc3974f01775b2d6717d28aef0a8802cc10e2de43c58dc16f1f7a",
+        "log": "e1314e3ed4781371d3a5b2397a89bd370bf9bf926479e5122a626c4464df192e",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed"
+      },
+      "bytes": 404460145
+    },
+    "binary13": {
+      "exponent": 13,
+      "source": "binary",
+      "compact": true,
+      "claim": "|- forall x0 exists x1 = * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 x0 + x0 * S S S S S S S S S S S S S 0 x1",
+      "constraints": [
+        [
+          "x0",
+          "x1"
+        ]
+      ],
+      "witness_increment": "* zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0",
+      "steps": 22036,
+      "lemmas": {
+        "collect": "depth_rewrite_e2f412d04a95f831fa0c097664c6adab_74f76d1a5273be34b9d9",
+        "grow": "depth_rewrite_1d23ce7933ce673430fbd6251da5de84_1bc3ea45d96f5347f8c1",
+        "merge": "depth_rewrite_1d2ec1f233e0bcd35c6bcfd64e5f3a72_8aa2eb36042130d81997",
+        "scale": "depth_rewrite_7cf0f31c76961b566691b689370e07e4_1844f7ea4c8a175cb094",
+        "swap": "depth_rewrite_8ef434f28b82058f6385bd51a10ca84a_da09e7f9983011754fe2",
+        "edge": "depth_rewrite_0bcf12fe0a0edf78646ecffaca57b06a_cfac5817d8ff44dceca7",
+        "top": "depth_rewrite_410c7af41db14c1cd560ff560e0a82ad_a473a09da4223e6f2a4d",
+        "assoc": "depth_rewrite_f02d40ab49f252da9581ff9f1e11f931_b107a7e89c874afafbb4",
+        "spread": "depth_rewrite_ccbf6107219dd914ee668f52d551a29c_43798f103a9757601c90",
+        "plus": "depth_rewrite_ccb591d488f0f5e9de8f18c8ca489ac6_e384eec5ba10e1540d34",
+        "times": "depth_rewrite_8ec6dceddf24882dc9217de2300a32f4_31da7d7145d3b210fc04"
+      },
+      "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+      "verification": {
+        "sha256": "110d81a6901fe45d40b2c8f7070073c174f1669067c0d0e49b44b9ad6d36d607",
+        "log": "8c179b57941423183503f37d5390844e8541c99438fe0a61f01b2ab518f0cfd9",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed"
+      },
+      "bytes": 459745956
+    },
+    "binary17": {
+      "exponent": 17,
+      "source": "binary",
+      "compact": true,
+      "claim": "|- forall x0 exists x1 = * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 x0 + x0 * S S S S S S S S S S S S S S S S S 0 x1",
+      "constraints": [
+        [
+          "x0",
+          "x1"
+        ]
+      ],
+      "witness_increment": "* zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0",
+      "steps": 38086,
+      "lemmas": {
+        "collect": "depth_rewrite_e2f412d04a95f831fa0c097664c6adab_74f76d1a5273be34b9d9",
+        "grow": "depth_rewrite_1d23ce7933ce673430fbd6251da5de84_1bc3ea45d96f5347f8c1",
+        "merge": "depth_rewrite_1d2ec1f233e0bcd35c6bcfd64e5f3a72_8aa2eb36042130d81997",
+        "scale": "depth_rewrite_7cf0f31c76961b566691b689370e07e4_1844f7ea4c8a175cb094",
+        "swap": "depth_rewrite_8ef434f28b82058f6385bd51a10ca84a_da09e7f9983011754fe2",
+        "edge": "depth_rewrite_0bcf12fe0a0edf78646ecffaca57b06a_cfac5817d8ff44dceca7",
+        "top": "depth_rewrite_410c7af41db14c1cd560ff560e0a82ad_a473a09da4223e6f2a4d",
+        "assoc": "depth_rewrite_f02d40ab49f252da9581ff9f1e11f931_b107a7e89c874afafbb4",
+        "spread": "depth_rewrite_ccbf6107219dd914ee668f52d551a29c_43798f103a9757601c90",
+        "plus": "depth_rewrite_ccb591d488f0f5e9de8f18c8ca489ac6_e384eec5ba10e1540d34",
+        "times": "depth_rewrite_8ec6dceddf24882dc9217de2300a32f4_31da7d7145d3b210fc04"
+      },
+      "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+      "verification": {
+        "sha256": "a773380db530495f6cfc79454c9fca7bfb8dde02845c3a4d9a7aad5c90164884",
+        "log": "6dec4c0500cecd7855e0b78f30bd906858ed62d764cb8a88fff1821b60d935f8",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed"
+      },
+      "bytes": 647285702
+    },
+    "binary19": {
+      "exponent": 19,
+      "source": "binary",
+      "compact": true,
+      "claim": "|- forall x0 exists x1 = * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 x0 + x0 * S S S S S S S S S S S S S S S S S S S 0 x1",
+      "constraints": [
+        [
+          "x0",
+          "x1"
+        ]
+      ],
+      "witness_increment": "* zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0",
+      "steps": 53200,
+      "lemmas": {
+        "collect": "depth_rewrite_e2f412d04a95f831fa0c097664c6adab_74f76d1a5273be34b9d9",
+        "grow": "depth_rewrite_1d23ce7933ce673430fbd6251da5de84_1bc3ea45d96f5347f8c1",
+        "merge": "depth_rewrite_1d2ec1f233e0bcd35c6bcfd64e5f3a72_8aa2eb36042130d81997",
+        "scale": "depth_rewrite_7cf0f31c76961b566691b689370e07e4_1844f7ea4c8a175cb094",
+        "swap": "depth_rewrite_8ef434f28b82058f6385bd51a10ca84a_da09e7f9983011754fe2",
+        "edge": "depth_rewrite_0bcf12fe0a0edf78646ecffaca57b06a_cfac5817d8ff44dceca7",
+        "top": "depth_rewrite_410c7af41db14c1cd560ff560e0a82ad_a473a09da4223e6f2a4d",
+        "assoc": "depth_rewrite_f02d40ab49f252da9581ff9f1e11f931_b107a7e89c874afafbb4",
+        "spread": "depth_rewrite_ccbf6107219dd914ee668f52d551a29c_43798f103a9757601c90",
+        "plus": "depth_rewrite_ccb591d488f0f5e9de8f18c8ca489ac6_e384eec5ba10e1540d34",
+        "times": "depth_rewrite_8ec6dceddf24882dc9217de2300a32f4_31da7d7145d3b210fc04"
+      },
+      "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+      "verification": {
+        "sha256": "779404ba59d92d8c1de8e4a97888afc8017b54a74b0ff0b48cb57d01b7a16d58",
+        "log": "202f035192241c1658984a9cf391a1870e017a59ed618c957838b695e6730f48",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed"
+      },
+      "bytes": 811611705
+    },
+    "binary23": {
+      "exponent": 23,
+      "source": "binary",
+      "compact": true,
+      "claim": "|- forall x0 exists x1 = * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 * x0 x0 + x0 * S S S S S S S S S S S S S S S S S S S S S S S 0 x1",
+      "constraints": [
+        [
+          "x0",
+          "x1"
+        ]
+      ],
+      "witness_increment": "* zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 + * zzv0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 * + S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0 + * + S 0 S 0 + * + S 0 S 0 * + S 0 S 0 S 0 S 0 S 0 S 0",
+      "steps": 87852,
+      "lemmas": {
+        "collect": "depth_rewrite_e2f412d04a95f831fa0c097664c6adab_74f76d1a5273be34b9d9",
+        "grow": "depth_rewrite_1d23ce7933ce673430fbd6251da5de84_1bc3ea45d96f5347f8c1",
+        "merge": "depth_rewrite_1d2ec1f233e0bcd35c6bcfd64e5f3a72_8aa2eb36042130d81997",
+        "scale": "depth_rewrite_7cf0f31c76961b566691b689370e07e4_1844f7ea4c8a175cb094",
+        "swap": "depth_rewrite_8ef434f28b82058f6385bd51a10ca84a_da09e7f9983011754fe2",
+        "edge": "depth_rewrite_0bcf12fe0a0edf78646ecffaca57b06a_cfac5817d8ff44dceca7",
+        "top": "depth_rewrite_410c7af41db14c1cd560ff560e0a82ad_a473a09da4223e6f2a4d",
+        "assoc": "depth_rewrite_f02d40ab49f252da9581ff9f1e11f931_b107a7e89c874afafbb4",
+        "spread": "depth_rewrite_ccbf6107219dd914ee668f52d551a29c_43798f103a9757601c90",
+        "plus": "depth_rewrite_ccb591d488f0f5e9de8f18c8ca489ac6_e384eec5ba10e1540d34",
+        "times": "depth_rewrite_8ec6dceddf24882dc9217de2300a32f4_31da7d7145d3b210fc04"
+      },
+      "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+      "verification": {
+        "sha256": "2ee351711a227ca68b3d03553f0b57c9c30d8c6eb3875740f6de0b5a598c8f46",
+        "log": "d381c96f7510debd645edf48e09575dcb76ae861c9db2c29892d1f137dcc580f",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed"
+      },
+      "bytes": 1280840665
+    }
+  }
+}

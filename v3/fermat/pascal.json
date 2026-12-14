@@ -1,0 +1,162 @@
+{
+  "p": 5,
+  "source": "pascal",
+  "lemmas": {
+    "collect": {
+      "start": "+++a*dcb*de",
+      "target": "++ab*d+ce",
+      "method": "first",
+      "weights": "293ead00759678e502713c13337bba3d1367621e91d9c7d4c8723d929c72e3cd",
+      "path": [
+        10,
+        13,
+        2,
+        47,
+        10
+      ],
+      "expanded": 5,
+      "edges": 32,
+      "proof": "depth_rewrite_e2f412d04a95f831fa0c097664c6adab_74f76d1a5273be34b9d9"
+    },
+    "grow": {
+      "start": "*+ad+*abc",
+      "target": "+*a++*abc*db*cd",
+      "method": "first",
+      "weights": "293ead00759678e502713c13337bba3d1367621e91d9c7d4c8723d929c72e3cd",
+      "path": [
+        8,
+        81,
+        88,
+        3,
+        94,
+        17,
+        91
+      ],
+      "expanded": 7,
+      "edges": 68,
+      "proof": "depth_rewrite_1d23ce7933ce673430fbd6251da5de84_1bc3ea45d96f5347f8c1"
+    },
+    "merge": {
+      "start": "++*abc+*ade",
+      "target": "+*a+bd+ce",
+      "method": "first",
+      "weights": "293ead00759678e502713c13337bba3d1367621e91d9c7d4c8723d929c72e3cd",
+      "path": [
+        3,
+        20,
+        12,
+        10,
+        27,
+        2
+      ],
+      "expanded": 6,
+      "edges": 39,
+      "proof": "depth_rewrite_1d2ec1f233e0bcd35c6bcfd64e5f3a72_8aa2eb36042130d81997"
+    },
+    "scale": {
+      "start": "*a+*bcd",
+      "target": "+*b*ac*ad",
+      "method": "first",
+      "weights": "293ead00759678e502713c13337bba3d1367621e91d9c7d4c8723d929c72e3cd",
+      "path": [
+        6,
+        15,
+        21,
+        14
+      ],
+      "expanded": 4,
+      "edges": 18,
+      "proof": "depth_rewrite_7cf0f31c76961b566691b689370e07e4_1844f7ea4c8a175cb094"
+    },
+    "swap": {
+      "start": "*a*bc",
+      "target": "*b*ac",
+      "method": "first",
+      "weights": "293ead00759678e502713c13337bba3d1367621e91d9c7d4c8723d929c72e3cd",
+      "path": [
+        5,
+        11,
+        4
+      ],
+      "expanded": 3,
+      "edges": 8,
+      "proof": "depth_rewrite_8ef434f28b82058f6385bd51a10ca84a_da09e7f9983011754fe2"
+    },
+    "edge": {
+      "start": "++*abc*ad",
+      "target": "+*a+bdc",
+      "method": "first",
+      "weights": "293ead00759678e502713c13337bba3d1367621e91d9c7d4c8723d929c72e3cd",
+      "path": [
+        0,
+        3,
+        10,
+        17
+      ],
+      "expanded": 4,
+      "edges": 20,
+      "proof": "depth_rewrite_0bcf12fe0a0edf78646ecffaca57b06a_cfac5817d8ff44dceca7"
+    },
+    "top": {
+      "start": "+*ab+*acd",
+      "target": "+*a+bcd",
+      "method": "first",
+      "weights": "293ead00759678e502713c13337bba3d1367621e91d9c7d4c8723d929c72e3cd",
+      "path": [
+        3,
+        17
+      ],
+      "expanded": 2,
+      "edges": 9,
+      "proof": "depth_rewrite_410c7af41db14c1cd560ff560e0a82ad_a473a09da4223e6f2a4d"
+    },
+    "assoc": {
+      "start": "++abc",
+      "target": "+a+bc",
+      "method": "first",
+      "weights": "293ead00759678e502713c13337bba3d1367621e91d9c7d4c8723d929c72e3cd",
+      "path": [
+        2
+      ],
+      "expanded": 1,
+      "edges": 2,
+      "proof": "depth_rewrite_f02d40ab49f252da9581ff9f1e11f931_b107a7e89c874afafbb4"
+    },
+    "spread": {
+      "start": "*a+bc",
+      "target": "+*ab*ac",
+      "method": "first",
+      "weights": "293ead00759678e502713c13337bba3d1367621e91d9c7d4c8723d929c72e3cd",
+      "path": [
+        6
+      ],
+      "expanded": 1,
+      "edges": 2,
+      "proof": "depth_rewrite_ccbf6107219dd914ee668f52d551a29c_43798f103a9757601c90"
+    },
+    "plus": {
+      "start": "+ab",
+      "target": "+ba",
+      "method": "first",
+      "weights": "293ead00759678e502713c13337bba3d1367621e91d9c7d4c8723d929c72e3cd",
+      "path": [
+        0
+      ],
+      "expanded": 1,
+      "edges": 1,
+      "proof": "depth_rewrite_ccb591d488f0f5e9de8f18c8ca489ac6_e384eec5ba10e1540d34"
+    },
+    "times": {
+      "start": "*ab",
+      "target": "*ba",
+      "method": "first",
+      "weights": "293ead00759678e502713c13337bba3d1367621e91d9c7d4c8723d929c72e3cd",
+      "path": [
+        1
+      ],
+      "expanded": 1,
+      "edges": 1,
+      "proof": "depth_rewrite_8ec6dceddf24882dc9217de2300a32f4_31da7d7145d3b210fc04"
+    }
+  }
+}

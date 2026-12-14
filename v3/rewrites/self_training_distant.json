@@ -1,0 +1,230 @@
+{
+  "panel": {
+    "manifest": "b4cb4c7864e864c35594a21dbb27b3028af277690398140c311978c5020a7357",
+    "split": "dev",
+    "n": 512,
+    "groups": 512,
+    "previous": [
+      "dev",
+      "flatDev"
+    ],
+    "cells": {
+      "equal/large": 64,
+      "divides/large": 64,
+      "even/large": 64,
+      "square/large": 64,
+      "equal/fork": 64,
+      "divides/fork": 64,
+      "even/fork": 64,
+      "square/fork": 64
+    },
+    "rewrites": 16907,
+    "lengths": {
+      "26": 24,
+      "40": 23,
+      "25": 15,
+      "35": 31,
+      "34": 39,
+      "41": 8,
+      "37": 40,
+      "28": 29,
+      "33": 33,
+      "30": 40,
+      "39": 31,
+      "38": 25,
+      "36": 30,
+      "31": 25,
+      "44": 4,
+      "32": 40,
+      "24": 20,
+      "29": 23,
+      "27": 20,
+      "43": 7,
+      "42": 5
+    },
+    "sha256": "fa4af7e6bda3449cb2108e222d18ad8818cb74cc6adc405bc50479aa142b3266",
+    "public": "453c6f40e48323950053cc8246ac9ea8c12dc2cbc04771d554b19c618103929c"
+  },
+  "models": {},
+  "runs": {
+    "distant9": {
+      "plan": {
+        "split": "distantDev",
+        "methods": [
+          "greedy",
+          "first",
+          "balance",
+          "parts"
+        ],
+        "budget": 64,
+        "limit": 95,
+        "strategies": {
+          "greedy": {
+            "width": 1,
+            "length": 0.72,
+            "value": 0.0,
+            "align": 0.0,
+            "match": 0.0,
+            "policy": 1.0,
+            "path": 0.0,
+            "cost": 0.0,
+            "relative": 0.0,
+            "reverse_every": 0,
+            "interaction": "",
+            "scope": ""
+          },
+          "first": {
+            "width": 24,
+            "length": 0.0,
+            "value": 0.0,
+            "align": 0.0,
+            "match": 0.0,
+            "policy": 1.0,
+            "path": 0.0,
+            "cost": 0.0,
+            "relative": 1.0,
+            "reverse_every": 0,
+            "interaction": "",
+            "scope": ""
+          },
+          "balance": {
+            "width": 24,
+            "length": 0.0,
+            "value": 0.0,
+            "align": 0.0,
+            "match": 0.0,
+            "policy": 1.0,
+            "path": 0.0,
+            "cost": 0.0,
+            "relative": 1.0,
+            "reverse_every": 2,
+            "interaction": "balance",
+            "scope": ""
+          },
+          "parts": {
+            "width": 24,
+            "length": 0.0,
+            "value": 0.0,
+            "align": 0.0,
+            "match": 0.0,
+            "policy": 1.0,
+            "path": 0.0,
+            "cost": 0.0,
+            "relative": 1.0,
+            "reverse_every": 2,
+            "interaction": "balance",
+            "scope": "all"
+          }
+        },
+        "batch": 128,
+        "weights": "059ccc65352fa8960b5edb380350f21a2eba1bb07154afd31c91dbf06b08fc95",
+        "seconds": 16.133586500000092,
+        "calls": 256,
+        "nodes": 27712,
+        "public": "453c6f40e48323950053cc8246ac9ea8c12dc2cbc04771d554b19c618103929c",
+        "predictions": "eb04270be997ac91ec39e08c9ff5a30646c288c388302c8be02d5af7ea0d29cd"
+      },
+      "verification": {
+        "sha256": "b4664710a54d301f5af165c0a48f888e02fa5c6f33c2e94ded89b2b44383575a",
+        "log": "ef9d047a3eb58dd1f55a3a3693601ca2de93895b735a78d313648c2db9e1c9c3",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed",
+        "programs": "5ad3a43a2391f911dbfa4fdf7a1232a4401b798f164d3ad895621cd85b670113",
+        "proofs": 1092,
+        "hits": {
+          "greedy": 473,
+          "first": 478,
+          "balance": 485,
+          "parts": 488
+        },
+        "n": 512,
+        "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+        "outcomes": "afe1ef446926e13d7483e38491f92b2a9f358083da54778364ee879b1dcce4fa",
+        "plan": "487454c27a49b1702a2db5038d7597770afd6e08c37a43f3dbffec642cf60429"
+      },
+      "results": {
+        "greedy": {
+          "wins": 473,
+          "n": 512,
+          "cells": {
+            "equal/large": 62,
+            "divides/large": 64,
+            "even/large": 61,
+            "square/large": 62,
+            "equal/fork": 46,
+            "divides/fork": 55,
+            "even/fork": 63,
+            "square/fork": 60
+          },
+          "expanded": 13064,
+          "edges": 688565,
+          "mean_length": 22.342,
+          "longest": 62,
+          "shorter": 410,
+          "different": 473
+        },
+        "first": {
+          "wins": 478,
+          "n": 512,
+          "cells": {
+            "equal/large": 62,
+            "divides/large": 63,
+            "even/large": 61,
+            "square/large": 62,
+            "equal/fork": 48,
+            "divides/fork": 57,
+            "even/fork": 64,
+            "square/fork": 61
+          },
+          "expanded": 13034,
+          "edges": 688245,
+          "mean_length": 22.659,
+          "longest": 61,
+          "shorter": 410,
+          "different": 478
+        },
+        "balance": {
+          "wins": 485,
+          "n": 512,
+          "cells": {
+            "equal/large": 62,
+            "divides/large": 63,
+            "even/large": 61,
+            "square/large": 62,
+            "equal/fork": 55,
+            "divides/fork": 57,
+            "even/fork": 64,
+            "square/fork": 61
+          },
+          "expanded": 12577,
+          "edges": 659088,
+          "mean_length": 22.309,
+          "longest": 60,
+          "shorter": 423,
+          "different": 485
+        },
+        "parts": {
+          "wins": 488,
+          "n": 512,
+          "cells": {
+            "equal/large": 61,
+            "divides/large": 63,
+            "even/large": 60,
+            "square/large": 63,
+            "equal/fork": 60,
+            "divides/fork": 56,
+            "even/fork": 64,
+            "square/fork": 61
+          },
+          "expanded": 11892,
+          "edges": 620093,
+          "mean_length": 21.209,
+          "longest": 64,
+          "shorter": 448,
+          "different": 488
+        }
+      }
+    }
+  }
+}

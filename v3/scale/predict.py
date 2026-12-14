@@ -28,9 +28,28 @@ class Neural:
         self.codec = Codec(root / "warm")
         self.net = load_policy(weights, self.codec, self.device)
         self.calls = self.tokens = 0
+        self.blend = 0.0
+        self.coarse = self.extra = 0
 
-    def prepare(self, batch):
+    def prepare(self, batch, problems=None):
         torch = self.torch
+        self.views = {}
+        if self.blend:
+            from .abstract import abstract
+
+            if not 0 < self.blend <= 1 or problems is None:
+                raise ValueError("invalid observation mix")
+            batch = list(batch)
+            for i, p in enumerate(problems):
+                view = abstract(batch[i], p)
+                if view == batch[i]:
+                    continue
+                self.coarse += 1
+                if self.blend == 1:
+                    batch[i] = view
+                else:
+                    self.views[i] = len(batch)
+                    batch.append(view)
         inputs = [torch.tensor(self.codec.state(q), dtype=torch.int32) for q in batch]
         xx = torch.nn.utils.rnn.pad_sequence(inputs, batch_first=True).to(self.device)
         with torch.inference_mode():
@@ -41,6 +60,24 @@ class Neural:
         with torch.inference_mode():
             self.calls += 1
             self.tokens += len(active)
+            # Each original prefix still incurs one symbolic expansion.
+            # Only model scoring can receive a second rendering of the input.
+            size = len(active)
+            extra = [i for i, (idx, _) in enumerate(active) if idx in self.views]
+            if extra:
+                self.extra += len(extra)
+                active = active + [
+                    (self.views[active[i][0]], active[i][1]) for i in extra
+                ]
+                indices = torch.tensor(extra, device=self.device)
+
+            def pool(data):
+                if not extra:
+                    return data
+                raw, other = data[:size], data[size:]
+                raw[indices] = torch.lerp(raw[indices], other, self.blend)
+                return raw
+
             which, paths = zip(*active)
             ids = torch.tensor(which, device=self.device)
             prefixes = [[1, *(self.codec.ids[t] for t in path)] for path in paths]
@@ -52,11 +89,13 @@ class Neural:
             where = torch.arange(len(paths), device=self.device), last
             if self.net.config.horizon:
                 logits, remaining = self.net.decode(memory, x, with_remaining=True)
-                self.estimates = remaining[where].float().clamp(0, 4.2).expm1().tolist()
+                self.estimates = (
+                    pool(remaining[where].float()).clamp(0, 4.2).expm1().tolist()
+                )
             else:
                 logits = self.net.decode(memory, x)
-                self.estimates = [None] * len(paths)
-            logits = logits[where]
+                self.estimates = [None] * size
+            logits = pool(logits[where])
             probs = logits.log_softmax(-1)
             ordered = probs.argsort(dim=-1, descending=True, stable=True)
             order = ordered.tolist()
@@ -90,7 +129,10 @@ def solve(items, problems, methods, caps, net, probes=None):
                 if f.work > f.cap[1]:
                     raise ValueError("premise probes exceeded budget")
     if net:
-        net.prepare(items)
+        if getattr(net, "blend", 0):
+            net.prepare(items, problems)
+        else:
+            net.prepare(items)
     while True:
         # Share logits only on identical prefixes of the same public theorem.
         active = {}
@@ -130,6 +172,10 @@ def run(a):
     caps = {k: cap for k in methods}
     out = root / "runs" / a.name
     model = Neural(root, a.weights, a.device) if a.weights else None
+    if a.blend:
+        if model is None or a.strip:
+            raise ValueError("abstraction requires a model and unfiltered observations")
+        model.blend = a.blend
     started = perf_counter()
     problems = make_problems(root, items, bool(model and model.net.config.major))
     probes = None
@@ -176,6 +222,9 @@ def run(a):
             "strategies": {k: asdict(c) for k, c in methods.items()},
             "weights": checksum(a.weights) if a.weights else None,
             "strip": a.strip,
+            "blend": a.blend,
+            "coarse": model.coarse if model else 0,
+            "extra": model.extra if model else 0,
             "batch": a.batch,
             "seconds": elapsed,
             "calls": model.calls if model else 0,
@@ -193,6 +242,12 @@ if __name__ == "__main__":
     p.add_argument("name")
     p.add_argument("--weights", type=Path)
     p.add_argument("--strip", action="store_true")
+    p.add_argument(
+        "--blend",
+        type=float,
+        default=0,
+        help="mix in logits of a coarser view of the same question",
+    )
     p.add_argument("--device", default="cuda")
     p.add_argument("--batch", type=int, default=192)
     p.add_argument("--cap", nargs=2, type=int)

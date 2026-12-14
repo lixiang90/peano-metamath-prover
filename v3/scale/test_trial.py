@@ -56,6 +56,19 @@ def small(root):
     )
 
 
+def test_multiple_observations_must_be_declared(tmp_path):
+    spec = small(tmp_path)
+    spec["panels"]["primary"]["blends"] = {"model": 0.6}
+    job, hand, *_ = list(jobs(spec))
+    command = driver(tmp_path, job, spec, "mm", 4)
+    assert command[command.index("--blend") + 1] == "0.6"
+    assert "--blend" not in driver(tmp_path, hand, spec, "mm", 4)
+    for invalid in ({"hand": 0.1}, {"model": 1.2}, {"unused": 0.8}):
+        spec["panels"]["primary"]["blends"] = invalid
+        with pytest.raises(ValueError, match="abstraction"):
+            list(jobs(spec))
+
+
 def test_lock_protects_public_data_weights_and_budgets(tmp_path):
     spec = small(tmp_path)
     lock = freeze(tmp_path, spec)
