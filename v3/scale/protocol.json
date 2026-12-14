@@ -1,0 +1,84 @@
+{
+  "source": "v3.growth.policy",
+  "rule_arm": "staged_axioms",
+  "families": [
+    "pa",
+    "k2"
+  ],
+  "warm": {
+    "start": 1000000,
+    "seeds": 64,
+    "train_seeds": 52,
+    "steps": 600,
+    "arms": [
+      "balanced",
+      "feedback"
+    ]
+  },
+  "validation": {
+    "start": 2000000,
+    "seeds": 48,
+    "steps": 600,
+    "arms": [
+      "balanced",
+      "feedback"
+    ]
+  },
+  "test": {
+    "start": 3000000,
+    "seeds": 160,
+    "steps": 600,
+    "arms": [
+      "balanced",
+      "feedback"
+    ]
+  },
+  "selection_seed": 2026121401,
+  "panels": [
+    {
+      "name": "main",
+      "arms": [
+        "balanced"
+      ],
+      "depth": 3,
+      "dev_per_family": 256,
+      "test_per_family": 1024
+    },
+    {
+      "name": "deep",
+      "arms": [
+        "balanced",
+        "feedback"
+      ],
+      "depth": 5,
+      "dev_per_family": 128,
+      "test_per_family": 512
+    },
+    {
+      "name": "branch",
+      "arms": [
+        "balanced",
+        "feedback"
+      ],
+      "depth": 4,
+      "branches": 1,
+      "dev_per_family": 128,
+      "test_per_family": 256
+    }
+  ],
+  "primary_budget": [
+    24,
+    16000
+  ],
+  "secondary_budget": [
+    48,
+    32000
+  ],
+  "initial_search": [
+    16,
+    10000
+  ],
+  "confidence": 0.95,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 2026121402
+}
