@@ -7,6 +7,9 @@
 
 ## 上手与复现
 
+- [v3 独立测试与局限](../v3/RESULTS.md) · [输入一道代数题](../v3/rewrites/solve.md) · [使用本机结果](../v3/scale/archive.md)。
+- [完整随机证明树](../v3/scale/README.md) · [算术改写](../v3/rewrites/README.md) · [数论归纳](../v3/fermat/README.md)。
+
 - [训练与评估指南](training-and-evaluation.md)：安装迁移、接口矩阵、PA+、MCTS、
   HTPS 和 Scale 工作流，以及动作／完整状态编码修复后的数据迁移，命令以统一主线为准。
 - [系统架构](architecture.md)：三个模块的职责、共享可信边界与搜索后端差异。

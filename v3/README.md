@@ -1,10 +1,16 @@
 # v3 · PA+ 神经符号证明器
 
-**最新训练实验**　[固定架构与训练预算的辅助命题对照](creation/README.md) · [独立题面](creation/results/questions.jsonl) · [分组统计](creation/results/results.json) · [成功案例](creation/results/examples.jsonl)
+**[v3 独立测试总览](RESULTS.md)**　[输入自己的代数题](rewrites/solve.md) · [本机权重与证书](scale/archive.md) · [证明实例](scale/intermediates.md)
+
+完整证明树在 2,048 道普通题上解出 2,038 道，最佳手写方法解出 489 道。没有开放前提的 4,096 道普通算术题上，两者分别解出 4,062 和 3,049 道。完全展开的多项式仍是弱项。两条路线分别训练、选型和评测，成功证明均经官方 Metamath 验证。
+
+[证明树训练](scale/README.md) · [局部算术改写](rewrites/README.md) · [数论归纳](fermat/README.md) · [复跑和配对消融](scale/replication.md)
+
+**早期单条辅助命题实验**　[固定架构与训练预算的辅助命题对照](creation/README.md) · [独立题面](creation/results/questions.jsonl) · [分组统计](creation/results/results.json) · [成功案例](creation/results/examples.jsonl)
 
 512 道新题上，直接搜索解出 65 道，先搜索再复制一个公开子式解出 97 道。五个配对训练种子下，原生成器组、价值反馈组和多样化组分别平均解出 58.8、59 和 58 道。另在 133 道专门筛出的难题上，三组首选辅助式平均解出 4.6、4.6 和 2.8 道，手写的项对齐规则解出 26 道。价值反馈提高了训练样本产量，本次未观察到整体解题率的可靠提高。
 
-**最新生成实验**　[辅助命题价值反馈与证明图生长](growth/README.md) · [54 道多样化样本](growth/diverse.jsonl) · [144 道训练候选](growth/train.jsonl) · [对照统计](growth/sample_summary.json)
+**早期生成实验**　[辅助命题价值反馈与证明图生长](growth/README.md) · [54 道多样化样本](growth/diverse.jsonl) · [144 道训练候选](growth/train.jsonl) · [对照统计](growth/sample_summary.json)
 
 把过去成功救回的题归因到生成规则和父节点连接，再用这些统计调整下一张图的生长。两批新种子、每种策略 19,200 次尝试，旧基线得到 49 道未见过的高价值题，只按结构和产率引导得到 61 道，再加入价值反馈得到 144 道。要求结论、两种证明树、公理组合、辅助式和求解路径都不重复，分别选得 33、29、54 道。完整题池仍偏向少数规则。
 

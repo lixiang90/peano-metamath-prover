@@ -10,8 +10,16 @@ actions; the symbolic kernel checks them and replays the final Metamath certific
 
 PA+, MCTS, HTPS, intermediate lemmas, and continuous latent reasoning are maintained
 together on `main`. No algorithm-specific branch or separate HTPS installation is needed.
-This is a Beta research system: the pipelines work, but improved theorem-solving ability
-from learning has not yet been established.
+This is a Beta research system. Success rates depend on the problem generator,
+the proof language and the search budget.
+
+[The v3 experiments](v3/RESULTS.md) compare neural search to the strongest tested
+handwritten strategy on held-out synthetic problems. With matching expansion caps,
+the learned policies proved 2,038 of 2,048 conditional problems versus 489 for the
+baseline, and 4,062 of 4,096 arithmetic problems versus 3,049. A symbolic strategy
+won on fully expanded polynomials. All credited proofs passed official Metamath
+verification. [Enter an algebra problem](v3/rewrites/solve.md) or
+[inspect the proof trees](v3/scale/intermediates.md).
 
 The isolated [v2](v2/README.md) adds RoPE decoder-only models, a causal lemma
 encoder, a verified theorem library, explicit scratchpad agents, standard next-token
@@ -24,6 +32,7 @@ macro trajectories, NTP/multi-positive SFT, expert iteration and RLVR entrypoint
 Optional [B/C modes](docs/v21-symbolic-scratchpad.md) add structured execution
 feedback, continuous trajectory training, and bounded trials with rollback and
 scratchpad memory. The original A policy remains the default comparison baseline.
+Training in v2.1 is opt-in. Its initial integration checks used a few updates.
 
 Data generation now defaults to random proof graphs shared by v1, HTPS, Scale, and
 v2: compose source or derived rules through automatic unification, with a 10%
