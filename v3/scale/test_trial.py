@@ -177,3 +177,27 @@ def test_count_only_verified_wins_and_compare_matching_views():
     assert paired["all"]["lost"] == 1 and paired["all"]["gained"] == 1
     with pytest.raises(ValueError, match="unpaired"):
         pair_views(before, new, True)
+
+
+def test_additional_inference_modes(tmp_path):
+    spec = small(tmp_path)
+    primary = spec["panels"]["primary"]
+    primary.update(blends=dict(model=0.5), confidence=["model"])
+    job = next(jobs(spec))
+    assert "--confidence" in driver(tmp_path, job, spec, "mm", 3)
+    primary["confidence"] = ["hand"]
+    with pytest.raises(ValueError, match="confidence"):
+        list(jobs(spec))
+    other = dict(
+        track="rewrites",
+        prefix="test",
+        weights={"adaptive": "bundle/last"},
+        panels={
+            "flat": dict(
+                runs=dict(adaptive=["planned"]), cap=128, batch=64, split="flatTest"
+            )
+        },
+    )
+    job = next(jobs(other))
+    command = driver(tmp_path, job, other, "mm", 3)
+    assert "v3.rewrites.planned" in command and "--budget" in command

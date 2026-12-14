@@ -29,6 +29,7 @@ class Neural:
         self.net = load_policy(weights, self.codec, self.device)
         self.calls = self.tokens = 0
         self.blend = 0.0
+        self.confidence = False
         self.coarse = self.extra = 0
 
     def prepare(self, batch, problems=None):
@@ -71,11 +72,16 @@ class Neural:
                 ]
                 indices = torch.tensor(extra, device=self.device)
 
+            mix = self.blend
+
             def pool(data):
                 if not extra:
                     return data
                 raw, other = data[:size], data[size:]
-                raw[indices] = torch.lerp(raw[indices], other, self.blend)
+                amount = mix
+                if isinstance(amount, torch.Tensor) and raw.ndim == 2:
+                    amount = amount[:, None]
+                raw[indices] = torch.lerp(raw[indices], other, amount)
                 return raw
 
             which, paths = zip(*active)
@@ -89,11 +95,23 @@ class Neural:
             where = torch.arange(len(paths), device=self.device), last
             if self.net.config.horizon:
                 logits, remaining = self.net.decode(memory, x, with_remaining=True)
+            else:
+                logits = self.net.decode(memory, x)
+            if extra and getattr(self, "confidence", False):
+                # Compute separate weights at every prefix. The shape abstraction
+                # contributes less if it makes the policy less certain.
+                values = logits[where].float().log_softmax(-1)
+                entropy = -(values.exp() * values).sum(-1)
+                change = entropy[:size][indices] - entropy[size:]
+                odds = self.blend / (1 - self.blend)
+                mix = (
+                    change * 2 + torch.tensor(odds, device=self.device).log()
+                ).sigmoid()
+            if self.net.config.horizon:
                 self.estimates = (
                     pool(remaining[where].float()).clamp(0, 4.2).expm1().tolist()
                 )
             else:
-                logits = self.net.decode(memory, x)
                 self.estimates = [None] * size
             logits = pool(logits[where])
             probs = logits.log_softmax(-1)
@@ -172,10 +190,13 @@ def run(a):
     caps = {k: cap for k in methods}
     out = root / "runs" / a.name
     model = Neural(root, a.weights, a.device) if a.weights else None
+    if a.confidence and not 0 < a.blend < 1:
+        raise ValueError("confidence weighting requires both views")
     if a.blend:
         if model is None or a.strip:
             raise ValueError("abstraction requires a model and unfiltered observations")
         model.blend = a.blend
+        model.confidence = a.confidence
     started = perf_counter()
     problems = make_problems(root, items, bool(model and model.net.config.major))
     probes = None
@@ -223,6 +244,7 @@ def run(a):
             "weights": checksum(a.weights) if a.weights else None,
             "strip": a.strip,
             "blend": a.blend,
+            "confidence": a.confidence,
             "coarse": model.coarse if model else 0,
             "extra": model.extra if model else 0,
             "batch": a.batch,
@@ -252,4 +274,5 @@ if __name__ == "__main__":
     p.add_argument("--batch", type=int, default=192)
     p.add_argument("--cap", nargs=2, type=int)
     p.add_argument("--methods", nargs="+", choices=list(STRATEGIES), default=["policy"])
+    p.add_argument("--confidence", action="store_true")
     run(p.parse_args())

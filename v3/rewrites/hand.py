@@ -175,6 +175,21 @@ SHARED = {"sameFirst": "first", "sameBalance": "balance", "sameParts": "parts"}
 
 
 def search(q, method, budget, limit):
+    if method in ("layoutStage", "similar", "similarFactor", "similarPeel"):
+        from .witnesses import plan_first, similar
+
+        if plan_first(q, budget):
+            if limit != 95:
+                raise ValueError("ranked constructions require the standard term limit")
+            if method != "layoutStage":
+                order = {
+                    "similar": "stage",
+                    "similarFactor": "factor",
+                    "similarPeel": "peel",
+                }[method]
+                return similar(q, budget, order)
+            return dict(cut(q, budget, limit, "stage"), branch="stage")
+        return dict(search(q, "moving", budget, limit), branch="moving")
     if method in SHARED:
         from .predict import solve as guided
 
@@ -284,6 +299,10 @@ if __name__ == "__main__":
         "abstract",
         *ORDERS,
         *SHARED,
+        "layoutStage",
+        "similar",
+        "similarFactor",
+        "similarPeel",
     ]
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("root", type=Path)

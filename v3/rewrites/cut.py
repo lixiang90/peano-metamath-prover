@@ -192,8 +192,11 @@ def connect(p, a, b, offset=0):
     children(p, a, b, offset)
 
 
-def solve(q, budget, limit, method="cut"):
-    end = target(q)
+def solve(q, budget, limit, method="cut", *, end=None):
+    if end is None:
+        end = target(q)
+    elif not q.done(end) or expanded(q.start) != expanded(end):
+        raise ValueError("candidate must witness the original statement")
     p = CutPlan(budget, limit, order=ORDERS[method])
     try:
         if max(len(q.start), len(end)) > limit:

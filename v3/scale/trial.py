@@ -17,7 +17,7 @@ from v3.reuse.assets import checksum
 HERE = Path(__file__).parent
 SOURCES = {
     "scale": "abstract augment baseline calculus certify data filter hand model ordering permutation predict robust search verify",
-    "rewrites": "abstraction algebra audit cut features generate hand library network normalize predict proof regroup subgoal terms",
+    "rewrites": "abstraction algebra audit cut features generate hand library network normalize planned predict proof rank regroup subgoal terms witnesses",
 }
 LEGACY = ["direct", "copy", "automatic", "alignment"]
 
@@ -46,6 +46,8 @@ def check_name(name):
 
 def engine(key, spec):
     if key in spec["weights"]:
+        if spec["track"] == "rewrites" and key == "adaptive":
+            return "planned"
         return "predict"
     if key.startswith("hand"):
         return "hand"
@@ -63,6 +65,9 @@ def jobs(spec):
     for panel, config in spec["panels"].items():
         split = check_name(config["split"])
         blends = config.get("blends", {})
+        conf = config.get("confidence", [])
+        if any(k not in blends or not 0 < blends[k] < 1 for k in conf):
+            raise ValueError("confidence requires two declared observations")
         if (blends and not scale) or any(
             k not in config["runs"] or k not in spec["weights"] or not 0 <= v <= 1
             for k, v in blends.items()
@@ -88,6 +93,7 @@ def jobs(spec):
                 cap=config["cap"],
                 batch=config["batch"],
                 blend=blends.get(key, 0),
+                confidence=key in conf,
                 double=bool(scale and key == "legacy" and config.get("double")),
             )
 
@@ -207,9 +213,10 @@ def validate_plan(root, lock, job):
         or plan.get("weights") != weight
         or plan.get("strip", False)
         or plan.get("blend", 0) != job["blend"]
+        or plan.get("confidence", False) != job["confidence"]
     ):
         raise ValueError("different split, public bytes, weights or filtering")
-    if job["kind"] == "predict" and plan["batch"] != job["batch"]:
+    if job["kind"] in ("predict", "planned") and plan["batch"] != job["batch"]:
         raise ValueError("unexpected inference batch")
     if spec["track"] == "scale":
         if plan["caps"] != expected_caps(job):
@@ -241,6 +248,8 @@ def driver(root, job, spec, exe, workers):
         command += ["--cap", *map(str, job["cap"])]
         if job["blend"]:
             command += ["--blend", str(job["blend"])]
+        if job["confidence"]:
+            command += ["--confidence"]
     else:
         command += ["--budget", str(job["cap"])]
     if job["kind"] == "hand":

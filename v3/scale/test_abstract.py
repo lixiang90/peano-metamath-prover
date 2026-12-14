@@ -66,3 +66,9 @@ def test_logits_mix_only_selected_rows():
         assert model.estimates[i] == pytest.approx(
             torch.expm1(torch.tensor(v / 10)).item()
         )
+
+    model.confidence = True
+    ranked = [dict(r) for r in model.predict([(0, ()), (1, ("act",))])]
+    assert ranked[0] == results[0]
+    assert 5.0 < ranked[1]["act"] - ranked[1]["pad"] < 7.0
+    assert model.calls == 2 and model.extra == 3
