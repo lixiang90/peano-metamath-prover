@@ -1,0 +1,23 @@
+{
+  "families": [
+    "equal",
+    "divides",
+    "even",
+    "square"
+  ],
+  "panels": [
+    "regular",
+    "wide"
+  ],
+  "dev_per_cell": 128,
+  "test_per_cell": 512,
+  "term_size": 95,
+  "primary_expansions": 32,
+  "secondary_expansions": 128,
+  "score": "verified_metamath_solutions",
+  "cluster": "seed",
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 2026121412,
+  "selection": "development_only",
+  "goal": "compare against the strongest tested symbolic solver under a fixed local rewrite expansion budget"
+}

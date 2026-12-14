@@ -17,3 +17,20 @@ python -m v3.rewrites.library "$r/ring" --metamath "$r/mm64" --wsl
 ```
 
 若已有 v3.synthesis.rules 的输出，可追加参数 `--cache outputs/v3-synthesis/algebra` 复用相应证明。程序检查目标、相异约束和前提，并对最终文件重新运行 VERIFY PROOF *。
+
+## 随机生成和跨集合排重
+
+[生成器](generate.py)先在一组字母变量上随机生成二叉项。按公开定理随机选取一个起点，例如 d·w 可被 d 整除，w·w 是平方数。每一步从整棵树所有合法的[改写位置和方向](terms.py)中抽样，反转路径并删除能够一步跳过的绕路。开发和测试中的见证题要求原始见证不再是题面的一个子项。其他等价的见证仍然可能很容易找。四类结论的形式由任务预设，项、位置、改写律的组合和证明长度由采样决定。这个实验只覆盖自然数上由加法和乘法构成的正系数多项式。
+
+按展开后多项式对变量改名不变的分组指纹划分训练、开发和测试。指纹记录每个变量在各单项式中的次数和同项因子的幂次，再对这些记录排序。换序、结合、分配、变量重命名都不会改变分组。碰撞会排除更多训练题。不同类型但被证明性质的多项式相同也分在同一侧。开发和测试内部每个分组只用一次。求解器获得的只有题面和题号。
+
+[采样与核验结果](sampling.json)记录了 220548 道训练题、1780422 次局部动作。训练样本逐路径检查合法改写、终点和多项式指纹。开发集和独立测试集的 1024 和 4096 份参考证明都用[证书编译器](proof.py)翻译为 PA+，再用[官方程序](audit.py)完整核验。训练数据没有逐题运行外部验证器。
+
+[预算](protocol.json)预先规定每题展开 32 个表达式，另测 128 次展开，每个中间项至多 95 个符号。一次展开允许检查当前表达式的所有单步改写。程序提交完整动作序列，只有在 Metamath 中从零个开放前提证明所给结论才得分。另行检查专用多项式算法在不限制表达式大小时能否判断题目，区分判真和在预算内产出证明。
+
+```powershell
+python -m v3.rewrites.generate "$r/ring" raw train --start 7000000 --count 256 --size 224 --workers 7
+python -m v3.rewrites.generate "$r/ring" dev dev --start 7200000 --count 16 --size 16 --per-cell 128
+python -m v3.rewrites.generate "$r/ring" test test --start 7400000 --count 64 --size 16 --per-cell 512
+python -m v3.rewrites.audit "$r/ring" dev test --reference --metamath "$r/mm64" --wsl --manifest "$r/sampling.json"
+```
