@@ -19,6 +19,7 @@ from .data import load
 from .model import Codec, Config, Policy, PAD, BOS
 from .permutation import reorder, SEED
 from .ordering import binding_order, rearrange
+from .augment import Reshuffle
 
 
 def lr_factor(step, total, warmup):
@@ -48,7 +49,7 @@ def packed(rows, codec, device):
     return packs
 
 
-def batches(packs, size, randomize=True):
+def batches(packs, size, randomize=True, augment=None):
     batches = []
     for x, y in packs:
         device = x.device
@@ -62,17 +63,22 @@ def batches(packs, size, randomize=True):
         torch.randperm(len(batches)).tolist() if randomize else range(len(batches))
     ):
         x, y, take = batches[j]
+        inputs = x.index_select(0, take)
         t = y.index_select(0, take)
-        yield x.index_select(0, take), t[:, :-1], t[:, 1:].long()
+        if augment is not None:
+            inputs, t = augment(inputs, t)
+        yield inputs, t[:, :-1], t[:, 1:].long()
 
 
-def run(net, packs, size, opt=None, *, args=None, offset=0, total=0, warm=0):
+def run(
+    net, packs, size, opt=None, *, args=None, offset=0, total=0, warm=0, augment=None
+):
     train = opt is not None
     net.train(train)
     device = next(net.parameters()).device
     stat = torch.zeros(6, device=device)
     with torch.set_grad_enabled(train):
-        for i, (x, p, y) in enumerate(batches(packs, size, train)):
+        for i, (x, p, y) in enumerate(batches(packs, size, train, augment)):
             if train:
                 lr = args.lr * lr_factor(offset + i, total, warm)
                 opt.param_groups[0]["lr"] = lr
@@ -144,13 +150,23 @@ def train(a):
     net = net.to(device)
     n_params = sum(p.numel() for p in net.parameters())
     folder = a.root / "data"
-    if {"validation", "pilot", "test", "composedTest", "composedDev"} & set(a.sets):
+    held_out = {
+        f.name.removesuffix(".public.jsonl") for f in folder.glob("*.public.jsonl")
+    }
+    if held_out & set(a.sets):
         raise ValueError("evaluation rows cannot be used for training")
     rows = [q for name in a.sets for q in load(folder, name)]
-    if len({q["key"] for q in rows})!=len(rows):
+    training_keys = {q["key"] for q in rows}
+    if len(training_keys) != len(rows):
         raise ValueError("training sources overlap before augmentation")
-    validations = ["pilot","composedDev"] if a.dev=="joint" else [a.dev]
-    dev = [q for tag in validations for q in load(folder,tag)]
+    for tag in sorted(held_out):
+        if (folder / f"{tag}.jsonl").exists() and any(
+            q["key"] in training_keys for q in load(folder, tag)
+        ):
+            raise ValueError(f"overlap with protected split {tag}")
+    del training_keys
+    validations = ["pilot", "composedDev"] if a.dev == "joint" else [a.dev]
+    dev = [q for tag in validations for q in load(folder, tag)]
     if {q["key"] for q in rows} & {q["key"] for q in dev}:
         raise ValueError("development question found in training")
     if a.major:
@@ -173,6 +189,7 @@ def train(a):
     print("tensorizing", len(rows), len(dev), flush=True)
     trainset = packed(rows, codec, device)
     validation = packed(dev, codec, device)
+    augment = Reshuffle(codec.symbols, device) if a.online else None
     del rows, dev
     steps = sum(math.ceil(len(x) / a.batch) for x, _ in trainset)
     total = steps * a.epochs
@@ -198,10 +215,13 @@ def train(a):
         "lr": a.lr,
         "warmup": warm,
         "train": {n: checksum(folder / (n + ".jsonl")) for n in a.sets},
-        "development": {tag: checksum(folder / (tag + ".jsonl")) for tag in validations},
+        "development": {
+            tag: checksum(folder / (tag + ".jsonl")) for tag in validations
+        },
         "initial": checksum(a.initial) if a.initial else None,
         "trace": [],
         "views": a.views,
+        "online": a.online,
         "shuffle_dev": a.shuffle_dev,
     }
     save(out / "plan.json", info)
@@ -219,6 +239,7 @@ def train(a):
             offset=steps * (epoch - 1),
             total=total,
             warm=warm,
+            augment=augment,
         )
         d = run(net, validation, a.batch)
         row = {
@@ -262,7 +283,9 @@ if __name__ == "__main__":
     p.add_argument("name")
     p.add_argument("--sets", nargs="+", default=["warm"])
     p.add_argument(
-        "--dev", choices=["pilot", "validation", "composedDev","joint"], default="pilot"
+        "--dev",
+        choices=["pilot", "validation", "composedDev", "joint"],
+        default="pilot",
     )
     p.add_argument("--device", default="cuda")
     p.add_argument("--initial", type=Path)
@@ -277,6 +300,9 @@ if __name__ == "__main__":
     p.add_argument("--lr", type=float, default=0.0007)
     p.add_argument("--dropout", type=float, default=0.1)
     p.add_argument("--views", type=int, default=0)
+    p.add_argument(
+        "--online", action="store_true", help="fresh premise permutations per epoch"
+    )
     p.add_argument("--pointer", action="store_true")
     p.add_argument("--major", action="store_true")
     p.add_argument("--local-layers", type=int, default=2)

@@ -73,6 +73,7 @@ class Target:
     max_open: int = 8
     max_tokens: int = 160
     max_variables: int = 20
+    close_sides: bool = False
 
 
 class Composer:
@@ -87,32 +88,41 @@ class Composer:
         self.unifier = Problem(lib, lib.rules[self.roots[0]])
         self.stats = Counter()
 
-    def extend(self, open_slots, tree, types, env, pairs, goal, plan, force):
+    def extend(
+        self, open_slots, tree, types, env, pairs, goal, plan, force, close=False
+    ):
         rng = self.rng
         candidates = list(open_slots)
         rng.shuffle(candidates)
-        if force:
+        if close:
+            if force:
+                # Preserve one maximally deep open leaf to allow the chain to continue.
+                candidates.remove(max(candidates, key=len))
+            candidates.sort(key=len)
+        elif force:
             candidates.sort(key=lambda p: -len(p))
         elif len(open_slots) > plan.max_open:
             candidates.sort(key=lambda p: len(p))
         old_counts = Counter(tree.values())
-        for path in candidates[:5]:
+        for path in candidates[: (10 if close else 5)]:
             target = resolve(open_slots[path], env)
-            choices = self.buckets.matches(target)
+            choices = self.buckets.matches(target, closed=close)
             proposals = []
-            for label in rng.sample(choices, min(32, len(choices))):
+            for label in rng.sample(
+                choices, len(choices) if close else min(32, len(choices))
+            ):
                 if label not in self.allowed:
                     continue
                 rule = self.lib.compile(label, len(tree))
                 n = len(rule.hypotheses)
-                if force and (len(path) < plan.depth - 1 and not n):
+                if not close and force and (len(path) < plan.depth - 1 and not n):
                     continue
                 remaining = plan.max_nodes - len(tree) - len(open_slots)
                 if (
                     n > remaining
                     or len(open_slots) + n - 1 > plan.max_open + 2
-                    or old_counts[label] >= 3
-                    or (label == tree.get(path[:-1]) and n > 1)
+                    or old_counts[label] >= (5 if plan.close_sides else 3)
+                    or (label == tree.get(path[:-1]) and (n > 1 or plan.close_sides))
                 ):
                     continue
                 variables = types | rule.types
@@ -147,6 +157,7 @@ class Composer:
                     - 0.011 * len(words)
                     - max(0, n - 1) * (1.4 if slack <= 1 else 0.15)
                     + (0.6 if not n and not force else 0)
+                    - (1.75 * n + 0.08 * len(words) if plan.close_sides else 0)
                 )
                 proposals.append(
                     (
@@ -175,9 +186,26 @@ class Composer:
             force = depth < plan.depth
             if not force and len(tree) >= target_nodes and len(slots) <= plan.max_open:
                 break
-            next_step = self.extend(
-                slots, tree, types, env, pairs, rule.conclusion, plan, force
-            )
+            next_step = None
+            if plan.close_sides and (
+                len(slots) >= plan.max_open
+                or (force and len(slots) > 2 and self.rng.random() < 0.45)
+            ):
+                next_step = self.extend(
+                    slots,
+                    tree,
+                    types,
+                    env,
+                    pairs,
+                    rule.conclusion,
+                    plan,
+                    force,
+                    close=True,
+                )
+            if not next_step:
+                next_step = self.extend(
+                    slots, tree, types, env, pairs, rule.conclusion, plan, force
+                )
             if not next_step:
                 break
             slots, tree, types, env, pairs = next_step

@@ -29,7 +29,14 @@ def prepare(folder):
 
 
 def range_for(panel):
-    return {"medium": (5, 8), "long": (9, 12), "mixed": (3, 11)}[panel]
+    return {
+        "medium": (5, 8),
+        "long": (9, 12),
+        "mixed": (3, 11),
+        "stretch": (13, 16),
+        "extreme": (17, 20),
+        "curriculum": (8, 16),
+    }[panel]
 
 
 def make(job):
@@ -45,12 +52,20 @@ def make(job):
     while len(rows) < n:
         if composer.stats["trials"] > n * 80:
             raise ValueError("low sampling yield")
-        panel = (
-            ("medium" if len(rows) < n // 2 else "long") if mode == "eval" else "mixed"
-        )
+        panel = {
+            "eval": "medium" if len(rows) < n // 2 else "long",
+            "train": "mixed",
+            "stress": "stretch" if len(rows) < n // 2 else "extreme",
+            "hard": "curriculum",
+        }[mode]
         lo, hi = range_for(panel)
         depth = rng.randint(lo, hi)
-        plan = Target(depth, 24, rng.choice([5, 6, 7, 8, 8, 8]))
+        limit = 40 if mode in ("stress", "hard") else 24
+        plan = (
+            Target(depth, limit, 8, max_tokens=224, max_variables=31, close_sides=True)
+            if limit > 24
+            else Target(depth, limit, rng.choice([5, 6, 7, 8, 8, 8]))
+        )
         found = composer.draw(plan, parser, one, seen)
         if not found:
             continue
@@ -59,7 +74,7 @@ def make(job):
             continue
         if len(actions) < 4 or q["depth"] != height:
             continue
-        if mode == "eval" and not q["branches"]:
+        if mode in ("eval", "stress") and not q["branches"]:
             continue
         raw = raw_statement(q["observation"])
         if public_key(raw) != q["id"]:
@@ -175,9 +190,11 @@ def generate(a):
 def assemble(root, out, role, previous, take=None):
     src = root / out
     plan = read(src / "plan.json")
-    restricted = plan["mode"] == "train"
+    restricted = plan["mode"] in ("train", "hard")
     if restricted and not {"composedDev", "composedTest"} <= set(previous):
         raise ValueError("long training must also exclude long evaluation panels")
+    if plan["mode"] == "hard" and not {"stressDev", "stressTest"} <= set(previous):
+        raise ValueError("must block the extrapolation panels")
     manifest_path = src / "manifest.json"
     if take is not None:
         if not restricted or not 0 < take <= plan["count"]:
@@ -242,7 +259,7 @@ def assemble(root, out, role, previous, take=None):
         "blocked": before,
         **summarize(rows),
     }
-    if plan["mode"] == "eval":
+    if not restricted:
         write(public_file, map(public, rows))
         meta["public"] = checksum(public_file)
     save(data / (role + ".json"), meta)
@@ -256,7 +273,9 @@ if __name__ == "__main__":
     p.add_argument("--start", type=int)
     p.add_argument("--count", type=int)
     p.add_argument("--size", type=int, default=32)
-    p.add_argument("--mode", choices=["eval", "train"], default="eval")
+    p.add_argument(
+        "--mode", choices=["eval", "train", "stress", "hard"], default="eval"
+    )
     p.add_argument("--workers", type=int, default=5)
     p.add_argument("--metamath", type=Path)
     p.add_argument("--assemble")

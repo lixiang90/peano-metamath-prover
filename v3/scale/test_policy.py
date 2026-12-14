@@ -5,6 +5,39 @@ import pytest
 torch = pytest.importorskip("torch")
 
 
+def test_online_augmentation_matches_public_shuffle():
+    from v3.scale.augment import Reshuffle
+    from v3.scale.model import Codec
+    from v3.scale.permutation import permute, remap
+
+    codec = object.__new__(Codec)
+    codec.symbols = {f"v{i}": 88 - i for i in range(32)} | {"implies": 29}
+    codec.ids = {f"@{i}": i + 2 for i in range(8)} | {"rule": 14}
+    obs = {
+        "premises": ["implies v1 v0", "v2", "implies v0 v2"],
+        "goal": "v0",
+        "variable_types": dict.fromkeys(("v0", "v1", "v2"), "wff"),
+        "proved_intermediates": [],
+        "disjoints": [],
+    }
+    steps = ["rule", "@2", "@0", "@1", "@1"]
+    order = [1, 2, 0]
+
+    def pair(o, actions):
+        q = dict(family="k2", observation=o, steps=actions)
+        return torch.tensor(
+            [codec.state(q) + [(0, 0, 0, 0)]], dtype=torch.int32
+        ), torch.tensor([[1, *codec.program(q), 0]], dtype=torch.int32)
+
+    x, y = pair(obs, steps)
+    draws = torch.tensor([[0.8, 0.2, 0.3, 0.1, 0.4, 0.6, 0.6, 0.1]])
+    aug = Reshuffle(codec.symbols, "cpu")
+    actual = aug(x, y, draws)
+    expected = pair(permute(obs, order), remap(steps, order))
+    torch.testing.assert_close(actual, expected)
+    torch.testing.assert_close((x, y), pair(obs, steps))
+
+
 def test_causality_and_padding():
     from v3.scale.model import Config, Policy
     from v3.scale.train import lr_factor

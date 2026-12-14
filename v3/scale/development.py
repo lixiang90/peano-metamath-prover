@@ -14,11 +14,11 @@ from .data import load
 def summarize(root, folder, questions):
     plan = read(folder / "plan.json")
     split = plan["split"]
-    if split not in ("validation", "shuffled", "composedDev") or plan[
+    if split not in ("validation", "shuffled", "composedDev", "stressDev") or plan[
         "public"
     ] != checksum(root / "data" / (split + ".public.jsonl")):
         raise ValueError("wrong panel")
-    if split == "composedDev":
+    if split in ("composedDev", "stressDev"):
         questions = load(root / "data", split)
     rows = {
         q["id"]: q["results"]
@@ -29,6 +29,8 @@ def summarize(root, folder, questions):
         raise ValueError("unpaired questions")
     out = {
         "split": split,
+        "public": plan["public"],
+        "caps": plan["caps"],
         "weights": plan.get("weights"),
         "seconds": plan.get("seconds"),
         "verification": {
@@ -45,6 +47,13 @@ def summarize(root, folder, questions):
             "by_library": Counter(q["family"] for q, v in wins),
             "multiple": sum(len(q["observation"]["premises"]) >= 2 for q, v in wins),
             "verified_depth": Counter(v.get("depth", "legacy") for q, v in wins),
+            "shallower": sum(v.get("depth", q["depth"]) < q["depth"] for q, v in wins),
+            "with_intermediates": sum(bool(v.get("middle")) for _, v in wins),
+            "different_program": (
+                sum(v["program"] != q["steps"] for q, v in wins)
+                if split != "shuffled" and wins and "program" in wins[0][1]
+                else None
+            ),
             "expansions": sum(v["expanded"] for q, v in answer),
             "work": sum(v["work"] for q, v in answer),
         }
@@ -69,6 +78,10 @@ def report(root, output, runs, models):
         ),
         "models": snapshots,
         "runs": {tag: summarize(root, root / "runs" / tag, questions) for tag in runs},
+    }
+    results["panels"] = {
+        split: read(root / "data" / f"{split}.json")
+        for split in sorted({run["split"] for run in results["runs"].values()})
     }
     save(output, results)
     for name, run in results["runs"].items():
