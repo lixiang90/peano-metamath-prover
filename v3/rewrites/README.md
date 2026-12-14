@@ -2,6 +2,8 @@
 
 [输入自己的代数题并查看完整证明](solve.md) · [满长度展开平方题的独立实验](roots.md)
 
+[至少 40 步的挑战](longer.md) · [用更长的随机游走继续训练](extend.md)
+
 [独立实验结果与失败分析](results.md) · [有步数下界的证明](minimum.md) · [验证过的难题路径](exhibits.json) · [大等式的配对训练](practice.md)
 
 [局部改写的步数下界](bounds.md) · [任何路径都至少要 20 步的补充挑战](minimum.md)

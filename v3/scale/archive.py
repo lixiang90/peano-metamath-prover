@@ -22,6 +22,8 @@ LOCKS = (
     "rewrites/minimum_lock",
     "rewrites/practice_lock",
     "rewrites/root_lock",
+    "rewrites/longer_lock",
+    "rewrites/extend_lock",
 )
 BLOCK = 2**20
 
@@ -127,9 +129,9 @@ def collect(root, kind, locks):
                 raise ValueError("no checked examples")
             for item in folders:
                 database(files, item.parent)
-        for name in ("hard", "hardPractice", "hardRoots"):
+        for name in ("hard", "hardPractice", "hardRoots", "hardLonger", "hardExtended"):
             p = root / "ring" / name
-            if name != "hardRoots" or (p / "exhibits.json").exists():
+            if name in ("hard", "hardPractice") or (p / "exhibits.json").exists():
                 database(files, p, True)
         for name in ("binary23", "packed_power_13", "packed_product_12"):
             database(files, root / "ring" / name)
