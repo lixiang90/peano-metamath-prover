@@ -1,0 +1,1478 @@
+{
+  "panel": {
+    "split": "dev",
+    "start": 10600000,
+    "seeds": 12,
+    "n": 96,
+    "excluded": [
+      "dev",
+      "flatDev",
+      "distantDev",
+      "practiceDev"
+    ],
+    "available": {
+      "2": 355,
+      "3": 71
+    },
+    "monomials": {
+      "4": 84,
+      "9": 12
+    },
+    "actions": 13906,
+    "sha256": "22950710fff4d5e97645a58df3b69ac2b6e4ea6fef811f6d59310ad1251e7ef5",
+    "public": "1968000d69879f4b2d3e1897575da327863fe212f8d4daa3209ec984d7814e17"
+  },
+  "training_sources": {
+    "productWalk": {
+      "n": 64342,
+      "split": "train",
+      "groups": 1331,
+      "seed": 10800000,
+      "count": 64,
+      "quota": 1024,
+      "sha256": "0617f28038a9063377940d5d4db69f35d21bb210bea174b08946adfcc94aab27",
+      "actions": 1918992,
+      "panels": {
+        "independent": 43022,
+        "walk": 21320
+      }
+    },
+    "productSelf": {
+      "input": "0617f28038a9063377940d5d4db69f35d21bb210bea174b08946adfcc94aab27",
+      "weights": "43623f3977b787fe32b6cb6b855a99b596802f392940bd68acb1573eb4825b22",
+      "source": "productWalk",
+      "budget": 48,
+      "method": "parts",
+      "batch": 384,
+      "n": 64342,
+      "split": "train",
+      "costs": {
+        "expanded": 1657123,
+        "edges": 38604088
+      },
+      "stats": {
+        "saved": 236706,
+        "original_steps": 1918992,
+        "improved": 33752,
+        "unchanged": 30590,
+        "teacher_solved": 46778,
+        "teacher_steps": 812736,
+        "teacher_strictly_shorter": 33423,
+        "teacher": 32989,
+        "joint_shortcut": 763
+      },
+      "rewrites": 1682286,
+      "groups": 1331,
+      "lengths": {
+        "44": 531,
+        "52": 431,
+        "4": 1329,
+        "15": 1692,
+        "74": 210,
+        "19": 1179,
+        "7": 2834,
+        "37": 665,
+        "9": 2775,
+        "14": 1910,
+        "17": 1425,
+        "27": 812,
+        "92": 31,
+        "11": 2440,
+        "65": 283,
+        "90": 29,
+        "50": 475,
+        "43": 586,
+        "8": 2804,
+        "10": 2617,
+        "59": 364,
+        "3": 513,
+        "48": 533,
+        "6": 2301,
+        "61": 346,
+        "12": 2253,
+        "34": 691,
+        "22": 957,
+        "45": 540,
+        "5": 1847,
+        "68": 264,
+        "46": 547,
+        "40": 643,
+        "49": 428,
+        "21": 975,
+        "20": 1098,
+        "78": 136,
+        "29": 818,
+        "83": 85,
+        "25": 890,
+        "16": 1510,
+        "66": 273,
+        "57": 400,
+        "47": 509,
+        "32": 765,
+        "54": 423,
+        "56": 379,
+        "28": 766,
+        "38": 634,
+        "58": 381,
+        "23": 927,
+        "72": 225,
+        "30": 749,
+        "26": 863,
+        "33": 679,
+        "51": 448,
+        "13": 2101,
+        "87": 53,
+        "77": 149,
+        "18": 1292,
+        "42": 569,
+        "31": 757,
+        "80": 111,
+        "63": 308,
+        "55": 412,
+        "76": 173,
+        "62": 341,
+        "24": 923,
+        "86": 70,
+        "36": 678,
+        "41": 605,
+        "75": 166,
+        "64": 332,
+        "67": 284,
+        "70": 237,
+        "39": 647,
+        "35": 682,
+        "91": 27,
+        "82": 106,
+        "53": 431,
+        "69": 240,
+        "60": 339,
+        "89": 36,
+        "2": 155,
+        "79": 130,
+        "88": 29,
+        "71": 212,
+        "85": 78,
+        "93": 23,
+        "73": 202,
+        "84": 80,
+        "81": 104,
+        "101": 1,
+        "94": 11,
+        "96": 9,
+        "95": 10,
+        "97": 4,
+        "99": 2,
+        "104": 2,
+        "106": 1,
+        "102": 1,
+        "98": 1
+      },
+      "sha256": "0340018e7dfd729d043e263aa43b97844311f63dac2f03fde732984a638f6bd9",
+      "proposals": "2e55572acee82c38421cf80514e78736ef39b5e993c743b9ecab34c6f1566528",
+      "seconds": 585.78
+    }
+  },
+  "models": {
+    "parent": {
+      "hits": {
+        "borrowLocal": 28,
+        "borrow": 23,
+        "value": 24,
+        "valueWhole": 30
+      },
+      "model": "selfTree",
+      "training": {
+        "torch": "2.10.0+cu130",
+        "device": "NVIDIA GeForce RTX 3090",
+        "data": "distSelf",
+        "pack": "74149de89f9fe055f55717b0547aaf048ff873e2ae3861df26f65d45ac1dbb15",
+        "extra": {
+          "broadShort": "1af77fe08e7dc7d5368b9b78fae53fc4a5bd510f82178af0085393ee97d40837",
+          "walk": "eadabd1a18647f5fb9b2feaf24a9b6c6627b49df29788c2134e0283933aaf750"
+        },
+        "dev": "dc753995e84665d77d5047b26b347370c8eec7df305e06eddbd586ce42082aa8",
+        "initial": "5b64aa3366baf3339f453469844c4b75c955274f3e7bb1824a606aefb5e518b6",
+        "seed": 71252,
+        "config": {
+          "width": 192,
+          "heads": 3,
+          "layers": 6,
+          "dropout": 0.12,
+          "mlp": 3,
+          "positional": false,
+          "children": true
+        },
+        "updates": 20000,
+        "batch": 512,
+        "warmup": 760,
+        "lr": 0.00035,
+        "mix": true,
+        "value": 0.35,
+        "params": 2635211,
+        "examples": 5940531,
+        "trace": [
+          {
+            "step": 1000,
+            "train": {
+              "policy": 1.934157,
+              "distance": 0.030182,
+              "accuracy": 0.440035,
+              "law": 0.53258,
+              "mae": 1.979711,
+              "random": 0.033018,
+              "n": 511352
+            },
+            "dev": {
+              "policy": 2.251655,
+              "distance": 0.035759,
+              "accuracy": 0.349298,
+              "law": 0.449966,
+              "mae": 1.740068,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 51.02
+          },
+          {
+            "step": 2000,
+            "train": {
+              "policy": 1.918375,
+              "distance": 0.030321,
+              "accuracy": 0.440572,
+              "law": 0.533111,
+              "mae": 1.912527,
+              "random": 0.033601,
+              "n": 511648
+            },
+            "dev": {
+              "policy": 2.219514,
+              "distance": 0.040472,
+              "accuracy": 0.354253,
+              "law": 0.461302,
+              "mae": 1.814094,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 102.82
+          },
+          {
+            "step": 3000,
+            "train": {
+              "policy": 1.9098,
+              "distance": 0.029886,
+              "accuracy": 0.444177,
+              "law": 0.535503,
+              "mae": 1.908165,
+              "random": 0.032871,
+              "n": 510905
+            },
+            "dev": {
+              "policy": 2.196817,
+              "distance": 0.042477,
+              "accuracy": 0.353127,
+              "law": 0.449816,
+              "mae": 1.913213,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 150.18
+          },
+          {
+            "step": 4000,
+            "train": {
+              "policy": 1.890918,
+              "distance": 0.029072,
+              "accuracy": 0.447806,
+              "law": 0.539889,
+              "mae": 1.892978,
+              "random": 0.033011,
+              "n": 511014
+            },
+            "dev": {
+              "policy": 2.240388,
+              "distance": 0.039889,
+              "accuracy": 0.349824,
+              "law": 0.450642,
+              "mae": 1.81609,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 191.69
+          },
+          {
+            "step": 5000,
+            "train": {
+              "policy": 1.900019,
+              "distance": 0.028348,
+              "accuracy": 0.447289,
+              "law": 0.539234,
+              "mae": 1.929524,
+              "random": 0.031444,
+              "n": 512000
+            },
+            "dev": {
+              "policy": 2.208453,
+              "distance": 0.038969,
+              "accuracy": 0.358682,
+              "law": 0.458374,
+              "mae": 1.836571,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 234.33
+          },
+          {
+            "step": 6000,
+            "train": {
+              "policy": 1.870004,
+              "distance": 0.028312,
+              "accuracy": 0.452238,
+              "law": 0.54308,
+              "mae": 1.861178,
+              "random": 0.033642,
+              "n": 511103
+            },
+            "dev": {
+              "policy": 2.199267,
+              "distance": 0.041821,
+              "accuracy": 0.355679,
+              "law": 0.455671,
+              "mae": 1.865395,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 286.14
+          },
+          {
+            "step": 7000,
+            "train": {
+              "policy": 1.853082,
+              "distance": 0.02776,
+              "accuracy": 0.457165,
+              "law": 0.548269,
+              "mae": 1.851966,
+              "random": 0.032589,
+              "n": 511264
+            },
+            "dev": {
+              "policy": 2.233543,
+              "distance": 0.038163,
+              "accuracy": 0.351926,
+              "law": 0.452293,
+              "mae": 1.741785,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 328.22
+          },
+          {
+            "step": 8000,
+            "train": {
+              "policy": 1.837592,
+              "distance": 0.027466,
+              "accuracy": 0.456848,
+              "law": 0.547532,
+              "mae": 1.763999,
+              "random": 0.034883,
+              "n": 511566
+            },
+            "dev": {
+              "policy": 2.192042,
+              "distance": 0.040629,
+              "accuracy": 0.359357,
+              "law": 0.464154,
+              "mae": 1.815916,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 368.61
+          },
+          {
+            "step": 9000,
+            "train": {
+              "policy": 1.838329,
+              "distance": 0.026509,
+              "accuracy": 0.456391,
+              "law": 0.54705,
+              "mae": 1.760663,
+              "random": 0.034171,
+              "n": 511379
+            },
+            "dev": {
+              "policy": 2.17957,
+              "distance": 0.03859,
+              "accuracy": 0.359207,
+              "law": 0.461902,
+              "mae": 1.799056,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 409.64
+          },
+          {
+            "step": 10000,
+            "train": {
+              "policy": 1.850251,
+              "distance": 0.025369,
+              "accuracy": 0.45644,
+              "law": 0.546224,
+              "mae": 1.781416,
+              "random": 0.031965,
+              "n": 511633
+            },
+            "dev": {
+              "policy": 2.164241,
+              "distance": 0.0414,
+              "accuracy": 0.357556,
+              "law": 0.465355,
+              "mae": 1.832558,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 451.85
+          },
+          {
+            "step": 11000,
+            "train": {
+              "policy": 1.827873,
+              "distance": 0.025144,
+              "accuracy": 0.460814,
+              "law": 0.550682,
+              "mae": 1.754188,
+              "random": 0.032394,
+              "n": 512000
+            },
+            "dev": {
+              "policy": 2.182052,
+              "distance": 0.044524,
+              "accuracy": 0.358306,
+              "law": 0.463028,
+              "mae": 1.921862,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 493.75
+          },
+          {
+            "step": 12000,
+            "train": {
+              "policy": 1.805366,
+              "distance": 0.025157,
+              "accuracy": 0.466377,
+              "law": 0.555415,
+              "mae": 1.734911,
+              "random": 0.033227,
+              "n": 511421
+            },
+            "dev": {
+              "policy": 2.203235,
+              "distance": 0.038373,
+              "accuracy": 0.359432,
+              "law": 0.464304,
+              "mae": 1.723857,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 535.12
+          },
+          {
+            "step": 13000,
+            "train": {
+              "policy": 1.797,
+              "distance": 0.024624,
+              "accuracy": 0.468827,
+              "law": 0.557335,
+              "mae": 1.737908,
+              "random": 0.03285,
+              "n": 511285
+            },
+            "dev": {
+              "policy": 2.15927,
+              "distance": 0.038203,
+              "accuracy": 0.361685,
+              "law": 0.466707,
+              "mae": 1.757285,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 576.97
+          },
+          {
+            "step": 14000,
+            "train": {
+              "policy": 1.788631,
+              "distance": 0.024332,
+              "accuracy": 0.470021,
+              "law": 0.559303,
+              "mae": 1.724771,
+              "random": 0.033135,
+              "n": 512000
+            },
+            "dev": {
+              "policy": 2.175986,
+              "distance": 0.037987,
+              "accuracy": 0.359132,
+              "law": 0.46498,
+              "mae": 1.752455,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 618.74
+          },
+          {
+            "step": 15000,
+            "train": {
+              "policy": 1.785134,
+              "distance": 0.023854,
+              "accuracy": 0.470219,
+              "law": 0.558308,
+              "mae": 1.681721,
+              "random": 0.033117,
+              "n": 511689
+            },
+            "dev": {
+              "policy": 2.17933,
+              "distance": 0.036697,
+              "accuracy": 0.357556,
+              "law": 0.45995,
+              "mae": 1.720249,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 660.64
+          },
+          {
+            "step": 16000,
+            "train": {
+              "policy": 1.777531,
+              "distance": 0.023692,
+              "accuracy": 0.472146,
+              "law": 0.560407,
+              "mae": 1.692604,
+              "random": 0.032926,
+              "n": 511621
+            },
+            "dev": {
+              "policy": 2.181068,
+              "distance": 0.038738,
+              "accuracy": 0.357856,
+              "law": 0.459275,
+              "mae": 1.761195,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 702.2
+          },
+          {
+            "step": 17000,
+            "train": {
+              "policy": 1.781107,
+              "distance": 0.023633,
+              "accuracy": 0.471948,
+              "law": 0.560386,
+              "mae": 1.704306,
+              "random": 0.032862,
+              "n": 511010
+            },
+            "dev": {
+              "policy": 2.173078,
+              "distance": 0.040701,
+              "accuracy": 0.359207,
+              "law": 0.462803,
+              "mae": 1.812216,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 744.14
+          },
+          {
+            "step": 18000,
+            "train": {
+              "policy": 1.792845,
+              "distance": 0.023088,
+              "accuracy": 0.467541,
+              "law": 0.556085,
+              "mae": 1.693385,
+              "random": 0.032556,
+              "n": 511566
+            },
+            "dev": {
+              "policy": 2.158859,
+              "distance": 0.039414,
+              "accuracy": 0.360934,
+              "law": 0.46438,
+              "mae": 1.797179,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 786.45
+          },
+          {
+            "step": 19000,
+            "train": {
+              "policy": 1.784367,
+              "distance": 0.0232,
+              "accuracy": 0.472034,
+              "law": 0.560026,
+              "mae": 1.716502,
+              "random": 0.032221,
+              "n": 511514
+            },
+            "dev": {
+              "policy": 2.169988,
+              "distance": 0.040129,
+              "accuracy": 0.359357,
+              "law": 0.461677,
+              "mae": 1.785854,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 829.12
+          },
+          {
+            "step": 20000,
+            "train": {
+              "policy": 1.760949,
+              "distance": 0.023497,
+              "accuracy": 0.476627,
+              "law": 0.565127,
+              "mae": 1.673676,
+              "random": 0.034037,
+              "n": 511117
+            },
+            "dev": {
+              "policy": 2.172258,
+              "distance": 0.04002,
+              "accuracy": 0.358982,
+              "law": 0.463028,
+              "mae": 1.790747,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 870.09
+          }
+        ],
+        "best": 18000,
+        "seconds": 870.1,
+        "peak_allocated_mib": 8233,
+        "weights": {
+          "best": "1147ecbe40f6239d51cf76b26ea45ff1210c6e9f4e8ed77b6433976b32d49755",
+          "last": "43623f3977b787fe32b6cb6b855a99b596802f392940bd68acb1573eb4825b22"
+        }
+      },
+      "plan": {
+        "split": "limitDev",
+        "methods": [
+          "borrowLocal",
+          "borrow",
+          "value",
+          "valueWhole"
+        ],
+        "budget": 96,
+        "batch": 128,
+        "limit": 95,
+        "seconds": 28.994877899996936,
+        "total_network_rows": 56322,
+        "ranking_rows": 25412,
+        "weights": "43623f3977b787fe32b6cb6b855a99b596802f392940bd68acb1573eb4825b22",
+        "public": "1968000d69879f4b2d3e1897575da327863fe212f8d4daa3209ec984d7814e17",
+        "predictions": "18f215351c9d7543a3908f0d4879df177ffa186e3c66ca919c44f54d08f80949"
+      },
+      "verified": {
+        "sha256": "1580d50e14d6cab91d84cbe9397171f0f9737ce131ab1bf1d5907875e83a8bbb",
+        "log": "145e545a00ab95ba6c25e28360ebefe1466aefef9af5545e2c7aaf6d81d5d875",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed",
+        "programs": "abb852cff486f913bc246e9f6b2981b9e05fc7f71353a41e80e433fac36de14d",
+        "proofs": 92,
+        "hits": {
+          "borrowLocal": 28,
+          "borrow": 23,
+          "value": 24,
+          "valueWhole": 30
+        },
+        "n": 96,
+        "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+        "outcomes": "ffba036d095d0020e2eef50f860ce93c67bf0d9a373126b24eda64134e439858",
+        "plan": "e95f786c8636915f2eddea4b9067ff3c1d7cc9a65db3c62b934f5fdbe46d430e"
+      }
+    },
+    "raw": {
+      "hits": {
+        "borrowLocal": 16,
+        "borrow": 19,
+        "value": 18,
+        "valueWhole": 23
+      },
+      "model": "factorWalk",
+      "training": {
+        "torch": "2.10.0+cu130",
+        "device": "NVIDIA GeForce RTX 3090",
+        "data": "productWalk",
+        "pack": "d30c59b5ac0682433c76715d519974ddaa41703a03e0f3173ccf29ac92d60a17",
+        "extra": {},
+        "dev": "dc753995e84665d77d5047b26b347370c8eec7df305e06eddbd586ce42082aa8",
+        "initial": "43623f3977b787fe32b6cb6b855a99b596802f392940bd68acb1573eb4825b22",
+        "seed": 71278,
+        "config": {
+          "width": 192,
+          "heads": 3,
+          "layers": 6,
+          "dropout": 0.12,
+          "mlp": 3,
+          "positional": false,
+          "children": true
+        },
+        "updates": 8000,
+        "batch": 512,
+        "warmup": 400,
+        "lr": 0.00018,
+        "mix": true,
+        "value": 0.35,
+        "params": 2635211,
+        "examples": 1918992,
+        "trace": [
+          {
+            "step": 1000,
+            "train": {
+              "policy": 1.076984,
+              "distance": 0.04533,
+              "accuracy": 0.670422,
+              "law": 0.781317,
+              "mae": 4.819173,
+              "random": 0.045661,
+              "n": 511667
+            },
+            "dev": {
+              "policy": 2.483619,
+              "distance": 0.135541,
+              "accuracy": 0.317619,
+              "law": 0.433826,
+              "mae": 5.548248,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 37.06
+          },
+          {
+            "step": 2000,
+            "train": {
+              "policy": 0.721233,
+              "distance": 0.026196,
+              "accuracy": 0.775164,
+              "law": 0.851394,
+              "mae": 3.5566,
+              "random": 0.045896,
+              "n": 510848
+            },
+            "dev": {
+              "policy": 2.61615,
+              "distance": 0.191554,
+              "accuracy": 0.297275,
+              "law": 0.412281,
+              "mae": 6.913825,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 72.48
+          },
+          {
+            "step": 3000,
+            "train": {
+              "policy": 0.662734,
+              "distance": 0.022581,
+              "accuracy": 0.79348,
+              "law": 0.862871,
+              "mae": 3.235391,
+              "random": 0.045877,
+              "n": 511965
+            },
+            "dev": {
+              "policy": 2.830567,
+              "distance": 0.348769,
+              "accuracy": 0.27588,
+              "law": 0.400946,
+              "mae": 11.063214,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 108.15
+          },
+          {
+            "step": 4000,
+            "train": {
+              "policy": 0.633114,
+              "distance": 0.020769,
+              "accuracy": 0.80238,
+              "law": 0.868346,
+              "mae": 3.070163,
+              "random": 0.046183,
+              "n": 511714
+            },
+            "dev": {
+              "policy": 2.909689,
+              "distance": 0.298254,
+              "accuracy": 0.272052,
+              "law": 0.40027,
+              "mae": 9.364243,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 143.84
+          },
+          {
+            "step": 5000,
+            "train": {
+              "policy": 0.608439,
+              "distance": 0.019486,
+              "accuracy": 0.80999,
+              "law": 0.87244,
+              "mae": 2.972213,
+              "random": 0.045549,
+              "n": 511609
+            },
+            "dev": {
+              "policy": 2.929023,
+              "distance": 0.370219,
+              "accuracy": 0.26447,
+              "law": 0.392989,
+              "mae": 11.209234,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 179.86
+          },
+          {
+            "step": 6000,
+            "train": {
+              "policy": 0.594168,
+              "distance": 0.018729,
+              "accuracy": 0.813701,
+              "law": 0.874711,
+              "mae": 2.921793,
+              "random": 0.045533,
+              "n": 511490
+            },
+            "dev": {
+              "policy": 2.915655,
+              "distance": 0.387403,
+              "accuracy": 0.264019,
+              "law": 0.38886,
+              "mae": 11.523218,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 216.21
+          },
+          {
+            "step": 7000,
+            "train": {
+              "policy": 0.594106,
+              "distance": 0.018478,
+              "accuracy": 0.813203,
+              "law": 0.873736,
+              "mae": 2.850031,
+              "random": 0.046212,
+              "n": 511667
+            },
+            "dev": {
+              "policy": 2.963739,
+              "distance": 0.388069,
+              "accuracy": 0.258914,
+              "law": 0.384656,
+              "mae": 11.40922,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 251.85
+          },
+          {
+            "step": 8000,
+            "train": {
+              "policy": 0.583199,
+              "distance": 0.018154,
+              "accuracy": 0.816451,
+              "law": 0.876843,
+              "mae": 2.870002,
+              "random": 0.045548,
+              "n": 511525
+            },
+            "dev": {
+              "policy": 3.027296,
+              "distance": 0.40112,
+              "accuracy": 0.256062,
+              "law": 0.385181,
+              "mae": 11.859634,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 287.98
+          }
+        ],
+        "best": 1000,
+        "seconds": 288.0,
+        "peak_allocated_mib": 3045,
+        "weights": {
+          "best": "b118a02a5b3b046fe18cb5267e38b9e6a9f71d8e5002392d656c9393bd8f5ec4",
+          "last": "661b4ac053e03dc03af30f65535139dde4157951ff01ca76727702ebdc984967"
+        }
+      },
+      "plan": {
+        "split": "limitDev",
+        "methods": [
+          "borrowLocal",
+          "borrow",
+          "value",
+          "valueWhole"
+        ],
+        "budget": 96,
+        "batch": 128,
+        "limit": 95,
+        "seconds": 29.213698100007605,
+        "total_network_rows": 57195,
+        "ranking_rows": 25412,
+        "weights": "661b4ac053e03dc03af30f65535139dde4157951ff01ca76727702ebdc984967",
+        "public": "1968000d69879f4b2d3e1897575da327863fe212f8d4daa3209ec984d7814e17",
+        "predictions": "7e70b3befe81bc0169f5caab1c92c1e6dc82c1b88da5d08c5f3f80231c66a46c"
+      },
+      "verified": {
+        "sha256": "2ea2f5671fe6092635ddaf9c7521443a08cbfef1c79be8a1ab3b9d594099fc1d",
+        "log": "40920e2b0dda47e03068e34de5d620035f9a048e923385c546ddb02ed25572d6",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed",
+        "programs": "7909428d978c848cae69bfb4596bfc063913675b7c6df54c732689bb39c69350",
+        "proofs": 68,
+        "hits": {
+          "borrowLocal": 16,
+          "value": 18,
+          "borrow": 19,
+          "valueWhole": 23
+        },
+        "n": 96,
+        "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+        "outcomes": "df721bc2216b3358541312ae9bf7df6d687ea2b053675d81d7f947a6a17d3299",
+        "plan": "f37c5beafce4f36339019406b22bbac187e2c8d506b47cd908398fa1bdd6cecb"
+      }
+    },
+    "self": {
+      "hits": {
+        "borrowLocal": 36,
+        "borrow": 44,
+        "value": 43,
+        "valueWhole": 44
+      },
+      "model": "factorSelf",
+      "training": {
+        "torch": "2.10.0+cu130",
+        "device": "NVIDIA GeForce RTX 3090",
+        "data": "productSelf",
+        "pack": "d6a5ade80d4e8c42fceb8212ea8c47f9756b851d8d3244bc082ad2193fa32db0",
+        "extra": {},
+        "dev": "dc753995e84665d77d5047b26b347370c8eec7df305e06eddbd586ce42082aa8",
+        "initial": "43623f3977b787fe32b6cb6b855a99b596802f392940bd68acb1573eb4825b22",
+        "seed": 71278,
+        "config": {
+          "width": 192,
+          "heads": 3,
+          "layers": 6,
+          "dropout": 0.12,
+          "mlp": 3,
+          "positional": false,
+          "children": true
+        },
+        "updates": 8000,
+        "batch": 512,
+        "warmup": 400,
+        "lr": 0.00018,
+        "mix": true,
+        "value": 0.35,
+        "params": 2635211,
+        "examples": 1682286,
+        "trace": [
+          {
+            "step": 1000,
+            "train": {
+              "policy": 1.162151,
+              "distance": 0.043413,
+              "accuracy": 0.634885,
+              "law": 0.761842,
+              "mae": 4.891665,
+              "random": 0.044148,
+              "n": 511324
+            },
+            "dev": {
+              "policy": 2.406209,
+              "distance": 0.059128,
+              "accuracy": 0.332032,
+              "law": 0.44321,
+              "mae": 2.869318,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 37.35
+          },
+          {
+            "step": 2000,
+            "train": {
+              "policy": 0.832836,
+              "distance": 0.023787,
+              "accuracy": 0.731777,
+              "law": 0.826529,
+              "mae": 3.519559,
+              "random": 0.044435,
+              "n": 511734
+            },
+            "dev": {
+              "policy": 2.462599,
+              "distance": 0.112474,
+              "accuracy": 0.317994,
+              "law": 0.433301,
+              "mae": 4.527524,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 74.7
+          },
+          {
+            "step": 3000,
+            "train": {
+              "policy": 0.76579,
+              "distance": 0.020696,
+              "accuracy": 0.751506,
+              "law": 0.837302,
+              "mae": 3.305252,
+              "random": 0.044367,
+              "n": 511260
+            },
+            "dev": {
+              "policy": 2.589334,
+              "distance": 0.214613,
+              "accuracy": 0.296749,
+              "law": 0.424743,
+              "mae": 7.349065,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 111.94
+          },
+          {
+            "step": 4000,
+            "train": {
+              "policy": 0.72876,
+              "distance": 0.018789,
+              "accuracy": 0.763026,
+              "law": 0.844063,
+              "mae": 3.133019,
+              "random": 0.044317,
+              "n": 511559
+            },
+            "dev": {
+              "policy": 2.595715,
+              "distance": 0.246561,
+              "accuracy": 0.294572,
+              "law": 0.420089,
+              "mae": 8.155936,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 148.39
+          },
+          {
+            "step": 5000,
+            "train": {
+              "policy": 0.701413,
+              "distance": 0.017379,
+              "accuracy": 0.770893,
+              "law": 0.850238,
+              "mae": 3.030013,
+              "random": 0.044213,
+              "n": 511513
+            },
+            "dev": {
+              "policy": 2.631771,
+              "distance": 0.252262,
+              "accuracy": 0.291269,
+              "law": 0.415885,
+              "mae": 8.281909,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 185.44
+          },
+          {
+            "step": 6000,
+            "train": {
+              "policy": 0.691736,
+              "distance": 0.016442,
+              "accuracy": 0.773732,
+              "law": 0.851034,
+              "mae": 2.916998,
+              "random": 0.044548,
+              "n": 511734
+            },
+            "dev": {
+              "policy": 2.630715,
+              "distance": 0.254884,
+              "accuracy": 0.291119,
+              "law": 0.415584,
+              "mae": 8.283498,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 221.64
+          },
+          {
+            "step": 7000,
+            "train": {
+              "policy": 0.685018,
+              "distance": 0.016015,
+              "accuracy": 0.775662,
+              "law": 0.852886,
+              "mae": 2.863079,
+              "random": 0.044691,
+              "n": 511277
+            },
+            "dev": {
+              "policy": 2.63128,
+              "distance": 0.243531,
+              "accuracy": 0.293221,
+              "law": 0.41641,
+              "mae": 7.920471,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 261.78
+          },
+          {
+            "step": 8000,
+            "train": {
+              "policy": 0.659062,
+              "distance": 0.015401,
+              "accuracy": 0.784134,
+              "law": 0.857807,
+              "mae": 2.877266,
+              "random": 0.043587,
+              "n": 511748
+            },
+            "dev": {
+              "policy": 2.661982,
+              "distance": 0.259601,
+              "accuracy": 0.290894,
+              "law": 0.415509,
+              "mae": 8.473473,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 301.24
+          }
+        ],
+        "best": 1000,
+        "seconds": 301.26,
+        "peak_allocated_mib": 2945,
+        "weights": {
+          "best": "da3362b2d856fa3d6f126a93e817e6152d588883847dec4fe9cae98c98cdb462",
+          "last": "d3f0facc0a59c14687d1682ec1318b4cc6d74b0ef90cee836556c1a02e0493e9"
+        }
+      },
+      "plan": {
+        "split": "limitDev",
+        "methods": [
+          "borrowLocal",
+          "borrow",
+          "value",
+          "valueWhole"
+        ],
+        "budget": 96,
+        "batch": 128,
+        "limit": 95,
+        "seconds": 15.839637799974298,
+        "total_network_rows": 55146,
+        "ranking_rows": 25412,
+        "weights": "d3f0facc0a59c14687d1682ec1318b4cc6d74b0ef90cee836556c1a02e0493e9",
+        "public": "1968000d69879f4b2d3e1897575da327863fe212f8d4daa3209ec984d7814e17",
+        "predictions": "0b2727fe14a3ab57bfa4ab028e99d467d67a325c1aa006e24219cd0685b2c8b2"
+      },
+      "verified": {
+        "sha256": "defa99fe247da1bfd5f57ec1aeba77d9bd10ff690de899d1e57e5b12828e2ab9",
+        "log": "b21332d57849a020e0f1528e57c90367515e1daebca82e895f3c164c32fe40ab",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed",
+        "programs": "973cecd8df7168c5843fccae025ab91b90c6869b7a977f5e271e530ea816dbf9",
+        "proofs": 159,
+        "hits": {
+          "borrow": 44,
+          "borrowLocal": 36,
+          "value": 43,
+          "valueWhole": 44
+        },
+        "n": 96,
+        "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+        "outcomes": "a716ec0e6bb8ce4dc74803fcd94d8df8556f656edac77067ebc0f6b2fec364af",
+        "plan": "713e606425fb45137a8887a536b9c0a83017af0885823bed21d1ad5cbecd38b8"
+      }
+    },
+    "paired": {
+      "hits": {
+        "borrowLocal": 36,
+        "borrow": 37,
+        "value": 44,
+        "valueWhole": 47
+      },
+      "model": "factorPaired",
+      "training": {
+        "torch": "2.10.0+cu130",
+        "device": "NVIDIA GeForce RTX 3090",
+        "data": "productPaired",
+        "pack": "c781ad5a99662927805c2e29adeaae221a3a7e97d901d1e20fc78fa9fc2c2132",
+        "extra": {},
+        "dev": "dc753995e84665d77d5047b26b347370c8eec7df305e06eddbd586ce42082aa8",
+        "initial": "43623f3977b787fe32b6cb6b855a99b596802f392940bd68acb1573eb4825b22",
+        "seed": 71278,
+        "config": {
+          "width": 192,
+          "heads": 3,
+          "layers": 6,
+          "dropout": 0.12,
+          "mlp": 3,
+          "positional": false,
+          "children": true
+        },
+        "updates": 8000,
+        "batch": 512,
+        "warmup": 400,
+        "lr": 0.00018,
+        "mix": true,
+        "value": 0.35,
+        "params": 2635211,
+        "examples": 1682286,
+        "trace": [
+          {
+            "step": 1000,
+            "train": {
+              "policy": 0.875576,
+              "distance": 0.039021,
+              "accuracy": 0.720576,
+              "law": 0.819214,
+              "mae": 4.518939,
+              "random": 0.044173,
+              "n": 511324
+            },
+            "dev": {
+              "policy": 2.585778,
+              "distance": 0.070023,
+              "accuracy": 0.34029,
+              "law": 0.450342,
+              "mae": 3.347735,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 45.58
+          },
+          {
+            "step": 2000,
+            "train": {
+              "policy": 0.61123,
+              "distance": 0.023024,
+              "accuracy": 0.797891,
+              "law": 0.867167,
+              "mae": 3.389151,
+              "random": 0.044451,
+              "n": 511734
+            },
+            "dev": {
+              "policy": 2.585573,
+              "distance": 0.114571,
+              "accuracy": 0.328954,
+              "law": 0.437279,
+              "mae": 4.736874,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 84.36
+          },
+          {
+            "step": 3000,
+            "train": {
+              "policy": 0.55962,
+              "distance": 0.020708,
+              "accuracy": 0.814228,
+              "law": 0.877544,
+              "mae": 3.233851,
+              "random": 0.04439,
+              "n": 511260
+            },
+            "dev": {
+              "policy": 2.670273,
+              "distance": 0.145374,
+              "accuracy": 0.321297,
+              "law": 0.429472,
+              "mae": 5.589981,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 121.25
+          },
+          {
+            "step": 4000,
+            "train": {
+              "policy": 0.52664,
+              "distance": 0.019134,
+              "accuracy": 0.824112,
+              "law": 0.88493,
+              "mae": 3.101899,
+              "random": 0.044337,
+              "n": 511559
+            },
+            "dev": {
+              "policy": 2.662126,
+              "distance": 0.178522,
+              "accuracy": 0.31867,
+              "law": 0.426545,
+              "mae": 6.325396,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 160.4
+          },
+          {
+            "step": 5000,
+            "train": {
+              "policy": 0.501287,
+              "distance": 0.018094,
+              "accuracy": 0.832796,
+              "law": 0.890574,
+              "mae": 3.028577,
+              "random": 0.044237,
+              "n": 511513
+            },
+            "dev": {
+              "policy": 2.688511,
+              "distance": 0.191303,
+              "accuracy": 0.316268,
+              "law": 0.426845,
+              "mae": 6.640023,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 205.35
+          },
+          {
+            "step": 6000,
+            "train": {
+              "policy": 0.488977,
+              "distance": 0.017384,
+              "accuracy": 0.836841,
+              "law": 0.892643,
+              "mae": 2.947816,
+              "random": 0.044569,
+              "n": 511734
+            },
+            "dev": {
+              "policy": 2.726684,
+              "distance": 0.213468,
+              "accuracy": 0.314841,
+              "law": 0.425719,
+              "mae": 7.279778,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 243.0
+          },
+          {
+            "step": 7000,
+            "train": {
+              "policy": 0.47691,
+              "distance": 0.016971,
+              "accuracy": 0.840636,
+              "law": 0.895178,
+              "mae": 2.901846,
+              "random": 0.044714,
+              "n": 511277
+            },
+            "dev": {
+              "policy": 2.746254,
+              "distance": 0.203211,
+              "accuracy": 0.311989,
+              "law": 0.424067,
+              "mae": 6.957889,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 280.5
+          },
+          {
+            "step": 8000,
+            "train": {
+              "policy": 0.459951,
+              "distance": 0.016491,
+              "accuracy": 0.845344,
+              "law": 0.898782,
+              "mae": 2.931811,
+              "random": 0.043606,
+              "n": 511748
+            },
+            "dev": {
+              "policy": 2.741226,
+              "distance": 0.201921,
+              "accuracy": 0.309286,
+              "law": 0.42174,
+              "mae": 6.838863,
+              "random": 0.034578,
+              "n": 13321
+            },
+            "seconds": 320.43
+          }
+        ],
+        "best": 2000,
+        "seconds": 320.45,
+        "peak_allocated_mib": 2945,
+        "weights": {
+          "best": "1b08eb77f707542ec069103bc2c06541241e1d7b4db67c98c6b4aa46c68b1c62",
+          "last": "a9822776269b49d1b21296bbcdf112ba02a14e4de8043217ea6ad77be779798a"
+        }
+      },
+      "plan": {
+        "split": "limitDev",
+        "methods": [
+          "borrowLocal",
+          "borrow",
+          "value",
+          "valueWhole"
+        ],
+        "budget": 96,
+        "batch": 128,
+        "limit": 95,
+        "seconds": 29.593993599992245,
+        "total_network_rows": 55274,
+        "ranking_rows": 25412,
+        "weights": "a9822776269b49d1b21296bbcdf112ba02a14e4de8043217ea6ad77be779798a",
+        "public": "1968000d69879f4b2d3e1897575da327863fe212f8d4daa3209ec984d7814e17",
+        "predictions": "d01f3ffa7e6027e156328741ee43b45cedbe3422489575a0b2ae8817fcb5580b"
+      },
+      "verified": {
+        "sha256": "2a6bbf28c20d7baa38413da739352901ffb230af58ac1690f3fca5995ce85667",
+        "log": "daf4c9956404dbfb6142a67b7b5556613e4fbc51b71edb462162764ee42b98b2",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed",
+        "programs": "82be80a43b37ddea30d3f14f27a9c974a9305570dc6126db441cd1ffa81cbb0d",
+        "proofs": 157,
+        "hits": {
+          "borrow": 37,
+          "value": 44,
+          "valueWhole": 47,
+          "borrowLocal": 36
+        },
+        "n": 96,
+        "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+        "outcomes": "579c8e750dc0796087aef61569b3a145466f0ade1816ddf88ee3c46a8308e4ab",
+        "plan": "27cbd03a2c17036c6c57cbb8234291bb87ab37f0017dce89bc35e05042cfc39f"
+      }
+    }
+  },
+  "winner": "paired",
+  "policy": "valueWhole"
+}
