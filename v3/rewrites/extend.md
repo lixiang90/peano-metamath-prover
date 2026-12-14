@@ -27,3 +27,25 @@ python -m v3.rewrites.recover $a "$r/extend_lock.json" extended_primary_hand2
 python -m v3.scale.trial $a "$r/extend_lock.json" --metamath "$r/mm64" --wsl
 python -m v3.scale.score $a "$r/extend_lock.json" "$r/extend_results.json"
 ```
+
+## 独立测试结果
+
+[训练记录](extend_training.json) · [预测前的锁定文件](extend_lock.json) · [全部配对统计](extend_results.json) · [各组验证结果](extend_results_verification.json) · [困难实例与完整动作](extend_exhibit.json)
+
+| 方法 | 总计 128 | 下界 30 至 34，64 题 | 下界至少 40，64 题 |
+|---|---:|---:|---:|
+| AR12，续训前 | 74 | 50 | 24 |
+| AR17，单向 | 80 | 54 | 26 |
+| **AR18，两端交替** | **79** | **54** | **25** |
+| 最强单个手写 moving | 8 | 8 | 0 |
+| 19 个手写方法的并集 | 10 | 10 | 0 |
+
+AR18 比最佳手写策略多 71 题，差值为 +55.47 个百分点，95% 配对区间 [46.09, 64.06]。19 种手写方法共解出的 10 道均被 AR18 覆盖。整组成功证明的中位长度为 81 步，在下界至少 40 的子集为 93 步。这些题特意选择在长度限制下难以完全展开的等式，结论只适用于规定的规则和分布。
+
+**续训带来的净增益仍不确定。** 相比 AR12，AR18 新解出 17 道，同时丢掉 12 道，差值 +3.91 个百分点 [−3.91, 11.72]。与 AR17 相比，AR18 独自解出 12 道，丢掉 13 道，差值 −0.78 个百分点 [−9.38, 7.81]。两个区间都包含零。测试前指定了 AR18，所以不按测试分数切换到 AR17。三份权重在同一题上的成败有差异，但不能把它们各跑一遍的并集当成一次搜索的成绩。
+
+在例题 `f7b55146` 上，按十条改写规则计算的下界为 46 步。AR18 在 128 次展开中使用 124 次，给出一条 124 步证明，参考路径有 152 步。可从 Git 中保存的公开动作独立重放。
+
+```powershell
+python -m v3.rewrites.exhibits $a "$a/replayExtended" --replay v3/rewrites/extend_exhibit.json --metamath "$r/mm64" --wsl
+```

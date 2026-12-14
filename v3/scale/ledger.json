@@ -1,0 +1,822 @@
+{
+  "fits": 46,
+  "updates": 453056,
+  "tasks": {
+    "scale": {
+      "fits": 24,
+      "updates": 143056,
+      "devices": {
+        "NVIDIA GeForce RTX 3090": 24
+      },
+      "runs": {
+        "adaptOrder": {
+          "seed": 41201,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 11444708,
+          "batch": 224,
+          "lr": 0.00035,
+          "seconds": 128.68,
+          "initial": "1031b4fafce8c5fd84160ea2869056fa60140b7a9e51f9760e84564216b49296",
+          "peak_allocated_mib": 3344,
+          "updates": 2832,
+          "weights": {
+            "best": "a0844ad9cda65642e96ab27c338fc1fc5d1f6423b8ae887d89fe3dbf0cce4ac7",
+            "last": "5d9ab95325726efd30f91be94aff60932b5e5d77ad178e7e3656d1f8208f16ef"
+          },
+          "results": "a0e66a1d902c673912b6da15efc402f8beefeea6f4c17e728494c22f983ca63d"
+        },
+        "adaptSmall": {
+          "seed": 41201,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 11444708,
+          "batch": 224,
+          "lr": 0.00035,
+          "seconds": 128.47,
+          "initial": "1031b4fafce8c5fd84160ea2869056fa60140b7a9e51f9760e84564216b49296",
+          "peak_allocated_mib": 3344,
+          "updates": 2832,
+          "weights": {
+            "best": "6b77418854ba812f20f3b99a746ab51041aa598b3228112cdd564e4ac2de4f7f",
+            "last": "7ff2b639d7bf27adff79838bda7d2e64d78d1741e0a1f93ebdce423c8e6bec15"
+          },
+          "results": "162e5dba1235507b3de4919f1b3553e0a07c90201f51766d372086ba05673642"
+        },
+        "compactTree": {
+          "seed": 41307,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 20033509,
+          "batch": 320,
+          "lr": 0.00016,
+          "seconds": 1063.6,
+          "initial": "7dd7dcac6a75d6bf1cc06ed925c6f1a194151de228e1b01d88511541cb32801b",
+          "peak_allocated_mib": 9398,
+          "updates": 9555,
+          "weights": {
+            "best": "a429d7996fc34393cb399efeec0291ad583c5f47b294fe331fe7736fc76e24d5",
+            "last": "b2f302985478009232a646e52bcefbb33b8ca438c5a9b675da03935cd32af589"
+          },
+          "results": "47536b8877851aa06213b057d987f9bde801d1f8376a60c7b1909f89cbc5bc54"
+        },
+        "context8": {
+          "seed": 41201,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 11444708,
+          "batch": 320,
+          "lr": 0.0005,
+          "seconds": 295.53,
+          "initial": null,
+          "peak_allocated_mib": 2548,
+          "updates": 9312,
+          "weights": {
+            "best": "1031b4fafce8c5fd84160ea2869056fa60140b7a9e51f9760e84564216b49296",
+            "last": "f936fac5ca70b4fb48864ffbbdcc1c5d9e417bad492c9e21dacec879d7b128b1"
+          },
+          "results": "bbce226e6a9a0d68648f0f8d6678f9ed9dacb9a8ae7d5fd90f75c836db3a742c"
+        },
+        "contextA": {
+          "seed": 41304,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 19884516,
+          "batch": 320,
+          "lr": 0.000185,
+          "seconds": 804.36,
+          "initial": "7ee697d49b1c0ecfdc3116f9cd0008ddea2900af100b819bb3de6b634845fece",
+          "peak_allocated_mib": 8893,
+          "updates": 8432,
+          "weights": {
+            "best": "5fc24165727aaa5531251a5501b0f45b0aae973a239ed16016c3341e03826e26",
+            "last": "3e4e25341d0a282593e0dc6105a0c2f3a8c1cb2104577a3d77914e64977633b2"
+          },
+          "results": "5ccc25726ab43375b8a110c7211e36a1517359eea045892da81edb4cbcf02f48"
+        },
+        "costTree": {
+          "seed": 41305,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 20033509,
+          "batch": 384,
+          "lr": 0.0008,
+          "seconds": 151.93,
+          "initial": "5fc24165727aaa5531251a5501b0f45b0aae973a239ed16016c3341e03826e26",
+          "peak_allocated_mib": 1600,
+          "updates": 4410,
+          "weights": {
+            "best": "7dd7dcac6a75d6bf1cc06ed925c6f1a194151de228e1b01d88511541cb32801b",
+            "last": "014e29a12a6320292712f6809b66e78760b200e8b9efe3369a6f3224408a9577"
+          },
+          "results": "676e7f1edb063ce0281f8ad71b94b65090c4196b142e49985046b45e6be4de19"
+        },
+        "extendedA": {
+          "seed": 41303,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 19884516,
+          "batch": 320,
+          "lr": 0.000285,
+          "seconds": 1585.13,
+          "initial": "8077ead975ba76b78dc8344a90dab58e25bcfea59fd2a337b0e6858a622e65b0",
+          "peak_allocated_mib": 8533,
+          "updates": 18420,
+          "weights": {
+            "best": "7ee697d49b1c0ecfdc3116f9cd0008ddea2900af100b819bb3de6b634845fece",
+            "last": "81bf9bbbaefebe91471ada5a1e64ec36624c3e895eb33b8d7f8545fcafc7c3e9"
+          },
+          "results": "0f00ce1f3d21703b7b9b9d33fe0b3646a9e14d35e75f0fe3c5f99971daec1494"
+        },
+        "instancesA": {
+          "seed": 41308,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 20033509,
+          "batch": 320,
+          "lr": 0.000125,
+          "seconds": 1133.18,
+          "initial": "a429d7996fc34393cb399efeec0291ad583c5f47b294fe331fe7736fc76e24d5",
+          "peak_allocated_mib": 9638,
+          "updates": 10518,
+          "weights": {
+            "best": "4c9b1c070632e9bb0fb2f8f4019a1ce294a1770d60c818f5da7b2c2bdf42c2ff",
+            "last": "96f2dd9beae01bcd14d014ad9c3f8844e9a8a9a56ec556a39239c6909dbdfd83"
+          },
+          "results": "dee7a6c6fe7996a8383722f8c5e3a32908b3d2519241e53ecfed01998829562b"
+        },
+        "jointA": {
+          "seed": 41301,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 19884516,
+          "batch": 384,
+          "lr": 0.00045,
+          "seconds": 917.65,
+          "initial": null,
+          "peak_allocated_mib": 8299,
+          "updates": 12240,
+          "weights": {
+            "best": "361e77e9e4133fc9151e2fd6b61b376fab729da9cf392fe97b24e4c9d9366a3e",
+            "last": "e3ff9934048d5d7e9e93f8db9fbee46be9562e7c98210d11557f3a9dc9c92ec1"
+          },
+          "results": "11e0b96c37cca86028e775f84a9958cb7ececb25666727b9fa8a4445c8fdee4f"
+        },
+        "jointCost": {
+          "seed": 41306,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 20033509,
+          "batch": 320,
+          "lr": 0.00013,
+          "seconds": 631.0,
+          "initial": "7dd7dcac6a75d6bf1cc06ed925c6f1a194151de228e1b01d88511541cb32801b",
+          "peak_allocated_mib": 8912,
+          "updates": 6324,
+          "weights": {
+            "best": "d67471336134c640f3debd61ca48c55f0b4e9f6720a2acf7cde80a1395c5438d",
+            "last": "6276b57af42ca625392907c42ba4cb5862c10c4bddf0772a449ee99e724221d0"
+          },
+          "results": "f7399ada30c9120faaf6a6315350ac723dd093ff53763179d87c496cfaadfb73"
+        },
+        "parent41901": {
+          "seed": 41901,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 20033509,
+          "batch": 320,
+          "lr": 0.000125,
+          "seconds": 56.17,
+          "initial": "a429d7996fc34393cb399efeec0291ad583c5f47b294fe331fe7736fc76e24d5",
+          "data": "8887e24853467336f4395cf031415bdd56a2919840fd54cd1d76a619dc8236f2",
+          "arm": "parent",
+          "updates": 403,
+          "weights": {
+            "last": "9ab4e7be4e95f6be5bb71db9daaeefbcdff7862cf87dde2fcb0e20480d987625"
+          },
+          "results": "9b394b3968efd1e90e46f4c58cfbfbfc4e2286acb0d679ef5551c46cb05313b3"
+        },
+        "parent41902": {
+          "seed": 41902,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 20033509,
+          "batch": 320,
+          "lr": 0.000125,
+          "seconds": 58.41,
+          "initial": "a429d7996fc34393cb399efeec0291ad583c5f47b294fe331fe7736fc76e24d5",
+          "data": "8887e24853467336f4395cf031415bdd56a2919840fd54cd1d76a619dc8236f2",
+          "arm": "parent",
+          "updates": 403,
+          "weights": {
+            "last": "1e25e7567681d1d3ce20c9d8786efcdbf7d486dab423b344143cb23233bbb9ec"
+          },
+          "results": "c24454eecf0c4edc44024b21dd8d2d0294b2313943d48da9d7d42eaaf2fbc8a6"
+        },
+        "parent41903": {
+          "seed": 41903,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 20033509,
+          "batch": 320,
+          "lr": 0.000125,
+          "seconds": 53.32,
+          "initial": "a429d7996fc34393cb399efeec0291ad583c5f47b294fe331fe7736fc76e24d5",
+          "data": "8887e24853467336f4395cf031415bdd56a2919840fd54cd1d76a619dc8236f2",
+          "arm": "parent",
+          "updates": 403,
+          "weights": {
+            "last": "b8264b6509c0697172d01f90c84880679dc304a418d1044ebdee7543d773db02"
+          },
+          "results": "e5caf8925eb44e4443bcc590e22e9b68717d5358e0974b55c0ab8b1ab78d80b4"
+        },
+        "permuteA": {
+          "seed": 41302,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 19884516,
+          "batch": 384,
+          "lr": 0.00017,
+          "seconds": 358.02,
+          "initial": "361e77e9e4133fc9151e2fd6b61b376fab729da9cf392fe97b24e4c9d9366a3e",
+          "peak_allocated_mib": 8300,
+          "updates": 4760,
+          "weights": {
+            "best": "8077ead975ba76b78dc8344a90dab58e25bcfea59fd2a337b0e6858a622e65b0",
+            "last": "7e4f2e543e756bb55f812aebda18679988e61ad2c4fd398495c2ba2bb0ef32cf"
+          },
+          "results": "d9f0c06acd6447524babe4283b11d40cd725e0e474d78bb97b9ca5a8d6155d69"
+        },
+        "pilot1": {
+          "seed": 41201,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 5841636,
+          "batch": 256,
+          "lr": 0.0007,
+          "seconds": 55.24,
+          "initial": null,
+          "peak_allocated_mib": 1246,
+          "updates": 3104,
+          "weights": {
+            "best": "267ddf497bcbd30a028fc8a46a44ee15bba0c36cc918210ff82a1c0963c0c2d2",
+            "last": "6ba82dbc823b8efb7db74be78e089ce2fba311ca74a773206c0e2b733b2d76df"
+          },
+          "results": "4a964199ce2e9fd911b4a472b2c92ed44338f0c1dc2bba48055a1dbc339b26b1"
+        },
+        "pointer4": {
+          "seed": 41201,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 6038756,
+          "batch": 256,
+          "lr": 0.0007,
+          "seconds": 166.59,
+          "initial": null,
+          "peak_allocated_mib": 1335,
+          "updates": 8074,
+          "weights": {
+            "best": "bd0b69ea72e3302ab4a683245cf40d86cd02b718f0f35509a81a0a2e95313c4f",
+            "last": "d4048b47db837d29f4dd89c82f013552fe012e4470619b796d6fdd8c1ece042b"
+          },
+          "results": "a8e807a43e6f1d473932153e4a47f2f69c2931c9529752e92e146ceff1fd7fbf"
+        },
+        "random4": {
+          "seed": 41201,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 5841636,
+          "batch": 256,
+          "lr": 0.0007,
+          "seconds": 153.38,
+          "initial": null,
+          "peak_allocated_mib": 1301,
+          "updates": 8074,
+          "weights": {
+            "best": "25272c994aac89e4aebbd980d2282b04c0546ba3c1183b9d278ee5c1726010d7",
+            "last": "384015a579647c8ecc1d57d09207ebb4fa3436ac3c457f14fb52c8c6350aabe0"
+          },
+          "results": "83e07acf7c2922cd16b79d59f9ea7a5e309845df421cc71c0423a62546dc320a"
+        },
+        "repeat41321": {
+          "seed": 41321,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 20033509,
+          "batch": 320,
+          "lr": 8.5e-05,
+          "seconds": 820.53,
+          "initial": "4c9b1c070632e9bb0fb2f8f4019a1ce294a1770d60c818f5da7b2c2bdf42c2ff",
+          "peak_allocated_mib": 10211,
+          "updates": 8997,
+          "weights": {
+            "best": "6c3be61b0c51992b7fd1f98b9a5895f2ae57ab6b9c5f243011db3dcc4d3eef9d",
+            "last": "3d0e503f252ada3238d55cfd72a7d6274a00b842ea3038e19fd1c90cf7aaf7a6"
+          },
+          "results": "6f3bea47e96d8b5e3724f5d40c416ea9ef3726ccb63955b5178c4b932dfbd535"
+        },
+        "repeat41322": {
+          "seed": 41322,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 20033509,
+          "batch": 320,
+          "lr": 8.5e-05,
+          "seconds": 818.39,
+          "initial": "4c9b1c070632e9bb0fb2f8f4019a1ce294a1770d60c818f5da7b2c2bdf42c2ff",
+          "peak_allocated_mib": 10206,
+          "updates": 8997,
+          "weights": {
+            "best": "5d14d96cb5e9b9d708868c80ccf5ab541b80a6d1feb5caedc812cd1009b10043",
+            "last": "e8eb8e2191ff5058fcb2896c95202068a1eedabc06568d5b7ccdd74b3f2786f3"
+          },
+          "results": "c2a6088aaef0dee13a391686ab4a96fc70a81f9dff1fdcc1e0ef11bdcfa118c1"
+        },
+        "replayAll": {
+          "seed": 41309,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 20033509,
+          "batch": 320,
+          "lr": 8.5e-05,
+          "seconds": 837.51,
+          "initial": "4c9b1c070632e9bb0fb2f8f4019a1ce294a1770d60c818f5da7b2c2bdf42c2ff",
+          "peak_allocated_mib": 10209,
+          "updates": 8997,
+          "weights": {
+            "best": "773f2492e7a50a214c273d0dfbe1a28d1cbd41515be64ddcae15a212f66d5e2e",
+            "last": "fb9a3c9224a2c437de175ea7a26721806cfd36f0cdc359c369164aa9b9282f6f"
+          },
+          "results": "f30497873c7236bbc959d44e5106a48f326f02435a6529ed970f58ff5ba03b25"
+        },
+        "staticA": {
+          "seed": 41302,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 19884516,
+          "batch": 384,
+          "lr": 0.00017,
+          "seconds": 422.84,
+          "initial": "361e77e9e4133fc9151e2fd6b61b376fab729da9cf392fe97b24e4c9d9366a3e",
+          "peak_allocated_mib": 8300,
+          "updates": 4760,
+          "weights": {
+            "best": "748eb4117bdf47a0084447e3d16e2b35155aed3da69cd3f47159ba5dd53f24e5",
+            "last": "8b54a4ef3532f3a52702818a5ed341165e57b485093405fd852f5f9dc4702667"
+          },
+          "results": "b376eb1a9adbe6649350ec274a8b21ad5a5ec40047b1450dc02ddf5c5342a4bf"
+        },
+        "substituted41901": {
+          "seed": 41901,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 20033509,
+          "batch": 320,
+          "lr": 0.000125,
+          "seconds": 56.38,
+          "initial": "a429d7996fc34393cb399efeec0291ad583c5f47b294fe331fe7736fc76e24d5",
+          "data": "8887e24853467336f4395cf031415bdd56a2919840fd54cd1d76a619dc8236f2",
+          "arm": "substituted",
+          "updates": 403,
+          "weights": {
+            "last": "138e3b0d9e5660802d45146db9ee2f4fb709471e580b66903a8137f375b9e293"
+          },
+          "results": "2f1e2d130b872be19338648b4cab85c1bb6c7415b82122dbe217da40fe8cd970"
+        },
+        "substituted41902": {
+          "seed": 41902,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 20033509,
+          "batch": 320,
+          "lr": 0.000125,
+          "seconds": 62.04,
+          "initial": "a429d7996fc34393cb399efeec0291ad583c5f47b294fe331fe7736fc76e24d5",
+          "data": "8887e24853467336f4395cf031415bdd56a2919840fd54cd1d76a619dc8236f2",
+          "arm": "substituted",
+          "updates": 403,
+          "weights": {
+            "last": "bdbc0994900f2f094ba000d83a8bc04eb4ea4f5516a1b9bf9a43e01bf768d7c4"
+          },
+          "results": "869c0b5b1dc290c823142a5f42a60f238096fd002ed7172ad19d0ab224f192ac"
+        },
+        "substituted41903": {
+          "seed": 41903,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 20033509,
+          "batch": 320,
+          "lr": 0.000125,
+          "seconds": 53.5,
+          "initial": "a429d7996fc34393cb399efeec0291ad583c5f47b294fe331fe7736fc76e24d5",
+          "data": "8887e24853467336f4395cf031415bdd56a2919840fd54cd1d76a619dc8236f2",
+          "arm": "substituted",
+          "updates": 403,
+          "weights": {
+            "last": "08134b7ce859770e130e92180739a39d1201877aa01c051cbf1e81b231216173"
+          },
+          "results": "6f4702425f37fe1af88667b692ff76437edf8458f1b2129f98f3c7fb33c052b7"
+        }
+      }
+    },
+    "rewrites": {
+      "fits": 22,
+      "updates": 310000,
+      "devices": {
+        "NVIDIA GeForce RTX 3090": 22
+      },
+      "runs": {
+        "broadA": {
+          "seed": 71250,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 2301707,
+          "batch": 640,
+          "lr": 0.00035,
+          "seconds": 565.01,
+          "initial": "710accb6ab92f80e2d2973c18a63ca9e321d6de6185cc0e2245afaed35638292",
+          "peak_allocated_mib": 5551,
+          "data": "broadWalk",
+          "updates": 16000,
+          "weights": {
+            "best": "2020a0bbff0a82739f6929802bee28262e26bf3b165e1bc3c645175419321eea",
+            "last": "891b429ed7dd822cbba301e89c8eeaddefecfad3e8a5792250e49144c6efdeb5"
+          },
+          "results": "b8e418be0b6a3ec2a81fc8242dd34412b5b22eea6654f14e1bb20e1046fc2770"
+        },
+        "broadB": {
+          "seed": 71250,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 2301707,
+          "batch": 640,
+          "lr": 0.00035,
+          "seconds": 568.4,
+          "initial": "710accb6ab92f80e2d2973c18a63ca9e321d6de6185cc0e2245afaed35638292",
+          "peak_allocated_mib": 5318,
+          "data": "broadShort",
+          "updates": 16000,
+          "weights": {
+            "best": "ac9f5d193d2300212af9abb4d6f91d09d7124e3b8ace87ee758b03aee4e59488",
+            "last": "5b64aa3366baf3339f453469844c4b75c955274f3e7bb1824a606aefb5e518b6"
+          },
+          "results": "c0ee94e507e9b0ba81637d3ce15320611377df8e02836990183ed58f66ea9548"
+        },
+        "costA": {
+          "seed": 71255,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 756369,
+          "batch": 768,
+          "lr": 0.0008,
+          "seconds": 184.52,
+          "updates": 7000,
+          "weights": {
+            "last": "697afb56e183da3d07ceb1198560753273b0f0417ca7aba2686f6f39894ca58e"
+          },
+          "results": "fb02fe5650c40672da60e0fa29dc0bced7588816718e974288b3e0c4d14ff7dd"
+        },
+        "cutTree": {
+          "seed": 71251,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 2635211,
+          "batch": 576,
+          "lr": 0.00034,
+          "seconds": 867.2,
+          "initial": "5b64aa3366baf3339f453469844c4b75c955274f3e7bb1824a606aefb5e518b6",
+          "peak_allocated_mib": 8062,
+          "data": "cutDense",
+          "updates": 20000,
+          "weights": {
+            "best": "02aade6af81bd36d239f8f6197fb5c9f86853d1db9ebe2ded38e29f0a5bec731",
+            "last": "c65fd89ffc771700d91a6b23463edf2499168cd759c604ae7c9adbb264eb0091"
+          },
+          "results": "044a24735011b21a0a045472d68cf5a0fab6b067b21099a6c70072e1e6ab0b23"
+        },
+        "denseA": {
+          "seed": 71251,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 2301707,
+          "batch": 576,
+          "lr": 0.00034,
+          "seconds": 730.87,
+          "initial": "5b64aa3366baf3339f453469844c4b75c955274f3e7bb1824a606aefb5e518b6",
+          "peak_allocated_mib": 8072,
+          "data": "dense",
+          "updates": 20000,
+          "weights": {
+            "best": "a06c2fbd3213097e6588dea1274c49fa11257a424fb3771982f7ff4de7973ee5",
+            "last": "d10dca74b8fe68f5f1c270bc3a4c52119e315e544435f3a69770528ebaee6868"
+          },
+          "results": "a05f02761978b27054def9f92353ab19a7a95e302b910e58286e73f804d89d24"
+        },
+        "factorPaired": {
+          "seed": 71278,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 2635211,
+          "batch": 512,
+          "lr": 0.00018,
+          "seconds": 320.45,
+          "initial": "43623f3977b787fe32b6cb6b855a99b596802f392940bd68acb1573eb4825b22",
+          "peak_allocated_mib": 2945,
+          "data": "productPaired",
+          "updates": 8000,
+          "weights": {
+            "best": "1b08eb77f707542ec069103bc2c06541241e1d7b4db67c98c6b4aa46c68b1c62",
+            "last": "a9822776269b49d1b21296bbcdf112ba02a14e4de8043217ea6ad77be779798a"
+          },
+          "results": "87e7cb3db1a2cbc02efe34c24a71fa2d733d9de3d4890366c5ecbe675f58be47"
+        },
+        "factorSelf": {
+          "seed": 71278,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 2635211,
+          "batch": 512,
+          "lr": 0.00018,
+          "seconds": 301.26,
+          "initial": "43623f3977b787fe32b6cb6b855a99b596802f392940bd68acb1573eb4825b22",
+          "peak_allocated_mib": 2945,
+          "data": "productSelf",
+          "updates": 8000,
+          "weights": {
+            "best": "da3362b2d856fa3d6f126a93e817e6152d588883847dec4fe9cae98c98cdb462",
+            "last": "d3f0facc0a59c14687d1682ec1318b4cc6d74b0ef90cee836556c1a02e0493e9"
+          },
+          "results": "e3b2821134e338582876960ba31b6f0d9ed149fb52d8a74410f1b6364e542f12"
+        },
+        "factorWalk": {
+          "seed": 71278,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 2635211,
+          "batch": 512,
+          "lr": 0.00018,
+          "seconds": 288.0,
+          "initial": "43623f3977b787fe32b6cb6b855a99b596802f392940bd68acb1573eb4825b22",
+          "peak_allocated_mib": 3045,
+          "data": "productWalk",
+          "updates": 8000,
+          "weights": {
+            "best": "b118a02a5b3b046fe18cb5267e38b9e6a9f71d8e5002392d656c9393bd8f5ec4",
+            "last": "661b4ac053e03dc03af30f65535139dde4157951ff01ca76727702ebdc984967"
+          },
+          "results": "babe91fa72842cf6efd0d9819ed2fc3f1e17e4252ce8127e1de1184cd1b218e1"
+        },
+        "farOne": {
+          "seed": 71288,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 2635211,
+          "batch": 320,
+          "lr": 0.00012,
+          "seconds": 313.35,
+          "initial": "acce3b200ba178ed391f9c4760c45c500ab9871845f36163530eca57977f7b56",
+          "peak_allocated_mib": 5707,
+          "data": "extendedWalk",
+          "updates": 4000,
+          "weights": {
+            "best": "ffb84212974fc8e36f7702ec75741d20eb7e63b92039c7478bd7b8f164cd9f6a",
+            "last": "0620a46425a8e3e7ea2f4c17b1bca775d3b8123c80d963134eaad1eaa9c2bc61"
+          },
+          "results": "eea506aa4117ec55b5a06c27b83bac04153c75e63c1c42c422512d78324511cb"
+        },
+        "farPair": {
+          "seed": 71288,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 2635211,
+          "batch": 320,
+          "lr": 0.00012,
+          "seconds": 285.97,
+          "initial": "acce3b200ba178ed391f9c4760c45c500ab9871845f36163530eca57977f7b56",
+          "peak_allocated_mib": 5700,
+          "data": "extendedPaired",
+          "updates": 4000,
+          "weights": {
+            "best": "e5ad308fff91cbb3961559c7d2c00567799aa7c4ebd1507aa384b4bc7a6d1eaf",
+            "last": "4f596d72753226af1187a03f438a4fed4171d75ea04b23b01eb60a7483765f4a"
+          },
+          "results": "3f8d532d44c220a3a2c9e895fe59df2da759df193456ed8e93b090ed44c17c53"
+        },
+        "leftOrder": {
+          "seed": 71270,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 2635211,
+          "batch": 320,
+          "lr": 0.00018,
+          "seconds": 536.41,
+          "initial": "43623f3977b787fe32b6cb6b855a99b596802f392940bd68acb1573eb4825b22",
+          "peak_allocated_mib": 5559,
+          "data": "practiceOrder",
+          "updates": 10000,
+          "weights": {
+            "best": "ca959251f5676bd2808ac1c9d82b6e29d444dfbc2c8360c0aeebdadb245b368f",
+            "last": "69c6d6626d91fc027470e281ba9f99ceca03b46f66ff761a26da509e6b4addd9"
+          },
+          "results": "36c469803c7633dd9f8a3866af269c102856ce4784a721fbb46af81dd54de980"
+        },
+        "longPair": {
+          "seed": 71252,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 2301707,
+          "batch": 512,
+          "lr": 0.00035,
+          "seconds": 725.72,
+          "initial": "5b64aa3366baf3339f453469844c4b75c955274f3e7bb1824a606aefb5e518b6",
+          "peak_allocated_mib": 7902,
+          "data": "distantPair",
+          "updates": 20000,
+          "weights": {
+            "best": "89a671ea8ccc1493ee54fbe5c80a667bf4ae29c0bf70f66222d66b8b15632867",
+            "last": "0a5ffb167982bb7673519ddb40e334e2e8b0c18ba49e6f079efc292685633416"
+          },
+          "results": "16b85e8ba26c782ebb6bb61fdb6a9ce8bf198f4890ad6600ab649d61cdfabd32"
+        },
+        "longSelf": {
+          "seed": 71252,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 2301707,
+          "batch": 512,
+          "lr": 0.00035,
+          "seconds": 706.22,
+          "initial": "5b64aa3366baf3339f453469844c4b75c955274f3e7bb1824a606aefb5e518b6",
+          "peak_allocated_mib": 7361,
+          "data": "distSelf",
+          "updates": 20000,
+          "weights": {
+            "best": "2fd5d79dbb4a38e39dfce797febc44fe621a8c6e6a1d75bf46466d94a3d81965",
+            "last": "059ccc65352fa8960b5edb380350f21a2eba1bb07154afd31c91dbf06b08fc95"
+          },
+          "results": "3fa11ed8f39f08102964dec6c05ea6947997840ae154dcae947ccb6c87c31a44"
+        },
+        "longWalk": {
+          "seed": 71252,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 2301707,
+          "batch": 512,
+          "lr": 0.00035,
+          "seconds": 882.53,
+          "initial": "5b64aa3366baf3339f453469844c4b75c955274f3e7bb1824a606aefb5e518b6",
+          "peak_allocated_mib": 7951,
+          "data": "distant",
+          "updates": 20000,
+          "weights": {
+            "best": "7933d71e1e24388375e12bdfe78081df5b7f393fcc0269b2252032529d97a20d",
+            "last": "293ead00759678e502713c13337bba3d1367621e91d9c7d4c8723d929c72e3cd"
+          },
+          "results": "b70c7bf2208370492a700b0e53c92dc0cdd27c2e1d50b4988370f19ee8ec9691"
+        },
+        "originalOrder": {
+          "seed": 71270,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 2635211,
+          "batch": 320,
+          "lr": 0.00018,
+          "seconds": 489.61,
+          "initial": "43623f3977b787fe32b6cb6b855a99b596802f392940bd68acb1573eb4825b22",
+          "peak_allocated_mib": 5555,
+          "data": "practiceWalk",
+          "updates": 10000,
+          "weights": {
+            "best": "2c5b0bb67fd506cd22ffcc0306f8b4e9514ac23974f4a72778b3fbacbdaab9aa",
+            "last": "acce3b200ba178ed391f9c4760c45c500ab9871845f36163530eca57977f7b56"
+          },
+          "results": "e4bb6b877a044add013064d1dcdc251e20a58e908ef0a96caf94ac53b8507c87"
+        },
+        "rankA": {
+          "seed": 71259,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 79875,
+          "batch": 384,
+          "lr": 0.0015,
+          "seconds": 23.56,
+          "data": "4403280b5e5d5565fc4f56010ea81800c55b910f7201a07e0b96bf3da2175edb",
+          "updates": 7000,
+          "weights": {
+            "best": "a563bceb4f6b13f220e42a956199bc887f821aac3b5eee83bc78a5e14ef73ac1",
+            "last": "b09ee40d66a67a2d9edd2e92cdf3f75d36188a1ef667e1c097b9997117416400"
+          },
+          "results": "bf64652344ae100b5d1b696b523db7614a1945a083ae42e068619002eb1fc8b4"
+        },
+        "repeat71261": {
+          "seed": 71261,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 2635211,
+          "batch": 512,
+          "lr": 0.00035,
+          "seconds": 1296.6,
+          "initial": "5b64aa3366baf3339f453469844c4b75c955274f3e7bb1824a606aefb5e518b6",
+          "peak_allocated_mib": 8234,
+          "data": "distSelf",
+          "updates": 20000,
+          "weights": {
+            "best": "cfbf2804077a19b349505e50488650cdec3156e9883a023bac0545bd631c4d2a",
+            "last": "6ddb4a1fdd2827d5620496568b62876c75526ee307e72b04e38a4c5753996ad5"
+          },
+          "results": "8b8fea208f70be6874dba893ee30baaa79feabca73b190e906f3a92c93000f63"
+        },
+        "repeat71262": {
+          "seed": 71262,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 2635211,
+          "batch": 512,
+          "lr": 0.00035,
+          "seconds": 1017.04,
+          "initial": "5b64aa3366baf3339f453469844c4b75c955274f3e7bb1824a606aefb5e518b6",
+          "peak_allocated_mib": 8232,
+          "data": "distSelf",
+          "updates": 20000,
+          "weights": {
+            "best": "4aeec8da15ba107d514d82a94c501c06e0790f6ac540a5d1f19f27d3f9958fae",
+            "last": "7c5cbe7de7bed54d1feaaca23b61fc8e95ceb595923372cc038403c27c4e874d"
+          },
+          "results": "78cbaf0c67d161337a42544a61f3c4a0e1af7035542c4c035f467f09742a0f2e"
+        },
+        "selfTree": {
+          "seed": 71252,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 2635211,
+          "batch": 512,
+          "lr": 0.00035,
+          "seconds": 870.1,
+          "initial": "5b64aa3366baf3339f453469844c4b75c955274f3e7bb1824a606aefb5e518b6",
+          "peak_allocated_mib": 8233,
+          "data": "distSelf",
+          "updates": 20000,
+          "weights": {
+            "best": "1147ecbe40f6239d51cf76b26ea45ff1210c6e9f4e8ed77b6433976b32d49755",
+            "last": "43623f3977b787fe32b6cb6b855a99b596802f392940bd68acb1573eb4825b22"
+          },
+          "results": "7fe839304eb73b15ec2e8ac78f223de756b879e68040a18e8eeb3d8a47536443"
+        },
+        "shortA": {
+          "seed": 71249,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 2301707,
+          "batch": 768,
+          "lr": 0.0007,
+          "seconds": 534.37,
+          "initial": null,
+          "peak_allocated_mib": 3609,
+          "data": "distill",
+          "updates": 16000,
+          "weights": {
+            "best": "c248ccc0a2d5819f21b4cd7aff5c015933e30ad09b488f7fe99a6366fb37d619",
+            "last": "690447b914ac160ff4b17e336cf11e7f4b84e97a474c3989c05bf54a8d0b316b"
+          },
+          "results": "8716a23ce523784761d37a7a308a484ccae6f7219d5c96bf86755462f9582b42"
+        },
+        "treeA": {
+          "seed": 71251,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 2635211,
+          "batch": 576,
+          "lr": 0.00034,
+          "seconds": 925.21,
+          "initial": "5b64aa3366baf3339f453469844c4b75c955274f3e7bb1824a606aefb5e518b6",
+          "peak_allocated_mib": 8724,
+          "data": "dense",
+          "updates": 20000,
+          "weights": {
+            "best": "1f15ba0b357bc7fe0eb5feae55e2774a484700f5f016ec3a6143b306449a522d",
+            "last": "7722bb88414ce612274293a7b3f0d6f2ef4cdb10d7abdd6027b27d8118afda39"
+          },
+          "results": "88abc5d4a0155fb0fddbef88f4412c3663fd0007bf02d83bdc3d56a0f9448a50"
+        },
+        "walkA": {
+          "seed": 71249,
+          "device": "NVIDIA GeForce RTX 3090",
+          "torch": "2.10.0+cu130",
+          "params": 2301707,
+          "batch": 768,
+          "lr": 0.0007,
+          "seconds": 518.98,
+          "initial": null,
+          "peak_allocated_mib": 3722,
+          "data": "walk",
+          "updates": 16000,
+          "weights": {
+            "best": "710accb6ab92f80e2d2973c18a63ca9e321d6de6185cc0e2245afaed35638292",
+            "last": "0b2a0fcb6c12324cd74dedfe23c69f4a35576100f0a69dbc423a014abedd26c1"
+          },
+          "results": "0d26289554c8a541ac24a46a90ccc40adea2baf874afa147f6bb75eb44570f6f"
+        }
+      }
+    }
+  }
+}
