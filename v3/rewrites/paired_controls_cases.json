@@ -1,0 +1,143 @@
+{
+  "cases": {
+    "n": 20,
+    "split": "illustrations",
+    "labels": [
+      "square_of_sum",
+      "binomial_cube",
+      "binomial_fourth",
+      "trinomial_square",
+      "trinomial_cube",
+      "parallelogram",
+      "dot_product",
+      "euclid_triple",
+      "germain",
+      "cubic_difference",
+      "fifth_difference",
+      "sixth_difference",
+      "cyclotomic",
+      "sum_of_cubes",
+      "sum_of_fifths",
+      "even_cyclic",
+      "even_square",
+      "hidden_square",
+      "cyclic_square",
+      "hidden_fourth"
+    ],
+    "public": "9ef0344f2af976f2faf36ab0dfa7fa44ddb3d4c1cbd1ee13eb03924744ad70da",
+    "overlap": {
+      "dev": {
+        "same_group": [],
+        "same_problem": []
+      },
+      "test": {
+        "same_group": [],
+        "same_problem": []
+      },
+      "flatDev": {
+        "same_group": [],
+        "same_problem": []
+      },
+      "flatTest": {
+        "same_group": [],
+        "same_problem": []
+      },
+      "raw": {
+        "same_group": [
+          "square_of_sum",
+          "binomial_cube",
+          "trinomial_square",
+          "parallelogram",
+          "euclid_triple",
+          "cubic_difference",
+          "even_square",
+          "hidden_square",
+          "cyclic_square"
+        ],
+        "same_problem": []
+      },
+      "broad": {
+        "same_group": [
+          "euclid_triple"
+        ],
+        "same_problem": []
+      },
+      "dense": {
+        "same_group": [
+          "binomial_cube",
+          "parallelogram",
+          "cubic_difference",
+          "even_square",
+          "hidden_square",
+          "cyclic_square"
+        ],
+        "same_problem": []
+      }
+    },
+    "skipped": []
+  },
+  "runs": {
+    "pairedCases": {
+      "plan": {
+        "split": "named",
+        "methods": [
+          "sameFirst",
+          "sameBalance",
+          "sameParts"
+        ],
+        "budget": 256,
+        "limit": 95,
+        "workers": 5,
+        "seconds": 6.941278100013733,
+        "public": "9ef0344f2af976f2faf36ab0dfa7fa44ddb3d4c1cbd1ee13eb03924744ad70da",
+        "predictions": "668553065e115bbd2ea28d3e98589edc6f6c7a607f7bcab175286642e0905c36"
+      },
+      "verified": {
+        "sha256": "4a1edecc6060f04fbe15d2d8c66d5fa476695464285d696cbc5b4470db76c2bd",
+        "log": "db08e28ec034557328c7c7a30877de3e1c77791cc4807fd9995a72e990a93ec1",
+        "verifier": "af812fe76b76697d4d57cb948a7e69ab5993b68e22d121c73565ac63c878ab6d",
+        "source": "d605041f2723c82e3c8f9d7e80aaa9f27f0416c5ad537a51d5e2868cb6374005",
+        "verification": "passed",
+        "programs": "ff21dc751dab9508fd498a1e4879e65cf5548e4435ae6cd61ce25129d756dfd1",
+        "proofs": 3,
+        "hits": {
+          "sameFirst": 1,
+          "sameBalance": 1,
+          "sameParts": 2
+        },
+        "n": 20,
+        "library": "9fa7800b8191063c8d2e46a8eb1c59c009ecaeb229da4bab50a7bc80a90739f2",
+        "outcomes": "bee5c534caf782e761ccddb32670144f039ed9ffc7fd7f2da54a0a8593571cd7",
+        "plan": "8af9bc2af69dc6a4710c8f8c27bf3f28a8558bbff2121ef4d65075c703cd5113"
+      },
+      "lengths": {
+        "square_of_sum": {
+          "sameFirst": 6,
+          "sameBalance": 8,
+          "sameParts": 8
+        },
+        "binomial_cube": {},
+        "binomial_fourth": {},
+        "trinomial_square": {},
+        "trinomial_cube": {},
+        "parallelogram": {},
+        "dot_product": {},
+        "euclid_triple": {},
+        "germain": {},
+        "cubic_difference": {},
+        "fifth_difference": {},
+        "sixth_difference": {},
+        "cyclotomic": {},
+        "sum_of_cubes": {},
+        "sum_of_fifths": {},
+        "even_cyclic": {},
+        "even_square": {
+          "sameParts": 11
+        },
+        "hidden_square": {},
+        "cyclic_square": {},
+        "hidden_fourth": {}
+      }
+    }
+  }
+}
