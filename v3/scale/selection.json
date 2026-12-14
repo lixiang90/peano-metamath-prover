@@ -1,0 +1,501 @@
+{
+  "protocol": "7b94610c59340a283c1d4b3bddce0637af64755a7d12eb1d8cadb1afb4f86c19",
+  "main": {
+    "selection": {
+      "index": 15,
+      "model": "replayAll/best",
+      "sha256": "773f2492e7a50a214c273d0dfbe1a28d1cbd41515be64ddcae15a212f66d5e2e",
+      "blend": 0.3,
+      "confidence": false,
+      "mean_rate": 0.9715758238707457
+    },
+    "results": [
+      {
+        "index": 13,
+        "model": "compactTree/best",
+        "sha256": "a429d7996fc34393cb399efeec0291ad583c5f47b294fe331fe7736fc76e24d5",
+        "blend": 0,
+        "confidence": false,
+        "runs": [
+          {
+            "name": "pm13",
+            "split": "shuffled",
+            "n": 1024,
+            "method": "reserve10",
+            "wins": 1012,
+            "certificates": {
+              "pa": "78ab2b1f0b72abb874435762d76199679ccfb1970e403eace9f21b9c59b295fa",
+              "k2": "7e885bc5ebdbbcb0d6f3a1e02f466e7ed02aa678b8e0b80b78861d78594edaf6"
+            }
+          },
+          {
+            "name": "lo13",
+            "split": "composedDev",
+            "n": 1024,
+            "method": "reserve10",
+            "wins": 998,
+            "certificates": {
+              "pa": "0302272167968e19d5ba14c7c0dd1224bc0136c59a7f5979998494d137a69ae6",
+              "k2": "0c28c7367c4ebf966fba3e761e1b0da3f185ef9e44ba2058ea10f7e210b7525d"
+            }
+          },
+          {
+            "name": "far13",
+            "split": "frontierDev",
+            "n": 512,
+            "method": "reserve10",
+            "wins": 446,
+            "certificates": {
+              "pa": "3b2ca7dc1b69d7097673c64a066cb94b12cb2eacf8dfc94789ab9c610a5f317d",
+              "k2": "ad7b9633eab5bfb62517b0d22a56ee27685ec36aecd4234acf9e285f186b1823"
+            }
+          },
+          {
+            "name": "ig13",
+            "split": "instanceDev",
+            "n": 999,
+            "method": "reserve10",
+            "wins": 781,
+            "certificates": {
+              "pa": "783c18e548c34a03a7c4fbc592af611fd9675ea983ae72791b5b5657e2151dd1",
+              "k2": "19d0d58927fa3d624578d76aa2aaa7746342c5f02584b8de8f459a639d445f60"
+            }
+          }
+        ],
+        "mean_rate": 0.9039415391954454
+      },
+      {
+        "index": 14,
+        "model": "instancesA/best",
+        "sha256": "4c9b1c070632e9bb0fb2f8f4019a1ce294a1770d60c818f5da7b2c2bdf42c2ff",
+        "blend": 0,
+        "confidence": false,
+        "runs": [
+          {
+            "name": "pm14",
+            "split": "shuffled",
+            "n": 1024,
+            "method": "reserve10",
+            "wins": 1018,
+            "certificates": {
+              "pa": "146e297b2f64b25c21ca7ecf760d43d013e8acc712875ae1ed211dcac8d6b6c9",
+              "k2": "0bc2cc606c1c5d21165a3e3227cb6f1d8cc12ff7c3ba6cc82b0ddcf90f8482ea"
+            }
+          },
+          {
+            "name": "lo14",
+            "split": "composedDev",
+            "n": 1024,
+            "method": "reserve10",
+            "wins": 998,
+            "certificates": {
+              "pa": "c688fe8051455964ba8e9fb8dce176d8bc7be2941e39fed5f06283d67079bc77",
+              "k2": "89d9ed309f4e96d5eacdfac98f849753f210241e0a8d4fedf934b4d47671a3cf"
+            }
+          },
+          {
+            "name": "far14",
+            "split": "frontierDev",
+            "n": 512,
+            "method": "reserve10",
+            "wins": 452,
+            "certificates": {
+              "pa": "362060b895fa2ac98c635557c0b5867a5a26ca70a26db5fc8f274cc25559e6e4",
+              "k2": "ae8b3ca88ed661079120785cba840403b2a23f904cbf6560c5341312786a7df6"
+            }
+          },
+          {
+            "name": "ig14",
+            "split": "instanceDev",
+            "n": 999,
+            "method": "reserve10",
+            "wins": 958,
+            "certificates": {
+              "pa": "315dd70cf5ea2c4d661bccec74ca0c3dc9baede7f301ebb7bb59f0e152d35c05",
+              "k2": "f93409d2ff605f33c7ec3980b59a46258b0540adb53aeb00ec81abe96eec77dc"
+            }
+          }
+        ],
+        "mean_rate": 0.9526303647397397
+      },
+      {
+        "index": 15,
+        "model": "replayAll/best",
+        "sha256": "773f2492e7a50a214c273d0dfbe1a28d1cbd41515be64ddcae15a212f66d5e2e",
+        "blend": 0,
+        "confidence": false,
+        "runs": [
+          {
+            "name": "pm15",
+            "split": "shuffled",
+            "n": 1024,
+            "method": "reserve10",
+            "wins": 1018,
+            "certificates": {
+              "pa": "b6a2c21a25e3541f1765545e81aa26f06352e051254fbe1ede3c9407ec7e2614",
+              "k2": "a89c74454ce9e322c3758d257aa2f3960caacefe6124140dffeb58930b8f64d0"
+            }
+          },
+          {
+            "name": "lo15",
+            "split": "composedDev",
+            "n": 1024,
+            "method": "reserve10",
+            "wins": 1011,
+            "certificates": {
+              "pa": "8161ffa7d9859b9d95c00d7467bd52f3d69771c10f3b9127e3bf1a1d8644a587",
+              "k2": "21b9e2f2459ae214c1c911f33bd6ca0abcb54775c742991c614975c16b82bbd1"
+            }
+          },
+          {
+            "name": "far15",
+            "split": "frontierDev",
+            "n": 512,
+            "method": "reserve10",
+            "wins": 471,
+            "certificates": {
+              "pa": "218f3a772e2ddf8cd229d876212ed3a220ae9787433210fbe2f4d186cc26b08d",
+              "k2": "66adbc2c307623501a0088040ed52125a3c7209681de8746c5e5c136ed469181"
+            }
+          },
+          {
+            "name": "ig15",
+            "split": "instanceDev",
+            "n": 999,
+            "method": "reserve10",
+            "wins": 977,
+            "certificates": {
+              "pa": "4d2eaa04744d39ca799943abede6faf9f6ebfc7242063f4cba618f11020a30b8",
+              "k2": "dcaad7de624a46ab7172c961612030c10c388922b3558e8b00653b5d6710d24a"
+            }
+          }
+        ],
+        "mean_rate": 0.9698362913694945
+      },
+      {
+        "index": 13,
+        "model": "compactTree/best",
+        "sha256": "a429d7996fc34393cb399efeec0291ad583c5f47b294fe331fe7736fc76e24d5",
+        "blend": 0.3,
+        "confidence": false,
+        "runs": [
+          {
+            "name": "pmA3n13",
+            "split": "shuffled",
+            "n": 1024,
+            "method": "reserve10",
+            "wins": 1014,
+            "certificates": {
+              "pa": "46b57cc7eb453556d4064afe66a1c52cf61f6da54e6007432981f2c9d3d2b822",
+              "k2": "01355d244b59a6cc7c140f2b295832f9eebbca32a1bd7e67ae4c109953ea71ec"
+            }
+          },
+          {
+            "name": "loA3n13",
+            "split": "composedDev",
+            "n": 1024,
+            "method": "reserve10",
+            "wins": 997,
+            "certificates": {
+              "pa": "17c16866b8752532f70740ba58f3f43209e4c66bf9b131770be28c8132284e9d",
+              "k2": "5369c6b4dd1229da0413fa40d6d3e6763e21dfb068291d6dc2e960813b951094"
+            }
+          },
+          {
+            "name": "farA3n13",
+            "split": "frontierDev",
+            "n": 512,
+            "method": "reserve10",
+            "wins": 447,
+            "certificates": {
+              "pa": "506c0f6eb6a1a7b87cd5403ffe302bb34a4b3a3859662f6ec0e254a60968d251",
+              "k2": "0703ec13d346d9fa7b8046e7f15573edd2c4034a9d61e5a094b334f4b96b4415"
+            }
+          },
+          {
+            "name": "igA3n13",
+            "split": "instanceDev",
+            "n": 999,
+            "method": "reserve10",
+            "wins": 897,
+            "certificates": {
+              "pa": "1b2a2c1b147e9d1b34ba1cca055605684c4d5add9f364fea9ba5e5fb168a782c",
+              "k2": "0285d04803aa0fdc3e1a052bd5d9fbd469f250d99fe619e35403b6fd88e1917b"
+            }
+          }
+        ],
+        "mean_rate": 0.9337029900994744
+      },
+      {
+        "index": 14,
+        "model": "instancesA/best",
+        "sha256": "4c9b1c070632e9bb0fb2f8f4019a1ce294a1770d60c818f5da7b2c2bdf42c2ff",
+        "blend": 0.3,
+        "confidence": false,
+        "runs": [
+          {
+            "name": "pmA3n14",
+            "split": "shuffled",
+            "n": 1024,
+            "method": "reserve10",
+            "wins": 1018,
+            "certificates": {
+              "pa": "113a5aaee219a4a082c977bf70b6fbf6644e3a7d35d33ef8b14bf45c15023774",
+              "k2": "bd59a529721ee4db2c0ca5dfe8098e7e57c7af0ea12eb9c732db73bf9b2d6086"
+            }
+          },
+          {
+            "name": "loA3n14",
+            "split": "composedDev",
+            "n": 1024,
+            "method": "reserve10",
+            "wins": 998,
+            "certificates": {
+              "pa": "7645f29595bea325d6542aba60fb51aad9fe448d00cd17adfaa7b720ef4e7dda",
+              "k2": "be2bced280efa7a86fb71b749bbd832bfef47f839c0f7389f565062b2d43f28e"
+            }
+          },
+          {
+            "name": "farA3n14",
+            "split": "frontierDev",
+            "n": 512,
+            "method": "reserve10",
+            "wins": 451,
+            "certificates": {
+              "pa": "7bcd3e686a6d1bc3a04d6621689cea4bc7c5d8f004c1409d92a32a52249399c6",
+              "k2": "fddb5b5db2c24d9e1566cdc6be95a5fabfa504b01e4d0323b73ad835d27be632"
+            }
+          },
+          {
+            "name": "igA3n14",
+            "split": "instanceDev",
+            "n": 999,
+            "method": "reserve10",
+            "wins": 969,
+            "certificates": {
+              "pa": "1f24663a83653d5001c5627e5a3d457c50611e389476d21a4239d573735f75a4",
+              "k2": "a697b785dc27afb8196df9db5ba5f00dd4ea54727b1b0c581c2341d30b10c1b7"
+            }
+          }
+        ],
+        "mean_rate": 0.9548948362424925
+      },
+      {
+        "index": 15,
+        "model": "replayAll/best",
+        "sha256": "773f2492e7a50a214c273d0dfbe1a28d1cbd41515be64ddcae15a212f66d5e2e",
+        "blend": 0.3,
+        "confidence": false,
+        "runs": [
+          {
+            "name": "pmA3n15",
+            "split": "shuffled",
+            "n": 1024,
+            "method": "reserve10",
+            "wins": 1020,
+            "certificates": {
+              "pa": "c79cdffc947e77dc6a93d5241792e2b3205b2b380d6b0d83127866662d0ae9fc",
+              "k2": "b89004d2098b1aa8b985a0058311b6d5602f73b16db21d89978d70b459530ac1"
+            }
+          },
+          {
+            "name": "loA3n15",
+            "split": "composedDev",
+            "n": 1024,
+            "method": "reserve10",
+            "wins": 1011,
+            "certificates": {
+              "pa": "149a9f409d1d42814b8a69e1d70eb3ab1405df5b48ddfc16bd30121f95b4b3c4",
+              "k2": "36cdd1c8450b0666fe6d63454be0794a4feda4669a551b0110fa5deb87065ee7"
+            }
+          },
+          {
+            "name": "farA3n15",
+            "split": "frontierDev",
+            "n": 512,
+            "method": "reserve10",
+            "wins": 471,
+            "certificates": {
+              "pa": "3cdeb392957804df9d3004a60ee804f83b68015dd89175f3e79dc7fee5180667",
+              "k2": "8ec405e52083a5bec0df978b8ddbd0731c3e4cca9a3435e2d5d1ec4b4b59fa09"
+            }
+          },
+          {
+            "name": "igA3n15",
+            "split": "instanceDev",
+            "n": 999,
+            "method": "reserve10",
+            "wins": 982,
+            "certificates": {
+              "pa": "83863048d0dd281299ebc6788f53bea51e78da6fd063e859d24988f879e3f728",
+              "k2": "d0fbed709eeea7be9b29263dec114df0d3036eb4aa0e3175dd880951f41eb636"
+            }
+          }
+        ],
+        "mean_rate": 0.9715758238707457
+      },
+      {
+        "index": 13,
+        "model": "compactTree/best",
+        "sha256": "a429d7996fc34393cb399efeec0291ad583c5f47b294fe331fe7736fc76e24d5",
+        "blend": 0.5,
+        "confidence": true,
+        "runs": [
+          {
+            "name": "pmC5n13",
+            "split": "shuffled",
+            "n": 1024,
+            "method": "reserve10",
+            "wins": 1013,
+            "certificates": {
+              "pa": "889d9fd8f2a1fdea3fdcd115d8c62bd14d2acca19e7102c31c81568fa6d88ecb",
+              "k2": "95af72c1f76ca0036a02bff73e9f9e8ee9e67736704221f342d38a8a6ba049f8"
+            }
+          },
+          {
+            "name": "loC5n13",
+            "split": "composedDev",
+            "n": 1024,
+            "method": "reserve10",
+            "wins": 996,
+            "certificates": {
+              "pa": "19c97fbdec7c90ad0a4d13c024459391fbe34ffb2336d65b12e1ed6b5f10e717",
+              "k2": "167b1c3e1b48bdb49a819ecb07173c2191a9bcec2897ef6278bfd341aef7adf0"
+            }
+          },
+          {
+            "name": "farC5n13",
+            "split": "frontierDev",
+            "n": 512,
+            "method": "reserve10",
+            "wins": 445,
+            "certificates": {
+              "pa": "d8e6e01af69634761fe164529a92ea90f954ab4b6c0ea565c84c2c02d4dae7cd",
+              "k2": "36b62392f04a6284b0b03a55c58dcc81b9bb5e62e153ca941d411f03651ef35c"
+            }
+          },
+          {
+            "name": "igC5n13",
+            "split": "instanceDev",
+            "n": 999,
+            "method": "reserve10",
+            "wins": 962,
+            "certificates": {
+              "pa": "918189e2d4323e27a5e2d0f413ee713c0b2276849d51caa67d3143086eba36a8",
+              "k2": "96d2a57c3b3508179d9c8e2c0132d47ce35b46d4c9f3dbe8fe0202cb493efa55"
+            }
+          }
+        ],
+        "mean_rate": 0.9485044126157407
+      },
+      {
+        "index": 14,
+        "model": "instancesA/best",
+        "sha256": "4c9b1c070632e9bb0fb2f8f4019a1ce294a1770d60c818f5da7b2c2bdf42c2ff",
+        "blend": 0.5,
+        "confidence": true,
+        "runs": [
+          {
+            "name": "pmC5n14",
+            "split": "shuffled",
+            "n": 1024,
+            "method": "reserve10",
+            "wins": 1015,
+            "certificates": {
+              "pa": "810aa3dbb9d871e220556ae590d7ca437b71e56e7b70d99c57ae56f996d9cd44",
+              "k2": "46f4833b769e5884cdc5af502781ef615f9973977280807b452142d3c2d80c4a"
+            }
+          },
+          {
+            "name": "loC5n14",
+            "split": "composedDev",
+            "n": 1024,
+            "method": "reserve10",
+            "wins": 996,
+            "certificates": {
+              "pa": "990f1cdbf9756f951901e36016d2fb8760e0b995e92f2df8e23468aba83dbefd",
+              "k2": "7a960eaf6fdaef4265a139576a24559f347cf106b3f5166eedf5f37072a50616"
+            }
+          },
+          {
+            "name": "farC5n14",
+            "split": "frontierDev",
+            "n": 512,
+            "method": "reserve10",
+            "wins": 448,
+            "certificates": {
+              "pa": "17b8e024be9ee7623429ad9443f4eed60987dbe4dc9a923f1a2b29a00a828c70",
+              "k2": "ddcfeb8f8d65456b9c7c6fe94fb023f6fdd06845481cad54ff6288b5d3033848"
+            }
+          },
+          {
+            "name": "igC5n14",
+            "split": "instanceDev",
+            "n": 999,
+            "method": "reserve10",
+            "wins": 974,
+            "certificates": {
+              "pa": "ff698e1209f737905506d85375f1ca6dc77903a8d9ecfff9bd073b502d87a621",
+              "k2": "78e3e917910fe334573cd54b46efdb34560d7549c527adff31ab05dce1078f96"
+            }
+          }
+        ],
+        "mean_rate": 0.9534605406187437
+      },
+      {
+        "index": 15,
+        "model": "replayAll/best",
+        "sha256": "773f2492e7a50a214c273d0dfbe1a28d1cbd41515be64ddcae15a212f66d5e2e",
+        "blend": 0.5,
+        "confidence": true,
+        "runs": [
+          {
+            "name": "pmC5n15",
+            "split": "shuffled",
+            "n": 1024,
+            "method": "reserve10",
+            "wins": 1018,
+            "certificates": {
+              "pa": "57a56a9921c70611d36a528b9ec8bcef26827ed392248a6a7f5e74d3f142aba9",
+              "k2": "294c7fa65c3b216d992b0fbd9899b4e730359e9beb6d024a125f669fb10a9871"
+            }
+          },
+          {
+            "name": "loC5n15",
+            "split": "composedDev",
+            "n": 1024,
+            "method": "reserve10",
+            "wins": 1010,
+            "certificates": {
+              "pa": "a7404d1958fba817ebc08f59b74c8ac95e5c760247889d0c50727a48286c0c58",
+              "k2": "5be522dc508548c899d3af3e744c9e418a09cc7d71d897df4201c242ac66d1ca"
+            }
+          },
+          {
+            "name": "farC5n15",
+            "split": "frontierDev",
+            "n": 512,
+            "method": "reserve10",
+            "wins": 471,
+            "certificates": {
+              "pa": "4994f06b266c9d97b055c9741167a14a04207471537e3bb6b07c956035072134",
+              "k2": "1273ac430fc08000b1cda25a06e53b9b7b49494af5c73ea35f57bd1c417307d9"
+            }
+          },
+          {
+            "name": "igC5n15",
+            "split": "instanceDev",
+            "n": 999,
+            "method": "reserve10",
+            "wins": 983,
+            "certificates": {
+              "pa": "14ace7dc7c6394d182008daa14039a2726b81ef83ea7a0fb4af42f596bdec982",
+              "k2": "28aac172c308b1dd81c39055e3833dd07b29452d314aea1ef2ea99005a75d9e4"
+            }
+          }
+        ],
+        "mean_rate": 0.971093652245996
+      }
+    ]
+  }
+}
