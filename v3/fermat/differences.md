@@ -15,6 +15,7 @@
 |$n^{13}=n+2730k$|2730，210，105，35，35，7，7|440,258|
 |$P_6(n)=720k$|720，120，24，6，2|48,227|
 |$P_8(n)=40{,}320k$|40320，5040，720，120，24，6，2|141,095|
+|$P_{12}(n)=479{,}001{,}600k$|479001600，39916800，3628800，362880，40320，5040，720，120，24，6，2|622,526|
 
 计数包括合一后的逻辑推导与量词处理。按归纳阶段分开导出时，相同的局部推导可能在几个阶段各计一次。这里没有把这些结点说成网络搜索的深度。程序只证明相应整除性，并未在 PA 里证明模数是最大的，也没有统一量化次数。
 
@@ -51,7 +52,8 @@ $a = "$r/ring"
 python -m v3.fermat.differences $a "$a/delta_power_5" power 5 --metamath "$r/mm64" --wsl
 python -m v3.fermat.differences $a "$a/packed_power_13" power 13 --compressed --metamath "$r/mm64" --wsl
 python -m v3.fermat.differences $a "$a/packed_product_8" product 8 --compressed --metamath "$r/mm64" --wsl
-python -m v3.fermat.records_delta $a delta_power_5 packed_power_13 packed_product_8 --out "$r/checked.json"
+python -m v3.fermat.differences $a "$a/packed_product_12" product 12 --compressed --metamath "$r/mm64" --wsl
+python -m v3.fermat.records_delta $a delta_power_5 packed_power_13 packed_product_8 packed_product_12 --out "$r/checked.json"
 ```
 
 小次数也可以启用压缩。原始记录中 delta_power_3 使用 --staged 单独导出各层且不压缩，其他 delta 前缀使用默认模式，packed 前缀使用 --compressed。若要重跑 12 条代数路径，可在空白算术目录完成模型训练后执行以下操作。

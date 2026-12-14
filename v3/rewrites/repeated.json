@@ -1,0 +1,170 @@
+{
+  "71261": {
+    "training": {
+      "torch": "2.10.0+cu130",
+      "device": "NVIDIA GeForce RTX 3090",
+      "data": "distSelf",
+      "pack": "74149de89f9fe055f55717b0547aaf048ff873e2ae3861df26f65d45ac1dbb15",
+      "extra": {
+        "broadShort": "1af77fe08e7dc7d5368b9b78fae53fc4a5bd510f82178af0085393ee97d40837",
+        "walk": "eadabd1a18647f5fb9b2feaf24a9b6c6627b49df29788c2134e0283933aaf750"
+      },
+      "dev": "dc753995e84665d77d5047b26b347370c8eec7df305e06eddbd586ce42082aa8",
+      "initial": "5b64aa3366baf3339f453469844c4b75c955274f3e7bb1824a606aefb5e518b6",
+      "seed": 71261,
+      "config": {
+        "width": 192,
+        "heads": 3,
+        "layers": 6,
+        "dropout": 0.12,
+        "mlp": 3,
+        "positional": false,
+        "children": true
+      },
+      "updates": 20000,
+      "batch": 512,
+      "warmup": 760,
+      "lr": 0.00035,
+      "mix": true,
+      "value": 0.35,
+      "params": 2635211,
+      "examples": 5940531,
+      "best": 16000,
+      "seconds": 1296.6,
+      "peak_allocated_mib": 8234,
+      "weights": {
+        "best": "cfbf2804077a19b349505e50488650cdec3156e9883a023bac0545bd631c4d2a",
+        "last": "6ddb4a1fdd2827d5620496568b62876c75526ee307e72b04e38a4c5753996ad5"
+      }
+    },
+    "at_selection": {
+      "step": 20000,
+      "train": {
+        "policy": 1.768763,
+        "distance": 0.023186,
+        "accuracy": 0.472705,
+        "law": 0.560344,
+        "mae": 1.647289,
+        "random": 0.033302,
+        "n": 511129
+      },
+      "dev": {
+        "policy": 2.170632,
+        "distance": 0.038798,
+        "accuracy": 0.359282,
+        "law": 0.460101,
+        "mae": 1.758312,
+        "random": 0.034578,
+        "n": 13321
+      },
+      "seconds": 1296.55
+    },
+    "selection": "1e2d7f51cfd3551f40ced9d161c669308989c78c70a9f363dd77ddbbe3478844",
+    "runs": [
+      {
+        "name": "repwide71261",
+        "split": "dev",
+        "n": 1024,
+        "method": "parts",
+        "wins": 1017,
+        "certificates": {
+          "all": "04d45fd511f0572f9408da18b2033d8fb97f39cab6b6143f0eae76cd350fd5cd"
+        }
+      },
+      {
+        "name": "repdistant71261",
+        "split": "distantDev",
+        "n": 512,
+        "method": "parts",
+        "wins": 494,
+        "certificates": {
+          "all": "01c99aacb2375bc87d1884e3ed92cdc5738e752ecb4bbd9a210f8dac53a83f60"
+        }
+      }
+    ]
+  },
+  "71262": {
+    "training": {
+      "torch": "2.10.0+cu130",
+      "device": "NVIDIA GeForce RTX 3090",
+      "data": "distSelf",
+      "pack": "74149de89f9fe055f55717b0547aaf048ff873e2ae3861df26f65d45ac1dbb15",
+      "extra": {
+        "broadShort": "1af77fe08e7dc7d5368b9b78fae53fc4a5bd510f82178af0085393ee97d40837",
+        "walk": "eadabd1a18647f5fb9b2feaf24a9b6c6627b49df29788c2134e0283933aaf750"
+      },
+      "dev": "dc753995e84665d77d5047b26b347370c8eec7df305e06eddbd586ce42082aa8",
+      "initial": "5b64aa3366baf3339f453469844c4b75c955274f3e7bb1824a606aefb5e518b6",
+      "seed": 71262,
+      "config": {
+        "width": 192,
+        "heads": 3,
+        "layers": 6,
+        "dropout": 0.12,
+        "mlp": 3,
+        "positional": false,
+        "children": true
+      },
+      "updates": 20000,
+      "batch": 512,
+      "warmup": 760,
+      "lr": 0.00035,
+      "mix": true,
+      "value": 0.35,
+      "params": 2635211,
+      "examples": 5940531,
+      "best": 19000,
+      "seconds": 1017.04,
+      "peak_allocated_mib": 8232,
+      "weights": {
+        "best": "4aeec8da15ba107d514d82a94c501c06e0790f6ac540a5d1f19f27d3f9958fae",
+        "last": "7c5cbe7de7bed54d1feaaca23b61fc8e95ceb595923372cc038403c27c4e874d"
+      }
+    },
+    "at_selection": {
+      "step": 20000,
+      "train": {
+        "policy": 1.771285,
+        "distance": 0.023362,
+        "accuracy": 0.473782,
+        "law": 0.562543,
+        "mae": 1.694715,
+        "random": 0.033383,
+        "n": 511216
+      },
+      "dev": {
+        "policy": 2.168242,
+        "distance": 0.037616,
+        "accuracy": 0.359432,
+        "law": 0.463554,
+        "mae": 1.722528,
+        "random": 0.034578,
+        "n": 13321
+      },
+      "seconds": 1017.02
+    },
+    "selection": "1e2d7f51cfd3551f40ced9d161c669308989c78c70a9f363dd77ddbbe3478844",
+    "runs": [
+      {
+        "name": "repwide71262",
+        "split": "dev",
+        "n": 1024,
+        "method": "parts",
+        "wins": 1013,
+        "certificates": {
+          "all": "84355994b96a0c330c626a3381583d7b66a9caae6dec51f6ae09ab52258d2e04"
+        }
+      },
+      {
+        "name": "repdistant71262",
+        "split": "distantDev",
+        "n": 512,
+        "method": "parts",
+        "wins": 495,
+        "certificates": {
+          "all": "8eaee73e9621fc06356e5ad149da633f69790a287cae217ed580aefcd5b4d985"
+        }
+      }
+    ]
+  }
+}

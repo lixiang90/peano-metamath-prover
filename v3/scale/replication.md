@@ -40,3 +40,15 @@ python -m v3.scale.repeat $r scale verify --metamath $mm --report "$r/scale_repe
 python -m v3.scale.repeat "$r/ring" rewrites train
 python -m v3.scale.repeat "$r/ring" rewrites verify --metamath "$r/mm64" --wsl --report "$r/ring/repeated.json"
 ```
+
+### 算术末轮复跑结果
+
+[两组训练参数、损失与验证摘要](../rewrites/repeated.json) · [原权重的选型记录](../rewrites/selection.json)
+
+|种子|普通开发 1,024|长题开发 512|
+|---|---:|---:|
+|71252 原选定模型|1,017|495|
+|71261|1,017|494|
+|71262|1,013|495|
+
+两个新种子各跑满 20,000 次更新，固定取最后一步，每次从同一份 broadB 末轮出发。普通开发题成绩相差最多 4 题、长题相差最多 1 题。只检查了这一轮的优化稳定性。计时受本机同时运行的生成和验证进程影响。
