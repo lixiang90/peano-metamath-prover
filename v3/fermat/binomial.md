@@ -47,6 +47,10 @@ $$
 | [5](binomial5.json) | 30 | 30 → 3 | 35,589 |
 | [7](binomial7.json) | 42 | 42 → 6 | 64,986 |
 | [9](binomial9.json) | 30 | 30 → 5 → 5 → 5 | 238,291 |
+| [11](binomial11.json) | 66 | 66 → 6 | 300,780 |
+| [13](binomial13.json) | 2,730 | 2730 → 210 → 35 → 35 → 7 → 7 | 2,318,031 |
+
+十三次方时有 21 个一元边界定理和 6 层二元归纳。边界证明和最终证明的压缩正文合计 47,948,306 字节。连同公共库等内容，交给验证器的文件共 374,206,598 字节。第一次生成时递归导出超过了 Python 的调用栈限制。改用[显式栈](compressed.py)遍历证明图，复用了已写出的各段证明，并在这个 Python 进程中缓存不可变表达式的哈希值。随后重新推导了全部 21 份边界证明，每份文件的 SHA-256 都与首次生成时一致。最终组合文件由官方验证器从头检查。标准复现命令不依赖这个缓存。
 
 [生成程序](binomial.py)中的目标族、归纳程序、差分和规范化均由人工设计。第十轮神经模型的贡献限于选择[12 道预设局部等式](atoms.json)的改写路径，其中 5 道只需一步。每个实例将这些证明、归纳、边界定理和最终结论放进同一个文件，用官方 Metamath 验证全库。成功说明这类已验证的小步骤可以复用到较深的量词证明中，不能据此推断模型会独立提出这套归纳方案。
 
@@ -56,5 +60,6 @@ $$
 
 ```powershell
 python -m v3.fermat.binomial "$r/ring" "$r/demo_binomial5" 5 --metamath "$r/mm64" --wsl --out "$r/demo_binomial5.json"
-python -m pytest -q v3/fermat/test_binomial.py
+python -m v3.fermat.binomial "$r/ring" "$r/demo_binomial13" 13 --metamath "$r/mm64" --wsl --out "$r/demo_binomial13.json"
+python -m pytest -q v3/fermat/test_binomial.py v3/fermat/test_differences.py
 ```
