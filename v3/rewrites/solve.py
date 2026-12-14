@@ -25,6 +25,11 @@ from .terms import LAWS, SYMBOLS, Question, advance, pretty
 
 HERE = Path(__file__).parent
 LIMIT = 95
+PROFILES = {
+    "standard": ("frozen.json", "model", "parts", "moving", 64),
+    "long": ("extend_lock.json", "paired", "parts", "moving", 128),
+    "square": ("root_lock.json", "paired", "valueWhole", "similarFactor", 96),
+}
 
 
 def positive(n):
@@ -107,31 +112,81 @@ def trace(q, names, path):
     return rows
 
 
-def run(root, text, name, budget, device, exe, wsl):
-    import torch
-    from .network import load_policy
-    from .predict import Inference, solve
+def configuration(q, profile, budget):
+    from .witnesses import flat
 
-    if not re.fullmatch("[a-zA-Z0-9]{1,36}", name) or not 1 <= budget <= 4096:
-        raise ValueError(
-            "use a short alphanumeric run name and a budget from 1 to 4096"
-        )
-    q, names = parse_goal(text)
-    # The parts strategy can only use witnesses in the positive polynomial grammar.
+    if profile not in PROFILES:
+        raise ValueError("unknown solver profile")
+    manifest, role, neural, control, cap = PROFILES[profile]
+    if budget is not None:
+        if type(budget) is not int or not 1 <= budget <= 4096:
+            raise ValueError("use a budget from 1 to 4096")
+        cap = budget
+    if profile == "long" and q.kind != "equal":
+        raise ValueError("use the long profile only for equations")
     try:
-        witness(q)
+        terms = witness(q)
+        if profile == "square" and (
+            q.kind != "square" or not flat(q) or not 1 <= len(terms) <= 3
+        ):
+            raise ValueError("use a distributed square with up to three root terms")
     except (ValueError, OverflowError) as e:
         raise ValueError(f"outside this polynomial search domain ({e})") from None
+    lock = read(HERE / manifest)
+    if profile != "standard":
+        spec = lock["spec"]
+        if (
+            spec["policy_model"] != role
+            or spec["panels"]["primary"]["policy"] != neural
+        ):
+            raise ValueError("profile does not match the locked experiment")
+    return lock, role, neural, control, cap
+
+
+def solve_one(q, method, control, budget, model):
+    if q.done(q.start):
+        return {
+            "id": q.key(),
+            "results": {
+                k: dict(path=[], expanded=0, edges=0) for k in (method, control)
+            },
+        }, 0
+    ranking = 0
+    if method == "valueWhole":
+        from .blocks import solve
+        from .critic import value
+
+        before = model.nodes
+        choice = value([q], model)
+        ranking = model.nodes - before
+        (answer,) = solve([q], budget, model, selection=choice.__getitem__)
+        row = {"id": q.key(), "results": {method: answer}}
+    else:
+        from .predict import solve as predict
+
+        row = predict([q], [method], budget, model)[0]
+    row["results"][control] = search(q, control, budget, LIMIT)
+    return row, ranking
+
+
+def run(root, text, name, budget, device, exe, wsl, profile="standard"):
+    import torch
+    from .network import load_policy
+    from .predict import Inference
+
+    if not re.fullmatch("[a-zA-Z0-9]{1,36}", name):
+        raise ValueError("use a short alphanumeric run name")
+    q, names = parse_goal(text)
+    lock, role, method, control, budget = configuration(q, profile, budget)
     key = "demo_" + name
     folder = root / "runs" / key
     panel = root / "data" / (key + ".public.jsonl")
     manifest = root / "data" / (key + ".json")
     if folder.exists() or panel.exists() or manifest.exists():
         raise FileExistsError("choose a new run name")
-    lock = read(HERE / "frozen.json")
-    w = root / "models" / (lock["spec"]["weights"]["model"] + ".pt")
-    if checksum(w) != lock["weights"]["model"]["sha256"]:
-        raise ValueError("expected the sealed selfTree checkpoint")
+    w = root / "models" / (lock["spec"]["weights"][role] + ".pt")
+    if checksum(w) != lock["weights"][role]["sha256"]:
+        raise ValueError(f"expected the sealed {profile} checkpoint")
     if checksum(exe) != lock["verifier"]:
         raise ValueError("use the verifier recorded for the PA+ library")
     if checksum(root / "library.mm") != lock["library"]:
@@ -141,16 +196,7 @@ def run(root, text, name, budget, device, exe, wsl):
     torch.set_num_threads(2)
     device = torch.device(device)
     model = Inference(load_policy(w, device), device)
-    if q.done(q.start):
-        row = {
-            "id": q.key(),
-            "results": {
-                k: dict(path=[], expanded=0, edges=0) for k in ["parts", "moving"]
-            },
-        }
-    else:
-        row = solve([q], ["parts"], budget, model)[0]
-        row["results"]["moving"] = search(q, "moving", budget, LIMIT)
+    row, ranking = solve_one(q, method, control, budget, model)
     folder.mkdir(parents=True, exist_ok=False)
     panel.parent.mkdir(parents=True, exist_ok=True)
     write(panel, [public(q)])
@@ -161,7 +207,9 @@ def run(root, text, name, budget, device, exe, wsl):
         dict(
             split=key,
             budget=budget,
-            methods=["parts", "moving"],
+            methods=[method, control],
+            profile=profile,
+            ranking_rows=ranking,
             limit=LIMIT,
             weights=checksum(w),
             public=checksum(panel),
@@ -174,6 +222,9 @@ def run(root, text, name, budget, device, exe, wsl):
     (verified,) = approved(folder)
     out = dict(
         question=text,
+        profile=profile,
+        ranking_rows=ranking,
+        network_rows=model.nodes,
         variables=names,
         assertion=str(goal(q)),
         budget=budget,
@@ -202,10 +253,11 @@ if __name__ == "__main__":
     p.add_argument("goal")
     p.add_argument("--metamath", required=True, type=Path)
     p.add_argument("--wsl", action="store_true")
-    p.add_argument("--budget", type=int, default=64)
+    p.add_argument("--budget", type=int, help="override the profile expansion limit")
+    p.add_argument("--profile", choices=PROFILES, default="standard")
     p.add_argument("--device", choices=("cpu", "cuda"), default="cuda")
     a = p.parse_args()
     try:
-        run(a.root, a.goal, a.name, a.budget, a.device, a.metamath, a.wsl)
+        run(a.root, a.goal, a.name, a.budget, a.device, a.metamath, a.wsl, a.profile)
     except (ValueError, FileExistsError, FileNotFoundError) as e:
         p.error(str(e))

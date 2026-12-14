@@ -24,6 +24,7 @@ LOCKS = (
     "rewrites/root_lock",
     "rewrites/longer_lock",
     "rewrites/extend_lock",
+    "rewrites/effort_lock",
 )
 BLOCK = 2**20
 
@@ -81,7 +82,8 @@ def database(files, folder, case=False):
 
 def evidence(root, base, lock, files):
     for split, rec in lock["inputs"].items():
-        if "references" in rec:
+        # The higher-budget rerun uses the identical extendedTest reference.
+        if "references" in rec and lock["spec"]["prefix"] != "effort":
             add_checked(files, base / "data" / (split + ".jsonl"), rec["references"])
     if base == root:
         audit = root / "overlapInstances.json"
@@ -115,7 +117,7 @@ def evidence(root, base, lock, files):
 def collect(root, kind, locks):
     files = {}
     if kind == "examples":
-        for run in ("demo_infix", "demo_replay55"):
+        for run in ("demo_infix", "demo_replay55", "demo_long124", "demo_root82"):
             folder = root / "ring" / "runs" / run
             if (folder / "explanation.json").exists():
                 database(files, folder)

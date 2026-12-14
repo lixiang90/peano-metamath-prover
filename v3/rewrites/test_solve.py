@@ -65,3 +65,51 @@ def test_round_trip_published_problem():
     assert public(q) == raw
     steps = trace(q, names, ex["path"])
     assert len(steps) == 56 and steps[-1]["term"] == pretty(raw["target"])
+
+
+@pytest.mark.parametrize(
+    "profile,artifact,expected,control,cap",
+    [
+        ("long", "extend_exhibit", "farPair/last", "moving", 128),
+        ("square", "root_exhibit", "factorPaired/last", "similarFactor", 96),
+    ],
+)
+def test_replay_locked_profiles(profile, artifact, expected, control, cap):
+    from v3.rewrites.solve import configuration
+
+    (case,) = read(Path(__file__).with_name(artifact + ".json"))["theorems"].values()
+    raw = case["public"]
+    start = pretty(raw["start"])
+    text = (
+        f"square({start})"
+        if profile == "square"
+        else start + "=" + pretty(raw["target"])
+    )
+    q, names = parse_goal(text)
+    lock, role, method, baseline, budget = configuration(q, profile, None)
+    assert public(q) == raw
+    assert lock["spec"]["weights"][role] == expected
+    assert case["policy"] == f"{role}.{method}"
+    assert baseline == control and budget == case["cap"] == cap
+    assert len(trace(q, names, case["path"])) == len(case["path"]) + 1
+    assert configuration(q, profile, 7)[-1] == 7
+
+
+def test_check_solver_profile():
+    from v3.rewrites.solve import configuration, solve_one
+
+    q = parse_goal("a=a")[0]
+    assert configuration(q, "standard", None)[1:] == ("model", "parts", "moving", 64)
+    answers, ranked = solve_one(q, "parts", "moving", 64, None)
+    assert not ranked and answers["results"]["parts"]["path"] == []
+    for problem, profile, cap in [
+        ("a=a", "missing", None),
+        ("a=a", "square", None),
+        ("square((a+b)^2)", "square", None),
+        ("even(a+a)", "long", None),
+        ("a=a", "long", 0),
+        ("a=a", "standard", 4097),
+        ("a=b", "long", None),
+    ]:
+        with pytest.raises(ValueError):
+            configuration(parse_goal(problem)[0], profile, cap)
