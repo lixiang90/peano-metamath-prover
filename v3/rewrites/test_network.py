@@ -48,7 +48,9 @@ def test_shared_meeting_budget():
     q = Question("equal", "*a+bc", "+*ba*ac")
     oracle = Inference(Policy(Config(32, 4, 2, 0)), "cpu")
     for budget in (1, 2):
-        rows = solve([q], ["meet", "bridge", "cross"], budget, oracle)
+        rows = solve(
+            [q], ["meet", "bridge", "cross", "chase", "balance"], budget, oracle
+        )
         for v in rows[0]["results"].values():
             assert v["expanded"] == budget
             assert v["reverse"] == budget - 1
@@ -79,3 +81,18 @@ def test_child_edges_stay_in_their_term_and_preserve_warm_start():
     (v.sum() + p.max()).backward()
     for block in b.operands:
         assert block.mix[-1].weight.grad.abs().sum() > 0
+
+
+def test_inner_witness_uses_absolute_addresses():
+    from v3.rewrites.subgoal import focus
+    from v3.rewrites.terms import Question, advance
+
+    for q, t, u, c in (
+        (Question("divides", "**bac", "*ab"), "*ba", "*ab", 11),
+        (Question("square", "**ab*ba"), "*ab", "*ba", 11),
+        (Question("equal", "+a*cb", "+a*bc"), "*cb", "*bc", 21),
+    ):
+        sub, offset = focus(q, q.start, "all")
+        assert sub == Question("equal", t, u)
+        assert q.done(advance(q.start, c))
+        assert sub.done(advance(t, c - 10 * offset))

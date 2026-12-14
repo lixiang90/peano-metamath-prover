@@ -1,5 +1,7 @@
 # 无开放前提的 PA+ 算术题
 
+[第六轮与子树表示](tree.md) · [双向搜索与局部目标](chase.md)
+
 [按需展开与六份长证明](cut.md) · [两条路径独立改写的挑战](distant.md)
 
 [第五轮与双向搜索](dense.md) · [选择证明方法](routing.md) · [人工例题](examples.md)

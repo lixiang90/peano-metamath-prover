@@ -17,6 +17,7 @@ from .features import encode, FEATURES
 from .generate import load, question
 from .hand import distance
 from .network import load_policy
+from .subgoal import focus
 from .terms import Question, inverse, moves
 
 
@@ -32,6 +33,8 @@ class Strategy:
     cost: float = 0.0
     relative: float = 0.0
     reverse_every: int = 0
+    interaction: str = ""
+    scope: str = ""
 
 
 METHODS = {
@@ -69,6 +72,12 @@ for _name, _strategy, _period in (
     ("meetDeep", "deeper", 2),
 ):
     METHODS[_name] = replace(METHODS[_strategy], reverse_every=_period)
+
+for _key in ("chase", "balance", "larger", "orient", "shrink"):
+    METHODS[_key] = replace(METHODS["first"], reverse_every=2, interaction=_key)
+
+METHODS["witness"] = replace(METHODS["balance"], scope="witness")
+METHODS["parts"] = replace(METHODS["balance"], scope="all")
 
 
 class Frontier:
@@ -163,6 +172,7 @@ class Meeting:
         )
         self.routes = [{q.start: ()}, {end: ()}]
         self.period = config.reverse_every
+        self.interaction = config.interaction
         self.budget = budget
         self.path = None
 
@@ -180,10 +190,27 @@ class Meeting:
 
     def direction(self):
         i = int((self.expanded + 1) % self.period == 0)
+        if self.interaction == "orient":
+            i = int(len(self.sides[0].q.target) > len(self.sides[0].q.start))
+        elif self.interaction in ("balance", "larger", "shrink") and all(
+            f.live for f in self.sides
+        ):
+            lhs, rhs = (len(f.query()[1]) for f in self.sides)
+            if abs(lhs - rhs) > (0 if self.interaction == "larger" else 6):
+                i = int(lhs < rhs)
         return i if self.sides[i].live else 1 - i
 
     def query(self):
-        return self.sides[self.direction()].query()
+        i = self.direction()
+        q, t = self.sides[i].query()
+        # Expose only the currently preferred *public* expression on the
+        # other side. No other side's path or reference proof is available.
+        if (
+            self.interaction in ("chase", "balance", "larger")
+            and self.sides[1 - i].live
+        ):
+            q = Question("equal", t, self.sides[1 - i].query()[1])
+        return q, t
 
     def expand(self, options, logp, remaining):
         if not self.live:
@@ -221,6 +248,8 @@ class Meeting:
 
 
 def frontier(q, config, budget, limit):
+    if config.interaction and q.kind != "equal":
+        return Frontier(q, config, budget)
     if config.reverse_every:
         end = target(q)
         if len(end) <= limit:
@@ -263,16 +292,45 @@ def solve(batch, methods, budget, model, limit=95, max_batch=512):
     while True:
         active = {}
         for group in work:
-            for f in group.values():
+            for name, f in group.items():
                 if f.live:
-                    active.setdefault(f.query(), []).append(f)
+                    q, t = f.query()
+                    region = focus(q, t, METHODS[name].scope)
+                    active.setdefault((q, t, region), []).append(f)
         if not active:
             break
         keys = list(active)
         for start in range(0, len(active), max_batch):
             chunk = keys[start : start + max_batch]
-            options = [list(moves(t, limit)) for _, t in chunk]
-            scores, values = model.evaluate(chunk, options)
+            queries, options, local = [], [], []
+            for q, t, region in chunk:
+                available = list(moves(t, limit))
+                if region:
+                    sub, offset = region
+                    # Keep the original size limit and absolute action codes.
+                    # A full closing move, if available, is still tried first.
+                    choices = [
+                        (code, z)
+                        for code, z in available
+                        if offset <= code // 10 < offset + len(sub.start)
+                    ]
+                    if choices and not any(q.done(z) for _, z in available):
+                        # The closing test scanned excluded neighbors as well.
+                        for search in active[(q, t, region)]:
+                            side = (
+                                search.sides[search.direction()]
+                                if isinstance(search, Meeting)
+                                else search
+                            )
+                            side.edges += len(available) - len(choices)
+                        queries.append((sub, sub.start))
+                        local.append([(code - 10 * offset, z) for code, z in choices])
+                        options.append(choices)
+                        continue
+                queries.append((q, t))
+                local.append(available)
+                options.append(available)
+            scores, values = model.evaluate(queries, local)
             for key, neighbors, logp, v in zip(
                 chunk, options, scores, values, strict=True
             ):

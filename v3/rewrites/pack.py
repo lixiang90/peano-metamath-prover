@@ -13,7 +13,7 @@ from v3.reuse.assets import checksum, write
 
 from .features import FEATURES, encode
 from .generate import load, partition, question
-from .terms import advance, group
+from .terms import Question, advance, group, inverse
 
 
 def teach(q, path):
@@ -39,8 +39,50 @@ def teach(q, path):
     return best, origin
 
 
+def trajectory(q, path, paired):
+    """Generate one label per move, using moving endpoints for equations."""
+    t = q.start
+    if not paired or q.kind != "equal":
+        for action in path:
+            if q.done(t):
+                raise ValueError("path continues beyond a terminal state")
+            yield q, t, action, False
+            t = advance(t, action)
+        if not q.done(t):
+            raise ValueError("failed replay")
+        return
+    states = [t]
+    for code in path:
+        t = advance(t, code)
+        states.append(t)
+    if not q.done(t) or len(set(states)) != len(states):
+        raise ValueError("expected a simple equality path")
+    i, j = 0, len(path)
+    for step in range(len(path)):
+        left, right = states[i], states[j]
+        backward = (
+            bool(step % 2)
+            if abs(len(left) - len(right)) <= 6
+            else len(left) < len(right)
+        )
+        if backward:
+            j -= 1
+            code = inverse(path[j])
+            if advance(right, code) != states[j]:
+                raise ValueError("invalid reversed move")
+            yield Question("equal", right, left), right, code, True
+        else:
+            yield Question("equal", left, right), left, path[i], False
+            i += 1
+    if i != j:
+        raise ValueError("endpoints failed to meet")
+
+
 def block(job):
-    prefix, index, rows, split, improve = job
+    prefix, index, rows, split, improve, *options = job
+    paired = options[0] if options else False
+    if paired and split != "train":
+        raise ValueError("paired training requires training trajectories")
     outfile = prefix / f"{index:04d}.npz"
     stats = Counter()
     data = defaultdict(bytearray)
@@ -58,11 +100,10 @@ def block(job):
         stats["initial_length"] += len(original)
         if improve:
             demos.append({"id": r["id"], "path": path})
-        t = q.start
-        for i, code in enumerate(path):
-            if q.done(t):
-                raise ValueError("path continues beyond a terminal state")
-            features = encode(q, t)
+        for i, (view, t, code, backward) in enumerate(trajectory(q, path, paired)):
+            if paired and q.kind == "equal":
+                stats["reverse" if backward else "forward"] += 1
+            features = encode(view, t)
             node, law = divmod(code, 10)
             a = FEATURES * (node + 1) + 6
             if not (features[a] + 256 * features[a + 1]) & (1 << law):
@@ -71,9 +112,6 @@ def block(job):
             data[bucket].extend(features)
             data[bucket].extend(bytes(bucket * FEATURES - len(features)))
             labels[bucket].append((code, len(path) - i))
-            t = advance(t, code)
-        if not q.done(t):
-            raise ValueError("failed replay")
     arrays = {}
     for n, raw in data.items():
         arrays[f"x{n}"] = np.frombuffer(raw, np.uint8).reshape(-1, n, FEATURES)
@@ -87,11 +125,11 @@ def block(job):
     return out
 
 
-def pack(root, split, name, workers, improve=False):
+def pack(root, split, name, workers, improve=False, paired=False):
     folder = root / "data"
     meta = read(folder / f"{split}.json")
     mode = meta["split"]
-    if mode not in ("train", "dev") or (improve and mode != "train"):
+    if mode not in ("train", "dev") or ((improve or paired) and mode != "train"):
         raise ValueError("only training trajectories may be improved")
     rows = load(folder, split)
     out = root / "packs" / name
@@ -100,7 +138,7 @@ def pack(root, split, name, workers, improve=False):
         raise ValueError("choose an empty destination for this pack")
     batch = 2048
     jobs = (
-        (out, i // batch, rows[i : i + batch], mode, improve)
+        (out, i // batch, rows[i : i + batch], mode, improve, paired)
         for i in range(0, len(rows), batch)
     )
     summaries = []
@@ -119,6 +157,7 @@ def pack(root, split, name, workers, improve=False):
             "sha256": meta["sha256"],
             "split": mode,
             "improve": improve,
+            **({"paired": True} if paired else {}),
             "n": len(rows),
             "stats": total,
             "chunks": summaries,
@@ -158,5 +197,6 @@ if __name__ == "__main__":
     p.add_argument("name")
     p.add_argument("--workers", type=int, default=6)
     p.add_argument("--improve", action="store_true")
+    p.add_argument("--paired", action="store_true")
     a = p.parse_args()
-    pack(a.root, a.source, a.name, a.workers, a.improve)
+    pack(a.root, a.source, a.name, a.workers, a.improve, a.paired)

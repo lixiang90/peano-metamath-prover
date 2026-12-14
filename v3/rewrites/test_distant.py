@@ -12,6 +12,7 @@ from v3.rewrites.cut import ORDERS, solve
 from v3.rewrites.distant import PANELS, sample
 from v3.rewrites.examples import exercises
 from v3.rewrites.generate import partition, public, question
+from v3.rewrites.pack import trajectory
 from v3.rewrites.terms import KINDS, Question, group
 
 
@@ -48,6 +49,20 @@ def test_large_identities_do_not_require_complete_expansion():
         assert 2 * sum(map(len, expanded(q.start))) - 1 > 95
         short = solve(q, len(path) - 1, 95, method)
         assert short["path"] is None and short["expanded"] <= len(path) - 1
+
+
+def test_dynamic_targets_and_both_directions():
+    q = Question("equal", "*a+bc", "+*ba*ac")
+    path = [6, 11]
+    points = list(trajectory(q, path, True))
+    assert [(v.target, t, a, rev) for v, t, a, rev in points] == [
+        ("+*ba*ac", "*a+bc", 6, False),
+        ("+*ab*ac", "+*ba*ac", 11, True),
+    ]
+    assert list(trajectory(q, path, False)) == [
+        (q, q.start, 6, False),
+        (q, "+*ab*ac", 11, False),
+    ]
 
 
 def test_compile_unique_within_a_question():

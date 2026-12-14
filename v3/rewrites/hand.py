@@ -107,7 +107,7 @@ def mismatch(a, b):
     )
 
 
-def bidirectional(q, budget, limit):
+def bidirectional(q, budget, limit, moving=False):
     """Meet a rendered goal in the middle. Count expansions on both sides."""
     start, end = q.start, target(q)
     if len(end) > limit:
@@ -117,6 +117,11 @@ def bidirectional(q, budget, limit):
     steps = edges = 0
     while steps < budget and all(queues):
         i = steps % 2
+        if moving:
+            a, b = (len(h[0][-1]) for h in queues)
+            if abs(a - b) > 6:
+                i = int(a < b)
+        destination = queues[1 - i][0][-1] if moving else start if i else end
         _, _, t = heappop(queues[i])
         steps += 1
         path = routes[i][t]
@@ -132,7 +137,7 @@ def bidirectional(q, budget, limit):
                 left, right = (side[y] for side in routes)
                 found = [*left, *map(inverse, reversed(right))]
                 return {"path": found, "expanded": steps, "edges": edges}
-            h = alignment(y, start if i else end)
+            h = alignment(y, destination)
             heappush(queues[i], (h + 0.17 * len(new), edges, y))
     return {"path": None, "expanded": steps, "edges": edges}
 
@@ -146,6 +151,10 @@ def prefer_regroup(q, budget, limit=95):
 
 
 def search(q, method, budget, limit):
+    if method == "moving":
+        if q.kind == "equal":
+            return bidirectional(q, budget, limit, moving=True)
+        method = "peel"
     if method in ORDERS:
         return cut(q, budget, limit, method)
     if method == "abstract":
@@ -236,6 +245,7 @@ if __name__ == "__main__":
         "canonical",
         "context",
         "two",
+        "moving",
         "blend",
         "counts",
         "regroup",
