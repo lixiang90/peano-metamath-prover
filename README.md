@@ -177,7 +177,9 @@ auxiliary claims help a bounded solver. With 19,200 generation attempts per stra
 from previous proofs yielded 144 new training examples, compared with 49 for the baseline.
 Requiring distinct conclusions, both proof tree shapes, axiom sets, auxiliary formulas and
 solver paths left 54 and 33 examples, respectively.
-The effect on model training remains untested.
+In a [fixed-budget training comparison](v3/creation/README.md) on 512 fresh problems, the
+feedback group solved 59 on average. Direct search solved 65 and a heuristic that tried
+copying a visible subformula after an initial search solved 97.
 [Generation study](v3/growth/README.md) · [Sample counts](v3/growth/sample_summary.json) ·
 [Earlier policy experiments](v3/rounds/README.md) · [Initial benchmark](v3/results.json)
 

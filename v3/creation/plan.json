@@ -1,0 +1,22 @@
+{
+  "data": ["original", "feedback", "diverse", "legacy"],
+  "seeds": [18013, 18041, 18047, 18059, 18061],
+  "encoder": "f36a0b7a28593f811bac570659588f6605b6dfa088e5811f757795ae9c59009b",
+  "updates": 256,
+  "batch": 16,
+  "state_width": 96,
+  "formula_width": 64,
+  "lr": 0.0016,
+  "lr_min": 0.00015,
+  "decoder_beams": 8,
+  "decoder_limit": 32,
+  "predictions": 4,
+  "eval_graph_seeds": [17011, 17021, 17027, 17029, 17033, 17041, 17047, 17053, 17077, 17093, 17107, 17117, 17123, 17137, 17159, 17167],
+  "sampling_seed": 20261214,
+  "main_per_library": 256,
+  "primary_budget": [24, 16000],
+  "primary_first": [16, 10000],
+  "secondary_budget": [48, 32000],
+  "secondary_first": [24, 16000],
+  "challenge_budget": [24, 16000]
+}

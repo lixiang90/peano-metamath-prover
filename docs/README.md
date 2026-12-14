@@ -45,6 +45,7 @@
 ## 结果、路线与设计提案
 
 - [v3 总览与运行方法](../v3/README.md)汇总 PA+ 与 Metamath 的证明实验，另有独立的 Lean 示例。[初始对照与证书指纹](../v3/results.json)
+- [辅助命题生成模型的训练对照](../v3/creation/README.md)在固定架构和更新步数下比较原始、价值反馈和多样化数据。[逐题结果](../v3/creation/results/ledger.jsonl)
 - 随机证明图如何生长可依次阅读[通用合一算法](../v3/generic/README.md)、[多前提规则提取](../v3/extraction/README.md)、[控制开放前提](../v3/bridges/README.md)和[辅助命题价值反馈](../v3/growth/README.md)。[最新样本统计](../v3/growth/sample_summary.json)
 - 模型与求解器的分工见[启发式能力边界](../v3/boundary/README.md)和[多步推理](../v3/depth/README.md)。[引理复用](../v3/reuse/README.md) · [训练管线](../v3/pipeline/README.md) · [模型与跨轮实验](../v3/rounds/README.md)
 - [v2.1 ATP 与冻结模型诊断](v21-atp-evaluation.md)：受限片段的证书通路、
