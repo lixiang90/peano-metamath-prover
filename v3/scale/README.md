@@ -1,5 +1,7 @@
 # 用完整随机证明树训练 PA+ 证明器
 
+[正式独立测试结果](results.md) · [辅助命题与训练证明重叠情况](intermediates.md) · [算术长证明的配对消融](../rewrites/practice.md)
+
 [第十五轮和独立测试配置](all_data.md) · [配对实验结果](replication.md) · [无前提算术的独立结果](../rewrites/results.md)
 
 [配对训练和重复实验的约定](replication.md)
