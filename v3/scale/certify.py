@@ -42,7 +42,19 @@ def questions(root, split):
     return rows
 
 
-def check(rows, assertions, caps):
+def exact_statement(assertion, observation):
+    """Use the actual public tokens as well as the order-invariant exclusion key."""
+    return (
+        assertion.expression == ("|-", *observation["goal"].split())
+        and [h.expression for h in assertion.essential]
+        == [("|-", *formula.split()) for formula in observation["premises"]]
+        and assertion.variable_types == observation["variable_types"]
+        and {tuple(sorted(p)) for p in assertion.disjoints}
+        == {tuple(sorted(p)) for p in observation["disjoints"]}
+    )
+
+
+def check(rows, assertions, caps, observations=None):
     def claim(k):
         return assertions["reuse_" + k]
 
@@ -60,9 +72,15 @@ def check(rows, assertions, caps):
                 claim(proof).kind != "$p" or public_key(claim(proof)) != r["id"]
             ):
                 raise ValueError("wrong theorem was certified")
+            if (
+                proof
+                and observations is not None
+                and not exact_statement(claim(proof), observations[r["id"]])
+            ):
+                raise ValueError("literal public statement changed")
 
 
-def publish(folder, cert, rows, caps, exe):
+def publish(folder, cert, rows, caps, exe, observations=None):
     folder.mkdir(exist_ok=True, parents=True)
     text = "\n".join(
         [
@@ -75,7 +93,7 @@ def publish(folder, cert, rows, caps, exe):
     path = folder / "proofs.mm"
     path.write_text(text, encoding="utf-8", newline="\n")
     db = TokenDatabase.from_file(path)
-    check(rows, db.assertions, caps)
+    check(rows, db.assertions, caps, observations)
     approval = verify(path, exe)
     out = folder / "outcomes.jsonl"
     write(out, rows)
@@ -92,10 +110,11 @@ def publish(folder, cert, rows, caps, exe):
     return summary
 
 
-def approved(folder, include_proofs=False):
+def approved(folder, include_proofs=False, observations=None):
     log = read(folder / "verified.json")
     status = log["verification"]
-    assert status["logs"][-1][2]
+    if not status["logs"] or not status["logs"][-1][2]:
+        raise ValueError("proof rejection or missing verification log")
     path = folder / "outcomes.jsonl"
     if (
         checksum(path) != log["outcomes"]
@@ -104,9 +123,12 @@ def approved(folder, include_proofs=False):
     ):
         raise ValueError("changed certified data")
     rows = records(path)
-    if include_proofs:
+    if include_proofs or observations is not None:
         check(
-            rows, TokenDatabase.from_file(folder / "proofs.mm").assertions, log["caps"]
+            rows,
+            TokenDatabase.from_file(folder / "proofs.mm").assertions,
+            log["caps"],
+            observations,
         )
     if (
         len(rows) != log["questions"]
@@ -157,7 +179,14 @@ def certify(root, name, exe):
                     dummy=len(target.variable_types) - len(p.public),
                 )
             rows.append(row)
-        publish(folder / family, cert, rows, plan["caps"], exe)
+        publish(
+            folder / family,
+            cert,
+            rows,
+            plan["caps"],
+            exe,
+            {q["id"]: q["observation"] for q in queries},
+        )
 
 
 if __name__ == "__main__":

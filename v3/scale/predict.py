@@ -13,6 +13,7 @@ from .calculus import Problem, Library
 from .certify import questions
 from .data import PLAN
 from .search import Frontier, STRATEGIES
+from .filter import prepare, restore
 
 
 class Neural:
@@ -74,8 +75,15 @@ def make_problems(root, items, major=False):
     return problems
 
 
-def solve(items, problems, methods, caps, net):
+def solve(items, problems, methods, caps, net, probes=None):
     states = [{k: Frontier(p, methods[k], caps[k]) for k in methods} for p in problems]
+    if probes:
+        for group, costs in zip(states, probes, strict=True):
+            for f in group.values():
+                f.checks = costs["checks"]
+                f.instances = costs["instances"]
+                if f.work > f.cap[1]:
+                    raise ValueError("premise probes exceeded budget")
     if net:
         net.prepare(items)
     while True:
@@ -115,16 +123,30 @@ def run(a):
     caps = {k: cap for k in methods}
     out = root / "runs" / a.name
     model = Neural(root, a.weights, a.device) if a.weights else None
+    started = perf_counter()
     problems = make_problems(root, items, bool(model and model.net.config.major))
+    probes = None
+    if a.strip:
+        if not model:
+            raise ValueError("filtering only applies to the neural observation")
+        full, small, orders, probes = zip(
+            *(prepare(q, p) for q, p in zip(items, problems, strict=True))
+        )
+        problems = make_problems(root, full, model.net.config.major)
+        items = small
     if (out / "plan.json").exists():
         raise ValueError("do not overwrite a sealed prediction")
     out.mkdir(parents=True, exist_ok=True)
-    started = perf_counter()
     rows = []
     for i in range(0, len(items), a.batch):
         rows.extend(
             solve(
-                items[i : i + a.batch], problems[i : i + a.batch], methods, caps, model
+                items[i : i + a.batch],
+                problems[i : i + a.batch],
+                methods,
+                caps,
+                model,
+                probes[i : i + a.batch] if probes else None,
             )
         )
         print(
@@ -134,6 +156,9 @@ def run(a):
             round(perf_counter() - started, 2),
             flush=True,
         )
+    if a.strip:
+        for q, row, order in zip(items, rows, orders, strict=True):
+            restore(row, order, len(order) - len(q["observation"]["premises"]))
     elapsed = perf_counter() - started
     write(out / "predictions.jsonl", rows)
     save(
@@ -143,6 +168,7 @@ def run(a):
             "caps": caps,
             "strategies": {k: asdict(c) for k, c in methods.items()},
             "weights": checksum(a.weights) if a.weights else None,
+            "strip": a.strip,
             "batch": a.batch,
             "seconds": elapsed,
             "calls": model.calls if model else 0,
@@ -159,6 +185,7 @@ if __name__ == "__main__":
     p.add_argument("split")
     p.add_argument("name")
     p.add_argument("--weights", type=Path)
+    p.add_argument("--strip", action="store_true")
     p.add_argument("--device", default="cuda")
     p.add_argument("--batch", type=int, default=192)
     p.add_argument("--cap", nargs=2, type=int)

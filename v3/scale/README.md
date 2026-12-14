@@ -1,6 +1,6 @@
 # 用完整随机证明树训练 PA+ 证明器
 
-[第七轮混合训练和深度压力测试](joint.md) · [无开放前提的算术题](../rewrites/README.md)
+[第七轮混合训练和深度压力测试](joint.md) · [冗余条件实验](controls.md) · [无开放前提的算术题](../rewrites/README.md)
 
 [第三到六轮实验](transfer.md) · [更长的随机证明](compose.py) · [分支处理顺序](ordering.py) · [开发集数据](transfer.json)
 

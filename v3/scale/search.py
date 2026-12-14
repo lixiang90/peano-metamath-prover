@@ -14,6 +14,8 @@ class Strategy:
     pending: float = 0.0
     mask: float = 0.0
     length: float = 0.0
+    feasible: bool = False
+    commit_facts: bool = False
 
 
 STRATEGIES = {
@@ -24,6 +26,29 @@ STRATEGIES = {
     "depth": Strategy("neural", mask=0.5, length=0.8, action_cost=0.03),
     "narrow": Strategy("neural", width=4, mask=0.7, length=0.6, action_cost=0.08),
     "finish": Strategy("neural", width=8, mask=0.8, length=0.65, pending=0.25),
+    "feasible": Strategy(
+        "neural", width=8, mask=0.8, length=0.65, pending=0.25, feasible=True
+    ),
+    "tight": Strategy(
+        "neural",
+        width=5,
+        action_cost=0.035,
+        mask=0.85,
+        length=0.82,
+        pending=0.65,
+        feasible=True,
+        commit_facts=True,
+    ),
+    "guided": Strategy(
+        "neural",
+        width=8,
+        action_cost=0.04,
+        mask=0.75,
+        length=0.7,
+        pending=0.25,
+        feasible=True,
+        commit_facts=True,
+    ),
     "breadth": Strategy("neural", width=16, mask=0.2, length=0.6),
     "short": Strategy("short", width=16),
     "match": Strategy("match", width=16),
@@ -80,6 +105,14 @@ class Frontier:
 
     @property
     def live(self):
+        # Every pending leaf consumes at least one more expansion, even if
+        # it is a hypothesis. Discard a prefix once it cannot fit any more.
+        if self.config.feasible:
+            while (
+                self.queue
+                and self.expanded + len(self.queue[0][-1].goals) > self.cap[0]
+            ):
+                heappop(self.queue)
         return (
             bool(self.queue)
             and self.solution is None
@@ -107,6 +140,10 @@ class Frontier:
             raise ValueError("missing or extraneous policy")
         if not neural:
             ranking = ((label, 0.0) for label in (*self.p.hyp, *self.p.lib.labels))
+        elif c.commit_facts:
+            goal = resolve(state.goals[0], state.env)
+            if goal in self.p.fact_set:
+                ranking = [(self.p.hyp[self.p.facts.index(goal)], 0.0)]
         proposals = []
         try:
             for label, score in ranking:
@@ -120,7 +157,8 @@ class Frontier:
                         self.solution = child
                         return
                     continue
-                if len(child.path) + len(child.goals) > self.cap[0]:
+                used = self.expanded if c.feasible else len(child.path)
+                if used + len(child.goals) > self.cap[0]:
                     continue
                 if not neural:
                     score = -(

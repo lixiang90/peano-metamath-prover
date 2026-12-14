@@ -1,0 +1,801 @@
+{
+  "panels": {
+    "noiseDev": {
+      "base": "validation",
+      "n": 1024,
+      "public": "b142d4c3d51adc9f00a18099b5be5c81ac0443066840ea7bfd04cab489057180",
+      "verification": {
+        "pa": {
+          "sha256": "68c8045383bee8daa91b22a1adf449fb8bbc5ebc0c43753abd37b7dbdb3fbe9e",
+          "logs": [
+            [
+              "verification-0.log",
+              "7e17bd04b705681f09caf7b67a2b30ecf736dbf28290536a5e2243fefc887e67",
+              true
+            ]
+          ],
+          "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+        },
+        "k2": {
+          "sha256": "15b75f363903a572b254393d8e5fcc6d802c76bd0078a2166c666b0e7fe377f6",
+          "logs": [
+            [
+              "verification-0.log",
+              "57bb007d11ff6cf264be65452b911a0b51fced9ea17fe7394b13051a041b3e43",
+              true
+            ]
+          ],
+          "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+        }
+      },
+      "evidence": "b7a884a59bca133c3c1167ef040587a18499ecf8e9754eeff54dd669079588af",
+      "added": {
+        "2": 989,
+        "1": 27,
+        "0": 8
+      }
+    },
+    "sideDev": {
+      "base": "validation",
+      "n": 1024,
+      "public": "3a3ddb0dc8cadb12ddcc12fca45952f84417241494d0f29c4f1bdb93c8125669",
+      "verification": {
+        "pa": {
+          "sha256": "38c0f5d4b31e7dbdb82b4f1bd01255b4901bf25816ef8e01b98e2b8ce909c6a9",
+          "logs": [
+            [
+              "verification-0.log",
+              "7a65d7de8d57c736730f46e1962d5798126fb65d6c776d110f9960ccceee67e4",
+              true
+            ]
+          ],
+          "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+        },
+        "k2": {
+          "sha256": "b4341c2c28d5b6de22cbea88901314d9ac1ac006335c2a59eee9b97da8e92a2f",
+          "logs": [
+            [
+              "verification-0.log",
+              "90e5bd28c21dea9255fb355ea384dad0b8c63ae86e59384a8344db2b9cd10f73",
+              true
+            ]
+          ],
+          "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+        }
+      },
+      "evidence": "bd372b103db3a8021b75964a33693a01d82ffdfc893742f411303b7bc4f0cf34",
+      "added": {
+        "2": 837,
+        "0": 115,
+        "1": 72
+      },
+      "derived": true
+    }
+  },
+  "runs": {
+    "perm8a": {
+      "plan": {
+        "split": "shuffled",
+        "caps": {
+          "finish": [
+            24,
+            16000
+          ]
+        },
+        "strategies": {
+          "finish": {
+            "kind": "neural",
+            "width": 8,
+            "action_cost": 0.08,
+            "pending": 0.25,
+            "mask": 0.8,
+            "length": 0.65
+          }
+        },
+        "weights": "8077ead975ba76b78dc8344a90dab58e25bcfea59fd2a337b0e6858a622e65b0",
+        "batch": 192,
+        "seconds": 2.8361092999984976,
+        "calls": 131,
+        "prefixes": 9174,
+        "public": "0a08790541bddd5bf8ed6c89f47ff20c21840fc6232ea02d33f31962954249ca",
+        "predictions": "ae7b65dc42c093a3e13aebe767c33946bd44a69f8d9ab56390ac72f94f81fa48"
+      },
+      "results": {
+        "finish": {
+          "wins": 1015,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 406780,
+          "expanded": 9174
+        }
+      },
+      "certificates": {
+        "pa": {
+          "verification": {
+            "sha256": "ee6dc390bc7b6ec1744965801f0afed39eec5a0a345fb40af3d396c8eb9f5897",
+            "logs": [
+              [
+                "verification-0.log",
+                "4d8e2862628853ca6d57663e853d45aa22bda9102365c1b71da94b9eb11228c7",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 509,
+          "outcomes": "717fcde4f322297602659682ec0591153e525bc62cabe0c7776266e6536c8794",
+          "caps": {
+            "finish": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "finish": 509
+          }
+        },
+        "k2": {
+          "verification": {
+            "sha256": "bc597254863cdf12d6b526755d55ab40622d4cb803272c55549ea947829c2e75",
+            "logs": [
+              [
+                "verification-0.log",
+                "edb5dd479071720ea13c30253b5dd36fcf1eae709572cb63c7dee7519c91dda2",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 506,
+          "outcomes": "e65777dfd6becc1cf744302b901ee66770685dfe9441b90fcf95b479ee4f4a47",
+          "caps": {
+            "finish": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "finish": 506
+          }
+        }
+      }
+    },
+    "noise8a": {
+      "plan": {
+        "split": "noiseDev",
+        "caps": {
+          "finish": [
+            24,
+            16000
+          ],
+          "guided": [
+            24,
+            16000
+          ]
+        },
+        "strategies": {
+          "finish": {
+            "kind": "neural",
+            "width": 8,
+            "action_cost": 0.08,
+            "pending": 0.25,
+            "mask": 0.8,
+            "length": 0.65,
+            "feasible": false,
+            "commit_facts": false
+          },
+          "guided": {
+            "kind": "neural",
+            "width": 8,
+            "action_cost": 0.04,
+            "pending": 0.25,
+            "mask": 0.75,
+            "length": 0.7,
+            "feasible": true,
+            "commit_facts": true
+          }
+        },
+        "weights": "8077ead975ba76b78dc8344a90dab58e25bcfea59fd2a337b0e6858a622e65b0",
+        "batch": 192,
+        "seconds": 8.4321312999964,
+        "calls": 144,
+        "prefixes": 20661,
+        "public": "b142d4c3d51adc9f00a18099b5be5c81ac0443066840ea7bfd04cab489057180",
+        "predictions": "3257679d4880cc35c69f8b9c37bce6662895a24e53ed3995ec952c9bc5d3bf2f"
+      },
+      "results": {
+        "finish": {
+          "wins": 568,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 788135,
+          "expanded": 16737
+        },
+        "guided": {
+          "wins": 651,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 1063102,
+          "expanded": 16290
+        }
+      },
+      "certificates": {
+        "pa": {
+          "verification": {
+            "sha256": "7fc4ef2ae48d39995b01c74c6b72b7da52658e55310dfbee6e25eebddc7ce34f",
+            "logs": [
+              [
+                "verification-0.log",
+                "76b0f4c022906714cc2ffb70b427f853397b05c2f66965116841b5f79301cb41",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 332,
+          "outcomes": "0acc85a5c9692231d90e3b9a9b71f7e4af1ff1a0ba518ac0253b4c927e897e35",
+          "caps": {
+            "finish": [
+              24,
+              16000
+            ],
+            "guided": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "finish": 284,
+            "guided": 328
+          }
+        },
+        "k2": {
+          "verification": {
+            "sha256": "92176ccbae663322b51fd54e9b44a3e2471d0a7841a692f9ce963f0abce015df",
+            "logs": [
+              [
+                "verification-0.log",
+                "9e51621ba7718e285ac164316945307b27d983711f14471656cfae5c280d9b61",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 327,
+          "outcomes": "07c216e4701bf1e53f2a13c19981ec651ecadfe746076095eac73b9d9ee4a0e3",
+          "caps": {
+            "finish": [
+              24,
+              16000
+            ],
+            "guided": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "finish": 284,
+            "guided": 323
+          }
+        }
+      }
+    },
+    "side8a": {
+      "plan": {
+        "split": "sideDev",
+        "caps": {
+          "finish": [
+            24,
+            16000
+          ],
+          "guided": [
+            24,
+            16000
+          ]
+        },
+        "strategies": {
+          "finish": {
+            "kind": "neural",
+            "width": 8,
+            "action_cost": 0.08,
+            "pending": 0.25,
+            "mask": 0.8,
+            "length": 0.65,
+            "feasible": false,
+            "commit_facts": false
+          },
+          "guided": {
+            "kind": "neural",
+            "width": 8,
+            "action_cost": 0.04,
+            "pending": 0.25,
+            "mask": 0.75,
+            "length": 0.7,
+            "feasible": true,
+            "commit_facts": true
+          }
+        },
+        "weights": "8077ead975ba76b78dc8344a90dab58e25bcfea59fd2a337b0e6858a622e65b0",
+        "strip": false,
+        "batch": 192,
+        "seconds": 9.294008299999405,
+        "calls": 144,
+        "prefixes": 20982,
+        "public": "3a3ddb0dc8cadb12ddcc12fca45952f84417241494d0f29c4f1bdb93c8125669",
+        "predictions": "652024bc8d74650fc17862550c0de9abe6f4048ae8e08f8fd57d6afb12423726"
+      },
+      "results": {
+        "finish": {
+          "wins": 505,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 773841,
+          "expanded": 17187
+        },
+        "guided": {
+          "wins": 685,
+          "hidden": {
+            "0": 1024
+          },
+          "work": 1030359,
+          "expanded": 15712
+        }
+      },
+      "certificates": {
+        "pa": {
+          "verification": {
+            "sha256": "de548cb06a3a5b65dd6684c524252d336c6f33c74b81576973ee31ee761e4b5b",
+            "logs": [
+              [
+                "verification-0.log",
+                "b49150796333f4220221ac1e69ca52d5ecd1a6e304d324be28a6eebfaa462b5b",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 350,
+          "outcomes": "a2ff1e86fd62107477c55560f27504a49c3f717a1c7cffede1eeecce2dddc1af",
+          "caps": {
+            "finish": [
+              24,
+              16000
+            ],
+            "guided": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "finish": 252,
+            "guided": 342
+          }
+        },
+        "k2": {
+          "verification": {
+            "sha256": "bdf719d227a8422d4e20cce33a030bc32fb57e28ebbcedc8788a8ca0e6324fe2",
+            "logs": [
+              [
+                "verification-0.log",
+                "4bbd6172646da03c4ed5de0704d78e44a7b2fbbc63cd1336ed6db4d1d2787d86",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 350,
+          "outcomes": "6b42d9d55b47f20d2d9ce3e049b1534995c533eae21b20aa88812d34055e1139",
+          "caps": {
+            "finish": [
+              24,
+              16000
+            ],
+            "guided": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "finish": 253,
+            "guided": 343
+          }
+        }
+      }
+    },
+    "strip8a": {
+      "plan": {
+        "split": "shuffled",
+        "caps": {
+          "finish": [
+            24,
+            16000
+          ],
+          "guided": [
+            24,
+            16000
+          ]
+        },
+        "strategies": {
+          "finish": {
+            "kind": "neural",
+            "width": 8,
+            "action_cost": 0.08,
+            "pending": 0.25,
+            "mask": 0.8,
+            "length": 0.65,
+            "feasible": false,
+            "commit_facts": false
+          },
+          "guided": {
+            "kind": "neural",
+            "width": 8,
+            "action_cost": 0.04,
+            "pending": 0.25,
+            "mask": 0.75,
+            "length": 0.7,
+            "feasible": true,
+            "commit_facts": true
+          }
+        },
+        "weights": "8077ead975ba76b78dc8344a90dab58e25bcfea59fd2a337b0e6858a622e65b0",
+        "strip": true,
+        "batch": 192,
+        "seconds": 5.23647560000245,
+        "calls": 137,
+        "prefixes": 9282,
+        "public": "0a08790541bddd5bf8ed6c89f47ff20c21840fc6232ea02d33f31962954249ca",
+        "predictions": "5f394993cfd565cf7f13352b92f34d69a2c5c04c90d1cc7ee0125954764089a9"
+      },
+      "results": {
+        "finish": {
+          "wins": 1014,
+          "hidden": {
+            "0": 1021,
+            "1": 3
+          },
+          "work": 439732,
+          "expanded": 9184
+        },
+        "guided": {
+          "wins": 1014,
+          "hidden": {
+            "0": 1021,
+            "1": 3
+          },
+          "work": 404056,
+          "expanded": 9164
+        }
+      },
+      "certificates": {
+        "pa": {
+          "verification": {
+            "sha256": "5159282949a33b035e34524334f1cbc216a1f4f7895470b6ceaecbffbd8cf18c",
+            "logs": [
+              [
+                "verification-0.log",
+                "5519f15387baacc6d5805544ca2ed60da884b351567334550f7d04648ff7563c",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 511,
+          "outcomes": "767443b3d8888ab36bc88a0c65b66bd2fa70e983b30a3566b949169ec8058f5a",
+          "caps": {
+            "finish": [
+              24,
+              16000
+            ],
+            "guided": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "finish": 509,
+            "guided": 510
+          }
+        },
+        "k2": {
+          "verification": {
+            "sha256": "086a7c5d3f2f96fa7ea048eb443c16819254d841f7ebe58a5a174905e2d62707",
+            "logs": [
+              [
+                "verification-0.log",
+                "c6a294e812ad16c850cf99e70fe35b5f022f8d5924982cc1619e7efc9b1c5703",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 506,
+          "outcomes": "412c0640e1c8f9e971db9ded3ccc510a5bbce2df0873fe69d8208f268f5c85e8",
+          "caps": {
+            "finish": [
+              24,
+              16000
+            ],
+            "guided": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "finish": 505,
+            "guided": 504
+          }
+        }
+      }
+    },
+    "dilute8a": {
+      "plan": {
+        "split": "noiseDev",
+        "caps": {
+          "finish": [
+            24,
+            16000
+          ],
+          "guided": [
+            24,
+            16000
+          ]
+        },
+        "strategies": {
+          "finish": {
+            "kind": "neural",
+            "width": 8,
+            "action_cost": 0.08,
+            "pending": 0.25,
+            "mask": 0.8,
+            "length": 0.65,
+            "feasible": false,
+            "commit_facts": false
+          },
+          "guided": {
+            "kind": "neural",
+            "width": 8,
+            "action_cost": 0.04,
+            "pending": 0.25,
+            "mask": 0.75,
+            "length": 0.7,
+            "feasible": true,
+            "commit_facts": true
+          }
+        },
+        "weights": "8077ead975ba76b78dc8344a90dab58e25bcfea59fd2a337b0e6858a622e65b0",
+        "strip": true,
+        "batch": 192,
+        "seconds": 5.915315499994904,
+        "calls": 131,
+        "prefixes": 9263,
+        "public": "b142d4c3d51adc9f00a18099b5be5c81ac0443066840ea7bfd04cab489057180",
+        "predictions": "a53c907d656751992261c29367175de497bd07a88b4f2056db8d167738272adb"
+      },
+      "results": {
+        "finish": {
+          "wins": 1014,
+          "hidden": {
+            "2": 986,
+            "1": 27,
+            "3": 3,
+            "0": 8
+          },
+          "work": 472480,
+          "expanded": 9153
+        },
+        "guided": {
+          "wins": 1013,
+          "hidden": {
+            "2": 986,
+            "1": 27,
+            "3": 3,
+            "0": 8
+          },
+          "work": 437597,
+          "expanded": 9135
+        }
+      },
+      "certificates": {
+        "pa": {
+          "verification": {
+            "sha256": "5e69a0b06899e66dd74981f779286c00ed70452d1b0d6218c1dc1755c5a67abd",
+            "logs": [
+              [
+                "verification-0.log",
+                "de38c10131a0978ec0e910aed4f5ff2fdc97a3e29e7ac48ea1953471caf39c21",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 508,
+          "outcomes": "dcc8009f61c73bed59fa3aaef33a1207b68d39df9a2da715bef52a8578e6f2ad",
+          "caps": {
+            "finish": [
+              24,
+              16000
+            ],
+            "guided": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "finish": 508,
+            "guided": 508
+          }
+        },
+        "k2": {
+          "verification": {
+            "sha256": "0d3b56f1d1e668b690ca5a9c9852aa5d5150a78643fa860e3ea3618c786fe262",
+            "logs": [
+              [
+                "verification-0.log",
+                "28c03252685b83829ee2a829df4af7415b8bcd38caab27f66bde0ac29479a5d8",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 507,
+          "outcomes": "49137a4c40cf4e320267945956a164021a1053ce336a9ef9b6122c7c1a82bbe0",
+          "caps": {
+            "finish": [
+              24,
+              16000
+            ],
+            "guided": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "finish": 506,
+            "guided": 505
+          }
+        }
+      }
+    },
+    "sidestrip8a": {
+      "plan": {
+        "split": "sideDev",
+        "caps": {
+          "finish": [
+            24,
+            16000
+          ],
+          "guided": [
+            24,
+            16000
+          ]
+        },
+        "strategies": {
+          "finish": {
+            "kind": "neural",
+            "width": 8,
+            "action_cost": 0.08,
+            "pending": 0.25,
+            "mask": 0.8,
+            "length": 0.65,
+            "feasible": false,
+            "commit_facts": false
+          },
+          "guided": {
+            "kind": "neural",
+            "width": 8,
+            "action_cost": 0.04,
+            "pending": 0.25,
+            "mask": 0.75,
+            "length": 0.7,
+            "feasible": true,
+            "commit_facts": true
+          }
+        },
+        "weights": "8077ead975ba76b78dc8344a90dab58e25bcfea59fd2a337b0e6858a622e65b0",
+        "strip": true,
+        "batch": 192,
+        "seconds": 10.123223299990059,
+        "calls": 144,
+        "prefixes": 20980,
+        "public": "3a3ddb0dc8cadb12ddcc12fca45952f84417241494d0f29c4f1bdb93c8125669",
+        "predictions": "484c16daa024426d3bbc84ca18b406d89c1e94a28444937665fe961fec2a18a2"
+      },
+      "results": {
+        "finish": {
+          "wins": 505,
+          "hidden": {
+            "0": 1021,
+            "1": 3
+          },
+          "work": 815270,
+          "expanded": 17187
+        },
+        "guided": {
+          "wins": 685,
+          "hidden": {
+            "0": 1021,
+            "1": 3
+          },
+          "work": 1071423,
+          "expanded": 15712
+        }
+      },
+      "certificates": {
+        "pa": {
+          "verification": {
+            "sha256": "de548cb06a3a5b65dd6684c524252d336c6f33c74b81576973ee31ee761e4b5b",
+            "logs": [
+              [
+                "verification-0.log",
+                "b49150796333f4220221ac1e69ca52d5ecd1a6e304d324be28a6eebfaa462b5b",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 350,
+          "outcomes": "f59d3d6d0c081842127b25a2efdff667ff3a914cd529dd696280ceb295ff0113",
+          "caps": {
+            "finish": [
+              24,
+              16000
+            ],
+            "guided": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "finish": 252,
+            "guided": 342
+          }
+        },
+        "k2": {
+          "verification": {
+            "sha256": "bdf719d227a8422d4e20cce33a030bc32fb57e28ebbcedc8788a8ca0e6324fe2",
+            "logs": [
+              [
+                "verification-0.log",
+                "4bbd6172646da03c4ed5de0704d78e44a7b2fbbc63cd1336ed6db4d1d2787d86",
+                true
+              ]
+            ],
+            "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18"
+          },
+          "traces": 350,
+          "outcomes": "cd687e280dd82c636228a87a1c921483d0413f2378c6e21d056879f312c0f244",
+          "caps": {
+            "finish": [
+              24,
+              16000
+            ],
+            "guided": [
+              24,
+              16000
+            ]
+          },
+          "questions": 512,
+          "wins": {
+            "finish": 253,
+            "guided": 343
+          }
+        }
+      }
+    }
+  }
+}

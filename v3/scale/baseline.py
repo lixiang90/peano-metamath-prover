@@ -128,7 +128,14 @@ def baseline(root, split, dest, exe, workers, double):
                     raise ValueError("label collision")
                 cert.fragments.update(data["fragments"])
                 allrows.extend(data["records"])
-            publish(folder, cert, allrows, caps, exe)
+            publish(
+                folder,
+                cert,
+                allrows,
+                caps,
+                exe,
+                {q["id"]: q["observation"] for q in group},
+            )
 
 
 if __name__ == "__main__":

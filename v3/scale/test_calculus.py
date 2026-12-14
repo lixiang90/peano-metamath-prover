@@ -58,6 +58,32 @@ def test_unification(pa):
     assert not p.unify("v0", "v1", {}, t)
 
 
+def test_redundant_facts_only_hidden_from_policy(pa):
+    from v3.scale.filter import prepare, restore
+    from v3.scale.certify import exact_statement
+    from v3.scale.compose import raw_statement
+
+    p, obs = problem(pa, "v0", ["= 0 0", "v1", "implies v1 v0"])
+    full, small, order, cost = prepare({"observation": obs}, p)
+    assert len(full["observation"]["premises"]) == 3
+    assert order == [1, 2, 0] and cost["checks"] >= cost["instances"] == 1
+    assert small["observation"]["premises"] == ["v1", "implies v1 v0"]
+    answer = {"program": ["ax-mp", "@0", "@1"]}
+    restore({"results": {"solver": answer}}, order, 1)
+    assert p.replay(answer["program"])
+    assert exact_statement(raw_statement(obs), obs)
+    assert not exact_statement(raw_statement(obs), full["observation"])
+
+
+def test_prune_by_remaining_expansions(pa):
+    p, _ = problem(pa, "v0", ["v1", "implies v1 v0"])
+    f = Frontier(p, STRATEGIES["feasible"], (3, 100))
+    f.expand([("ax-mp", 0.0)])
+    assert f.live
+    f.expanded += 1  # A competing branch used the last spare expansion.
+    assert not f.live and not f.result()["won"]
+
+
 def test_program_and_permutation(pa):
     p, obs = problem(pa, "v0", ["v1", "implies v1 v0"])
     proof = ["ax-mp", "@0", "@1"]
