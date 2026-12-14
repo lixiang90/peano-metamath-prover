@@ -1,0 +1,52 @@
+{
+  "role": "supplementary",
+  "generator": "v3.scale.long",
+  "mode": "frontier",
+  "max_nodes": 56,
+  "max_open": 8,
+  "max_tokens": 244,
+  "max_variables": 31,
+  "compact": true,
+  "require_branch": true,
+  "development": "frontierDev",
+  "development_seeds": [
+    5300000,
+    5300007
+  ],
+  "development_public": "d45c8821a73174b6cdfb42dc8e25edae7ae62628ae63d61fb3d9c06156f39362",
+  "held_out": "frontierTest",
+  "held_out_seeds": [
+    6300000,
+    6300015
+  ],
+  "held_out_public": "455b62bf208b06348766018ff687a39e2f873372c4749a2d5e527b4b8997bd13",
+  "families": [
+    "pa",
+    "k2"
+  ],
+  "per_family_per_seed": 32,
+  "panels": {
+    "far": [
+      21,
+      24
+    ],
+    "further": [
+      25,
+      28
+    ]
+  },
+  "budget": [
+    64,
+    48000
+  ],
+  "cluster": "seed",
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 2026121422,
+  "frozen_prior": {
+    "weights": "7dd7dcac6a75d6bf1cc06ed925c6f1a194151de228e1b01d88511541cb32801b",
+    "name": "costTree",
+    "strategy": "reserve10"
+  },
+  "selection": "development_only",
+  "score": "verified_metamath_solutions"
+}

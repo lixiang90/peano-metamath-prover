@@ -70,13 +70,23 @@ def batches(packs, size, randomize=True, augment=None):
         yield inputs, t[:, :-1], t[:, 1:].long()
 
 
+def horizon_targets(y):
+    # Prefix i ends just before action i. Count that action in the remaining cost.
+    mask = y != PAD
+    return mask.sum(-1, keepdim=True) - torch.arange(y.size(1), device=y.device)
+
+
 def run(
     net, packs, size, opt=None, *, args=None, offset=0, total=0, warm=0, augment=None
 ):
     train = opt is not None
     net.train(train)
+    if train and args.freeze:
+        net.eval()
+        net.remaining.train()
     device = next(net.parameters()).device
     stat = torch.zeros(6, device=device)
+    errors = torch.zeros(3, device=device)
     with torch.set_grad_enabled(train):
         for i, (x, p, y) in enumerate(batches(packs, size, train, augment)):
             if train:
@@ -86,10 +96,28 @@ def run(
             with torch.autocast(
                 device.type, dtype=torch.bfloat16, enabled=device.type == "cuda"
             ):
-                logits = net(x, p)
-                loss = F.cross_entropy(
+                if net.config.horizon:
+                    logits, estimate = net(x, p, with_remaining=True)
+                else:
+                    logits = net(x, p)
+                policy_loss = F.cross_entropy(
                     logits.flatten(0, 1), y.flatten(), ignore_index=PAD
                 )
+            loss = policy_loss
+            if net.config.horizon:
+                target = horizon_targets(y).clamp_min(0).float()
+                valid = y != PAD
+                reg = F.smooth_l1_loss(
+                    estimate.float(), target.log1p(), reduction="none"
+                )
+                reg = (reg * valid).sum() / valid.sum()
+                if train:
+                    loss = reg if args.freeze else policy_loss + args.horizon * reg
+                with torch.no_grad():
+                    e = (estimate.float().clamp(0, 4.2).expm1() - target).abs()
+                    errors += torch.stack(
+                        (reg.detach() * valid.sum(), (e * valid).sum(), e[:, 0].sum())
+                    )
             if train:
                 loss.backward()
                 torch.nn.utils.clip_grad_norm_(net.parameters(), 1.0)
@@ -100,7 +128,7 @@ def run(
                 n = truth.sum()
                 stat += torch.stack(
                     [
-                        loss.detach() * n,
+                        policy_loss.detach() * n,
                         n,
                         (hit & truth).sum(),
                         (hit | ~truth).all(-1).sum(),
@@ -111,7 +139,18 @@ def run(
     loss, n, correct, exact, root, count = stat.tolist()
     if not math.isfinite(loss):
         raise ValueError("non-finite training or eval loss")
+    additional = {}
+    if net.config.horizon:
+        reg, mae, first = errors.tolist()
+        if not math.isfinite(reg + mae + first):
+            raise ValueError("non-finite step estimates")
+        additional = {
+            "regression": round(reg / n, 6),
+            "mae": round(mae / n, 5),
+            "initial_mae": round(first / count, 5),
+        }
     return {
+        **additional,
         "loss": round(loss / n, 6),
         "token": round(correct / n, 6),
         "exact": round(exact / count, 6),
@@ -140,13 +179,26 @@ def train(a):
         pointer=a.pointer,
         local_layers=a.local_layers,
         major=a.major,
+        horizon=a.horizon > 0,
     )
     net = Policy(cfg)
     if a.initial:
         model = torch.load(a.initial, map_location="cpu", weights_only=True)
         if model["codec"] != codec.spec:
             raise ValueError("incompatible initial weights")
-        net.load_state_dict(model["weights"])
+        if cfg.horizon and not model["config"].get("horizon", False):
+            missing, unexpected = net.load_state_dict(model["weights"], strict=False)
+            if unexpected or set(missing) != {
+                "remaining." + k for k in net.remaining.state_dict()
+            }:
+                raise ValueError("incompatible backbone")
+        else:
+            net.load_state_dict(model["weights"])
+    if a.freeze:
+        if not a.initial or not cfg.horizon:
+            raise ValueError("freezing needs a trained policy and a new head")
+        for name, param in net.named_parameters():
+            param.requires_grad_(name.startswith("remaining."))
     net = net.to(device)
     n_params = sum(p.numel() for p in net.parameters())
     folder = a.root / "data"
@@ -198,7 +250,7 @@ def train(a):
     total = steps * a.epochs
     warm = min(a.warmup, total // 5)
     opt = torch.optim.AdamW(
-        net.parameters(),
+        (p for p in net.parameters() if p.requires_grad),
         lr=a.lr,
         weight_decay=0.025,
         betas=(0.9, 0.96),
@@ -208,6 +260,9 @@ def train(a):
     out.mkdir(parents=True, exist_ok=False)
     info = {
         "params": n_params,
+        "learned": sum(p.numel() for p in net.parameters() if p.requires_grad),
+        "freeze": a.freeze,
+        "horizon": a.horizon,
         "config": asdict(cfg),
         "torch": str(torch.__version__),
         "device": gpu,
@@ -252,8 +307,9 @@ def train(a):
             "dev": d,
             "seconds": round(perf_counter() - tic, 2),
         }
-        if d["loss"] < best:
-            best = d["loss"]
+        metric = d["regression"] if a.freeze else d["loss"]
+        if metric < best:
+            best = metric
             temp = out / "saving.pt"
             torch.save(net.export(codec), temp)
             temp.replace(out / "best.pt")
@@ -308,6 +364,10 @@ if __name__ == "__main__":
     )
     p.add_argument("--pointer", action="store_true")
     p.add_argument("--major", action="store_true")
+    p.add_argument(
+        "--horizon", type=float, default=0, help="auxiliary log-remaining loss weight"
+    )
+    p.add_argument("--freeze", action="store_true", help="train only the new cost head")
     p.add_argument("--local-layers", type=int, default=2)
     p.add_argument("--shuffle-dev", action="store_true")
     p.add_argument("--keep", type=int, nargs="*", default=[])

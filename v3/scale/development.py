@@ -14,11 +14,15 @@ from .data import load
 def summarize(root, folder, questions):
     plan = read(folder / "plan.json")
     split = plan["split"]
-    if split not in ("validation", "shuffled", "composedDev", "stressDev") or plan[
-        "public"
-    ] != checksum(root / "data" / (split + ".public.jsonl")):
+    if split not in (
+        "validation",
+        "shuffled",
+        "composedDev",
+        "stressDev",
+        "frontierDev",
+    ) or plan["public"] != checksum(root / "data" / (split + ".public.jsonl")):
         raise ValueError("wrong panel")
-    if split in ("composedDev", "stressDev"):
+    if split in ("composedDev", "stressDev", "frontierDev"):
         questions = load(root / "data", split)
     rows = {
         q["id"]: q["results"]

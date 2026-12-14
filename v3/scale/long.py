@@ -36,6 +36,8 @@ def range_for(panel):
         "stretch": (13, 16),
         "extreme": (17, 20),
         "curriculum": (8, 16),
+        "far": (21, 24),
+        "further": (25, 28),
     }[panel]
 
 
@@ -57,12 +59,21 @@ def make(job):
             "train": "mixed",
             "stress": "stretch" if len(rows) < n // 2 else "extreme",
             "hard": "curriculum",
+            "frontier": "far" if len(rows) < n // 2 else "further",
         }[mode]
         lo, hi = range_for(panel)
         depth = rng.randint(lo, hi)
-        limit = 40 if mode in ("stress", "hard") else 24
+        limit = 56 if mode == "frontier" else 40 if mode in ("stress", "hard") else 24
         plan = (
-            Target(depth, limit, 8, max_tokens=224, max_variables=31, close_sides=True)
+            Target(
+                depth,
+                limit,
+                8,
+                max_tokens=244 if mode == "frontier" else 224,
+                max_variables=31,
+                close_sides=True,
+                compact=mode == "frontier",
+            )
             if limit > 24
             else Target(depth, limit, rng.choice([5, 6, 7, 8, 8, 8]))
         )
@@ -74,7 +85,7 @@ def make(job):
             continue
         if len(actions) < 4 or q["depth"] != height:
             continue
-        if mode in ("eval", "stress") and not q["branches"]:
+        if mode in ("eval", "stress", "frontier") and not q["branches"]:
             continue
         raw = raw_statement(q["observation"])
         if public_key(raw) != q["id"]:
@@ -146,6 +157,8 @@ def generate(a):
         "verifier": checksum(a.metamath),
         "source": checksum(a.root / "warm/plan.json"),
     }
+    if a.mode == "frontier":
+        plan["compact"] = True
     if (folder / "plan.json").exists() and read(folder / "plan.json") != plan:
         raise ValueError("use a new folder")
     save(folder / "plan.json", plan)
@@ -226,6 +239,18 @@ def assemble(root, out, role, previous, take=None):
         raise ValueError("wrong proof collection")
     data = root / "data"
     block = historical()
+    if plan["mode"] == "frontier":
+        from .context import excluded
+
+        if not {
+            "bulk",
+            "composeTrain",
+            "composeMore",
+            "composeHard",
+            "contextual",
+        } <= set(previous):
+            raise ValueError("must exclude all earlier training sources")
+        block.update(excluded(data))
     if not {"warm", "pilot", "validation", "test"} <= set(previous):
         raise ValueError("must exclude previous panels")
     for k in previous:
@@ -274,7 +299,9 @@ if __name__ == "__main__":
     p.add_argument("--count", type=int)
     p.add_argument("--size", type=int, default=32)
     p.add_argument(
-        "--mode", choices=["eval", "train", "stress", "hard"], default="eval"
+        "--mode",
+        choices=["eval", "train", "stress", "hard", "frontier"],
+        default="eval",
     )
     p.add_argument("--workers", type=int, default=5)
     p.add_argument("--metamath", type=Path)

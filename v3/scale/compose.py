@@ -74,6 +74,7 @@ class Target:
     max_tokens: int = 160
     max_variables: int = 20
     close_sides: bool = False
+    compact: bool = False
 
 
 class Composer:
@@ -109,7 +110,10 @@ class Composer:
             choices = self.buckets.matches(target, closed=close)
             proposals = []
             for label in rng.sample(
-                choices, len(choices) if close else min(32, len(choices))
+                choices,
+                len(choices)
+                if close
+                else min(56 if plan.compact else 32, len(choices)),
             ):
                 if label not in self.allowed:
                     continue
@@ -144,11 +148,8 @@ class Composer:
                         symbols(t, trial) for t in (goal, *slots.values())
                     )
                 )
-                if (
-                    len(words) > plan.max_tokens
-                    or len({w for w in words if isinstance(w, int)})
-                    > plan.max_variables
-                ):
+                variables_used = len({w for w in words if isinstance(w, int)})
+                if len(words) > plan.max_tokens or variables_used > plan.max_variables:
                     continue
                 slack = plan.max_open - len(open_slots)
                 score = (
@@ -157,7 +158,13 @@ class Composer:
                     - 0.011 * len(words)
                     - max(0, n - 1) * (1.4 if slack <= 1 else 0.15)
                     + (0.6 if not n and not force else 0)
-                    - (1.75 * n + 0.08 * len(words) if plan.close_sides else 0)
+                    - (
+                        2.3 * n + 0.2 * len(words) + variables_used
+                        if plan.compact
+                        else 1.75 * n + 0.08 * len(words)
+                        if plan.close_sides
+                        else 0
+                    )
                 )
                 proposals.append(
                     (
@@ -169,7 +176,7 @@ class Composer:
                         pairs + rule.distinct,
                     )
                 )
-                if len(proposals) >= 4:
+                if len(proposals) >= (10 if plan.compact else 4):
                     break
             if proposals:
                 return max(proposals, key=lambda x: x[0])[1:]

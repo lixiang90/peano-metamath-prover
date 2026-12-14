@@ -64,6 +64,69 @@ class Lookahead(Frontier):
         self.tails = {f[2] for f in p.facts if head(f) == "implies"}
         self.queue = [(0.0, 0, 0.0, p.root, ((),), ())]
         self.seen = set()
+        self.evidence = {
+            label: frozenset(symbols(f, {})) & p.public.keys()
+            for label, f in zip(p.hyp, p.facts, strict=True)
+        }
+
+    def affinity(self, goal):
+        """How much of a pending goal is anchored in a public formula?"""
+        if isinstance(goal, int):
+            return 0.0
+        if goal in self.parts:
+            return 1.0
+        used = frozenset(symbols(goal, {})) & self.p.public.keys()
+        if not used:
+            return 0.0
+        return max(
+            (
+                2 * len(used & facts) / (len(used) + len(facts))
+                for facts in self.evidence.values()
+            ),
+            default=0.0,
+        )
+
+    def estimate(self, child, label, n, pending, values, cost):
+        mode = self.config.kind
+        h = sum(v[0] for v in values)
+        if mode == "lookahead":
+            return cost + (0.11 if not n else 0.38), h
+        if mode == "focus":
+            return cost + (0.04 if not n else 0.16), h + 0.26 * sum(
+                isinstance(a, int) for a in pending
+            )
+        # A confirmed leaf is cheap. Compare the worst obligation as well as
+        # the sum, so a two-premise rule can compete with a unary rule.
+        fresh = label.startswith("@") and label not in child.path[:-1]
+        g = cost + (0.02 if not n else 0.13)
+        if mode == "support":
+            g -= 0.27 * fresh
+            h = sum(
+                0.03 if v[1] < 3 else v[0] * (1 - 0.48 * self.affinity(t))
+                for t, v in zip(pending, values, strict=True)
+            )
+            h += 0.35 * sum(isinstance(t, int) for t in pending)
+        elif mode == "hardest":
+            g -= 0.15 * fresh
+            weights = [
+                v[0] if v[1] < 3 else v[0] * (1 - 0.37 * self.affinity(t))
+                for t, v in zip(pending, values, strict=True)
+            ]
+            h = 0.72 * max(weights) + 0.28 * sum(weights)
+        elif mode == "order":
+            # The original generator often lists the hypotheses in traversal
+            # order. Test this explicit shortcut against shuffled input too.
+            used = [s for s in child.path if s.startswith("@")]
+            g -= 0.46 * fresh
+            if fresh and label == f"@{len(used) - 1}":
+                g -= 0.20
+            k = next((int(s[1:]) for s in self.p.hyp if s not in used), None)
+            if k is not None and self.p.facts[k] in pending:
+                h -= 0.18
+            h += 0.26 * sum(isinstance(t, int) for t in pending)
+        else:
+            raise ValueError("unknown baseline")
+        return g, h
 
     def probe(self, state, goal, label):
         self.spend(False)
@@ -152,7 +215,12 @@ class Lookahead(Frontier):
                     if self.finish(child, visited):
                         return
                     continue
-                if len(child.path) + len(child.goals) > self.cap[0]:
+                used = (
+                    len(child.path)
+                    if self.config.kind in ("focus", "lookahead")
+                    else self.expanded
+                )
+                if used + len(child.goals) > self.cap[0]:
                     continue
                 n = len(child.goals) - len(state.goals) + 1
                 pending = tuple(resolve(g, child.env) for g in child.goals)
@@ -173,12 +241,7 @@ class Lookahead(Frontier):
                     indices = [j, *range(j), *range(j + 1, len(values))]
                     child = replace(child, goals=tuple(child.goals[k] for k in indices))
                     identifiers = tuple(identifiers[k] for k in indices)
-                h = sum(v[0] for v in values)
-                if self.config.kind == "focus":
-                    g = cost + (0.04 if not n else 0.16)
-                    h += 0.26 * sum(isinstance(a, int) for a in pending)
-                else:
-                    g = cost + (0.11 if not n else 0.38)
+                g, h = self.estimate(child, label, n, pending, values, cost)
                 self.counter += 1
                 heappush(
                     self.queue, (g + h, self.counter, g, child, identifiers, visited)
@@ -258,5 +321,10 @@ if __name__ == "__main__":
     arg.add_argument("name")
     arg.add_argument("--workers", type=int, default=5)
     arg.add_argument("--cap", type=int, nargs=2, default=PLAN["primary_budget"])
-    arg.add_argument("--methods", nargs="+", default=["lookahead", "focus"])
+    arg.add_argument(
+        "--methods",
+        nargs="+",
+        choices=["lookahead", "focus", "support", "hardest", "order"],
+        default=["lookahead", "focus"],
+    )
     run(arg.parse_args())

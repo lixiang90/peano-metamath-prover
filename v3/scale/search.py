@@ -17,9 +17,13 @@ class Strategy:
     feasible: bool = False
     commit_facts: bool = False
     discrepancy: float = 0.0
+    reserve: float = 0.0
 
 
 STRATEGIES = {
+    "reserve4": Strategy("neural", feasible=True, reserve=4),
+    "reserve7": Strategy("neural", feasible=True, reserve=7),
+    "reserve10": Strategy("neural", feasible=True, reserve=10),
     "greedy": Strategy("neural", width=1),
     "policy": Strategy("neural"),
     "legal": Strategy("neural", mask=1.0),
@@ -148,6 +152,7 @@ class Frontier:
         self.expanded = self.checks = self.instances = 0
         self.solution = None
         self.limited = False
+        self.choice = None
 
     @property
     def work(self):
@@ -179,9 +184,17 @@ class Frontier:
         else:
             self.checks += 1
 
-    def expand(self, ranking=None):
+    def expand(self, ranking=None, remaining=None):
         if not self.live:
             raise ValueError("closed search")
+        if self.config.reserve:
+            if remaining is None or self.expanded:
+                raise ValueError("an initial length estimate is required")
+            # Commit to the most likely continuation when few extra steps
+            # are available. This choice is made exactly once, at the root.
+            name = "pair" if remaining + self.config.reserve >= self.cap[0] else "pivot"
+            self.choice = {"branch": name, "estimated": round(remaining, 4)}
+            self.config = STRATEGIES[name]
         self.expanded += 1
         _, _, cost, state = heappop(self.queue)
         c = self.config
@@ -250,6 +263,7 @@ class Frontier:
         if self.live or self.expanded > self.cap[0] or self.work > self.cap[1]:
             raise ValueError("invalid or unfinished search")
         return {
+            **(self.choice or {}),
             "won": self.solution is not None,
             "program": self.p.lib.original(self.solution.path) if self.solution else [],
             "expanded": self.expanded,

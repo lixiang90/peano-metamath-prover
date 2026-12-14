@@ -79,6 +79,7 @@ class Config:
     pointer: bool = False
     local_layers: int = 2
     major: bool = False
+    horizon: bool = False
 
 
 def attend(query, key, value, nheads, mask=None, causal=False):
@@ -140,6 +141,10 @@ class Policy(nn.Module):
         self.step = nn.Embedding(65, d)
         self.decoder = nn.ModuleList(Layer(c, True) for _ in range(c.decoder))
         self.readout = nn.Sequential(nn.LayerNorm(d), nn.Linear(d, c.actions))
+        if c.horizon:
+            self.remaining = nn.Sequential(
+                nn.LayerNorm(d), nn.Linear(d, d), nn.GELU(), nn.Linear(d, 1)
+            )
         self.drop = nn.Dropout(c.dropout)
         if c.pointer:
             self.ref_input = nn.Linear(d, d, bias=False)
@@ -185,7 +190,7 @@ class Policy(nn.Module):
         facts = memory.gather(1, slot.unsqueeze(-1).expand(-1, -1, memory.size(-1)))
         return memory, mask, facts, first.any(1)
 
-    def decode(self, encoded, prefix):
+    def decode(self, encoded, prefix, *, with_remaining=False):
         memory, mask = encoded[:2]
         if self.config.pointer:
             facts, present = encoded[2:]
@@ -207,10 +212,14 @@ class Policy(nn.Module):
             pointers = logits[:, :, 2:3] + scores * (self.config.width**-0.5)
             pointers = pointers.masked_fill(~present[:, None, :], -10000.0)
             logits = torch.cat([logits[:, :, :2], pointers, logits[:, :, 10:]], dim=-1)
+        if with_remaining:
+            if not self.config.horizon:
+                raise ValueError("checkpoint has no length estimate")
+            return logits, self.remaining(x).squeeze(-1)
         return logits
 
-    def forward(self, states, prefixes):
-        return self.decode(self.encode(states), prefixes)
+    def forward(self, states, prefixes, *, with_remaining=False):
+        return self.decode(self.encode(states), prefixes, with_remaining=with_remaining)
 
     def export(self, codec):
         return {

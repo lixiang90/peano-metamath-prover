@@ -49,9 +49,14 @@ class Neural:
             x = torch.tensor(pad, device=self.device)
             last = torch.tensor([len(p) - 1 for p in prefixes], device=self.device)
             memory = tuple(t.index_select(0, ids) for t in self.encoded)
-            logits = self.net.decode(memory, x)[
-                torch.arange(len(paths), device=self.device), last
-            ]
+            where = torch.arange(len(paths), device=self.device), last
+            if self.net.config.horizon:
+                logits, remaining = self.net.decode(memory, x, with_remaining=True)
+                self.estimates = remaining[where].float().clamp(0, 4.2).expm1().tolist()
+            else:
+                logits = self.net.decode(memory, x)
+                self.estimates = [None] * len(paths)
+            logits = logits[where]
             probs = logits.log_softmax(-1)
             ordered = probs.argsort(dim=-1, descending=True, stable=True)
             order = ordered.tolist()
@@ -98,11 +103,13 @@ def solve(items, problems, methods, caps, net, probes=None):
             break
         if net:
             ranked = net.predict(list(active))
-            for fs, ranking in zip(active.values(), ranked, strict=True):
+            for fs, ranking, steps in zip(
+                active.values(), ranked, net.estimates, strict=True
+            ):
                 if len(fs) > 1:
                     ranking = list(ranking)
                 for frontier in fs:
-                    frontier.expand(ranking)
+                    frontier.expand(ranking, steps)
         else:
             for fs in active.values():
                 for frontier in fs:
