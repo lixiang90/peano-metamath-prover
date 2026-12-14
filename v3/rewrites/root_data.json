@@ -1,0 +1,84 @@
+{
+  "original_remaining": {
+    "2": 110,
+    "3": 0
+  },
+  "rootDev": {
+    "split": "dev",
+    "start": 10400000,
+    "seeds": 16,
+    "n": 128,
+    "excluded": [
+      "dev",
+      "flatDev",
+      "distantDev",
+      "practiceDev"
+    ],
+    "excluded_groups": 2194,
+    "size": {
+      "42": 10,
+      "44": 54,
+      "40": 35,
+      "36": 23,
+      "28": 4,
+      "32": 2
+    },
+    "monomials": {
+      "9": 13,
+      "4": 115
+    },
+    "stats": {
+      "draws": 20319,
+      "length": 60570
+    },
+    "sha256": "66fde0f57356c83fdc8118ac712d9297590185f199a86e7ff6cafdef96e91f86",
+    "public": "d7ca9f701ad0aa1bd15611b4b0483e26ce0a056ef9b265f7c04072f06242f182"
+  },
+  "limitDev": {
+    "split": "dev",
+    "start": 10600000,
+    "seeds": 12,
+    "n": 96,
+    "excluded": [
+      "dev",
+      "flatDev",
+      "distantDev",
+      "practiceDev"
+    ],
+    "available": {
+      "2": 355,
+      "3": 71
+    },
+    "monomials": {
+      "4": 84,
+      "9": 12
+    },
+    "actions": 13906,
+    "sha256": "22950710fff4d5e97645a58df3b69ac2b6e4ea6fef811f6d59310ad1251e7ef5",
+    "public": "1968000d69879f4b2d3e1897575da327863fe212f8d4daa3209ec984d7814e17"
+  },
+  "limitTest": {
+    "split": "test",
+    "start": 10700000,
+    "seeds": 40,
+    "n": 320,
+    "excluded": [
+      "test",
+      "flatTest",
+      "distantTest",
+      "practiceTest",
+      "minimumTest"
+    ],
+    "available": {
+      "2": 333,
+      "3": 61
+    },
+    "monomials": {
+      "4": 280,
+      "9": 40
+    },
+    "actions": 47154,
+    "sha256": "dcdf07d7aa2b4d88b49064585adcef5b90e22dd078dcafc6b3df754c9f9cb5fa",
+    "public": "1e27177ed72e1c299227e1503b1dffc3dedd9f22e6ee3ce06157e391ca553d4a"
+  }
+}
