@@ -1,0 +1,262 @@
+{
+  "41321": {
+    "training": {
+      "params": 20033509,
+      "learned": 20033509,
+      "freeze": false,
+      "horizon": 0.12,
+      "config": {
+        "symbols": 709,
+        "actions": 228,
+        "width": 384,
+        "heads": 6,
+        "encoder": 6,
+        "decoder": 5,
+        "dropout": 0.15,
+        "mlp": 3,
+        "pointer": false,
+        "local_layers": 2,
+        "major": true,
+        "horizon": true
+      },
+      "torch": "2.10.0+cu130",
+      "device": "NVIDIA GeForce RTX 3090",
+      "batch": 320,
+      "seed": 41321,
+      "epochs": 3,
+      "steps": 8997,
+      "lr": 8.5e-05,
+      "warmup": 330,
+      "train": {
+        "warm": "b2c862b180d68bf62bcd908901a8d5a0451862ba7fe0944386e296a81d124efb",
+        "bulk": "437b6ca122bdceeb9a0c6934e16ebb63e91c53824ed3132fb0b2f9f3db91e46f",
+        "composeTrain": "8ee67ca870a91b05d98baab452f905bb130a37987adc80a008c87a6572acfb6a",
+        "composeMore": "0fcda431a94f10fe65e204b8bdc4905ec6259b0e24e881123ca431a6fd3664b5",
+        "composeHard": "431f537aaa29a1ffbdeac96d02244135332980f556a720d9e9204c234f3219c8",
+        "contextual": "50836d21e92f1d8d06c2cafdf3b697953ecadccc9adba9d3852a93333c631cfe",
+        "composeCompact": "59903839dd3a741c2c2965d3c91659089b50cca91bfebf5b60fa5a5effbd92bb",
+        "instanceMixed": "60e0b29555db665297ecf1ee526558a62262b8d670c181212f68066a90d9a895"
+      },
+      "development": {
+        "pilot": "62aed851752c81e641198761c8468f1cce152d36c25d140eed29c00e5d96368c",
+        "composedDev": "1bf555af8cb7b40f92182c6b93cbaa42961bf3bd966c462c8154eafd826cd204",
+        "stressDev": "2357f7835c819b6e6225325f3c7b64c748f2ac2beebdb1b6b9ded77243bb1998"
+      },
+      "initial": "4c9b1c070632e9bb0fb2f8f4019a1ce294a1770d60c818f5da7b2c2bdf42c2ff",
+      "views": 0,
+      "online": true,
+      "shuffle_dev": true,
+      "best": 2,
+      "seconds": 820.53,
+      "peak_allocated_mib": 10211,
+      "weights": {
+        "best": "6c3be61b0c51992b7fd1f98b9a5895f2ae57ab6b9c5f243011db3dcc4d3eef9d",
+        "last": "3d0e503f252ada3238d55cfd72a7d6274a00b842ea3038e19fd1c90cf7aaf7a6"
+      }
+    },
+    "at_selection": {
+      "epoch": 2,
+      "steps": 5998,
+      "train": {
+        "regression": 0.008761,
+        "mae": 1.12009,
+        "initial_mae": 1.66181,
+        "loss": 0.075936,
+        "token": 0.972811,
+        "exact": 0.693718,
+        "root": 0.961718,
+        "tokens": 15572406,
+        "examples": 955482
+      },
+      "dev": {
+        "regression": 0.00728,
+        "mae": 1.07938,
+        "initial_mae": 1.44931,
+        "loss": 0.129152,
+        "token": 0.95839,
+        "exact": 0.607031,
+        "root": 0.944531,
+        "tokens": 42754,
+        "examples": 2560
+      },
+      "seconds": 275.59
+    },
+    "selection": "488247eeba42441d536dbedb07a003c5cc2eee41bc30086da39086b6fb4cd4ab",
+    "runs": [
+      {
+        "name": "reppm41321",
+        "split": "shuffled",
+        "n": 1024,
+        "method": "reserve10",
+        "wins": 1018,
+        "certificates": {
+          "pa": "0c54a84402db3af5c2fb1c94cf21e7e71ff4cc583af85b388ab4887ce2907213",
+          "k2": "b9a70b5052ed2d16ac4ac066775ea9fc6e8368aa9384be49d368406841666024"
+        }
+      },
+      {
+        "name": "replo41321",
+        "split": "composedDev",
+        "n": 1024,
+        "method": "reserve10",
+        "wins": 1009,
+        "certificates": {
+          "pa": "26cc1ead5cf6d6d912a1e4050f04f08c125f4ba019a0ae3b7a0aeac9125ef981",
+          "k2": "3408cbea1db8fcd43116540611a684b37c9defdf30d72572c1d84a2ff227b39c"
+        }
+      },
+      {
+        "name": "repfar41321",
+        "split": "frontierDev",
+        "n": 512,
+        "method": "reserve10",
+        "wins": 472,
+        "certificates": {
+          "pa": "fa7a52764d931a21fadf80ff72f2ea59e5ccc662e60c29c236ed74c16001e616",
+          "k2": "30240e03d0115a2593c59c49888654183a2abd22bfa0460bc6be4919db516685"
+        }
+      },
+      {
+        "name": "repig41321",
+        "split": "instanceDev",
+        "n": 999,
+        "method": "reserve10",
+        "wins": 980,
+        "certificates": {
+          "pa": "55143132775efa9f00356d016f6ef0724aa63084eb67b419a2ee6ddc72eb9305",
+          "k2": "0e29c16295348aa4febc7ab01a4ba62e8f6b559c5febd3950202454553fbed71"
+        }
+      }
+    ]
+  },
+  "41322": {
+    "training": {
+      "params": 20033509,
+      "learned": 20033509,
+      "freeze": false,
+      "horizon": 0.12,
+      "config": {
+        "symbols": 709,
+        "actions": 228,
+        "width": 384,
+        "heads": 6,
+        "encoder": 6,
+        "decoder": 5,
+        "dropout": 0.15,
+        "mlp": 3,
+        "pointer": false,
+        "local_layers": 2,
+        "major": true,
+        "horizon": true
+      },
+      "torch": "2.10.0+cu130",
+      "device": "NVIDIA GeForce RTX 3090",
+      "batch": 320,
+      "seed": 41322,
+      "epochs": 3,
+      "steps": 8997,
+      "lr": 8.5e-05,
+      "warmup": 330,
+      "train": {
+        "warm": "b2c862b180d68bf62bcd908901a8d5a0451862ba7fe0944386e296a81d124efb",
+        "bulk": "437b6ca122bdceeb9a0c6934e16ebb63e91c53824ed3132fb0b2f9f3db91e46f",
+        "composeTrain": "8ee67ca870a91b05d98baab452f905bb130a37987adc80a008c87a6572acfb6a",
+        "composeMore": "0fcda431a94f10fe65e204b8bdc4905ec6259b0e24e881123ca431a6fd3664b5",
+        "composeHard": "431f537aaa29a1ffbdeac96d02244135332980f556a720d9e9204c234f3219c8",
+        "contextual": "50836d21e92f1d8d06c2cafdf3b697953ecadccc9adba9d3852a93333c631cfe",
+        "composeCompact": "59903839dd3a741c2c2965d3c91659089b50cca91bfebf5b60fa5a5effbd92bb",
+        "instanceMixed": "60e0b29555db665297ecf1ee526558a62262b8d670c181212f68066a90d9a895"
+      },
+      "development": {
+        "pilot": "62aed851752c81e641198761c8468f1cce152d36c25d140eed29c00e5d96368c",
+        "composedDev": "1bf555af8cb7b40f92182c6b93cbaa42961bf3bd966c462c8154eafd826cd204",
+        "stressDev": "2357f7835c819b6e6225325f3c7b64c748f2ac2beebdb1b6b9ded77243bb1998"
+      },
+      "initial": "4c9b1c070632e9bb0fb2f8f4019a1ce294a1770d60c818f5da7b2c2bdf42c2ff",
+      "views": 0,
+      "online": true,
+      "shuffle_dev": true,
+      "best": 2,
+      "seconds": 818.39,
+      "peak_allocated_mib": 10206,
+      "weights": {
+        "best": "5d14d96cb5e9b9d708868c80ccf5ab541b80a6d1feb5caedc812cd1009b10043",
+        "last": "e8eb8e2191ff5058fcb2896c95202068a1eedabc06568d5b7ccdd74b3f2786f3"
+      }
+    },
+    "at_selection": {
+      "epoch": 2,
+      "steps": 5998,
+      "train": {
+        "regression": 0.008779,
+        "mae": 1.12176,
+        "initial_mae": 1.65777,
+        "loss": 0.075831,
+        "token": 0.972851,
+        "exact": 0.694016,
+        "root": 0.961685,
+        "tokens": 15572406,
+        "examples": 955482
+      },
+      "dev": {
+        "regression": 0.008272,
+        "mae": 1.15478,
+        "initial_mae": 1.48047,
+        "loss": 0.128734,
+        "token": 0.958109,
+        "exact": 0.601953,
+        "root": 0.945703,
+        "tokens": 42754,
+        "examples": 2560
+      },
+      "seconds": 274.44
+    },
+    "selection": "488247eeba42441d536dbedb07a003c5cc2eee41bc30086da39086b6fb4cd4ab",
+    "runs": [
+      {
+        "name": "reppm41322",
+        "split": "shuffled",
+        "n": 1024,
+        "method": "reserve10",
+        "wins": 1018,
+        "certificates": {
+          "pa": "a2e9fd90bddd7ef2dda3112b96e30ec7a7e7af85a384537eb3194825446d95b9",
+          "k2": "1b881ba1215e19dcc098c1b2f6d91c6d5725b1c721b8d9646bf41b9e9efda146"
+        }
+      },
+      {
+        "name": "replo41322",
+        "split": "composedDev",
+        "n": 1024,
+        "method": "reserve10",
+        "wins": 1012,
+        "certificates": {
+          "pa": "0e1fb1dd1285e36ed52beb992f705ab22b7bb8470d0c13c7b67d398af81a69ae",
+          "k2": "4f1342172b0ad29003fba59503cf74ee758aa5575e2b4695b1ab9ca56e3a0916"
+        }
+      },
+      {
+        "name": "repfar41322",
+        "split": "frontierDev",
+        "n": 512,
+        "method": "reserve10",
+        "wins": 460,
+        "certificates": {
+          "pa": "913b78ab13f4e56ca9b4237e6c28673498540e20a3e0d1d32d72fdd2f65ec567",
+          "k2": "3810dada01768576290b9eae34c10007e3d065dae96772e2e9eee3c876ebbcfb"
+        }
+      },
+      {
+        "name": "repig41322",
+        "split": "instanceDev",
+        "n": 999,
+        "method": "reserve10",
+        "wins": 983,
+        "certificates": {
+          "pa": "06f357d3359ba6521d5394bd508dc58aba60458c4f530dedf82ac8424a939ba1",
+          "k2": "4f56934e871e11cbca2937920c3ec4a87b7180a77232bdc372f169d1becb6049"
+        }
+      }
+    ]
+  }
+}
