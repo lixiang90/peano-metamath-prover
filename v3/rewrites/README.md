@@ -34,3 +34,38 @@ python -m v3.rewrites.generate "$r/ring" dev dev --start 7200000 --count 16 --si
 python -m v3.rewrites.generate "$r/ring" test test --start 7400000 --count 64 --size 16 --per-cell 512
 python -m v3.rewrites.audit "$r/ring" dev test --reference --metamath "$r/mm64" --wsl --manifest "$r/sampling.json"
 ```
+
+## 先尽量提高纯符号解题能力
+
+[手写搜索](hand.py) · [多项式运算](algebra.py) · [规范化](normalize.py) · [开发集逐组得分与证明摘要](heuristics.json)
+
+| 方法 | 展开 32 次 / 1024 | 展开 128 次 / 1024 |
+| --- | ---: | ---: |
+| 广度优先 | 22 | 38 |
+| 直接展开并排序单项式 | 16 | 187 |
+| 先递归对齐上下文，剩余部分规范化 | 163 | 402 |
+| 优先匹配已有子树 | 516 | 654 |
+| 多项式辅助的局部对齐 | 725 | 852 |
+
+最后一种方法在每次扩展时都可以比较两个子式表示的多项式。整除题用多项式长除，偶数题把系数减半，平方题从最高次项开始逐项求根。如果能在原树找到等价的子项，优先把它当作见证。搜索需要把原式真正改写为含有见证的目标形态。在这组题上，多项式算法能对全部题给出语义答案。单纯的规范化很容易在产生证明时超过步数或项大小的上限。局部对齐在代数上等价的子树间递归比较差异，优先减少需要改写的部分。每一次改写都要保留证据，最终回放整条证明。
+
+搜索的一次展开可以检查全部合法邻边。直接规范化按执行的改写收费，两侧都要改写时累加。多项式辅助运算没有另计展开，因此这个对照能使用专门的代数知识。开发时发现一种可跳过的交换，交换两个相同因子没有意义。修复后已重跑表中全部方法。
+
+```powershell
+python -m v3.rewrites.hand "$r/ring" dev hand32
+python -m v3.rewrites.hand "$r/ring" dev hand128 --budget 128
+python -m v3.rewrites.audit "$r/ring" hand32 hand128 --metamath "$r/mm64" --wsl
+python -m v3.rewrites.development "$r/ring" "$r/heuristics.json" --runs hand32 hand128
+```
+
+## 学习选择改写位置和方向
+
+[模型](network.py)用一个双向 Transformer 编码当前表达式和公开目标。输入含数学符号、左右子树标识、跨度、深度、树上路径的末几位、子式重复情况。每个位置预测 10 个局部改写方向，[合法性掩码](features.py)屏蔽无法在这里应用的操作。另一个输出头估计剩余步数的对数。[搜索](predict.py)可以只按模型分数选择，也可叠加手写方法的局部对齐距离。模型只能看见当前公开题面。混合方法使用了手写求解器可以计算的代数信息。
+
+[数据打包](pack.py)在同一组训练题上分别保留原始路径、或用三种启发式找到的较短路径替换原路径。后一组替换 101088 道题，保留 119460 道题不变，共 1429212 个动作。两组都逐步检查改写位置、方向、终点和指纹。训练时要固定参数量、抽样批大小、梯度更新数和初始随机种子。开发集的参考动作只用于监控，实际解题还要经过搜索和证明重放。
+
+```powershell
+python -m v3.rewrites.pack "$r/ring" dev monitor
+python -m v3.rewrites.pack "$r/ring" raw walk
+python -m v3.rewrites.pack "$r/ring" raw distill --improve
+```
