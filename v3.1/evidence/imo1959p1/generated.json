@@ -1,0 +1,37 @@
+{
+  "library_time": 1.8986631000007037,
+  "methods": {
+    "size": {
+      "weights": [
+        -2,
+        3
+      ],
+      "attempts": 50,
+      "seconds": 0.0008825000004435424,
+      "label": "o31_coprime_result_0"
+    },
+    "exact": {
+      "weights": [
+        -2,
+        3
+      ],
+      "attempts": 1,
+      "seconds": 7.369999912043568e-05,
+      "label": "o31_coprime_result_0"
+    },
+    "network": {
+      "weights": [
+        -2,
+        3
+      ],
+      "attempts": 1,
+      "seconds": 0.033893399999215035,
+      "label": "o31_coprime_result_0"
+    }
+  },
+  "checkpoint": "274c687b9b1ef3946cf5544f692891777aef20010ee2f5ccbdaee102488a2c17",
+  "goal": "forall x0 coprime + * S S S S S S S S S S S S S S S S S S S S S 0 x0 S S S S 0 + * S S S S S S S S S S S S S S 0 x0 S S S 0",
+  "sha256": "0a51a1248e479611bcfb58f3dcbbcbfab546798ce725731f6aa8fb8461f07289",
+  "bytes": 288490,
+  "total_s": 2.238967600000251
+}
