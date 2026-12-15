@@ -321,3 +321,15 @@ python -m olympiad.factorfit "$r/f02" --augment
 python -m olympiad.factorstudy "$r/fact02.json" "$r/f01/best.pt" "$r/f02/best.pt"
 python -m olympiad.unbounded "$r/u03" --checkpoint "$r/f02/best.pt"
 ```
+
+## 模数的幂次合并
+
+[M04](evidence/m04.json)延续 M03 的参数量、训练数据和步数，预先计算每个模数下 $z,z^2,z^3,z^4$ 在所有余数上的取值。若两列相同，先把对应的系数相加，例如模 2 时可把所有正次幂并到一次项。查表没有使用目标方程的解。
+
+[配对结果](evidence/mod4.json)中，首选命中数在普通、平移、多方程组分别为 1,832、1,657、2,004，每组 2,048 题。相对 M03，多命中 50、38、26 题。累计扫描的模数总和从 14,544、19,255、6,607 变为 14,717、18,582、6,463。普通题首选更准，后续代价却略高。[1986 P1](evidence/imo1986p1/m04.json)依次尝试 8、13、16，在第 3 次成功，证明重新核验通过。
+
+```powershell
+python -m olympiad.modfit "$r/m04" --features sieve
+python -m olympiad.modstudy "$r/mod4.json" "$r/m01/best.pt" "$r/m02/best.pt" "$r/m03/best.pt" "$r/m04/best.pt"
+python -m olympiad.nonsquare "$r/n04" --checkpoint "$r/m04/best.pt"
+```
