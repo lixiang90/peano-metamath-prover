@@ -32,12 +32,12 @@ class Attention(nn.Module):
             nn.Dropout(c.dropout),
         )
 
-    def forward(self, x):
+    def forward(self, x, mask=None):
         b, n, d = x.shape
         q, k, v = (
             self.qkv(x).view(b, n, 3, self.heads, -1).permute(2, 0, 3, 1, 4).unbind()
         )
-        y = F.scaled_dot_product_attention(q, k, v)
+        y = F.scaled_dot_product_attention(q, k, v, attn_mask=mask)
         x = x + self.out(y.transpose(1, 2).reshape(b, n, d))
         return x + self.ff(x)
 

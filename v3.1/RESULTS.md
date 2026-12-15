@@ -98,3 +98,39 @@ python -m olympiad.nonsquare "$r/n02" --checkpoint "$r/m01/best.pt"
 python -m olympiad.descent "$r/d01" --given-product
 python v3.1/verify.py "$r/n01/proofs.mm" "$r/n02/proofs.mm" "$r/d01/proofs.mm"
 ```
+
+## 两项后续试验
+
+### 补充系数余数特征
+
+[M02](evidence/m02.json)与 M01 使用相同的 48 万题和 2 万步预算，另外输入每个系数对 12 个小素数幂的余数比例。[对照表](evidence/modboth.json)显示，普通题的模数总和仅从 16,548 降到 16,530，首选命中减少 15 题。平移系数时从 40,507 恶化到 41,712。1986 P1 从第 8 次提前至第 5 次选到模 16。此改动没有解决分布外退化。
+
+### 由展开方程生成另一根
+
+[合成数据](olympiad/symmetry.py)先抽取 $T(u,v,w)$，再构造关于 $x^2-Tx$ 的多项式。输入只有展开后打乱顺序的各项，明确指定主变量 $x$。训练题的 $x$ 次数为 2、4、6，每道至少 6 项。二次题排除常数部分含系数绝对值为 1 的纯平方项的情形，防止两道公开题及简单重命名进入训练。训练仍然提供了换根这一类操作的大量同族例子。
+
+[模型](olympiad/symfit.py)有 181 万参数，10 个查询分别输出 $T$ 的各单项式系数，范围 0 至 5。联合提案须经 $F(T-x,u,v,w)=F(x,u,v,w)$ 的整系数检查，再[翻译成 PA 项](olympiad/discover.py)。检查不通过即尝试下一项。预算为 64，神经路径用尽预算即失败。只在旁边运行精确对照，不能拿它补救模型。
+
+[S01](evidence/s01.json)用 40 万张表进行 20,000 次更新，每批 256 张。按普通开发集整式完全正确数和损失选择第 12,000 步。普通题 1,536/1,536，极短方程 1,024/1,024，八次式 809/1,024，四项的 $T$ 为 1,023/1,024。末步的八次式为 829/1,024。高次外推是最明显的缺口。
+
+| 题目 | 神经网络首次给出的 $T$ | 按系数和枚举 | 精确求解 |
+|---|---|---:|---:|
+| [1988 P6](evidence/imo1988p6/s01.json) | $qb$ | 第 6 次 | 第 1 次 |
+| [2007 P5](evidence/imo2007p5/s01.json) | $4kb+2b$ | 64 次均失败 | 第 1 次 |
+
+这两个首选从第 3,000 步的[第一次](evidence/imo1988p6/interim.json)和[第二次](evidence/imo2007p5/interim.json)试跑到选中步均成功。两个检查点分别重建的证书内容完全一致。精确方法由前两项 $Ax^d+Bx^{d-1}$ 求 $dAT=-2B$，在本生成器的整个范围都适用，单题更快。模型只生成了一个局部对象，不能把这两题的成功归给模型独有的能力。
+
+## 2007 P5　从平方整除到换根
+
+[原题](problems.md#第二轮的四个检查)的两个减一分别用自然数 $u,v$ 满足 $Su=4ab,\ Sv=4a^2$ 表示，正整数下均存在，由后继单射唯一。[证书](evidence/imo2007p5/proofs.mm)的最后一条 `o31_divisor_square` 以存在满足这两个等式且 $u\mid v^2$ 的数为条件，证明 $a=b$。[官方日志](evidence/imo2007p5/proofs.log)与[指纹](evidence/imo2007p5/proofs.verified.json)覆盖全部 55 条证明。
+
+[首次实现](olympiad/difference.py)人工选取整除变换。由 $bv+b=au+a$ 推出 $u\mid (a-b)^2$，比较两数后用较大数 $x$、较小数 $y$ 和自然数差表达。设商为 $k$，得到 $x^2+y^2+k=(4k+2)xy$。若 $k=0$，差为零。否则使用模型提出的 $x+c=(4k+2)y$，证明 $xc=y^2+k$，证明新的一对仍满足原等式，再证明 $0<c<y$。[组合搜索](olympiad/positive.py)用带符号的单项式乘等式并相加，找到正系数矛盾后在 PA+ 中逐项重建。[搜索记录](evidence/imo2007p5/generated.json)给出每个矛盾的乘数。最后调用与 1988 P6 共享的归纳框架，排除正商。
+
+```powershell
+python -m olympiad.modfit "$r/m02" --features small --steps 20000
+python -m olympiad.modstudy "$r/modboth.json" "$r/m01/best.pt" "$r/m02/best.pt"
+python -m olympiad.symfit "$r/s01" --features plain
+python -m olympiad.discover "$r/d03" "$r/s01/best.pt"
+python -m olympiad.difference "$r/v03" --checkpoint "$r/s01/best.pt"
+python v3.1/verify.py "$r/d03/proofs.mm" "$r/v03/proofs.mm"
+```

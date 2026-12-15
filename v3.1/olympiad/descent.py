@@ -153,6 +153,76 @@ def core(book, center):
     return book
 
 
+def pair_induction(t, j, diff, rel_fn, target, reduce_step):
+    """Bounded induction on the smaller coordinate of an ordered positive pair.
+
+    reduce_step may close a branch or call again with c=S z<y and the
+    transported relation at (y,c). The proof of descent cannot be omitted.
+    """
+    b = t.b
+    i0, u0 = b.fresh(), b.fresh()
+    truth = b.refl(ZERO)
+
+    def pred(n):
+        y = succ(i0)
+        test = imp(lt(i0, n), imp(rel_fn(add(y, u0), y), target))
+        return imp(truth.formula, allof(i0, allof(u0, test)))
+
+    def start():
+        less = b.hyp(lt(i0, ZERO))
+
+        def bad(w, p):
+            z = b.chain(p, b.sym(b.law("aS", i0, w)))
+            return b.explosion(z, b.law("nonzero", add(i0, w)), target)
+
+        solve = t.open_gap(less, bad)
+        rel = rel_fn(add(succ(i0), u0), succ(i0))
+        return b.lift(b.gen(b.ded(solve, less.formula, rel), i0, u0), truth.formula)
+
+    def step(n, ih):
+        i, u = b.fresh(), b.fresh()
+        y = succ(i)
+        x = add(y, u)
+        upper = b.hyp(lt(i, succ(n)))
+        given = b.hyp(rel_fn(x, y))
+
+        def again(c, z, p, smaller, shifted):
+            def reduce_y(w, eqy):
+                # y = c + S w, i = c+w. Substitute in the new pair.
+                y_eq = b.chain(b.congr("S", (eqy,)), b.law("aS", c, w))
+                next_eq = transport(t, shifted, y_eq, p)
+
+                def reduce_n(v, eqn):
+                    dec = t.gap(
+                        z,
+                        n,
+                        add(w, v),
+                        eqn,
+                        b.same("+", eqy, b.refl(v)),
+                        b.same("+", b.same("+", p, b.refl(w)), b.refl(v)),
+                    )
+                    smaller_case = b.via(b.mp(truth, ih), z, succ(w))
+                    return b.ap(smaller_case, dec, next_eq)
+
+                return successor_gap(t, upper, reduce_n)
+
+            return successor_gap(t, smaller, reduce_y)
+
+        result = reduce_step(x, y, i, u, given, again)
+        result = b.ded(result, upper.formula, given.formula)
+        # The IH contains the original *bound* variable names. Introduce
+        # fresh eigenvariables first and use a proved alpha-equivalence.
+        for actual, formal in ((u, u0), (i, i0)):
+            general = b.gen(result, actual)
+            result = b.at(b.rename_forall(general.formula, formal), 0, general)
+        return b.lift(result, truth.formula)
+
+    complete = b.induction(succ(j), pred, start, step)
+    at_pair = b.via(b.mp(truth, complete), j, diff)
+    always = t.gap(j, succ(j), ZERO)
+    return b.mp(always, at_pair)
+
+
 def bounded(book):
     """Induct on a bound on the smaller coordinate; quantify both gaps."""
 
@@ -160,31 +230,8 @@ def bounded(book):
         t = Theory(b)
         r = succ(k)
         bound = b.hyp(eq(add(r, h), succ(q)))
-        i0, u0 = b.fresh(), b.fresh()
-        truth = b.refl(ZERO)
 
-        def pred(n):
-            y = succ(i0)
-            test = imp(lt(i0, n), imp(relation(add(y, u0), y, q, r), square(r)))
-            return imp(truth.formula, allof(i0, allof(u0, test)))
-
-        def start():
-            less = b.hyp(lt(i0, ZERO))
-
-            def bad(w, p):
-                z = b.chain(p, b.sym(b.law("aS", i0, w)))
-                return b.explosion(z, b.law("nonzero", add(i0, w)), square(r))
-
-            solve = t.open_gap(less, bad)
-            rel = relation(add(succ(i0), u0), succ(i0), q, r)
-            return b.lift(b.gen(b.ded(solve, less.formula, rel), i0, u0), truth.formula)
-
-        def step(n, ih):
-            i, u = b.fresh(), b.fresh()
-            y = succ(i)
-            x = add(y, u)
-            upper = b.hyp(lt(i, succ(n)))
-            given = b.hyp(relation(x, y, q, r))
+        def step_for_square(x, y, i, u, given, again):
             pair = b.ap(b.law("otherRoot", x, i, q, r, h, b.fresh()), given, bound)
 
             def second(c, eqn):
@@ -204,42 +251,16 @@ def bounded(book):
                 def descend(z, p):
                     smaller = b.mp(product, b.law("smaller", y, u, k, c))
 
-                    def reduce_y(w, eqy):
-                        # y = c + S w, i = c+w. Substitute in the new pair.
-                        y_eq = b.chain(b.congr("S", (eqy,)), b.law("aS", c, w))
-                        next_eq = transport(t, shifted, y_eq, p)
-
-                        def reduce_n(v, eqn):
-                            dec = t.gap(
-                                z,
-                                n,
-                                add(w, v),
-                                eqn,
-                                b.same("+", eqy, b.refl(v)),
-                                b.same("+", b.same("+", p, b.refl(w)), b.refl(v)),
-                            )
-                            smaller_case = b.via(b.mp(truth, ih), z, succ(w))
-                            return b.ap(smaller_case, dec, next_eq)
-
-                        return successor_gap(t, upper, reduce_n)
-
-                    return successor_gap(t, smaller, reduce_y)
+                    return again(c, z, p, smaller, shifted)
 
                 return t.cover(c, done, descend)
 
-            result = b.eliminate(pair, second)
-            result = b.ded(result, upper.formula, given.formula)
-            # The IH contains the original *bound* variable names. Introduce
-            # fresh eigenvariables first and use a proved alpha-equivalence.
-            for actual, formal in ((u, u0), (i, i0)):
-                general = b.gen(result, actual)
-                result = b.at(b.rename_forall(general.formula, formal), 0, general)
-            return b.lift(result, truth.formula)
+            return b.eliminate(pair, second)
 
-        complete = b.induction(succ(j), pred, start, step)
-        at_pair = b.via(b.mp(truth, complete), j, diff)
-        always = t.gap(j, succ(j), ZERO)
-        return b.deduct(bound.formula, b.mp(always, at_pair))
+        result = pair_induction(
+            t, j, diff, lambda x, y: relation(x, y, q, r), square(r), step_for_square
+        )
+        return b.deduct(bound.formula, result)
 
     book.add("bounded", "a b c d e", proof)
     return book

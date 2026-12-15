@@ -1,0 +1,15 @@
+{
+  "verification": "passed",
+  "hashes": {
+    "proofs.mm": "4f20a32d2e9196e79c807241f9f50122951f6d87617a10278d8ce766492cef3b",
+    "metamath.exe": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "peano-number-theory.mm": "66b7f6643ea7f1827c353242f3e0e9a41a6c9a2e8716be80224fcb8b355a1a07",
+    "peano-pa-plus.mm": "d3dcb055b8716c735c3583f60a5dc31eebdb3653a65e73ef5c09f692f7ef5845",
+    "peano.mm": "c3a29ffe37fcf1c8eb795dbde15036d8adaffd5127291eb78b4c5d0e4dbe24cc"
+  },
+  "log": "d2564e3995e8883da7bd1421d567618afd5ce0b70b63dec84436b00bc39ebda1",
+  "count": 55,
+  "last_label": "o31_divisor_square",
+  "last_statement": "forall x0 forall x1 implies and < 0 x0 < 0 x1 implies exists x2 exists x3 and = S x2 * S S S S 0 * x0 x1 and = S x3 * S S S S 0 * x0 x0 divides x2 * x3 x3 = x0 x1",
+  "verification_s": 0.1454
+}

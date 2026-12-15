@@ -1,0 +1,122 @@
+{
+  "goal": "forall x0 forall x1 implies and < 0 x0 < 0 x1 implies exists x2 exists x3 and = S x2 * S S S S 0 * x0 x1 and = S x3 * S S S S 0 * x0 x0 divides x2 * x3 x3 = x0 x1",
+  "solver": "network",
+  "auxiliary": [
+    {
+      "rows": [
+        "= + + * + + * * S S 0 S S 0 * c b * S S 0 b S zzv1 + + * * S S 0 S S 0 * c b * S S 0 b S zzv1 * b b c * + * * S S 0 S S 0 c S S 0 * + + * * S S 0 S S 0 * c b * S S 0 b S zzv1 b"
+      ],
+      "weights": [
+        [
+          0,
+          [],
+          -1
+        ]
+      ]
+    },
+    {
+      "rows": [
+        "= + + * + S a b + S a b * S a S a S c * + * * S S 0 S S 0 S c S S 0 * + S a b S a",
+        "= * + S a b + S a zzv0 + * S a S a S c"
+      ],
+      "weights": [
+        [
+          0,
+          [],
+          1
+        ],
+        [
+          1,
+          [
+            "b"
+          ],
+          -1
+        ]
+      ]
+    },
+    {
+      "rows": [
+        "= * + S zzv7 zzv8 0 + * S zzv7 S zzv7 S c"
+      ],
+      "weights": [
+        [
+          0,
+          [],
+          1
+        ]
+      ]
+    },
+    {
+      "rows": [
+        "= * S zzv2 S zzv2 0"
+      ],
+      "weights": [
+        [
+          0,
+          [],
+          -1
+        ]
+      ]
+    }
+  ],
+  "sha256": "4f20a32d2e9196e79c807241f9f50122951f6d87617a10278d8ce766492cef3b",
+  "bytes": 699596,
+  "generation_s": 8.099197699997603,
+  "nodes": {
+    "id": 5,
+    "pair": 162,
+    "proj0": 92,
+    "proj1": 69,
+    "compose": 57,
+    "curry": 67,
+    "split": 82,
+    "dne": 55,
+    "contra": 142,
+    "raa": 116,
+    "cases": 133,
+    "exclude": 70,
+    "cong_iff": 351,
+    "cong_or": 283,
+    "nonzero": 63,
+    "inject": 365,
+    "a0": 43,
+    "aS": 131,
+    "m0": 41,
+    "mS": 151,
+    "za": 878,
+    "sa": 1022,
+    "ac": 1009,
+    "aa": 1089,
+    "zm": 892,
+    "dist": 1202,
+    "sm": 1173,
+    "mc": 1020,
+    "ma": 1108,
+    "distL": 19,
+    "m1": 23,
+    "om": 7,
+    "toS": 9,
+    "cancel": 1836,
+    "less": 131,
+    "cover": 893,
+    "zeroSum": 144,
+    "noSelf": 146,
+    "irreflexive": 53,
+    "compare": 2266,
+    "unit": 784,
+    "divUnit": 52,
+    "divZero": 95,
+    "multiple": 464,
+    "divSum": 294,
+    "divChange": 218,
+    "divDiff": 1462,
+    "newRoot": 4418,
+    "newPair": 1727,
+    "decrease": 7348,
+    "noPositiveJump": 7480,
+    "offset": 952,
+    "diffSquare": 74,
+    "gapCase": 3183,
+    "divisor_square": 3685
+  }
+}
