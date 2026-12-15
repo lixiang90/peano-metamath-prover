@@ -252,6 +252,12 @@ def run(out, checkpoint=None, limit=128, verbose=False, p=None, number=NUMBER):
     report = dict(period=plan, orbit=info)
     if checkpoint:
         report["baseline"] = proposal(p, None, limit)[1]
+        from .frames import isotropy, search
+        from .lattice import table
+
+        row = table(p)
+        priority = (-isotropy([row])[0]).argsort(kind="stable")
+        report["moment"] = search(row, priority, limit)
     print(report, flush=True)
     record(out / "search.json", report)
     if not choice:

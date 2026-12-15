@@ -1,0 +1,168 @@
+{
+  "o01": "98dcc9f7eeea9fb6ea9a188932dc7a3574c162ab9f49899a4bd4d7a5a51516f7",
+  "o02": "1e143c2557a58cddeae79a54fbe3df6d0aea2e5206d5229a1ec080fb7d05a67a",
+  "cases": {
+    "base": {
+      "size": {
+        "n": 2048,
+        "first": 119,
+        "top3": 322,
+        "calls": 20435
+      },
+      "direct": {
+        "n": 2048,
+        "first": 2039,
+        "top3": 2047,
+        "calls": 2061
+      },
+      "shared": {
+        "n": 2048,
+        "first": 2048,
+        "top3": 2048,
+        "calls": 2048
+      },
+      "moment": {
+        "n": 2048,
+        "first": 2048,
+        "top3": 2048,
+        "calls": 2048
+      }
+    },
+    "cubic": {
+      "size": {
+        "n": 2048,
+        "first": 0,
+        "top3": 668,
+        "calls": 14839
+      },
+      "direct": {
+        "n": 2048,
+        "first": 670,
+        "top3": 1373,
+        "calls": 6323
+      },
+      "shared": {
+        "n": 2048,
+        "first": 2048,
+        "top3": 2048,
+        "calls": 2048
+      },
+      "moment": {
+        "n": 2048,
+        "first": 2048,
+        "top3": 2048,
+        "calls": 2048
+      }
+    },
+    "shift": {
+      "size": {
+        "n": 2048,
+        "first": 118,
+        "top3": 306,
+        "calls": 20268
+      },
+      "direct": {
+        "n": 2048,
+        "first": 1862,
+        "top3": 2019,
+        "calls": 2363
+      },
+      "shared": {
+        "n": 2048,
+        "first": 2048,
+        "top3": 2048,
+        "calls": 2048
+      },
+      "moment": {
+        "n": 2048,
+        "first": 2048,
+        "top3": 2048,
+        "calls": 2048
+      }
+    },
+    "matrix": {
+      "size": {
+        "n": 2048,
+        "first": 0,
+        "top3": 0,
+        "calls": 48281
+      },
+      "direct": {
+        "n": 2048,
+        "first": 0,
+        "top3": 15,
+        "calls": 31365
+      },
+      "shared": {
+        "n": 2048,
+        "first": 2048,
+        "top3": 2048,
+        "calls": 2048
+      },
+      "moment": {
+        "n": 2048,
+        "first": 2048,
+        "top3": 2048,
+        "calls": 2048
+      }
+    },
+    "public": {
+      "size": {
+        "choice": [
+          [
+            0,
+            -1,
+            1,
+            -1
+          ],
+          0,
+          0
+        ],
+        "tested": 3,
+        "full": 3
+      },
+      "direct": {
+        "choice": [
+          [
+            0,
+            -1,
+            1,
+            -1
+          ],
+          0,
+          0
+        ],
+        "tested": 3,
+        "full": 3
+      },
+      "shared": {
+        "choice": [
+          [
+            0,
+            -1,
+            1,
+            -1
+          ],
+          0,
+          0
+        ],
+        "tested": 1,
+        "full": 1
+      },
+      "moment": {
+        "choice": [
+          [
+            0,
+            -1,
+            1,
+            -1
+          ],
+          0,
+          0
+        ],
+        "tested": 1,
+        "full": 1
+      }
+    }
+  }
+}

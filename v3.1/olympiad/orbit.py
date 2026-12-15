@@ -26,6 +26,8 @@ def proposal(p, checkpoint=None, limit=128):
     x = table(p)
     if not 1 <= limit <= 10000:
         raise ValueError("bad proposal limit")
+    kind = "size"
+    frame = None
     if checkpoint is None:
         ranked = hand()
         digest = None
@@ -36,7 +38,15 @@ def proposal(p, checkpoint=None, limit=128):
         import torch
 
         torch.set_num_threads(2)
-        model = restore(OrbitNet, checkpoint)
+        from .framefit import FrameNet
+        from .frames import recover
+
+        kind = torch.load(checkpoint, weights_only=True, map_location="cpu")["config"][
+            "features"
+        ]
+        if kind not in ("coeffs", "frame"):
+            raise ValueError("expected an orbit checkpoint")
+        model = restore(FrameNet if kind == "frame" else OrbitNet, checkpoint)
         digest = sha(checkpoint)
         # Same primitive normalization as in the generator.
         from .lattice import normalize
@@ -45,10 +55,22 @@ def proposal(p, checkpoint=None, limit=128):
         with torch.inference_mode():
             inp = torch.as_tensor(normalize(np.asarray([x], dtype=np.int64)))
             out = model(inp)[0]
-            ranked = list(decode(out, limit))
+            if kind == "frame":
+                frame = (-out.numpy()).argsort(kind="stable")
+                ranked = [CATALOGUE[i] for i in frame[:limit]]
+            else:
+                ranked = list(decode(out, limit))
     tested = []
     choice = None
-    for m, u, v in ranked[:limit]:
+    for trial in ranked[:limit]:
+        if frame is not None:
+            uv = recover(x, trial)
+            if uv is None or max(map(abs, uv)) > LIMIT:
+                tested.append([trial, None, None])
+                continue
+            m, u, v = trial, *uv
+        else:
+            m, u, v = trial
         tested.append([m, u, v])
         if evaluate(p, u, v) > 0:
             continue
@@ -56,6 +78,7 @@ def proposal(p, checkpoint=None, limit=128):
             choice = (m, u, v)
             break
     report = dict(
+        method=kind,
         tested=len(tested),
         first=tested[0],
         limit=limit,

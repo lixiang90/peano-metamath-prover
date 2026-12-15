@@ -1,0 +1,750 @@
+{
+  "args": {
+    "out": "outputs/v31-dec15/o02",
+    "device": "cuda",
+    "width": 64,
+    "layers": 3,
+    "heads": 4,
+    "dropout": 0.05,
+    "lr": 0.00055,
+    "batch": 512,
+    "steps": 20000,
+    "seed": 410191,
+    "data_seed": 410201,
+    "eval_every": 1000,
+    "deadline": 1797339900.0,
+    "count": 600000,
+    "features": "frame"
+  },
+  "torch": "2.10.0+cu130",
+  "start": 1797317914.3206513,
+  "history": [
+    {
+      "step": 1,
+      "loss": 2.93219,
+      "metric": 0.056641,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 1,
+          "top3": 255,
+          "loss": 3.2580473
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 0,
+          "top3": 239,
+          "loss": 3.2908068
+        },
+        "shift": {
+          "n": 2048,
+          "first": 8,
+          "top3": 260,
+          "loss": 3.2559978
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 237,
+          "top3": 242,
+          "loss": 3.2407676
+        }
+      },
+      "elapsed_s": 5.125
+    },
+    {
+      "step": 100,
+      "loss": 2.067557,
+      "metric": 0.422191,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 2034,
+          "top3": 2048,
+          "loss": 0.3068606
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 1720,
+          "top3": 2048,
+          "loss": 0.709596
+        },
+        "shift": {
+          "n": 2048,
+          "first": 2039,
+          "top3": 2046,
+          "loss": 0.3054083
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 2039,
+          "top3": 2048,
+          "loss": 0.388425
+        }
+      },
+      "elapsed_s": 5.516
+    },
+    {
+      "step": 1000,
+      "loss": 0.008467,
+      "metric": 0.999492,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2048,
+          "loss": 0.0007687
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 5.75e-05
+        },
+        "shift": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 0.0006248
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 1.4e-06
+        }
+      },
+      "elapsed_s": 8.844
+    },
+    {
+      "step": 2000,
+      "loss": 0.00062,
+      "metric": 0.999748,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2047,
+          "loss": 0.0011029
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 1e-06
+        },
+        "shift": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2048,
+          "loss": 0.0007644
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 6e-07
+        }
+      },
+      "elapsed_s": 13.328
+    },
+    {
+      "step": 3000,
+      "loss": 0.000419,
+      "metric": 0.999815,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2047,
+          "loss": 0.0015614
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 2.7e-06
+        },
+        "shift": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 0.0004138
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 3e-07
+        }
+      },
+      "elapsed_s": 21.109
+    },
+    {
+      "step": 4000,
+      "loss": 0.00033,
+      "metric": 0.999857,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2048,
+          "loss": 0.0005867
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 7e-07
+        },
+        "shift": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2048,
+          "loss": 0.0006339
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 0.0
+        }
+      },
+      "elapsed_s": 28.953
+    },
+    {
+      "step": 5000,
+      "loss": 0.000329,
+      "metric": 0.999852,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 0.0004202
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 3.3e-06
+        },
+        "shift": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 0.0001342
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 1e-07
+        }
+      },
+      "elapsed_s": 36.781
+    },
+    {
+      "step": 6000,
+      "loss": 0.00028,
+      "metric": 0.999879,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2048,
+          "loss": 0.0017622
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 5.9e-06
+        },
+        "shift": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 3.99e-05
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 1e-07
+        }
+      },
+      "elapsed_s": 44.641
+    },
+    {
+      "step": 7000,
+      "loss": 0.000244,
+      "metric": 0.9999,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2047,
+          "loss": 0.002567
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 9e-07
+        },
+        "shift": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 0.0002117
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 0.0
+        }
+      },
+      "elapsed_s": 52.578
+    },
+    {
+      "step": 8000,
+      "loss": 0.000159,
+      "metric": 0.999934,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2047,
+          "loss": 0.0017029
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 2.51e-05
+        },
+        "shift": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2048,
+          "loss": 0.0007433
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 1.3e-06
+        }
+      },
+      "elapsed_s": 60.297
+    },
+    {
+      "step": 9000,
+      "loss": 0.000183,
+      "metric": 0.999924,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2047,
+          "loss": 0.0023231
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 5.4e-06
+        },
+        "shift": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 0.0001833
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 1e-07
+        }
+      },
+      "elapsed_s": 67.562
+    },
+    {
+      "step": 10000,
+      "loss": 0.000183,
+      "metric": 0.99992,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2047,
+          "loss": 0.001203
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 1.4e-06
+        },
+        "shift": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 3.8e-06
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 0.0
+        }
+      },
+      "elapsed_s": 74.687
+    },
+    {
+      "step": 11000,
+      "loss": 0.000189,
+      "metric": 0.999918,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2048,
+          "loss": 0.0009442
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 1.56e-05
+        },
+        "shift": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2048,
+          "loss": 0.0011085
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 5e-07
+        }
+      },
+      "elapsed_s": 81.547
+    },
+    {
+      "step": 12000,
+      "loss": 0.000142,
+      "metric": 0.999943,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2048,
+          "loss": 0.0006601
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 4e-06
+        },
+        "shift": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 1.8e-06
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 1e-07
+        }
+      },
+      "elapsed_s": 89.094
+    },
+    {
+      "step": 13000,
+      "loss": 0.000173,
+      "metric": 0.99993,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2047,
+          "loss": 0.001678
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 1.44e-05
+        },
+        "shift": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 3.91e-05
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 3e-07
+        }
+      },
+      "elapsed_s": 96.719
+    },
+    {
+      "step": 14000,
+      "loss": 0.000142,
+      "metric": 0.999934,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2048,
+          "loss": 0.0008937
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 2.7e-06
+        },
+        "shift": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 1.57e-05
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 0.0
+        }
+      },
+      "elapsed_s": 104.328
+    },
+    {
+      "step": 15000,
+      "loss": 0.000131,
+      "metric": 0.999938,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2048,
+          "loss": 0.001986
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 2.62e-05
+        },
+        "shift": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2048,
+          "loss": 0.001688
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 9e-07
+        }
+      },
+      "elapsed_s": 112.125
+    },
+    {
+      "step": 16000,
+      "loss": 9.5e-05,
+      "metric": 0.999961,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2047,
+          "loss": 0.001677
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 7.1e-06
+        },
+        "shift": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 3e-06
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 1e-07
+        }
+      },
+      "elapsed_s": 119.562
+    },
+    {
+      "step": 17000,
+      "loss": 0.000138,
+      "metric": 0.999936,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2047,
+          "loss": 0.0015293
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 9.9e-06
+        },
+        "shift": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 6.5e-06
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 1e-07
+        }
+      },
+      "elapsed_s": 127.109
+    },
+    {
+      "step": 18000,
+      "loss": 9.2e-05,
+      "metric": 0.999957,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2047,
+          "loss": 0.0014064
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 3.6e-06
+        },
+        "shift": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 1.7e-06
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 0.0
+        }
+      },
+      "elapsed_s": 134.656
+    },
+    {
+      "step": 19000,
+      "loss": 0.000118,
+      "metric": 0.999936,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2047,
+          "loss": 0.0012439
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 3.5e-06
+        },
+        "shift": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 2.1e-06
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 0.0
+        }
+      },
+      "elapsed_s": 142.234
+    },
+    {
+      "step": 20000,
+      "loss": 0.000102,
+      "metric": 0.999949,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 2047,
+          "top3": 2048,
+          "loss": 0.0009409
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 5.4e-06
+        },
+        "shift": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 4.2e-06
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 2048,
+          "top3": 2048,
+          "loss": 1e-07
+        }
+      },
+      "elapsed_s": 149.891
+    }
+  ],
+  "device": "NVIDIA GeForce RTX 3090",
+  "data": {
+    "n": 600000,
+    "sha": "ba4c2a31dd7eb91ac61efd908c6a5291662dbf6e01d58f04af33245277501265",
+    "validation": {
+      "base": "ab919405b6d3e534d1e2d612e7f4dd7e664129d4ae2874a5f80925a668a4324a",
+      "cubic": "a0518eab8d212c49ab49fb6a53a95e6bd29bdc2441ce26491b50e445f4d38b84",
+      "shift": "a4d0f5b5dca87e3e33dbc510fdf862505c073aaaa92a466e0f13987949b90de8",
+      "matrix": "fc45f54eeb2bddb9a4e2fd7e57e3fd35a67820965181bbfb8b6d8b27e5a45f77"
+    }
+  },
+  "parameters": 51393,
+  "prepare_s": 3.469,
+  "best": {
+    "step": 5000,
+    "sha": "1e143c2557a58cddeae79a54fbe3df6d0aea2e5206d5229a1ec080fb7d05a67a"
+  },
+  "peak_MiB": 205,
+  "last": {
+    "step": 20000,
+    "sha": "f56ece7003bfe39e6f35bb152736c7c37c2ed19afaa789c46e0ce4b38c43bc5f"
+  },
+  "duration_s": 149.906
+}

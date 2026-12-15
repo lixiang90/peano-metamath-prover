@@ -243,3 +243,37 @@ python -m olympiad.orbitfit "$r/o01"
 python -m olympiad.cubic "$r/cube05" --checkpoint "$r/o01/best.pt"
 python v3.1/verify.py "$r/cube05/proofs.mm"
 ```
+
+## 模数排序再试
+
+[M03](evidence/m03.json)按每个候选模数分别对系数取余。用同一网络编码 $f(x)-g(y)$ 的系数，再聚合各条方程的信息，最后在模数间做注意力。输入不提供解的枚举表。训练数据、抽样次数与前两轮相同。参数量为 97 万，M02 为 92 万。按普通题模数总和选出第 13,000 步。
+
+[配对结果](evidence/mod3.json)中，M03 将平移系数面板的模数总和从 M02 的 41,712 降到 19,255，首选命中从 989/2048 提高到 1,619/2048。普通题模数总和降至 14,544，多方程面板降至 6,607。1986 P1 [第 3 次选中模 16](evidence/imo1986p1/m03.json)，证明复核通过。搜索工作量在三组都降低了。所有方法在尝试全部模数后都能找到同样多的矛盾。网络推理的开销不包含在模数总和内。
+
+```powershell
+python -m olympiad.modfit "$r/m03" --features local
+python -m olympiad.modstudy "$r/mod3.json" "$r/m01/best.pt" "$r/m02/best.pt" "$r/m03/best.pt"
+python -m olympiad.nonsquare "$r/n03" --checkpoint "$r/m03/best.pt"
+```
+
+## 变换外推的改进
+
+[O02](evidence/o02.json)复用 O01 的训练题、2 万步和批量 512，改成对每个候选矩阵应用同一个打分器。训练时只在 19 个矩阵间做选择，另 8 个未见矩阵不出现在训练损失里。把每个矩阵 $M=\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)$ 写在自己保持的正定二次型 $cx^2+(d-a)xy-by^2$ 所确定的坐标里。在该椭圆上等角取 16 个方向，输入最高齐次部分在这些方向的归一化值的平方。平移不影响最高次项。中心由次高项系数的线性方程[直接求出](olympiad/frames.py)。最后做完整整系数检查。
+
+[同一份对照](evidence/frames.json)对每种排序都使用精确的中心求解器。每组 2,048 题，列出首个矩阵即正确的数量。全部 8,192 个标签对应的中心都单独重新求出并用整数计算检查不变性。
+
+| 排序 | 普通 | 三次式 | 未见平移 | 未见矩阵 | 1982 P4 尝试次数 |
+|---|---:|---:|---:|---:|---:|
+| 矩阵大小 | 119 | 0 | 118 | 0 | 3 |
+| O01 只取矩阵分数 | 2039 | 670 | 1862 | 0 | 3 |
+| O02 共用打分器 | 2048 | 2048 | 2048 | 2048 | 1 |
+| 手写二阶矩 | 2048 | 2048 | 2048 | 2048 | 1 |
+
+平移外推改进的一部分来自解析求中心。未见矩阵的改进还需要改变打分方法。手写方法利用同样 16 个值，以相对于 $2\theta$ 的正弦、余弦加权和的模长升序排序。这个必要条件在此次面板上已足够区分候选。虽然 [O02 的首选](evidence/imo1982p4/o02.json)进入了重新核验的正式证明，这类题优先保留二阶矩算法。
+
+```powershell
+python -m olympiad.framefit "$r/o02"
+python -m olympiad.framestudy "$r/frames.json" "$r/o01/best.pt" "$r/o02/best.pt"
+python -m olympiad.cubic "$r/cube06" --checkpoint "$r/o02/best.pt"
+python v3.1/verify.py "$r/cube06/proofs.mm"
+```

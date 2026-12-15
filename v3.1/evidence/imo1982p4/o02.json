@@ -1,0 +1,118 @@
+{
+  "period": {
+    "modulus": 9,
+    "period": 3,
+    "tested": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "orbit": {
+    "method": "frame",
+    "tested": 1,
+    "first": [
+      [
+        0,
+        -1,
+        1,
+        -1
+      ],
+      0,
+      0
+    ],
+    "limit": 128,
+    "choice": [
+      [
+        0,
+        -1,
+        1,
+        -1
+      ],
+      0,
+      0
+    ],
+    "checkpoint": "1e143c2557a58cddeae79a54fbe3df6d0aea2e5206d5229a1ec080fb7d05a67a",
+    "seconds": 0.018757699999696342,
+    "order": 3,
+    "first_map": [
+      0,
+      -1,
+      0,
+      1,
+      -1,
+      0
+    ],
+    "second_map": [
+      -1,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ]
+  },
+  "baseline": {
+    "method": "size",
+    "tested": 7,
+    "first": [
+      [
+        0,
+        -1,
+        1,
+        0
+      ],
+      0,
+      0
+    ],
+    "limit": 128,
+    "choice": [
+      [
+        0,
+        -1,
+        1,
+        -1
+      ],
+      0,
+      0
+    ],
+    "checkpoint": null,
+    "seconds": 0.0032510000019101426,
+    "order": 3,
+    "first_map": [
+      0,
+      -1,
+      0,
+      1,
+      -1,
+      0
+    ],
+    "second_map": [
+      -1,
+      1,
+      0,
+      -1,
+      0,
+      0
+    ]
+  },
+  "moment": {
+    "choice": [
+      [
+        0,
+        -1,
+        1,
+        -1
+      ],
+      0,
+      0
+    ],
+    "tested": 1,
+    "full": 1
+  }
+}
