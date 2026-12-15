@@ -300,3 +300,24 @@ python -m olympiad.unbounded "$r/u02" --checkpoint "$r/f01/best.pt"
 python -m olympiad.unbounded "$r/u08" --degree 8 --mode wide
 python v3.1/verify.py "$r/u02/proofs.mm" "$r/u08/proofs.mm"
 ```
+
+### 增加稀疏训练样本
+
+[F02](evidence/f02.json)额外使用 30 万个稀疏因子乘积，训练步数和网络保持不变，按普通开发题选第 18,000 步。下表是[相同 5,632 题](evidence/fact02.json)的首个合法候选成功数。训练日志另统计每个系数独立取最高分的结果，可能组合成非法因子。这里都在相同的合法候选库里搜索。
+
+| 方法 | 普通 / 2048 | 稀疏 / 2048 | 另一因子六次 / 1024 | 两因子均二次 / 512 |
+|---|---:|---:|---:|---:|
+| 系数大小 | 6 | 143 | 0 | 23 |
+| F01 | 597 | 670 | 34 | 61 |
+| F02 | 606 | 1501 | 33 | 74 |
+| 代入 $\pm1,\pm2$ | 56 | 358 | 5 | 87 |
+| 代入 $\pm1,\pm2$ 再用 F02 | 1694 | 1948 | 410 | 341 |
+| 代入 $\pm17$ | 2015 | 2025 | 1023 | 509 |
+
+$\pm17$ 来自系数界的两倍加一。它在至多 4 次完整补全内覆盖了所有样本，扫描代入点与网络推理的成本都在次数之外。F02 在稀疏题上显著进步，次数外推没有同步改善。[原题上第 6 次命中](evidence/imo1969p1/f02.json)，比 F01 多试 5 次。正式证明与 F01 相同。今后对这类有限补全优先采用整除性筛选。
+
+```powershell
+python -m olympiad.factorfit "$r/f02" --augment
+python -m olympiad.factorstudy "$r/fact02.json" "$r/f01/best.pt" "$r/f02/best.pt"
+python -m olympiad.unbounded "$r/u03" --checkpoint "$r/f02/best.pt"
+```
