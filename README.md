@@ -21,6 +21,11 @@ won on fully expanded polynomials. All credited proofs passed official Metamath
 verification. [Enter an algebra problem](v3/rewrites/solve.md) or
 [inspect the proof trees](v3/scale/intermediates.md).
 
+[The v3.1 research plan](v3.1/README.md) proposes testing the combined system on
+Olympiad problems in number theory and discrete algebra. It separates seven public
+development problems from a planned blind evaluation and measures whether the model
+discovers intermediate results that help complete a proof.
+
 The isolated [v2](v2/README.md) adds RoPE decoder-only models, a causal lemma
 encoder, a verified theorem library, explicit scratchpad agents, standard next-token
 pretraining, and RLVR. It keeps the same PA+ kernel and does not migrate v1 checkpoints.

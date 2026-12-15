@@ -7,6 +7,7 @@
 
 ## 上手与复现
 
+- [v3.1 研究计划](../v3.1/README.md) · [公开真题](../v3.1/problems.md) · [盲测与计分](../v3.1/evaluation.md) · [实验设计](../v3.1/experiments.md)（规划中）。
 - [v3 独立测试与局限](../v3/RESULTS.md) · [输入一道代数题](../v3/rewrites/solve.md) · [使用本机结果](../v3/scale/archive.md)。
 - [完整随机证明树](../v3/scale/README.md) · [算术改写](../v3/rewrites/README.md) · [数论归纳](../v3/fermat/README.md)。
 

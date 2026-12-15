@@ -17,6 +17,9 @@ PA+、MCTS、HTPS、中间引理和连续潜在推理统一在 `main` 维护，�
 手写策略领先。所有计分的证明均通过官方 Metamath 验证。
 [输入一道代数题](v3/rewrites/solve.md)或[查看证明树](v3/scale/intermediates.md)。
 
+[v3.1 研究计划](v3.1/README.md)拟用整数数论与离散代数的奥赛真题评估模型和启发式的协作。
+七道公开开发题与后续盲测分开，重点检验模型能否提出帮助完成整题证明的中间结论。
+
 独立目录 [v2](v2/README.md) 新增 RoPE decoder-only 主模型、因果引理编码器、
 已认证定理库、显式草稿纸 Agent、标准下一 token 预训练与 RLVR。
 新版本复用 PA+ 内核；不迁移 v1 检查点。
