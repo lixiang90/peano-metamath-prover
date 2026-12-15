@@ -1,0 +1,926 @@
+{
+  "args": {
+    "out": "outputs/v31-dec15/o01",
+    "device": "cuda",
+    "width": 256,
+    "layers": 5,
+    "heads": 4,
+    "dropout": 0.05,
+    "lr": 0.0006,
+    "batch": 512,
+    "steps": 20000,
+    "seed": 410191,
+    "data_seed": 410201,
+    "eval_every": 1000,
+    "deadline": 1797339900.0,
+    "count": 600000,
+    "features": "coeffs"
+  },
+  "torch": "2.10.0+cu130",
+  "start": 1797317126.6306002,
+  "history": [
+    {
+      "step": 1,
+      "loss": 2.991391,
+      "metric": 0.0,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 108,
+          "centre": 27,
+          "top16": 4,
+          "loss": 3.0012532
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 19,
+          "matrix": 306,
+          "centre": 36,
+          "top16": 44,
+          "loss": 2.8336977
+        },
+        "shift": {
+          "n": 2048,
+          "first": 2,
+          "matrix": 119,
+          "centre": 12,
+          "top16": 10,
+          "loss": 2.9942489
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 9,
+          "centre": 11,
+          "top16": 2,
+          "loss": 3.0401568
+        }
+      },
+      "elapsed_s": 6.015
+    },
+    {
+      "step": 100,
+      "loss": 1.914693,
+      "metric": 0.010673,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 401,
+          "matrix": 1375,
+          "centre": 536,
+          "top16": 1018,
+          "loss": 1.1186689
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 0,
+          "centre": 429,
+          "top16": 126,
+          "loss": 1.8534347
+        },
+        "shift": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 1248,
+          "centre": 0,
+          "top16": 0,
+          "loss": 1.8113631
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 0,
+          "centre": 492,
+          "top16": 0,
+          "loss": 2.8178751
+        }
+      },
+      "elapsed_s": 9.297
+    },
+    {
+      "step": 1000,
+      "loss": 0.548955,
+      "metric": 0.298943,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 818,
+          "matrix": 1935,
+          "centre": 842,
+          "top16": 1704,
+          "loss": 0.4163951
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 152,
+          "matrix": 231,
+          "centre": 493,
+          "top16": 560,
+          "loss": 2.0516535
+        },
+        "shift": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 1857,
+          "centre": 0,
+          "top16": 0,
+          "loss": 3.6943925
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 0,
+          "centre": 549,
+          "top16": 0,
+          "loss": 7.2249834
+        }
+      },
+      "elapsed_s": 22.14
+    },
+    {
+      "step": 2000,
+      "loss": 0.36897,
+      "metric": 0.43615,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 1026,
+          "matrix": 1991,
+          "centre": 1048,
+          "top16": 1801,
+          "loss": 0.3154991
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 130,
+          "matrix": 367,
+          "centre": 512,
+          "top16": 620,
+          "loss": 2.2331152
+        },
+        "shift": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 1932,
+          "centre": 0,
+          "top16": 0,
+          "loss": 4.1969248
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 0,
+          "centre": 601,
+          "top16": 0,
+          "loss": 9.0496446
+        }
+      },
+      "elapsed_s": 41.047
+    },
+    {
+      "step": 3000,
+      "loss": 0.311745,
+      "metric": 0.504508,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 1156,
+          "matrix": 2004,
+          "centre": 1174,
+          "top16": 1844,
+          "loss": 0.2658657
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 207,
+          "matrix": 253,
+          "centre": 447,
+          "top16": 478,
+          "loss": 3.0041139
+        },
+        "shift": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 1898,
+          "centre": 0,
+          "top16": 1,
+          "loss": 4.6279541
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 0,
+          "centre": 676,
+          "top16": 0,
+          "loss": 10.0388602
+        }
+      },
+      "elapsed_s": 57.797
+    },
+    {
+      "step": 4000,
+      "loss": 0.275463,
+      "metric": 0.557379,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 1244,
+          "matrix": 2019,
+          "centre": 1261,
+          "top16": 1905,
+          "loss": 0.2301886
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 190,
+          "matrix": 388,
+          "centre": 469,
+          "top16": 498,
+          "loss": 2.8367597
+        },
+        "shift": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 1871,
+          "centre": 0,
+          "top16": 3,
+          "loss": 4.6496528
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 0,
+          "centre": 687,
+          "top16": 0,
+          "loss": 9.5623927
+        }
+      },
+      "elapsed_s": 75.984
+    },
+    {
+      "step": 5000,
+      "loss": 0.247082,
+      "metric": 0.598537,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 1319,
+          "matrix": 2013,
+          "centre": 1340,
+          "top16": 1930,
+          "loss": 0.2153201
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 210,
+          "matrix": 383,
+          "centre": 450,
+          "top16": 484,
+          "loss": 2.9281141
+        },
+        "shift": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 1918,
+          "centre": 0,
+          "top16": 0,
+          "loss": 4.9180516
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 0,
+          "centre": 757,
+          "top16": 0,
+          "loss": 9.3860159
+        }
+      },
+      "elapsed_s": 94.859
+    },
+    {
+      "step": 6000,
+      "loss": 0.219866,
+      "metric": 0.642461,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 1402,
+          "matrix": 2017,
+          "centre": 1417,
+          "top16": 1940,
+          "loss": 0.1962268
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 242,
+          "matrix": 616,
+          "centre": 462,
+          "top16": 526,
+          "loss": 2.6094568
+        },
+        "shift": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 1847,
+          "centre": 0,
+          "top16": 0,
+          "loss": 5.1081238
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 0,
+          "centre": 796,
+          "top16": 0,
+          "loss": 9.3348916
+        }
+      },
+      "elapsed_s": 107.25
+    },
+    {
+      "step": 7000,
+      "loss": 0.18351,
+      "metric": 0.697746,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 1558,
+          "matrix": 2028,
+          "centre": 1571,
+          "top16": 2015,
+          "loss": 0.1450465
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 213,
+          "matrix": 555,
+          "centre": 415,
+          "top16": 506,
+          "loss": 2.7462484
+        },
+        "shift": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 1849,
+          "centre": 0,
+          "top16": 0,
+          "loss": 5.2289721
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 0,
+          "centre": 967,
+          "top16": 0,
+          "loss": 9.0348814
+        }
+      },
+      "elapsed_s": 127.672
+    },
+    {
+      "step": 8000,
+      "loss": 0.155222,
+      "metric": 0.743813,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 1624,
+          "matrix": 2035,
+          "centre": 1628,
+          "top16": 2035,
+          "loss": 0.1237549
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 185,
+          "matrix": 412,
+          "centre": 429,
+          "top16": 442,
+          "loss": 3.0076632
+        },
+        "shift": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 1847,
+          "centre": 0,
+          "top16": 0,
+          "loss": 5.3606571
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 0,
+          "centre": 1089,
+          "top16": 0,
+          "loss": 9.3901606
+        }
+      },
+      "elapsed_s": 141.937
+    },
+    {
+      "step": 9000,
+      "loss": 0.134079,
+      "metric": 0.779564,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 1616,
+          "matrix": 2037,
+          "centre": 1621,
+          "top16": 2023,
+          "loss": 0.1355648
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 172,
+          "matrix": 385,
+          "centre": 437,
+          "top16": 452,
+          "loss": 3.0045553
+        },
+        "shift": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 1873,
+          "centre": 0,
+          "top16": 0,
+          "loss": 5.3176194
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 0,
+          "centre": 1062,
+          "top16": 0,
+          "loss": 9.2987533
+        }
+      },
+      "elapsed_s": 158.265
+    },
+    {
+      "step": 10000,
+      "loss": 0.119437,
+      "metric": 0.804605,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 1715,
+          "matrix": 2029,
+          "centre": 1726,
+          "top16": 2032,
+          "loss": 0.1035499
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 212,
+          "matrix": 464,
+          "centre": 447,
+          "top16": 511,
+          "loss": 2.8198274
+        },
+        "shift": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 1901,
+          "centre": 0,
+          "top16": 0,
+          "loss": 5.2410464
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 0,
+          "centre": 1168,
+          "top16": 0,
+          "loss": 8.9012397
+        }
+      },
+      "elapsed_s": 171.547
+    },
+    {
+      "step": 11000,
+      "loss": 0.10718,
+      "metric": 0.82459,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 1755,
+          "matrix": 2033,
+          "centre": 1765,
+          "top16": 2040,
+          "loss": 0.093131
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 202,
+          "matrix": 516,
+          "centre": 469,
+          "top16": 536,
+          "loss": 2.6473696
+        },
+        "shift": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 1879,
+          "centre": 0,
+          "top16": 1,
+          "loss": 5.1362313
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 0,
+          "centre": 1277,
+          "top16": 0,
+          "loss": 8.7133034
+        }
+      },
+      "elapsed_s": 189.515
+    },
+    {
+      "step": 12000,
+      "loss": 0.096151,
+      "metric": 0.842729,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 1807,
+          "matrix": 2032,
+          "centre": 1815,
+          "top16": 2039,
+          "loss": 0.0774809
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 188,
+          "matrix": 399,
+          "centre": 446,
+          "top16": 505,
+          "loss": 2.820385
+        },
+        "shift": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 1934,
+          "centre": 0,
+          "top16": 0,
+          "loss": 5.2548161
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 0,
+          "centre": 1273,
+          "top16": 0,
+          "loss": 8.7559811
+        }
+      },
+      "elapsed_s": 208.14
+    },
+    {
+      "step": 13000,
+      "loss": 0.083188,
+      "metric": 0.86335,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 1811,
+          "matrix": 2039,
+          "centre": 1817,
+          "top16": 2040,
+          "loss": 0.0729807
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 221,
+          "matrix": 592,
+          "centre": 450,
+          "top16": 549,
+          "loss": 2.7706088
+        },
+        "shift": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 1814,
+          "centre": 0,
+          "top16": 2,
+          "loss": 5.2997545
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 0,
+          "centre": 1379,
+          "top16": 0,
+          "loss": 8.8070849
+        }
+      },
+      "elapsed_s": 222.469
+    },
+    {
+      "step": 14000,
+      "loss": 0.074076,
+      "metric": 0.877473,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 1837,
+          "matrix": 2033,
+          "centre": 1847,
+          "top16": 2043,
+          "loss": 0.0684343
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 203,
+          "matrix": 556,
+          "centre": 437,
+          "top16": 540,
+          "loss": 2.9661981
+        },
+        "shift": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 1904,
+          "centre": 0,
+          "top16": 3,
+          "loss": 5.3598854
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 0,
+          "centre": 1357,
+          "top16": 0,
+          "loss": 8.7247403
+        }
+      },
+      "elapsed_s": 238.781
+    },
+    {
+      "step": 15000,
+      "loss": 0.065426,
+      "metric": 0.891098,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 1878,
+          "matrix": 2041,
+          "centre": 1881,
+          "top16": 2039,
+          "loss": 0.0568273
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 198,
+          "matrix": 430,
+          "centre": 453,
+          "top16": 524,
+          "loss": 3.0178618
+        },
+        "shift": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 1907,
+          "centre": 0,
+          "top16": 3,
+          "loss": 5.1984127
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 0,
+          "centre": 1415,
+          "top16": 0,
+          "loss": 8.6310277
+        }
+      },
+      "elapsed_s": 256.906
+    },
+    {
+      "step": 16000,
+      "loss": 0.057786,
+      "metric": 0.903039,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 1885,
+          "matrix": 2040,
+          "centre": 1888,
+          "top16": 2040,
+          "loss": 0.0516422
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 211,
+          "matrix": 642,
+          "centre": 444,
+          "top16": 560,
+          "loss": 2.8969764
+        },
+        "shift": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 1870,
+          "centre": 0,
+          "top16": 5,
+          "loss": 5.3027755
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 0,
+          "centre": 1456,
+          "top16": 0,
+          "loss": 8.5477567
+        }
+      },
+      "elapsed_s": 275.281
+    },
+    {
+      "step": 17000,
+      "loss": 0.051311,
+      "metric": 0.913859,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 1905,
+          "matrix": 2038,
+          "centre": 1911,
+          "top16": 2039,
+          "loss": 0.0489591
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 218,
+          "matrix": 519,
+          "centre": 449,
+          "top16": 512,
+          "loss": 3.1579943
+        },
+        "shift": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 1903,
+          "centre": 0,
+          "top16": 10,
+          "loss": 5.234774
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 0,
+          "centre": 1453,
+          "top16": 0,
+          "loss": 8.6005006
+        }
+      },
+      "elapsed_s": 294.312
+    },
+    {
+      "step": 18000,
+      "loss": 0.046204,
+      "metric": 0.922408,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 1919,
+          "matrix": 2041,
+          "centre": 1923,
+          "top16": 2040,
+          "loss": 0.0426514
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 234,
+          "matrix": 592,
+          "centre": 450,
+          "top16": 528,
+          "loss": 3.0978932
+        },
+        "shift": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 1885,
+          "centre": 0,
+          "top16": 14,
+          "loss": 5.3285236
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 0,
+          "centre": 1502,
+          "top16": 0,
+          "loss": 8.496126
+        }
+      },
+      "elapsed_s": 311.89
+    },
+    {
+      "step": 19000,
+      "loss": 0.042566,
+      "metric": 0.928451,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 1927,
+          "matrix": 2039,
+          "centre": 1932,
+          "top16": 2043,
+          "loss": 0.0434715
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 231,
+          "matrix": 670,
+          "centre": 450,
+          "top16": 537,
+          "loss": 3.0850824
+        },
+        "shift": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 1862,
+          "centre": 0,
+          "top16": 9,
+          "loss": 5.3676004
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 0,
+          "centre": 1477,
+          "top16": 0,
+          "loss": 8.5246078
+        }
+      },
+      "elapsed_s": 330.781
+    },
+    {
+      "step": 20000,
+      "loss": 0.040039,
+      "metric": 0.932281,
+      "dev": {
+        "base": {
+          "n": 2048,
+          "first": 1912,
+          "matrix": 2042,
+          "centre": 1915,
+          "top16": 2042,
+          "loss": 0.0425177
+        },
+        "cubic": {
+          "n": 2048,
+          "first": 233,
+          "matrix": 667,
+          "centre": 449,
+          "top16": 549,
+          "loss": 3.115842
+        },
+        "shift": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 1859,
+          "centre": 0,
+          "top16": 9,
+          "loss": 5.4383739
+        },
+        "matrix": {
+          "n": 2048,
+          "first": 0,
+          "matrix": 0,
+          "centre": 1483,
+          "top16": 0,
+          "loss": 8.6737754
+        }
+      },
+      "elapsed_s": 347.469
+    }
+  ],
+  "device": "NVIDIA GeForce RTX 3090",
+  "data": {
+    "n": 600000,
+    "sha": "ba4c2a31dd7eb91ac61efd908c6a5291662dbf6e01d58f04af33245277501265",
+    "validation": {
+      "base": "ab919405b6d3e534d1e2d612e7f4dd7e664129d4ae2874a5f80925a668a4324a",
+      "cubic": "a0518eab8d212c49ab49fb6a53a95e6bd29bdc2441ce26491b50e445f4d38b84",
+      "shift": "a4d0f5b5dca87e3e33dbc510fdf862505c073aaaa92a466e0f13987949b90de8",
+      "matrix": "fc45f54eeb2bddb9a4e2fd7e57e3fd35a67820965181bbfb8b6d8b27e5a45f77"
+    }
+  },
+  "parameters": 1401446,
+  "prepare_s": 3.64,
+  "best": {
+    "step": 19000,
+    "sha": "98dcc9f7eeea9fb6ea9a188932dc7a3574c162ab9f49899a4bd4d7a5a51516f7"
+  },
+  "peak_MiB": 228,
+  "last": {
+    "step": 20000,
+    "sha": "5b92efd18095d0fc6774988d9164b81d2d0fdccab88317074058e40153469dac"
+  },
+  "duration_s": 347.484
+}

@@ -1,0 +1,164 @@
+{
+  "goal": "and forall x0 forall x1 forall x2 forall x3 forall x4 implies < 0 x0 implies = + + + + + + * * x1 x1 x1 * * * S S S 0 x1 x2 x2 * * * * S S 0 S S S 0 x1 x3 x4 * * * S S S 0 x2 x3 x3 * * * S S S 0 x2 x4 x4 * * x3 x3 x3 * * * S S S 0 x3 x4 x4 + + + + + + + * * * S S S 0 x1 x1 x2 * * * S S S 0 x1 x3 x3 * * * S S S 0 x1 x4 x4 * * x2 x2 x2 * * * * S S 0 S S S 0 x2 x3 x4 * * * S S S 0 x3 x3 x4 * * x4 x4 x4 x0 exists x5 exists x6 exists x7 exists x8 exists x9 exists x10 exists x11 exists x12 and = + + + + + + * * x5 x5 x5 * * * S S S 0 x5 x6 x6 * * * * S S 0 S S S 0 x5 x7 x8 * * * S S S 0 x6 x7 x7 * * * S S S 0 x6 x8 x8 * * x7 x7 x7 * * * S S S 0 x7 x8 x8 + + + + + + + * * * S S S 0 x5 x5 x6 * * * S S S 0 x5 x7 x7 * * * S S S 0 x5 x8 x8 * * x6 x6 x6 * * * * S S 0 S S S 0 x6 x7 x8 * * * S S S 0 x7 x7 x8 * * x8 x8 x8 x0 and = + + + + + + * * x9 x9 x9 * * * S S S 0 x9 x10 x10 * * * * S S 0 S S S 0 x9 x11 x12 * * * S S S 0 x10 x11 x11 * * * S S S 0 x10 x12 x12 * * x11 x11 x11 * * * S S S 0 x11 x12 x12 + + + + + + + * * * S S S 0 x9 x9 x10 * * * S S S 0 x9 x11 x11 * * * S S S 0 x9 x12 x12 * * x10 x10 x10 * * * * S S 0 S S S 0 x10 x11 x12 * * * S S S 0 x11 x11 x12 * * x12 x12 x12 x0 and not and = + x1 x6 + x2 x5 = + x3 x8 + x4 x7 and not and = + x1 x10 + x2 x9 = + x3 x12 + x4 x11 not and = + x5 x10 + x6 x9 = + x7 x12 + x8 x11 forall x1 forall x2 forall x3 forall x4 not = + + + + + + * * x1 x1 x1 * * * S S S 0 x1 x2 x2 * * * * S S 0 S S S 0 x1 x3 x4 * * * S S S 0 x2 x3 x3 * * * S S S 0 x2 x4 x4 * * x3 x3 x3 * * * S S S 0 x3 x4 x4 + + + + + + + * * * S S S 0 x1 x1 x2 * * * S S S 0 x1 x3 x3 * * * S S S 0 x1 x4 x4 * * x2 x2 x2 * * * * S S 0 S S S 0 x2 x3 x4 * * * S S S 0 x3 x3 x4 * * x4 x4 x4 S * S S 0 S * S S 0 * S S 0 S * S S 0 * S S 0 * S S 0 S * S S 0 * S S 0 S * S S 0 S * S S 0 S S 0",
+  "search": {
+    "period": {
+      "modulus": 9,
+      "period": 3,
+      "tested": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "orbit": {
+      "tested": 2,
+      "first": [
+        [
+          0,
+          -1,
+          1,
+          0
+        ],
+        0,
+        0
+      ],
+      "limit": 128,
+      "choice": [
+        [
+          0,
+          -1,
+          1,
+          -1
+        ],
+        0,
+        0
+      ],
+      "checkpoint": "d82e39debe62314d4b8c99d3dc0778de37ce7d34a8f795e19983b669f92b8965",
+      "seconds": 0.024150400000507943,
+      "order": 3,
+      "first_map": [
+        0,
+        -1,
+        0,
+        1,
+        -1,
+        0
+      ],
+      "second_map": [
+        -1,
+        1,
+        0,
+        -1,
+        0,
+        0
+      ]
+    },
+    "baseline": {
+      "tested": 7,
+      "first": [
+        [
+          0,
+          -1,
+          1,
+          0
+        ],
+        0,
+        0
+      ],
+      "limit": 128,
+      "choice": [
+        [
+          0,
+          -1,
+          1,
+          -1
+        ],
+        0,
+        0
+      ],
+      "checkpoint": null,
+      "seconds": 0.002437300001474796,
+      "order": 3,
+      "first_map": [
+        0,
+        -1,
+        0,
+        1,
+        -1,
+        0
+      ],
+      "second_map": [
+        -1,
+        1,
+        0,
+        -1,
+        0,
+        0
+      ]
+    }
+  },
+  "sha256": "c8170ccaf09c75803d7abd3d44ed3161c9b6830270bee329bc0501e2c1516ecc",
+  "bytes": 1566915,
+  "generation_s": 25.772260300000198,
+  "nodes": {
+    "id": 5,
+    "pair": 162,
+    "proj0": 92,
+    "proj1": 69,
+    "compose": 57,
+    "curry": 67,
+    "split": 82,
+    "dne": 55,
+    "contra": 142,
+    "raa": 116,
+    "cases": 133,
+    "exclude": 70,
+    "cong_iff": 351,
+    "cong_or": 283,
+    "nonzero": 63,
+    "inject": 365,
+    "a0": 43,
+    "aS": 131,
+    "m0": 41,
+    "mS": 151,
+    "za": 878,
+    "sa": 1022,
+    "ac": 1009,
+    "aa": 1089,
+    "zm": 892,
+    "dist": 1202,
+    "sm": 1173,
+    "mc": 1020,
+    "ma": 1108,
+    "distL": 19,
+    "m1": 23,
+    "om": 7,
+    "toS": 9,
+    "cancel": 1836,
+    "less": 131,
+    "cover": 893,
+    "zeroSum": 144,
+    "noSelf": 146,
+    "irreflexive": 53,
+    "compare": 2266,
+    "unit": 784,
+    "divUnit": 52,
+    "divZero": 95,
+    "multiple": 464,
+    "divSum": 294,
+    "divChange": 218,
+    "divDiff": 1462,
+    "different": 3371,
+    "cancelFactor": 2134,
+    "residue3": 2744,
+    "noModSolution": 27921,
+    "noIntegerSolution": 8587,
+    "integerOrbit": 29345,
+    "integerCubic": 5
+  }
+}
