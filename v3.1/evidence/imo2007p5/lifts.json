@@ -1,0 +1,450 @@
+[
+  {
+    "coefficient": 2,
+    "lift": [
+      {
+        "lift": {
+          "a": [
+            [
+              [
+                "x1"
+              ],
+              1
+            ]
+          ],
+          "b": [
+            [
+              [
+                "x0"
+              ],
+              1
+            ]
+          ],
+          "r": [
+            [
+              [
+                "x0"
+              ],
+              1
+            ],
+            [
+              [
+                "x1"
+              ],
+              -1
+            ]
+          ]
+        },
+        "rows": [
+          [
+            -2,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            -2,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            0,
+            0,
+            0
+          ]
+        ],
+        "symmetric": true,
+        "monic": true,
+        "accepted": true
+      }
+    ],
+    "choices": {
+      "first": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "center": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      "tested": 1,
+      "seconds": 0.0020829
+    },
+    "network": "bc767afe970df6bb82f5db94e643682c45766ec185ea7159d8a58b74b82a80ce",
+    "proof": "9466d1d6d7361459cf2efdf459954949f1287988def09d77c9e969b8c36ed6d0",
+    "verified": "passed",
+    "goal": "forall x0 forall x1 implies and < 0 x0 < 0 x1 implies exists x2 exists x3 and = S x2 * S S 0 * x0 x1 and = S x3 * S S 0 * x0 x0 divides x2 * x3 x3 = x0 x1",
+    "count": 55
+  },
+  {
+    "coefficient": 3,
+    "lift": [
+      {
+        "lift": {
+          "a": [
+            [
+              [
+                "x1"
+              ],
+              1
+            ]
+          ],
+          "b": [
+            [
+              [
+                "x0"
+              ],
+              1
+            ]
+          ],
+          "r": [
+            [
+              [
+                "x0"
+              ],
+              1
+            ],
+            [
+              [
+                "x1"
+              ],
+              -1
+            ]
+          ]
+        },
+        "rows": [
+          [
+            -3,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            -2,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            0,
+            0,
+            0
+          ]
+        ],
+        "symmetric": true,
+        "monic": true,
+        "accepted": true
+      }
+    ],
+    "choices": {
+      "first": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "center": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "tested": 1,
+      "seconds": 0.0023261
+    },
+    "network": "bc767afe970df6bb82f5db94e643682c45766ec185ea7159d8a58b74b82a80ce",
+    "proof": "4670cc8502a4c2f20e9f85ba2b362a05f8e6e307fd8e92dda5498740a6adfd37",
+    "verified": "passed",
+    "goal": "forall x0 forall x1 implies and < 0 x0 < 0 x1 implies exists x2 exists x3 and = S x2 * S S S 0 * x0 x1 and = S x3 * S S S 0 * x0 x0 divides x2 * x3 x3 = x0 x1",
+    "count": 55
+  },
+  {
+    "coefficient": 4,
+    "lift": [
+      {
+        "lift": {
+          "a": [
+            [
+              [
+                "x1"
+              ],
+              1
+            ]
+          ],
+          "b": [
+            [
+              [
+                "x0"
+              ],
+              1
+            ]
+          ],
+          "r": [
+            [
+              [
+                "x0"
+              ],
+              1
+            ],
+            [
+              [
+                "x1"
+              ],
+              -1
+            ]
+          ]
+        },
+        "rows": [
+          [
+            -4,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            -2,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            0,
+            0,
+            0
+          ]
+        ],
+        "symmetric": true,
+        "monic": true,
+        "accepted": true
+      }
+    ],
+    "choices": {
+      "first": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "center": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "tested": 1,
+      "seconds": 0.0040194
+    },
+    "network": "bc767afe970df6bb82f5db94e643682c45766ec185ea7159d8a58b74b82a80ce",
+    "proof": "4f20a32d2e9196e79c807241f9f50122951f6d87617a10278d8ce766492cef3b",
+    "verified": "passed",
+    "goal": "forall x0 forall x1 implies and < 0 x0 < 0 x1 implies exists x2 exists x3 and = S x2 * S S S S 0 * x0 x1 and = S x3 * S S S S 0 * x0 x0 divides x2 * x3 x3 = x0 x1",
+    "count": 55
+  },
+  {
+    "coefficient": 5,
+    "lift": [
+      {
+        "lift": {
+          "a": [
+            [
+              [
+                "x1"
+              ],
+              1
+            ]
+          ],
+          "b": [
+            [
+              [
+                "x0"
+              ],
+              1
+            ]
+          ],
+          "r": [
+            [
+              [
+                "x0"
+              ],
+              1
+            ],
+            [
+              [
+                "x1"
+              ],
+              -1
+            ]
+          ]
+        },
+        "rows": [
+          [
+            -5,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            -2,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            0,
+            0,
+            0
+          ]
+        ],
+        "symmetric": true,
+        "monic": true,
+        "accepted": true
+      }
+    ],
+    "choices": {
+      "first": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      "center": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      "tested": 1,
+      "seconds": 0.0021856
+    },
+    "network": "bc767afe970df6bb82f5db94e643682c45766ec185ea7159d8a58b74b82a80ce",
+    "proof": "8e02693c566617e9831f96815f149c603fd019d5b8a73fa3f0ecb209a175f473",
+    "verified": "passed",
+    "goal": "forall x0 forall x1 implies and < 0 x0 < 0 x1 implies exists x2 exists x3 and = S x2 * S S S S S 0 * x0 x1 and = S x3 * S S S S S 0 * x0 x0 divides x2 * x3 x3 = x0 x1",
+    "count": 55
+  }
+]

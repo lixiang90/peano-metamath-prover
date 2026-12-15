@@ -2,7 +2,7 @@
 
 Used for the public 2007 P5. The original input has no quotient,
 transformed equation or second root. The reduction to the difference
-was designed by hand and is certified below. The induction over ordered
+is selected by a polynomial search and is certified below. The induction over ordered
 pairs is shared with the quotient-square exercise.
 """
 
@@ -34,37 +34,47 @@ from .modproof import FALSE
 from .positive import contradiction
 
 
-FOUR = numeral(4)
 VARS = ("x0", "x1", "x2", "x3")
 DV = set(combinations(VARS, 2))
 
 
-def statement():
+def statement(m=4):
     a, b, u, v = map(N, VARS)
     positive = conj(lt(ZERO, a), lt(ZERO, b))
-    divisor = eq(succ(u), mul(nat(4), mul(a, b)))
-    base = eq(succ(v), mul(nat(4), sq(a)))
+    divisor = eq(succ(u), mul(nat(m), mul(a, b)))
+    base = eq(succ(v), mul(nat(m), sq(a)))
     hypothesis = exists(u, exists(v, conj(divisor, conj(base, div(u, sq(v))))))
     return allof(a, allof(b, imp(positive, imp(hypothesis, eq(a, b)))))
 
 
-def equation(x, y, k):
-    return eq(add(add(sq(x), sq(y)), k), mul(add(mul(FOUR, k), TWO), mul(x, y)))
+def equation(x, y, k, m=4):
+    return eq(add(add(sq(x), sq(y)), k), mul(add(mul(numeral(m), k), TWO), mul(x, y)))
 
 
-def read_symmetry():
+def read_symmetry(m=4):
     from .discover import read_relation
 
     x, y, k, r = map(N, "xykr")
-    return read_relation(equation(x, y, k), [x, y, k, r])
+    return read_relation(equation(x, y, k, m), [x, y, k, r])
 
 
-def jumps(book, center, log):
+def discover(m=4):
+    from .lifts import seek
+
+    h = statement(m).args[1].args[1].args[1].args[0]
+    axes = tuple(map(N, VARS))
+    lift, rows, attempts = seek(h, axes)
+    if rows != read_symmetry(m):
+        raise ValueError("no compatible descent compiler")
+    return lift, rows, attempts
+
+
+def jumps(book, center, log, m=4):
     def root(b, x, y, k, v):
         t = Theory(b)
         trial = center(y, k, ZERO)
         target = exists(v, eq(add(x, v), trial))
-        h = b.hyp(equation(x, y, k))
+        h = b.hyp(equation(x, y, k, m))
 
         def inside(w, p):
             return t.witness(target, w, b.sym(p))
@@ -78,13 +88,13 @@ def jumps(book, center, log):
 
     def transfer(b, x, y, k, c):
         t = Theory(b)
-        h = b.hyp(equation(x, y, k))
+        h = b.hyp(equation(x, y, k, m))
         p = b.hyp(eq(add(x, c), center(y, k, ZERO)))
         product = t.r.cancel(
             mul(x, c), add(sq(y), k), sq(x), b.same("*", b.refl(x), p), b.sym(h)
         )
         step = t.r.bridge(
-            *equation(y, c, k).args,
+            *equation(y, c, k, m).args,
             b.same("+", b.sym(product), b.refl(sq(c))),
             b.same("*", b.refl(c), p),
         )
@@ -97,7 +107,7 @@ def jumps(book, center, log):
         k = succ(j)
         y = succ(i)
         x = add(y, u)
-        h = b.hyp(equation(x, y, k))
+        h = b.hyp(equation(x, y, k, m))
         product = b.hyp(eq(mul(x, c), add(sq(y), k)))
 
         def ge(w, p):
@@ -133,7 +143,7 @@ def jumps(book, center, log):
             return b.eliminate(other, with_root)
 
         return pair_induction(
-            t, j, u, lambda x, y: equation(x, y, succ(k)), FALSE, descend
+            t, j, u, lambda x, y: equation(x, y, succ(k), m), FALSE, descend
         )
 
     book.add("noPositiveJump", "a b c", impossible)
@@ -147,17 +157,18 @@ def after_subst(t, left, right, change):
     return t.r.bridge(left, right, p, b.sym(q))
 
 
-def reductions(book, log):
+def reductions(book, log, lift, m=4):
     def norm(b, a, c, u, v):
-        # S u = 4ac and S v = 4a² imply c*v+c = a*u+a.
+        # Rebuild A*V + A = B*U + B using the two proposed multipliers.
+        A, B, _, _ = lift.instantiate(VARS[:2], (a, c))
         t = Theory(b)
-        p = b.hyp(eq(succ(u), mul(nat(4), mul(a, c))))
-        q = b.hyp(eq(succ(v), mul(nat(4), sq(a))))
+        p = b.hyp(eq(succ(u), mul(nat(m), mul(a, c))))
+        q = b.hyp(eq(succ(v), mul(nat(m), sq(a))))
         e = t.r.bridge(
-            add(mul(c, v), c),
-            add(mul(a, u), a),
-            b.same("*", b.refl(c), q),
-            b.sym(b.same("*", b.refl(a), p)),
+            add(mul(A, v), A),
+            add(mul(B, u), B),
+            b.same("*", b.refl(A), q),
+            b.sym(b.same("*", b.refl(B), p)),
         )
         return b.ded(e, p.formula, q.formula)
 
@@ -181,7 +192,7 @@ def reductions(book, log):
         t = Theory(b)
         pos = b.hyp(lt(ZERO, y))
         separated = b.hyp(eq(x, add(y, w)))
-        modulus = b.hyp(eq(succ(u), mul(nat(4), mul(x, y))))
+        modulus = b.hyp(eq(succ(u), mul(nat(m), mul(x, y))))
         fact = b.hyp(div(u, sq(w)))
 
         def use(k, e):
@@ -199,7 +210,7 @@ def reductions(book, log):
                 return t.cover(w, yes, no)
 
             def positive(j, h):
-                lhs, rhs = equation(x, y, k).args
+                lhs, rhs = equation(x, y, k, m).args
                 twice = mul(TWO, mul(x, y))
                 match = after_subst(t, add(sq(x), sq(y)), add(twice, sq(w)), separated)
                 relation = t.r.bridge(
@@ -229,8 +240,8 @@ def reductions(book, log):
     return book
 
 
-def prove_problem(book):
-    claim = statement()
+def prove_problem(book, lift, m=4):
+    claim = statement(m)
 
     def prove(b, a, c, u, v):
         t = Theory(b)
@@ -243,21 +254,24 @@ def prove_problem(book):
             tail = b.and_elim(conditions, 1)
             base = b.and_elim(tail, 0)
             divides = b.and_elim(tail, 1)
-            L, R = mul(c, v), mul(a, u)
+            A, B, plus, minus = lift.instantiate(VARS[:2], (a, c))
+            if (plus, minus) != (a, c):
+                raise ValueError("cannot certify this remainder with gap descent")
+            L, R = mul(A, v), mul(B, u)
             offset = b.ap(b.law("offset", a, c, u, v), modulus, base)
-            vsquare = b.mp(divides, b.law("multiple", u, sq(v), sq(c)))
+            vsquare = b.mp(divides, b.law("multiple", u, sq(v), sq(A)))
             scale = t.r.prove(vsquare.formula.args[1], sq(L))
             first = b.ap(b.law("divChange", u, *scale.formula.args), vsquare, scale)
-            second = t.pack(u, R, a, b.law("mc", a, u))
+            second = t.pack(u, R, B, b.law("mc", B, u))
 
             def reduce(w, e, flip):
                 if not flip:
                     shifted = t.r.cancel(
-                        L, add(R, w), c, offset, b.same("+", b.refl(R), e)
+                        L, add(R, w), minus, offset, b.same("+", b.refl(R), e)
                     )
                 else:
                     shifted = t.r.cancel(
-                        R, add(L, w), a, b.sym(offset), b.same("+", b.refl(L), e)
+                        R, add(L, w), plus, b.sym(offset), b.same("+", b.refl(L), e)
                     )
                 diffs = after_subst(
                     t, add(sq(L), sq(R)), add(mul(mul(TWO, L), R), sq(w)), shifted
@@ -271,7 +285,7 @@ def prove_problem(book):
                         modulus,
                         result,
                     )
-                switched = t.r.bridge(succ(u), mul(nat(4), mul(c, a)), modulus)
+                switched = t.r.bridge(succ(u), mul(nat(m), mul(c, a)), modulus)
                 return b.sym(
                     b.ap(
                         b.law("gapCase", c, a, w, u),
@@ -296,12 +310,15 @@ def prove_problem(book):
     return claim
 
 
-def run(out, checkpoint=None, verbose=False):
+def run(out, checkpoint=None, verbose=False, m=4):
     from .fit import record, sha
     from .discover import propose, render, search
 
     out.mkdir(parents=True, exist_ok=False)
-    rows = read_symmetry()
+    if type(m) is not int or not 2 <= m <= 5:
+        raise ValueError("coefficient must be in 2..5")
+    lift, rows, attempts = discover(m)
+    record(out / "lifts.json", attempts)
     if checkpoint:
         report = propose(rows, checkpoint, 64)
         center = report["methods"]["model"]["center"]
@@ -313,9 +330,9 @@ def run(out, checkpoint=None, verbose=False):
         raise ValueError("no valid reflection")
     start = perf_counter()
     aux = []
-    book = jumps(library(verbose), lambda y, q, r: render(center, y, q, r), aux)
-    reductions(book, aux)
-    goal = prove_problem(book)
+    book = jumps(library(verbose), lambda y, q, r: render(center, y, q, r), aux, m)
+    reductions(book, aux, lift, m)
+    goal = prove_problem(book, lift, m)
     file = book.write(out / "proofs.mm")
     result = dict(
         goal=str(goal),
@@ -335,5 +352,6 @@ if __name__ == "__main__":
     p.add_argument("out", type=Path)
     p.add_argument("--checkpoint", type=Path)
     p.add_argument("--verbose", action="store_true")
+    p.add_argument("--coefficient", type=int, default=4)
     a = p.parse_args()
-    run(a.out, a.checkpoint, a.verbose)
+    run(a.out, a.checkpoint, a.verbose, a.coefficient)

@@ -256,6 +256,11 @@ class Prover(Proof):
         return self.forall_elim(self.forall_intro(v, result), n)
 
     def formula_subst(self, formula, x, t, equality):
+        if formula.op == "divides" and x in set(formula.walk()):
+            parts = [self.term_subst(c, x, t, equality) for c in formula.args]
+            a, b = formula.args
+            c, d = replace(formula, x, t).args
+            return self.ap(self.law("cong_divides", a, b, c, d), *parts)
         if formula.op in {"iff", "or"} and x in set(formula.walk()):
             parts = [self.formula_subst(c, x, t, equality) for c in formula.args]
             a, b = formula.args

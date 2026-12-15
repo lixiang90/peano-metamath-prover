@@ -134,3 +134,9 @@ python -m olympiad.discover "$r/d03" "$r/s01/best.pt"
 python -m olympiad.difference "$r/v03" --checkpoint "$r/s01/best.pt"
 python v3.1/verify.py "$r/d03/proofs.mm" "$r/v03/proofs.mm"
 ```
+
+### 自动提出整除变换
+
+从提交 `980212d` 的人工变换继续撤提示。[多项式约化器](olympiad/lifts.py)只读取 $Su=M,\ Sv=F,\ u\mid v^e$。依次尝试低次单项式 $A$，做整系数多项式除法 $A(F-1)=B(M-1)+R$。检查 $R^e-k(M-1)$ 是否关于两主坐标对称，能否视为首一二次式。通过的首个非平凡约化给出 $A=b,B=a,R=a-b$。这次两个乘数直接进入 `offset` 的形式证明。模型收到的是搜索生成的方程。检查器对变换和换根分别验算。高层仍指定了找对称二次式和对差的平方作下降的路线。
+
+[四个系数的记录](evidence/imo2007p5/lifts.json)包括新等式、检查点指纹、形式陈述与官方校验的证书指纹。S01 对 $m=2,3,4,5$ 的四个方程均首选命中，完整证明逐个通过验证。$m=4$ 与人工变换版证书的 SHA-256 相同。其余三例只用来测试程序泛化，均不增加独立竞赛题计数。复现时给 `olympiad.difference` 加 `--coefficient 3` 等选项，使用空输出目录即可。
