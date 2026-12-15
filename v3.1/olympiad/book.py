@@ -431,6 +431,20 @@ class Prover(Proof):
                 raise ValueError("context compilation mismatch")
             return proof
 
+        # Precompute each node in its minimal context. Long chains of
+        # multiplication proofs otherwise exhaust Python's call stack.
+        pending = [(root, False)]
+        done = set()
+        while pending:
+            proof, ready = pending.pop()
+            if proof in done:
+                continue
+            if ready:
+                under(proof, tuple(sorted(proof.assumptions, key=number.__getitem__)))
+                done.add(proof)
+            else:
+                pending.append((proof, True))
+                pending.extend((q, False) for q in reversed(proof.parents))
         result = under(root, ())
         under.cache_clear()
         project.cache_clear()

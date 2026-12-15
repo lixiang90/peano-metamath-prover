@@ -333,3 +333,40 @@ python -m olympiad.modfit "$r/m04" --features sieve
 python -m olympiad.modstudy "$r/mod4.json" "$r/m01/best.pt" "$r/m02/best.pt" "$r/m03/best.pt" "$r/m04/best.pt"
 python -m olympiad.nonsquare "$r/n04" --checkpoint "$r/m04/best.pt"
 ```
+
+## 额外公开开发题 · 1981 P3
+
+[原卷](https://www.imo-official.org/assets/documents/problems/1981/1981_eng.pdf)要求在 $1\le m,n\le1981$ 且 $(n^2-mn-m^2)^2=1$ 时最大化 $m^3+n^3$。结果为 **5,034,507,976**，由 $(987,1597)$ 取得。[正式陈述与完整证明](evidence/imo1981p3/proofs.mm)的 `o31_maximum` 同时证明普遍上界和存在性。将 $p=n^2,q=mn+m^2$ 代入自然数等式 $p^2+q^2=2pq+1^2$，在 PA 中推出两种差的方向。[日志](evidence/imo1981p3/proofs.log)与[指纹](evidence/imo1981p3/proofs.verified.json)覆盖 99 条证明。
+
+[极值求解器](olympiad/maximum.py)的输入为任意二元二次式的 6 个有符号系数、绝对值、两个坐标区间和目标幂次。没有题号、递推参数和答案。人工给出的总体方法是划分整数区域、找全可行点并证明极值。[搜索过程](olympiad/sectors.py)从两个非负的局部坐标 $x,y$ 出发，每次选择以下动作之一。
+
+1. 切出 $x=0$，剩下的区域令 $x=1+u$。
+2. 对 $y$ 做同样的事。
+3. 分成 $x=y$、$x=y+1+u$ 和 $y=x+1+u$ 三块。
+
+方程两边的差系数同号且常数项严格同号，或新区域已经越过上界时，整块排除。若只剩一个坐标就沿该轴继续切分。未完成的搜索不允许报出最大值。[编译器](olympiad/sectorproof.py)逐一证明子区域的覆盖、等式变换、矛盾和上界。以往大整数乘法曾使 Python 递归栈溢出，现按依赖顺序编译证明图。
+
+[手写策略的搜索树](evidence/imo1981p3/generated.json)共 130 个节点，两种符号各得到 8 组解。逐个排除触及 2,048 节点上限。局部坐标反复作大小比较，相当于在原变量中自动形成越来越大的线性组合。在这个例子里无需事先给出斐波那契递推。
+
+### 从单步模仿到估计后续成本
+
+[随机生成](olympiad/sectordata.py)二次式、变量范围与部分可行点。训练与开发数据在原方程层面排除交换变量、整体倍乘和反号的重复。每组训练使用 60 万个分支状态、20,000 步、每批 1,024。状态含随机经过的中间节点。训练没有使用竞赛题解。各模型以普通开发集首步相对五步前瞻的平均额外代价选检查点。下表只统计完整的解集搜索，未将证书生成时间折入节点数。
+
+| 方案 | 1981 P3 搜索结果 |
+|---|---:|
+| [T01](evidence/t01.json) 输入系数的符号及对数幅度，模仿[五步前瞻](olympiad/sectorlabels.py) | 超过 160 层深度限制 |
+| [T02](evidence/t02.json) 增加候选子区域系数和范围估计 | 345 个节点 |
+| [T03](evidence/t03.json) 改用小范围、大范围与无一次项方程混合训练 | 173 个节点 |
+| [T04](evidence/t04.json) 在 T03 上加入每种动作的[后续树大小](olympiad/rollout.py)，后续用三步前瞻，截断于 256 个节点 | 145 个节点 |
+
+T03 起训练的无一次项方程排除了三个二次系数绝对值相同的情形。T04 中途权重曾在这道题上用 130 个节点，仍按预设的普通开发集准则选取第 12,000 步。对照使用相同的分支、终止条件和预算。独立的判别式枚举可直接算出答案，用于检查解集，不产生当前 PA 证书。
+
+```powershell
+python -m olympiad.maximum "$r/max02" --coeff 0 0 0 -1 -1 1 --lo 1 1 --hi 1981 1981 --level 1 --power 3
+python v3.1/verify.py "$r/max02/proofs.mm"
+python -m olympiad.sectorfit "$r/t01"
+python -m olympiad.sectorfit "$r/t02" --features children
+python -m olympiad.sectorfit "$r/t03" --features children --mix
+python -m olympiad.sectorfit "$r/t04" --features children --mix --roll 3
+python -m olympiad.maximum "$r/max_t04" --coeff 0 0 0 -1 -1 1 --lo 1 1 --hi 1981 1981 --level 1 --power 3 --checkpoint "$r/t04/best.pt"
+```
