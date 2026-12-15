@@ -33,14 +33,25 @@ class SymNet(nn.Module):
             dim=1,
         )
         enc = data[:, :, 1:]
-        if self.config.features == "relative":
+        if self.config.features in ("relative", "capped", "scaled"):
             # Locate the leading terms even at degrees never seen in training.
             gap = enc[:, :, 0].amax(1, keepdim=True) - enc[:, :, 0]
+            if self.config.features in ("capped", "scaled"):
+                # Query tokens have no power in x. Keep the discrete feature
+                # vocabulary in range when extrapolating beyond d_train.
+                gap = gap.clamp(max=2).masked_fill(data[:, :, 0] == 0, 0)
             enc = torch.cat([gap[:, :, None], enc[:, :, 1:]], dim=-1)
         powers = self.power(enc + self.offset).flatten(2)
         value = data[:, :, 0]
-        mag = self.magnitude(value.abs().clamp(max=257))
         m = value.float()
+        scalar_degree = data[:, :, 1].float() / 4
+        if self.config.features == "scaled":
+            # Normalize next-to-leading magnitudes by half the degree,
+            # while leaving the leading term and every other term alone.
+            d = data[:, :, 1].amax(1, keepdim=True).float().clamp(min=1)
+            m = torch.where(enc[:, :, 0] == 1, 2 * m / d, m)
+            scalar_degree = enc[:, :, 0].float() / 2
+        mag = self.magnitude(m.abs().round().long().clamp(max=257))
         f = torch.stack(
             [
                 m.sign(),
@@ -48,7 +59,7 @@ class SymNet(nn.Module):
                 m.remainder(2),
                 m.remainder(3) / 2,
                 m.remainder(5) / 4,
-                data[:, :, 1] / 4,
+                scalar_degree,
                 data[:, :, 2:].sum(-1) / 4,
                 (m == 0).float(),
             ],
@@ -132,7 +143,7 @@ if __name__ == "__main__":
         lr=0.00042,
         features="plain",
     )
-    parser.add_argument("--features", choices=["plain", "relative"])
+    parser.add_argument("--features", choices=["plain", "relative", "capped", "scaled"])
     parser.add_argument("--no-quadratics", action="store_true")
     parser.add_argument("--per-shape", type=int, default=50000)
     fit(parser.parse_args(), SymTask)

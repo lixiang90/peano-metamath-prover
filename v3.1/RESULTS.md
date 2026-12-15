@@ -193,3 +193,26 @@ python -m olympiad.minimum "$r/min02" --verbose
 python -m olympiad.pairs "$r/pair02" --verbose
 python v3.1/verify.py "$r/min02/proofs.mm" "$r/pair02/proofs.mm"
 ```
+
+## 换根的外推实验
+
+用[同一次评估](evidence/symall.json)重新读取五轮按各自普通开发集选出的权重。每轮均训练 2 万步，批量 256，网络 181 万参数。S01 至 S04 的 40 万个训练多项式及抽样配置相同。S05 删去所有二次训练题，只保留 25 万个四次和六次多项式，选点的普通开发集也去掉二次题。下表的普通题固定回原 1,536 题，包含二次题。均统计完整系数向量一次全对。
+
+| 训练 | 选中步 | 普通 / 1536 | 极短 / 1024 | 八次 / 1024 | 四项 $T$ / 1024 | 十次 / 1024 |
+|---|---:|---:|---:|---:|---:|---:|
+| [S01 绝对次数](evidence/s01.json) | 12000 | 1536 | 1024 | 809 | 1023 | 618 |
+| [S02 距最高次的距离](evidence/s02.json) | 9000 | 1536 | 1024 | 161 | 1024 | 79 |
+| [S03 距离封顶为 2，查询位置固定](evidence/s03.json) | 9000 | 1536 | 1024 | 339 | 1024 | 79 |
+| [S04 再归一化次高项](evidence/s04.json) | 5000 | 1536 | 1024 | 1024 | 1024 | 1024 |
+| [S05 去掉二次训练题](evidence/s05.json) | 4000 | 1536 | 1024 | 1024 | 1022 | 1024 |
+| 精确首项法 | — | 1536 | 1024 | 1024 | 1024 | 1024 |
+
+S02 对次数外推有害。S03 把查询与多项式项分开，并消除训练时从未更新过的距离嵌入，仍未恢复。S04 进一步把次高项系数乘以 $2/d$，连续次数特征改为与最高次的截断距离。这项设计利用了首项法的代数知识，已将问题简化到匹配单项式并恢复系数比。S05 隔离了整个二次训练族，仍能在 1988 P6 和 2007 P5 首选给出相应关系。**模型能迁移这一局部操作，精确算法在同一范围内仍有优势。** 训练时每轮都观察诊断面板，十次式是追加开发测试。S04、S05 的成功不能外推到任意多项式或任意竞赛题。
+
+```powershell
+python -m olympiad.symfit "$r/s02" --features relative
+python -m olympiad.symfit "$r/s03" --features capped
+python -m olympiad.symfit "$r/s04" --features scaled
+python -m olympiad.symfit "$r/s05" --features scaled --no-quadratics
+python -m olympiad.symstudy "$r/symall.json" "$r/s01/best.pt" "$r/s02/best.pt" "$r/s03/best.pt" "$r/s04/best.pt" "$r/s05/best.pt"
+```

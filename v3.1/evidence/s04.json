@@ -1,0 +1,751 @@
+{
+  "args": {
+    "out": "outputs/v31-dec15/s04",
+    "device": "cuda",
+    "width": 192,
+    "layers": 6,
+    "heads": 4,
+    "dropout": 0.05,
+    "lr": 0.00042,
+    "batch": 256,
+    "steps": 20000,
+    "seed": 318501,
+    "data_seed": 318600,
+    "eval_every": 1000,
+    "deadline": 1797339900.0,
+    "features": "scaled",
+    "no_quadratics": false,
+    "per_shape": 50000
+  },
+  "torch": "2.10.0+cu130",
+  "start": 1797316134.3103156,
+  "history": [
+    {
+      "step": 1,
+      "loss": 2.501144,
+      "metric": 0.0,
+      "dev": {
+        "base": {
+          "first": 0,
+          "n": 1536,
+          "cell": 0.029297,
+          "loss": 1.812881
+        },
+        "short": {
+          "first": 0,
+          "n": 1024,
+          "cell": 0.022168,
+          "loss": 1.793687
+        },
+        "degree": {
+          "first": 0,
+          "n": 1024,
+          "cell": 0.02832,
+          "loss": 1.805603
+        },
+        "terms": {
+          "first": 0,
+          "n": 1024,
+          "cell": 0.049316,
+          "loss": 1.901984
+        }
+      },
+      "elapsed_s": 14.813
+    },
+    {
+      "step": 100,
+      "loss": 1.413409,
+      "metric": 3.9e-05,
+      "dev": {
+        "base": {
+          "first": 0,
+          "n": 1536,
+          "cell": 0.8,
+          "loss": 0.785235
+        },
+        "short": {
+          "first": 0,
+          "n": 1024,
+          "cell": 0.85,
+          "loss": 0.659072
+        },
+        "degree": {
+          "first": 0,
+          "n": 1024,
+          "cell": 0.85,
+          "loss": 0.677407
+        },
+        "terms": {
+          "first": 0,
+          "n": 1024,
+          "cell": 0.6,
+          "loss": 1.267571
+        }
+      },
+      "elapsed_s": 18.047
+    },
+    {
+      "step": 1000,
+      "loss": 0.224699,
+      "metric": 0.761089,
+      "dev": {
+        "base": {
+          "first": 1534,
+          "n": 1536,
+          "cell": 0.99987,
+          "loss": 0.000378
+        },
+        "short": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 4.9e-05
+        },
+        "degree": {
+          "first": 1023,
+          "n": 1024,
+          "cell": 0.999902,
+          "loss": 0.000321
+        },
+        "terms": {
+          "first": 1019,
+          "n": 1024,
+          "cell": 0.999512,
+          "loss": 0.001431
+        }
+      },
+      "elapsed_s": 44.61
+    },
+    {
+      "step": 2000,
+      "loss": 0.002276,
+      "metric": 0.996082,
+      "dev": {
+        "base": {
+          "first": 1529,
+          "n": 1536,
+          "cell": 0.999544,
+          "loss": 0.002633
+        },
+        "short": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 1.5e-05
+        },
+        "degree": {
+          "first": 1019,
+          "n": 1024,
+          "cell": 0.999512,
+          "loss": 0.002057
+        },
+        "terms": {
+          "first": 1017,
+          "n": 1024,
+          "cell": 0.999316,
+          "loss": 0.001695
+        }
+      },
+      "elapsed_s": 75.938
+    },
+    {
+      "step": 3000,
+      "loss": 0.001082,
+      "metric": 0.998262,
+      "dev": {
+        "base": {
+          "first": 1536,
+          "n": 1536,
+          "cell": 1.0,
+          "loss": 0.000102
+        },
+        "short": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 8e-06
+        },
+        "degree": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 4.3e-05
+        },
+        "terms": {
+          "first": 1022,
+          "n": 1024,
+          "cell": 0.999805,
+          "loss": 0.000426
+        }
+      },
+      "elapsed_s": 105.391
+    },
+    {
+      "step": 4000,
+      "loss": 0.00057,
+      "metric": 0.998973,
+      "dev": {
+        "base": {
+          "first": 1536,
+          "n": 1536,
+          "cell": 1.0,
+          "loss": 1e-06
+        },
+        "short": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 1e-06
+        },
+        "degree": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 1e-06
+        },
+        "terms": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 1e-06
+        }
+      },
+      "elapsed_s": 134.985
+    },
+    {
+      "step": 5000,
+      "loss": 0.000259,
+      "metric": 0.999613,
+      "dev": {
+        "base": {
+          "first": 1536,
+          "n": 1536,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "short": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "degree": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "terms": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        }
+      },
+      "elapsed_s": 164.875
+    },
+    {
+      "step": 6000,
+      "loss": 0.000319,
+      "metric": 0.999621,
+      "dev": {
+        "base": {
+          "first": 1535,
+          "n": 1536,
+          "cell": 0.999935,
+          "loss": 8.9e-05
+        },
+        "short": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 3e-06
+        },
+        "degree": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 6.1e-05
+        },
+        "terms": {
+          "first": 1022,
+          "n": 1024,
+          "cell": 0.999805,
+          "loss": 0.000665
+        }
+      },
+      "elapsed_s": 194.422
+    },
+    {
+      "step": 7000,
+      "loss": 0.000183,
+      "metric": 0.999738,
+      "dev": {
+        "base": {
+          "first": 1536,
+          "n": 1536,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "short": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "degree": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "terms": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        }
+      },
+      "elapsed_s": 224.266
+    },
+    {
+      "step": 8000,
+      "loss": 0.0,
+      "metric": 1.0,
+      "dev": {
+        "base": {
+          "first": 1536,
+          "n": 1536,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "short": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "degree": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "terms": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        }
+      },
+      "elapsed_s": 254.344
+    },
+    {
+      "step": 9000,
+      "loss": 0.0,
+      "metric": 1.0,
+      "dev": {
+        "base": {
+          "first": 1536,
+          "n": 1536,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "short": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "degree": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "terms": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        }
+      },
+      "elapsed_s": 278.032
+    },
+    {
+      "step": 10000,
+      "loss": 0.0,
+      "metric": 1.0,
+      "dev": {
+        "base": {
+          "first": 1536,
+          "n": 1536,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "short": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "degree": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "terms": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        }
+      },
+      "elapsed_s": 289.297
+    },
+    {
+      "step": 11000,
+      "loss": 0.0,
+      "metric": 1.0,
+      "dev": {
+        "base": {
+          "first": 1536,
+          "n": 1536,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "short": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "degree": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "terms": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        }
+      },
+      "elapsed_s": 300.782
+    },
+    {
+      "step": 12000,
+      "loss": 0.0,
+      "metric": 1.0,
+      "dev": {
+        "base": {
+          "first": 1536,
+          "n": 1536,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "short": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "degree": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "terms": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        }
+      },
+      "elapsed_s": 310.766
+    },
+    {
+      "step": 13000,
+      "loss": 0.0,
+      "metric": 1.0,
+      "dev": {
+        "base": {
+          "first": 1536,
+          "n": 1536,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "short": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "degree": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "terms": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        }
+      },
+      "elapsed_s": 321.297
+    },
+    {
+      "step": 14000,
+      "loss": 0.0,
+      "metric": 1.0,
+      "dev": {
+        "base": {
+          "first": 1536,
+          "n": 1536,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "short": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "degree": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "terms": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        }
+      },
+      "elapsed_s": 331.594
+    },
+    {
+      "step": 15000,
+      "loss": 0.0,
+      "metric": 1.0,
+      "dev": {
+        "base": {
+          "first": 1536,
+          "n": 1536,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "short": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "degree": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "terms": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        }
+      },
+      "elapsed_s": 341.313
+    },
+    {
+      "step": 16000,
+      "loss": 0.0,
+      "metric": 1.0,
+      "dev": {
+        "base": {
+          "first": 1536,
+          "n": 1536,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "short": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "degree": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "terms": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        }
+      },
+      "elapsed_s": 351.141
+    },
+    {
+      "step": 17000,
+      "loss": 0.0,
+      "metric": 1.0,
+      "dev": {
+        "base": {
+          "first": 1536,
+          "n": 1536,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "short": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "degree": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "terms": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        }
+      },
+      "elapsed_s": 361.0
+    },
+    {
+      "step": 18000,
+      "loss": 0.0,
+      "metric": 1.0,
+      "dev": {
+        "base": {
+          "first": 1536,
+          "n": 1536,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "short": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "degree": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "terms": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        }
+      },
+      "elapsed_s": 378.782
+    },
+    {
+      "step": 19000,
+      "loss": 0.0,
+      "metric": 1.0,
+      "dev": {
+        "base": {
+          "first": 1536,
+          "n": 1536,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "short": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "degree": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "terms": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        }
+      },
+      "elapsed_s": 408.891
+    },
+    {
+      "step": 20000,
+      "loss": 0.0,
+      "metric": 1.0,
+      "dev": {
+        "base": {
+          "first": 1536,
+          "n": 1536,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "short": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "degree": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        },
+        "terms": {
+          "first": 1024,
+          "n": 1024,
+          "cell": 1.0,
+          "loss": 0.0
+        }
+      },
+      "elapsed_s": 448.703
+    }
+  ],
+  "device": "NVIDIA GeForce RTX 3090",
+  "data": {
+    "n": 400000,
+    "sha": "7a4d98103c2b4d5add9e073da4feb30fdba9d2b5cee2ad394c5171af39340546",
+    "validation": {
+      "base": "36d407c25c7e3516c64545710681e4af3c0f7634b533c426f56e2987d0b0e102",
+      "short": "7c93a05c0a3b3ba79b7b49724d7ae57604dc2ba391842bf8a382ec6c196c87ff",
+      "degree": "9c63ee7323cf842768b5d238b0814f909d3ed8d004d204149aa4a8b5e1bc2b65",
+      "terms": "ad0f044eb614a58471a70845fdb79591da2861006c5cdefb29ccb75d9d45048e"
+    }
+  },
+  "parameters": 1811574,
+  "prepare_s": 12.797,
+  "best": {
+    "step": 5000,
+    "sha": "caf7cfaa67ceb3aa4216d0a2e289ef9accc3660502d2d2dcf447702514e02918"
+  },
+  "peak_MiB": 516,
+  "last": {
+    "step": 20000,
+    "sha": "c21a0c026a9073540aa3a643b6013c8f6dc55755cfb86525a6e10a243a64697c"
+  },
+  "duration_s": 448.735
+}
