@@ -403,3 +403,33 @@ python -m olympiad.sectorstudy "$r/tree5.json" "$r/t01/best.pt" "$r/t02/best.pt"
 python -m olympiad.quotient "$r/q1977b" 1977
 python v3.1/verify.py "$r/q1977b/proofs.mm"
 ```
+
+## 新生成的二次方程 · 预先固定的比较
+
+[方案](SECTOR-PROTOCOL.md)先于新样本生成提交。按[固定脚本](olympiad/sectorhold.py)生成 2,048 题。新方程的本原二次项范围与训练和开发的原方程分离。[完整统计](evidence/hold.json)与[逐题轨迹](evidence/hold.traces.json)保留数据与权重指纹、各预算成功数、运行时间及配对差异。轨迹按四个面板和方法排列，二元组依次为完成树的节点数和耗时纳秒，0 节点表示超出预算。
+
+**主比较。** T05 与五步前瞻在 256 节点内分别完成 1,766 与 1,756 题。模型独有 40，前瞻独有 30，净增 10。配对双侧精确检验 $p=0.282$，没有足够证据确认优势。七步前瞻完成 1,774 题，超过 T05。不能把下表中表现最好的次要配置改报为主比较。
+
+| 方法 | 128 节点 | 256 节点 | 512 节点 | 512 节点且 ≤ 5 ms | ≤ 25 ms | 全部搜索耗时 / 秒 |
+|---|---:|---:|---:|---:|---:|---:|
+| 恒比较 | 898 | 1083 | 1307 | 1307 | 1307 | 1.20 |
+| 根据二次项符号选路 | 971 | 1222 | 1518 | 1517 | 1517 | 1.07 |
+| 两步前瞻 | 703 | 1268 | 1505 | 1129 | 1505 | 9.93 |
+| 五步前瞻 | 1474 | 1756 | 1887 | 1884 | 1887 | 1.92 |
+| 七步前瞻 | 1497 | 1774 | 1925 | 1313 | 1910 | 10.87 |
+| T05 | 1427 | 1766 | 1929 | 823 | 1738 | 23.67 |
+| [T06](evidence/t06.json) | 1444 | 1783 | 1953 | 857 | 1773 | 21.54 |
+| [T07](evidence/t07.json) | 1364 | 1717 | 1908 | 1907 | 1907 | 1.16 |
+| [T08](evidence/t08.json) | 1380 | 1718 | 1925 | 1925 | 1925 | 1.07 |
+
+T06 将后续模拟深度增加到 5。T07、T08 分别用 64、128 宽的三层 ReLU 网络和[编译后的单样本推理](olympiad/compact.py)，恢复只读当前系数的简化输入。它们的根节点选择分别与 PyTorch 一致 2,048 次。T08 在 5 ms 和 512 节点的双重约束下比五步前瞻多完成 41 题，放宽到 25 ms 时与七步前瞻相差 15 题，完全取消限时时与七步前瞻相同。支持继续测试小模型在频繁调用时的价值。成绩受硬件、并行负载和执行实现影响。各方法都以 512 节点和 160 层为上限运行一次。这个时间包含完整构树，不含导出、验证与训练，没有把这里的 2,048 题计入正式获证数量。
+
+```powershell
+python -m olympiad.sectorfit "$r/t06" --features children --mix --roll 5
+python -m olympiad.sectorfit "$r/t07" --features compact --mix --roll 3 --width 64 --layers 3 --dropout 0 --lr 0.0016 --batch 2048
+python -m olympiad.sectorfit "$r/t08" --features compact --mix --roll 3 --width 128 --layers 3 --dropout 0 --lr 0.0016 --batch 2048
+$env:OPENBLAS_NUM_THREADS = "1"
+$env:OMP_NUM_THREADS = "1"
+$env:MKL_NUM_THREADS = "1"
+python -m olympiad.sectorhold "$r/hold.json" "$r/t05/best.pt" "$r/t06/best.pt" "$r/t07/best.pt" "$r/t08/best.pt"
+```
