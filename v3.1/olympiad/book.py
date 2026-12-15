@@ -256,6 +256,21 @@ class Prover(Proof):
         return self.forall_elim(self.forall_intro(v, result), n)
 
     def formula_subst(self, formula, x, t, equality):
+        if formula.op == "prime" and x in set(formula.walk()):
+            # Unfold with one common fresh divisor variable. Only equality
+            # congruence of the body is needed, not a separate prime axiom.
+            v = self.fresh()
+            other = replace(formula, x, t)
+            f = self.ax("df-prime", dict(a=formula.args[0], x0=v))
+            g = self.ax("df-prime", dict(a=other.args[0], x0=v))
+            change = self.formula_subst(f.formula.args[1], x, t, equality)
+
+            def direction(before, after, i):
+                u = before.formula.args[0]
+                e = self.at(before, 0, self.hyp(u))
+                return self.deduct(u, self.at(after, 1, self.at(change, i, e)))
+
+            return self.iff_intro(direction(f, g, 0), direction(g, f, 1))
         if formula.op == "divides" and x in set(formula.walk()):
             parts = [self.term_subst(c, x, t, equality) for c in formula.args]
             a, b = formula.args

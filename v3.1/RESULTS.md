@@ -277,3 +277,26 @@ python -m olympiad.framestudy "$r/frames.json" "$r/o01/best.pt" "$r/o02/best.pt"
 python -m olympiad.cubic "$r/cube06" --checkpoint "$r/o02/best.pt"
 python v3.1/verify.py "$r/cube06/proofs.mm"
 ```
+
+## 额外公开开发题 · 1969 P1
+
+[原题](https://www.imo-official.org/assets/documents/problems/1969/1969_eng.pdf)要求任意大的正整数 $a$，使每个自然数 $n$ 都满足 $n^4+a$ 不是素数。[正式陈述](evidence/imo1969p1/proofs.mm)最后的 `o31_unbounded` 是 $\forall K\,\exists a\, (K<a\land\forall n\,\neg\operatorname{prime}(n^4+a))$，包括 $n=0$。[官方日志](evidence/imo1969p1/proofs.log)和[指纹](evidence/imo1969p1/proofs.verified.json)覆盖 51 条证明。
+
+[算法](olympiad/completion.py)把问题转成补齐二元齐次多项式的末项。人工给出策略，尝试两个次数相同、首项系数为 1 的因子，系数绝对值至多 8。[模型](olympiad/factorfit.py)输入次数和可见系数 $(1,0,0,0)$，联合预测左因子的系数。右因子由已知各项顺次确定，所有乘积系数都要重新检查。程序还要求每个因子在 $n\ge y$ 和 $n\le y$ 两个区域都能按系数证明至少为 $y^2$。这样得到
+
+$$
+(n^2+2ny+2y^2)(n^2-2ny+2y^2)=n^4+4y^4.
+$$
+
+[证书构造器](olympiad/unbounded.py)取 $y=K+2$，选 $a=4y^4$。将带负号的因子改写成自然数式，在两个区域分别取 $(n-y)^2+y^2$ 或 $(y-n)^2+y^2$。由两个因子都大于 1 导出与素数定义的矛盾。模型没有决定分解形式、系数界或 $y$ 的取法。
+
+[F01](evidence/f01.json)的 48 万个随机样本取自 8 种次数分拆，训练 20,000 步，每批 512。训练时总次数在 5 到 9 之间，排除了中间系数全零的多项式。训练标签只作整数运算检查。按普通开发题选择第 17,000 步。[该模型](evidence/imo1969p1/f01.json)在 86 个合法因子中首选命中，与[第 5,000 步的第 2 次提案](evidence/imo1969p1/generated.json)生成相同字节的证明。按系数大小枚举第 10 次成功。更强的手写对照对每个左因子和右因子的每种合法末项，检查令 $y=1$、$n=\pm17$ 后的整除性。它把候选缩至 3 个，也首选命中，耗时更短。筛选本身需要扫描候选库。
+
+同一代码把输入改为八次幂，候选库增至 18,304 个因子。上述整除筛选[首选找到](evidence/imo1969p1/octave.json) $a=4y^8$，所得[核验记录](evidence/imo1969p1/octave.verified.json)可用以下命令复现。这个推广不另计真题。
+
+```powershell
+python -m olympiad.factorfit "$r/f01"
+python -m olympiad.unbounded "$r/u02" --checkpoint "$r/f01/best.pt"
+python -m olympiad.unbounded "$r/u08" --degree 8 --mode wide
+python v3.1/verify.py "$r/u02/proofs.mm" "$r/u08/proofs.mm"
+```

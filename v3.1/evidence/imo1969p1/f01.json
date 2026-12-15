@@ -1,0 +1,134 @@
+{
+  "observed": [
+    1,
+    0,
+    0,
+    0
+  ],
+  "factor_degree": 2,
+  "mode": "neural",
+  "limit": 256,
+  "checkpoint": "bc3f18ef11c9aaaf11606e3732fad67494e7ba5177f1a26d31393dc3a361a131",
+  "methods": {
+    "size": {
+      "pool": 86,
+      "available": 86,
+      "first": [
+        1,
+        0,
+        1
+      ],
+      "tested": 10,
+      "result": {
+        "left": [
+          1,
+          2,
+          2
+        ],
+        "right": [
+          1,
+          -2,
+          2
+        ],
+        "coefficient": 4
+      },
+      "seconds": 0.0003530000030878
+    },
+    "points": {
+      "pool": 86,
+      "available": 9,
+      "first": [
+        1,
+        0,
+        2
+      ],
+      "tested": 4,
+      "result": {
+        "left": [
+          1,
+          2,
+          2
+        ],
+        "right": [
+          1,
+          -2,
+          2
+        ],
+        "coefficient": 4
+      },
+      "seconds": 0.00018420000196783803
+    },
+    "wide": {
+      "pool": 86,
+      "available": 3,
+      "first": [
+        1,
+        2,
+        2
+      ],
+      "tested": 1,
+      "result": {
+        "left": [
+          1,
+          2,
+          2
+        ],
+        "right": [
+          1,
+          -2,
+          2
+        ],
+        "coefficient": 4
+      },
+      "seconds": 6.820000271545723e-05
+    },
+    "neural": {
+      "pool": 86,
+      "available": 86,
+      "first": [
+        1,
+        2,
+        2
+      ],
+      "tested": 1,
+      "result": {
+        "left": [
+          1,
+          2,
+          2
+        ],
+        "right": [
+          1,
+          -2,
+          2
+        ],
+        "coefficient": 4
+      },
+      "seconds": 0.0016916999993554782
+    },
+    "joint": {
+      "pool": 86,
+      "available": 9,
+      "first": [
+        1,
+        2,
+        2
+      ],
+      "tested": 1,
+      "result": {
+        "left": [
+          1,
+          2,
+          2
+        ],
+        "right": [
+          1,
+          -2,
+          2
+        ],
+        "coefficient": 4
+      },
+      "seconds": 0.0007936999973026104
+    }
+  }
+}

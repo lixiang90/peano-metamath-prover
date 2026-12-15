@@ -1,0 +1,167 @@
+{
+  "goal": "forall x0 exists x1 and < x0 x1 forall x2 not prime + * * * * * * * x2 x2 x2 x2 x2 x2 x2 x2 x1",
+  "search": {
+    "observed": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "factor_degree": 4,
+    "mode": "wide",
+    "limit": 256,
+    "checkpoint": null,
+    "methods": {
+      "size": {
+        "pool": 18304,
+        "available": 18304,
+        "first": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "tested": 29,
+        "result": {
+          "left": [
+            1,
+            0,
+            2,
+            0,
+            2
+          ],
+          "right": [
+            1,
+            0,
+            -2,
+            0,
+            2
+          ],
+          "coefficient": 4
+        },
+        "seconds": 0.016985700000077486
+      },
+      "points": {
+        "pool": 18304,
+        "available": 123,
+        "first": [
+          1,
+          0,
+          0,
+          0,
+          2
+        ],
+        "tested": 3,
+        "result": {
+          "left": [
+            1,
+            0,
+            2,
+            0,
+            2
+          ],
+          "right": [
+            1,
+            0,
+            -2,
+            0,
+            2
+          ],
+          "coefficient": 4
+        },
+        "seconds": 0.004185300000244752
+      },
+      "wide": {
+        "pool": 18304,
+        "available": 3,
+        "first": [
+          1,
+          0,
+          2,
+          0,
+          2
+        ],
+        "tested": 1,
+        "result": {
+          "left": [
+            1,
+            0,
+            2,
+            0,
+            2
+          ],
+          "right": [
+            1,
+            0,
+            -2,
+            0,
+            2
+          ],
+          "coefficient": 4
+        },
+        "seconds": 0.0026782999993884005
+      }
+    }
+  },
+  "sha256": "dcce4414b8c468556f4004da98178eca3236a49c894523585cfe639c505ea638",
+  "bytes": 3065234,
+  "generation_s": 163.35283770000024,
+  "nodes": {
+    "id": 5,
+    "pair": 162,
+    "proj0": 92,
+    "proj1": 69,
+    "compose": 57,
+    "curry": 67,
+    "split": 82,
+    "dne": 55,
+    "contra": 142,
+    "raa": 116,
+    "cases": 133,
+    "exclude": 70,
+    "cong_iff": 351,
+    "cong_or": 283,
+    "nonzero": 63,
+    "inject": 365,
+    "a0": 43,
+    "aS": 131,
+    "m0": 41,
+    "mS": 151,
+    "za": 878,
+    "sa": 1022,
+    "ac": 1009,
+    "aa": 1089,
+    "zm": 892,
+    "dist": 1202,
+    "sm": 1173,
+    "mc": 1020,
+    "ma": 1108,
+    "distL": 19,
+    "m1": 23,
+    "om": 7,
+    "toS": 9,
+    "cancel": 1836,
+    "less": 131,
+    "cover": 893,
+    "zeroSum": 144,
+    "noSelf": 146,
+    "irreflexive": 53,
+    "compare": 2266,
+    "unit": 784,
+    "divUnit": 52,
+    "divZero": 95,
+    "multiple": 464,
+    "divSum": 294,
+    "divChange": 218,
+    "divDiff": 1462,
+    "cong_divides": 575,
+    "properProduct": 1814,
+    "powerFamily": 127220,
+    "unbounded": 11607
+  }
+}

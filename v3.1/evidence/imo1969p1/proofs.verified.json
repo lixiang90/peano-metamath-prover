@@ -1,0 +1,15 @@
+{
+  "verification": "passed",
+  "hashes": {
+    "proofs.mm": "cd54000461765311742c63049b7c1bf288823e1496704b49e5af62a077c718f1",
+    "metamath.exe": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "peano-number-theory.mm": "66b7f6643ea7f1827c353242f3e0e9a41a6c9a2e8716be80224fcb8b355a1a07",
+    "peano-pa-plus.mm": "d3dcb055b8716c735c3583f60a5dc31eebdb3653a65e73ef5c09f692f7ef5845",
+    "peano.mm": "c3a29ffe37fcf1c8eb795dbde15036d8adaffd5127291eb78b4c5d0e4dbe24cc"
+  },
+  "log": "ae59d21deb4ae32d502c77d61b7d447a172343aee29239da1bf7707c968f758e",
+  "count": 51,
+  "last_label": "o31_unbounded",
+  "last_statement": "forall x0 exists x1 and < x0 x1 forall x2 not prime + * * * x2 x2 x2 x2 x1",
+  "verification_s": 0.1579
+}

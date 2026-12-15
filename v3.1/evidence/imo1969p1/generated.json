@@ -1,0 +1,169 @@
+{
+  "goal": "forall x0 exists x1 and < x0 x1 forall x2 not prime + * * * x2 x2 x2 x2 x1",
+  "search": {
+    "observed": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "factor_degree": 2,
+    "mode": "neural",
+    "limit": 256,
+    "checkpoint": "4d4016942280715b191d8f5cb3890c859fb6177e7f147f3d7ebe39e4f089d32a",
+    "methods": {
+      "size": {
+        "pool": 86,
+        "available": 86,
+        "first": [
+          1,
+          0,
+          1
+        ],
+        "tested": 10,
+        "result": {
+          "left": [
+            1,
+            2,
+            2
+          ],
+          "right": [
+            1,
+            -2,
+            2
+          ],
+          "coefficient": 4
+        },
+        "seconds": 0.00036279999767430127
+      },
+      "points": {
+        "pool": 86,
+        "available": 9,
+        "first": [
+          1,
+          0,
+          2
+        ],
+        "tested": 4,
+        "result": {
+          "left": [
+            1,
+            2,
+            2
+          ],
+          "right": [
+            1,
+            -2,
+            2
+          ],
+          "coefficient": 4
+        },
+        "seconds": 0.00027770000087912194
+      },
+      "neural": {
+        "pool": 86,
+        "available": 86,
+        "first": [
+          1,
+          0,
+          2
+        ],
+        "tested": 2,
+        "result": {
+          "left": [
+            1,
+            2,
+            2
+          ],
+          "right": [
+            1,
+            -2,
+            2
+          ],
+          "coefficient": 4
+        },
+        "seconds": 0.0022744999987480696
+      },
+      "joint": {
+        "pool": 86,
+        "available": 9,
+        "first": [
+          1,
+          0,
+          2
+        ],
+        "tested": 2,
+        "result": {
+          "left": [
+            1,
+            2,
+            2
+          ],
+          "right": [
+            1,
+            -2,
+            2
+          ],
+          "coefficient": 4
+        },
+        "seconds": 0.0010938000013993587
+      }
+    }
+  },
+  "sha256": "cd54000461765311742c63049b7c1bf288823e1496704b49e5af62a077c718f1",
+  "bytes": 682289,
+  "generation_s": 8.481424600002356,
+  "nodes": {
+    "id": 5,
+    "pair": 162,
+    "proj0": 92,
+    "proj1": 69,
+    "compose": 57,
+    "curry": 67,
+    "split": 82,
+    "dne": 55,
+    "contra": 142,
+    "raa": 116,
+    "cases": 133,
+    "exclude": 70,
+    "cong_iff": 351,
+    "cong_or": 283,
+    "nonzero": 63,
+    "inject": 365,
+    "a0": 43,
+    "aS": 131,
+    "m0": 41,
+    "mS": 151,
+    "za": 878,
+    "sa": 1022,
+    "ac": 1009,
+    "aa": 1089,
+    "zm": 892,
+    "dist": 1202,
+    "sm": 1173,
+    "mc": 1020,
+    "ma": 1108,
+    "distL": 19,
+    "m1": 23,
+    "om": 7,
+    "toS": 9,
+    "cancel": 1836,
+    "less": 131,
+    "cover": 893,
+    "zeroSum": 144,
+    "noSelf": 146,
+    "irreflexive": 53,
+    "compare": 2266,
+    "unit": 784,
+    "divUnit": 52,
+    "divZero": 95,
+    "multiple": 464,
+    "divSum": 294,
+    "divChange": 218,
+    "divDiff": 1462,
+    "cong_divides": 575,
+    "properProduct": 1814,
+    "powerFamily": 19383,
+    "unbounded": 3594
+  }
+}
