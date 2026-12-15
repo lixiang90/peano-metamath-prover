@@ -163,3 +163,33 @@ python v3.1/verify.py "$r/p02/proofs.mm"
 ```
 
 同机一次对照。加 `--direct` 后[全面展开](evidence/imo2001p6/direct.json)耗时 265.8 秒，证书 4,062,060 字节，[验证通过](evidence/imo2001p6/direct.verified.json)。先证明乘积引理时为 16.6 秒、1,169,248 字节。两次搜索找到同一乘积，时间差主要来自构造 PA 证明。两次运行有部分重叠，不作为正式计时对照。
+
+## 两道需要先求答案的原题
+
+这两题单列。求解器输入不含答案。先搜索候选，再构造含候选值的完整陈述，原始谓词、量词、答案及证书指纹由[测试](olympiad/test_answers.py)核对。以下均为程序化符号推理。
+
+### 1996 P4　求最小值
+
+[原卷第二天第 1 题](https://www.imo-official.org/assets/documents/problems/1996/1996_eng.pdf#page=2)要求两个平方的根都是正整数。设 $x^2=15a+16b,\ y^2+15b=16a$。[最小值搜索](olympiad/minimum.py)输出 **231361**，取 $a=14911,b=x=y=481$ 即达到。[形式陈述和证书](evidence/imo1996p4/proofs.mm)的最后一条 `o31_minimum` 同时证明两个平方对任一正整数解均不小于 $481^2$，以及存在满足约束并达到该值的解。[官方日志](evidence/imo1996p4/proofs.log)和[指纹](evidence/imo1996p4/proofs.verified.json)覆盖 64 条证明。
+
+手写消元策略给出 $15x^2+16y^2=(15^2+16^2)a$。[搜索记录](evidence/imo1996p4/generated.json)从右边系数的因子中筛出 13 和 37。以 $p=37$ 为例，若 $x$ 不被 $p$ 整除，必存在 $jx=kp+1$。于是 $15+16(jy)^2$ 会被 $p$ 整除，但没有一种余数能做到。对另一根、另一模数分别重复这一论证。[程序](olympiad/quadratic.py)用 PA 归纳给出剩余类覆盖证明，在每类构造逆元或导出矛盾。再用 $6\cdot37=17\cdot13+1$ 证明两根都被 $481$ 整除。由正性得到一般下界。求实例只需尝试该下界的正倍数，搜索上限仅限制找实例的尝试次数。
+
+### 1994 P4　求全部有序对
+
+[原题](https://www.imo-official.org/assets/documents/problems/1994/1994_eng.pdf)要求 $(n^3+1)/(mn-1)$ 为整数。[分类器](olympiad/classify.py)和[证明生成器](olympiad/pairs.py)共同给出
+
+$$
+\{(1,2),(1,3),(2,1),(2,2),(2,5),(3,1),(3,5),(5,2),(5,3)\}.
+$$
+
+[主定理](evidence/imo1994p4/proofs.mm) `o31_pairs` 为双向等价。左边是两个数均为正数并存在 $d>0$ 使 $Sd=mn$ 且 $d\mid 1+n^3$，右边是上述九种取值的析取。[官方日志](evidence/imo1994p4/proofs.log)和[指纹](evidence/imo1994p4/proofs.verified.json)覆盖 54 条证明。
+
+与 2007 P5 共用多项式约化器，自动生成 $d\mid m+n^2$ 和 $d\mid m^2+n$ 等事实。程序分别处理 $m\le n$ 和 $n<m$，没有假设可交换两数。选择较小数的前驱和两数的距离作坐标，在每个区域尝试找一个已知倍数 $F$ 和整数 $k\ge0$，使 $0<F-kd<d$ 在该区域恒成立。这会排除整个区域。如果证不出，则把某坐标分为最小值和余下的无穷区间。在搜索预算用完时，只要还有一个区间未解决就拒绝给出完整答案。
+
+[实际搜索树](evidence/imo1994p4/generated.json)检查 178 个不同区域后选出含 23 片叶子的证明。9 个解，1 个分母为零的点，13 个余数矛盾。矛盾中 11 个覆盖无穷区域。反向逐一构造 9 个商并验证。[回归](olympiad/test_answers.py)另测不同指数与常数、合法性和预算太小时的失败。
+
+```powershell
+python -m olympiad.minimum "$r/min02" --verbose
+python -m olympiad.pairs "$r/pair02" --verbose
+python v3.1/verify.py "$r/min02/proofs.mm" "$r/pair02/proofs.mm"
+```

@@ -1,0 +1,15 @@
+{
+  "verification": "passed",
+  "hashes": {
+    "proofs.mm": "188d4981d4275c5a95f5cda671dbc344bad9fa7e0eab622950cf5b2f9068f57a",
+    "metamath.exe": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "peano-number-theory.mm": "66b7f6643ea7f1827c353242f3e0e9a41a6c9a2e8716be80224fcb8b355a1a07",
+    "peano-pa-plus.mm": "d3dcb055b8716c735c3583f60a5dc31eebdb3653a65e73ef5c09f692f7ef5845",
+    "peano.mm": "c3a29ffe37fcf1c8eb795dbde15036d8adaffd5127291eb78b4c5d0e4dbe24cc"
+  },
+  "log": "54351c9f5728b21b6943493ba90618138e10f4998cd8ec74c0d5cadace1cdd01",
+  "count": 64,
+  "last_label": "o31_minimum",
+  "last_statement": "and forall x0 forall x1 forall x2 forall x3 implies and and and < 0 x0 < 0 x1 and < 0 x2 < 0 x3 and = * x2 x2 + * S * S S 0 S * S S 0 S S S 0 x0 * * S S 0 * S S 0 * S S 0 S S 0 x1 = + * x3 x3 * S * S S 0 S * S S 0 S S S 0 x1 * * S S 0 * S S 0 * S S 0 S S 0 x0 and le * S * S S 0 * S S 0 * S S 0 * S S 0 * S S 0 S * S S 0 S * S S 0 S S S 0 S * S S 0 * S S 0 * S S 0 * S S 0 * S S 0 S * S S 0 S * S S 0 S S S 0 * x2 x2 le * S * S S 0 * S S 0 * S S 0 * S S 0 * S S 0 S * S S 0 S * S S 0 S S S 0 S * S S 0 * S S 0 * S S 0 * S S 0 * S S 0 S * S S 0 S * S S 0 S S S 0 * x3 x3 exists x0 exists x1 exists x2 exists x3 and and and and < 0 x0 < 0 x1 and < 0 x2 < 0 x3 and = * x2 x2 + * S * S S 0 S * S S 0 S S S 0 x0 * * S S 0 * S S 0 * S S 0 S S 0 x1 = + * x3 x3 * S * S S 0 S * S S 0 S S S 0 x1 * * S S 0 * S S 0 * S S 0 S S 0 x0 or = * x2 x2 * S * S S 0 * S S 0 * S S 0 * S S 0 * S S 0 S * S S 0 S * S S 0 S S S 0 S * S S 0 * S S 0 * S S 0 * S S 0 * S S 0 S * S S 0 S * S S 0 S S S 0 = * x3 x3 * S * S S 0 * S S 0 * S S 0 * S S 0 * S S 0 S * S S 0 S * S S 0 S S S 0 S * S S 0 * S S 0 * S S 0 * S S 0 * S S 0 S * S S 0 S * S S 0 S S S 0",
+  "verification_s": 2.3725
+}

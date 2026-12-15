@@ -1,0 +1,15 @@
+{
+  "verification": "passed",
+  "hashes": {
+    "proofs.mm": "3e88a689cc9f7f8acd3710ceac9d3b43667f6b320eb920252a8a0e238224fc28",
+    "metamath.exe": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "peano-number-theory.mm": "66b7f6643ea7f1827c353242f3e0e9a41a6c9a2e8716be80224fcb8b355a1a07",
+    "peano-pa-plus.mm": "d3dcb055b8716c735c3583f60a5dc31eebdb3653a65e73ef5c09f692f7ef5845",
+    "peano.mm": "c3a29ffe37fcf1c8eb795dbde15036d8adaffd5127291eb78b4c5d0e4dbe24cc"
+  },
+  "log": "0d0d7c38384ecaef0e17a68875ae5c0bb090809632d54c6aa0bc528e23d2f683",
+  "count": 54,
+  "last_label": "o31_pairs",
+  "last_statement": "forall x0 forall x1 iff and and < 0 x0 < 0 x1 exists x2 and < 0 x2 and = S x2 * x0 x1 divides x2 + S 0 * * x1 x1 x1 or and = x0 S 0 = x1 S S 0 or and = x0 S 0 = x1 S S S 0 or and = x0 S S 0 = x1 S 0 or and = x0 S S 0 = x1 S S 0 or and = x0 S S 0 = x1 S * S S 0 S S 0 or and = x0 S S S 0 = x1 S 0 or and = x0 S S S 0 = x1 S * S S 0 S S 0 or and = x0 S * S S 0 S S 0 = x1 S S 0 and = x0 S * S S 0 S S 0 = x1 S S S 0",
+  "verification_s": 0.1915
+}

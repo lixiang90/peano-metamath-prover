@@ -69,7 +69,7 @@ def alternative(b, goal, index, count, p):
 
 def partition(book, m):
     """Every natural number is m*x+i for some natural x and i<m."""
-    if not 2 <= m <= 32:
+    if not 2 <= m <= 64:
         raise ValueError("invalid radix")
     name = f"residue{m}"
     if name in book.entries:
@@ -119,7 +119,7 @@ def partition(book, m):
 
 
 def factor(m):
-    if type(m) is not int or not 2 <= m <= 32:
+    if type(m) is not int or not 2 <= m <= 64:
         raise ValueError("expected a small modulus")
     for k in range(2, m + 1):
         if m % k == 0:
