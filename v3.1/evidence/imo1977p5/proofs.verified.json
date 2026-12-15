@@ -1,0 +1,15 @@
+{
+  "verification": "passed",
+  "hashes": {
+    "proofs.mm": "296ce3985d40c3f5f55f3a73c0b698c5e18889aa8688a845dc52975d7971b88e",
+    "metamath.exe": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "peano-number-theory.mm": "66b7f6643ea7f1827c353242f3e0e9a41a6c9a2e8716be80224fcb8b355a1a07",
+    "peano-pa-plus.mm": "d3dcb055b8716c735c3583f60a5dc31eebdb3653a65e73ef5c09f692f7ef5845",
+    "peano.mm": "c3a29ffe37fcf1c8eb795dbde15036d8adaffd5127291eb78b4c5d0e4dbe24cc"
+  },
+  "log": "14e8961edcc2c0c8f5dc2d7d09fa36608a50075f873cfd69084346f8c29bf3dd",
+  "count": 79,
+  "last_label": "o31_quotientPairs",
+  "last_statement": "forall x0 forall x1 iff and and < 0 x0 < 0 x1 exists x2 exists x3 and = + * x0 x0 * x1 x1 + * x2 + x0 x1 x3 and < x3 + x0 x1 = + * x2 x2 x3 S * S S 0 * S S 0 * S S 0 S * S S 0 S * S S 0 S * S S 0 * S S 0 S * S S 0 S * S S 0 S S S 0 or and = x0 S * S S 0 S S S 0 = x1 * S S 0 S * S S 0 * S S 0 * S S 0 S S S 0 or and = x0 S * S S 0 * S S 0 S * S S 0 * S S 0 S S 0 = x1 * S S 0 S * S S 0 * S S 0 * S S 0 S S S 0 or and = x0 * S S 0 S * S S 0 * S S 0 * S S 0 S S S 0 = x1 S * S S 0 S S S 0 and = x0 * S S 0 S * S S 0 * S S 0 * S S 0 S S S 0 = x1 S * S S 0 * S S 0 S * S S 0 * S S 0 S S 0",
+  "verification_s": 0.8199
+}

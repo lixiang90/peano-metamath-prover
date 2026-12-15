@@ -370,3 +370,36 @@ python -m olympiad.sectorfit "$r/t03" --features children --mix
 python -m olympiad.sectorfit "$r/t04" --features children --mix --roll 3
 python -m olympiad.maximum "$r/max_t04" --coeff 0 0 0 -1 -1 1 --lo 1 1 --hi 1981 1981 --level 1 --power 3 --checkpoint "$r/t04/best.pt"
 ```
+
+### 用模型实际选定的分支重新构造证明
+
+[T05](evidence/t05.json)把 T04 的后续模拟深度从 3 调为 4。它在 1981 P3 的 32 次自由选择中每次都比较两个坐标，完整树 130 个节点，和恒比较策略一样。[模型选出的整题证明](evidence/neural1981/proofs.mm)含 98 条已验证断言，[搜索记录](evidence/neural1981/generated.json)绑定所用权重的 SHA-256，[官方日志](evidence/neural1981/proofs.log)与[验证指纹](evidence/neural1981/proofs.verified.json)对应此文件。T02 至 T04 也分别重新生成与核验。不同树的[第 2 版](evidence/neural1981/t02.verified.json)、[第 3 版](evidence/neural1981/t03.verified.json)、[第 4 版](evidence/neural1981/t04.verified.json)保留生成记录与核验结果。没有把同一道题重复计分。
+
+[2,048 个开发方程](evidence/tree5.json)上，256 个节点内解完的数量如下。每组 512 题。五步前瞻从每个状态往下看五层，用坐标范围估算没走完的子树。前瞻和网络的计算都不计入树节点。这里比较的是完整解集搜索，已与逐行求判别式的数值结果核对。
+
+| 方法 | 普通 | 大系数 | 大范围 | 无一次项 |
+|---|---:|---:|---:|---:|
+| 五步前瞻 | 436 | 408 | 377 | 507 |
+| T05 | 439 | 416 | 388 | 512 |
+
+开发集上净多解 27 道。逐节点调用 PyTorch 的时间较长。另用[事先约定的新样本](SECTOR-PROTOCOL.md)比较不同预算和推理时间。
+
+```powershell
+python -m olympiad.sectorfit "$r/t05" --features children --mix --roll 4
+python -m olympiad.maximum "$r/max_t05" --coeff 0 0 0 -1 -1 1 --lo 1 1 --hi 1981 1981 --level 1 --power 3 --checkpoint "$r/t05/best.pt"
+python v3.1/verify.py "$r/max_t05/proofs.mm"
+python -m olympiad.sectorstudy "$r/tree5.json" "$r/t01/best.pt" "$r/t02/best.pt" "$r/t03/best.pt" "$r/t04/best.pt" "$r/t05/best.pt"
+```
+
+## 额外公开开发题 · 1977 P5
+
+[原卷](https://www.imo-official.org/assets/documents/problems/1977/1977_eng.pdf)的未知量是正整数 $a,b$。将 $a^2+b^2$ 除以 $a+b$，商和余数满足 $q^2+r=1977$。[完整证明](evidence/imo1977p5/proofs.mm)的 `o31_quotientPairs` 为双向等价，量化所有 $a,b$，内部保留 $q,r$ 的存在性、除法等式和严格余数界。四个有序解是 $(7,50),(37,50),(50,7),(50,37)$。[日志](evidence/imo1977p5/proofs.log)与[指纹](evidence/imo1977p5/proofs.verified.json)覆盖 79 条证明。
+
+这题使用纯符号方法。[求解器](olympiad/quotient.py)试探最大的可能商 $\lfloor\sqrt{1977}\rfloor$。要确认它是唯一值，必须分别排除更小和更大的情形。把 $r<a+b$ 及商的不等式写成带自然数差值的等式，再由[通用搜索](olympiad/nonnegative.py)从所有等式的倍式中寻找系数非负、常数为正的多项式与若干平方项之和。线性规划只提供候选，整数展开与形式证明各检查一次。
+
+[实际系数](evidence/imo1977p5/generated.json)显示上界分支用二次组合即被排除。下界分支需要三次组合，自动用到了 $(a-b)^2$。两者合起来确定 $q=44,r=41$。此时配方得到 $(a-22)^2+(b-22)^2=1009$。[平方和分类](olympiad/norm.py)证明较小距离从 0 到 22 的全部情形，发现只能是 15 和 28，再从自然数的差恢复原变量并检查每组解。当前实现要求商为偶数、存在正整数解、平方和枚举上限不超过 128。猜商、选择配方和划分步骤由人设计，数值与非负组合由程序计算。
+
+```powershell
+python -m olympiad.quotient "$r/q1977b" 1977
+python v3.1/verify.py "$r/q1977b/proofs.mm"
+```

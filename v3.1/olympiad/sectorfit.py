@@ -27,7 +27,8 @@ class SectorNet(nn.Module):
             self.register_buffer("lifts", matrices.float().reshape(12, 84))
             n = 8 * 26
         for _ in range(c.layers):
-            layers.extend([nn.Linear(n, c.width), nn.GELU(), nn.Dropout(c.dropout)])
+            nonlinearity = nn.ReLU() if c.features == "compact" else nn.GELU()
+            layers.extend([nn.Linear(n, c.width), nonlinearity, nn.Dropout(c.dropout)])
             n = c.width
         self.net = nn.Sequential(*layers, nn.Linear(n, 3))
 
@@ -134,7 +135,9 @@ if __name__ == "__main__":
     p.set_defaults(
         features="sign", batch=1024, width=256, layers=5, data_seed=618501, seed=618512
     )
-    p.add_argument("--features", choices=("sign", "children"), default="sign")
+    p.add_argument(
+        "--features", choices=("sign", "children", "compact"), default="sign"
+    )
     p.add_argument("--mix", action="store_true")
     p.add_argument("--roll", type=int, default=0, choices=range(7))
     p.add_argument("--count", type=int, default=600000)

@@ -1,0 +1,1105 @@
+{
+  "args": {
+    "out": "outputs/v31-dec15/t06",
+    "device": "cuda",
+    "width": 256,
+    "layers": 5,
+    "heads": 4,
+    "dropout": 0.05,
+    "lr": 0.00055,
+    "batch": 1024,
+    "steps": 20000,
+    "seed": 618512,
+    "data_seed": 618501,
+    "eval_every": 1000,
+    "deadline": 1797339900.0,
+    "features": "children",
+    "mix": true,
+    "roll": 5,
+    "count": 600000,
+    "horizon": 5
+  },
+  "torch": "2.10.0+cu130",
+  "start": 1797320163.945775,
+  "history": [
+    {
+      "step": 1,
+      "loss": 1.051656,
+      "metric": 0.570312,
+      "dev": {
+        "base": {
+          "n": 512,
+          "first": 187,
+          "overhead": 0.374703,
+          "choices": [
+            0,
+            0,
+            512
+          ]
+        },
+        "larger": {
+          "n": 512,
+          "first": 208,
+          "overhead": 0.364277,
+          "choices": [
+            0,
+            0,
+            512
+          ]
+        },
+        "wide": {
+          "n": 512,
+          "first": 202,
+          "overhead": 0.30475,
+          "choices": [
+            0,
+            0,
+            512
+          ]
+        },
+        "homogeneous": {
+          "n": 512,
+          "first": 506,
+          "overhead": 0.001094,
+          "choices": [
+            0,
+            0,
+            512
+          ]
+        }
+      },
+      "elapsed_s": 219.391
+    },
+    {
+      "step": 100,
+      "loss": 1.033674,
+      "metric": 0.55672,
+      "dev": {
+        "base": {
+          "n": 512,
+          "first": 191,
+          "overhead": 0.360325,
+          "choices": [
+            10,
+            0,
+            502
+          ]
+        },
+        "larger": {
+          "n": 512,
+          "first": 228,
+          "overhead": 0.312016,
+          "choices": [
+            39,
+            0,
+            473
+          ]
+        },
+        "wide": {
+          "n": 512,
+          "first": 202,
+          "overhead": 0.30475,
+          "choices": [
+            0,
+            0,
+            512
+          ]
+        },
+        "homogeneous": {
+          "n": 512,
+          "first": 506,
+          "overhead": 0.001094,
+          "choices": [
+            0,
+            0,
+            512
+          ]
+        }
+      },
+      "elapsed_s": 220.281
+    },
+    {
+      "step": 1000,
+      "loss": 0.805556,
+      "metric": 0.799656,
+      "dev": {
+        "base": {
+          "n": 512,
+          "first": 412,
+          "overhead": 0.021077,
+          "choices": [
+            279,
+            136,
+            97
+          ]
+        },
+        "larger": {
+          "n": 512,
+          "first": 393,
+          "overhead": 0.022731,
+          "choices": [
+            256,
+            147,
+            109
+          ]
+        },
+        "wide": {
+          "n": 512,
+          "first": 417,
+          "overhead": 0.03157,
+          "choices": [
+            262,
+            142,
+            108
+          ]
+        },
+        "homogeneous": {
+          "n": 512,
+          "first": 506,
+          "overhead": 0.001094,
+          "choices": [
+            0,
+            0,
+            512
+          ]
+        }
+      },
+      "elapsed_s": 227.687
+    },
+    {
+      "step": 2000,
+      "loss": 0.763223,
+      "metric": 0.858388,
+      "dev": {
+        "base": {
+          "n": 512,
+          "first": 416,
+          "overhead": 0.014863,
+          "choices": [
+            268,
+            127,
+            117
+          ]
+        },
+        "larger": {
+          "n": 512,
+          "first": 406,
+          "overhead": 0.01451,
+          "choices": [
+            256,
+            128,
+            128
+          ]
+        },
+        "wide": {
+          "n": 512,
+          "first": 426,
+          "overhead": 0.023648,
+          "choices": [
+            256,
+            143,
+            113
+          ]
+        },
+        "homogeneous": {
+          "n": 512,
+          "first": 502,
+          "overhead": 0.006284,
+          "choices": [
+            2,
+            4,
+            506
+          ]
+        }
+      },
+      "elapsed_s": 236.484
+    },
+    {
+      "step": 3000,
+      "loss": 0.754543,
+      "metric": 0.872627,
+      "dev": {
+        "base": {
+          "n": 512,
+          "first": 422,
+          "overhead": 0.01222,
+          "choices": [
+            267,
+            125,
+            120
+          ]
+        },
+        "larger": {
+          "n": 512,
+          "first": 411,
+          "overhead": 0.012325,
+          "choices": [
+            251,
+            122,
+            139
+          ]
+        },
+        "wide": {
+          "n": 512,
+          "first": 427,
+          "overhead": 0.030057,
+          "choices": [
+            246,
+            158,
+            108
+          ]
+        },
+        "homogeneous": {
+          "n": 512,
+          "first": 506,
+          "overhead": 0.006059,
+          "choices": [
+            2,
+            0,
+            510
+          ]
+        }
+      },
+      "elapsed_s": 245.172
+    },
+    {
+      "step": 4000,
+      "loss": 0.750645,
+      "metric": 0.878598,
+      "dev": {
+        "base": {
+          "n": 512,
+          "first": 425,
+          "overhead": 0.01391,
+          "choices": [
+            260,
+            137,
+            115
+          ]
+        },
+        "larger": {
+          "n": 512,
+          "first": 416,
+          "overhead": 0.015129,
+          "choices": [
+            245,
+            132,
+            135
+          ]
+        },
+        "wide": {
+          "n": 512,
+          "first": 432,
+          "overhead": 0.024332,
+          "choices": [
+            226,
+            177,
+            109
+          ]
+        },
+        "homogeneous": {
+          "n": 512,
+          "first": 505,
+          "overhead": 0.006141,
+          "choices": [
+            2,
+            1,
+            509
+          ]
+        }
+      },
+      "elapsed_s": 253.797
+    },
+    {
+      "step": 5000,
+      "loss": 0.747246,
+      "metric": 0.883542,
+      "dev": {
+        "base": {
+          "n": 512,
+          "first": 422,
+          "overhead": 0.013456,
+          "choices": [
+            264,
+            130,
+            118
+          ]
+        },
+        "larger": {
+          "n": 512,
+          "first": 417,
+          "overhead": 0.013072,
+          "choices": [
+            252,
+            127,
+            133
+          ]
+        },
+        "wide": {
+          "n": 512,
+          "first": 442,
+          "overhead": 0.021854,
+          "choices": [
+            240,
+            168,
+            104
+          ]
+        },
+        "homogeneous": {
+          "n": 512,
+          "first": 506,
+          "overhead": 0.006059,
+          "choices": [
+            2,
+            0,
+            510
+          ]
+        }
+      },
+      "elapsed_s": 262.453
+    },
+    {
+      "step": 6000,
+      "loss": 0.744183,
+      "metric": 0.889472,
+      "dev": {
+        "base": {
+          "n": 512,
+          "first": 430,
+          "overhead": 0.011327,
+          "choices": [
+            264,
+            135,
+            113
+          ]
+        },
+        "larger": {
+          "n": 512,
+          "first": 418,
+          "overhead": 0.013336,
+          "choices": [
+            252,
+            128,
+            132
+          ]
+        },
+        "wide": {
+          "n": 512,
+          "first": 456,
+          "overhead": 0.022424,
+          "choices": [
+            236,
+            165,
+            111
+          ]
+        },
+        "homogeneous": {
+          "n": 512,
+          "first": 505,
+          "overhead": 0.001094,
+          "choices": [
+            2,
+            1,
+            509
+          ]
+        }
+      },
+      "elapsed_s": 272.375
+    },
+    {
+      "step": 7000,
+      "loss": 0.741472,
+      "metric": 0.896326,
+      "dev": {
+        "base": {
+          "n": 512,
+          "first": 436,
+          "overhead": 0.013372,
+          "choices": [
+            230,
+            161,
+            121
+          ]
+        },
+        "larger": {
+          "n": 512,
+          "first": 417,
+          "overhead": 0.015972,
+          "choices": [
+            219,
+            161,
+            132
+          ]
+        },
+        "wide": {
+          "n": 512,
+          "first": 460,
+          "overhead": 0.01917,
+          "choices": [
+            217,
+            184,
+            111
+          ]
+        },
+        "homogeneous": {
+          "n": 512,
+          "first": 506,
+          "overhead": 0.001063,
+          "choices": [
+            1,
+            1,
+            510
+          ]
+        }
+      },
+      "elapsed_s": 286.344
+    },
+    {
+      "step": 8000,
+      "loss": 0.739515,
+      "metric": 0.902301,
+      "dev": {
+        "base": {
+          "n": 512,
+          "first": 432,
+          "overhead": 0.011864,
+          "choices": [
+            268,
+            130,
+            114
+          ]
+        },
+        "larger": {
+          "n": 512,
+          "first": 415,
+          "overhead": 0.014482,
+          "choices": [
+            256,
+            124,
+            132
+          ]
+        },
+        "wide": {
+          "n": 512,
+          "first": 462,
+          "overhead": 0.017471,
+          "choices": [
+            245,
+            160,
+            107
+          ]
+        },
+        "homogeneous": {
+          "n": 512,
+          "first": 506,
+          "overhead": 0.001184,
+          "choices": [
+            2,
+            0,
+            510
+          ]
+        }
+      },
+      "elapsed_s": 299.703
+    },
+    {
+      "step": 9000,
+      "loss": 0.738297,
+      "metric": 0.906447,
+      "dev": {
+        "base": {
+          "n": 512,
+          "first": 432,
+          "overhead": 0.013236,
+          "choices": [
+            259,
+            139,
+            114
+          ]
+        },
+        "larger": {
+          "n": 512,
+          "first": 421,
+          "overhead": 0.011694,
+          "choices": [
+            244,
+            139,
+            129
+          ]
+        },
+        "wide": {
+          "n": 512,
+          "first": 462,
+          "overhead": 0.017815,
+          "choices": [
+            234,
+            166,
+            112
+          ]
+        },
+        "homogeneous": {
+          "n": 512,
+          "first": 506,
+          "overhead": 0.001063,
+          "choices": [
+            1,
+            1,
+            510
+          ]
+        }
+      },
+      "elapsed_s": 309.531
+    },
+    {
+      "step": 10000,
+      "loss": 0.736873,
+      "metric": 0.909115,
+      "dev": {
+        "base": {
+          "n": 512,
+          "first": 440,
+          "overhead": 0.011288,
+          "choices": [
+            253,
+            148,
+            111
+          ]
+        },
+        "larger": {
+          "n": 512,
+          "first": 424,
+          "overhead": 0.011584,
+          "choices": [
+            249,
+            130,
+            133
+          ]
+        },
+        "wide": {
+          "n": 512,
+          "first": 464,
+          "overhead": 0.018323,
+          "choices": [
+            232,
+            172,
+            108
+          ]
+        },
+        "homogeneous": {
+          "n": 512,
+          "first": 507,
+          "overhead": 0.000981,
+          "choices": [
+            1,
+            0,
+            511
+          ]
+        }
+      },
+      "elapsed_s": 319.781
+    },
+    {
+      "step": 11000,
+      "loss": 0.735664,
+      "metric": 0.913075,
+      "dev": {
+        "base": {
+          "n": 512,
+          "first": 444,
+          "overhead": 0.012513,
+          "choices": [
+            244,
+            151,
+            117
+          ]
+        },
+        "larger": {
+          "n": 512,
+          "first": 437,
+          "overhead": 0.011785,
+          "choices": [
+            232,
+            147,
+            133
+          ]
+        },
+        "wide": {
+          "n": 512,
+          "first": 470,
+          "overhead": 0.01695,
+          "choices": [
+            241,
+            160,
+            111
+          ]
+        },
+        "homogeneous": {
+          "n": 512,
+          "first": 507,
+          "overhead": 0.000981,
+          "choices": [
+            1,
+            0,
+            511
+          ]
+        }
+      },
+      "elapsed_s": 331.562
+    },
+    {
+      "step": 12000,
+      "loss": 0.733672,
+      "metric": 0.915929,
+      "dev": {
+        "base": {
+          "n": 512,
+          "first": 452,
+          "overhead": 0.01027,
+          "choices": [
+            241,
+            158,
+            113
+          ]
+        },
+        "larger": {
+          "n": 512,
+          "first": 432,
+          "overhead": 0.013979,
+          "choices": [
+            218,
+            162,
+            132
+          ]
+        },
+        "wide": {
+          "n": 512,
+          "first": 474,
+          "overhead": 0.015061,
+          "choices": [
+            240,
+            167,
+            105
+          ]
+        },
+        "homogeneous": {
+          "n": 512,
+          "first": 507,
+          "overhead": 0.000981,
+          "choices": [
+            1,
+            0,
+            511
+          ]
+        }
+      },
+      "elapsed_s": 346.219
+    },
+    {
+      "step": 13000,
+      "loss": 0.733698,
+      "metric": 0.918034,
+      "dev": {
+        "base": {
+          "n": 512,
+          "first": 456,
+          "overhead": 0.010754,
+          "choices": [
+            241,
+            159,
+            112
+          ]
+        },
+        "larger": {
+          "n": 512,
+          "first": 439,
+          "overhead": 0.01241,
+          "choices": [
+            225,
+            156,
+            131
+          ]
+        },
+        "wide": {
+          "n": 512,
+          "first": 470,
+          "overhead": 0.016153,
+          "choices": [
+            234,
+            176,
+            102
+          ]
+        },
+        "homogeneous": {
+          "n": 512,
+          "first": 505,
+          "overhead": 0.001242,
+          "choices": [
+            3,
+            0,
+            509
+          ]
+        }
+      },
+      "elapsed_s": 361.469
+    },
+    {
+      "step": 14000,
+      "loss": 0.732343,
+      "metric": 0.918994,
+      "dev": {
+        "base": {
+          "n": 512,
+          "first": 447,
+          "overhead": 0.012648,
+          "choices": [
+            243,
+            157,
+            112
+          ]
+        },
+        "larger": {
+          "n": 512,
+          "first": 430,
+          "overhead": 0.010025,
+          "choices": [
+            228,
+            156,
+            128
+          ]
+        },
+        "wide": {
+          "n": 512,
+          "first": 466,
+          "overhead": 0.017039,
+          "choices": [
+            240,
+            169,
+            103
+          ]
+        },
+        "homogeneous": {
+          "n": 512,
+          "first": 505,
+          "overhead": 0.001242,
+          "choices": [
+            3,
+            0,
+            509
+          ]
+        }
+      },
+      "elapsed_s": 371.0
+    },
+    {
+      "step": 15000,
+      "loss": 0.731749,
+      "metric": 0.92038,
+      "dev": {
+        "base": {
+          "n": 512,
+          "first": 449,
+          "overhead": 0.00925,
+          "choices": [
+            247,
+            150,
+            115
+          ]
+        },
+        "larger": {
+          "n": 512,
+          "first": 437,
+          "overhead": 0.012683,
+          "choices": [
+            224,
+            148,
+            140
+          ]
+        },
+        "wide": {
+          "n": 512,
+          "first": 471,
+          "overhead": 0.014636,
+          "choices": [
+            241,
+            168,
+            103
+          ]
+        },
+        "homogeneous": {
+          "n": 512,
+          "first": 506,
+          "overhead": 0.001039,
+          "choices": [
+            2,
+            0,
+            510
+          ]
+        }
+      },
+      "elapsed_s": 380.25
+    },
+    {
+      "step": 16000,
+      "loss": 0.731368,
+      "metric": 0.921955,
+      "dev": {
+        "base": {
+          "n": 512,
+          "first": 457,
+          "overhead": 0.009884,
+          "choices": [
+            241,
+            161,
+            110
+          ]
+        },
+        "larger": {
+          "n": 512,
+          "first": 443,
+          "overhead": 0.009408,
+          "choices": [
+            213,
+            170,
+            129
+          ]
+        },
+        "wide": {
+          "n": 512,
+          "first": 469,
+          "overhead": 0.016399,
+          "choices": [
+            229,
+            180,
+            103
+          ]
+        },
+        "homogeneous": {
+          "n": 512,
+          "first": 507,
+          "overhead": 0.000981,
+          "choices": [
+            1,
+            0,
+            511
+          ]
+        }
+      },
+      "elapsed_s": 393.172
+    },
+    {
+      "step": 17000,
+      "loss": 0.731035,
+      "metric": 0.922705,
+      "dev": {
+        "base": {
+          "n": 512,
+          "first": 456,
+          "overhead": 0.009155,
+          "choices": [
+            245,
+            155,
+            112
+          ]
+        },
+        "larger": {
+          "n": 512,
+          "first": 436,
+          "overhead": 0.010803,
+          "choices": [
+            225,
+            159,
+            128
+          ]
+        },
+        "wide": {
+          "n": 512,
+          "first": 472,
+          "overhead": 0.015307,
+          "choices": [
+            238,
+            168,
+            106
+          ]
+        },
+        "homogeneous": {
+          "n": 512,
+          "first": 506,
+          "overhead": 0.001039,
+          "choices": [
+            2,
+            0,
+            510
+          ]
+        }
+      },
+      "elapsed_s": 406.266
+    },
+    {
+      "step": 18000,
+      "loss": 0.7307,
+      "metric": 0.923422,
+      "dev": {
+        "base": {
+          "n": 512,
+          "first": 457,
+          "overhead": 0.00995,
+          "choices": [
+            247,
+            154,
+            111
+          ]
+        },
+        "larger": {
+          "n": 512,
+          "first": 437,
+          "overhead": 0.012123,
+          "choices": [
+            217,
+            162,
+            133
+          ]
+        },
+        "wide": {
+          "n": 512,
+          "first": 474,
+          "overhead": 0.013921,
+          "choices": [
+            241,
+            166,
+            105
+          ]
+        },
+        "homogeneous": {
+          "n": 512,
+          "first": 506,
+          "overhead": 0.001039,
+          "choices": [
+            2,
+            0,
+            510
+          ]
+        }
+      },
+      "elapsed_s": 416.812
+    },
+    {
+      "step": 19000,
+      "loss": 0.730607,
+      "metric": 0.923807,
+      "dev": {
+        "base": {
+          "n": 512,
+          "first": 454,
+          "overhead": 0.010089,
+          "choices": [
+            253,
+            149,
+            110
+          ]
+        },
+        "larger": {
+          "n": 512,
+          "first": 439,
+          "overhead": 0.010785,
+          "choices": [
+            221,
+            160,
+            131
+          ]
+        },
+        "wide": {
+          "n": 512,
+          "first": 472,
+          "overhead": 0.014232,
+          "choices": [
+            238,
+            167,
+            107
+          ]
+        },
+        "homogeneous": {
+          "n": 512,
+          "first": 507,
+          "overhead": 0.000981,
+          "choices": [
+            1,
+            0,
+            511
+          ]
+        }
+      },
+      "elapsed_s": 425.859
+    },
+    {
+      "step": 20000,
+      "loss": 0.730621,
+      "metric": 0.924141,
+      "dev": {
+        "base": {
+          "n": 512,
+          "first": 460,
+          "overhead": 0.010365,
+          "choices": [
+            242,
+            157,
+            113
+          ]
+        },
+        "larger": {
+          "n": 512,
+          "first": 438,
+          "overhead": 0.013228,
+          "choices": [
+            220,
+            162,
+            130
+          ]
+        },
+        "wide": {
+          "n": 512,
+          "first": 473,
+          "overhead": 0.013654,
+          "choices": [
+            242,
+            169,
+            101
+          ]
+        },
+        "homogeneous": {
+          "n": 512,
+          "first": 507,
+          "overhead": 0.000981,
+          "choices": [
+            1,
+            0,
+            511
+          ]
+        }
+      },
+      "elapsed_s": 435.875
+    }
+  ],
+  "device": "NVIDIA GeForce RTX 3090",
+  "data": {
+    "n": 600000,
+    "sha": "c6bfc2a4e4e5d87f58ef1bf8bcc6a85dceb9dccd736145f502c1656b8c6cfed7",
+    "validation": {
+      "base": "a0afeb713deb2193d021db6a85ad5fb5e60135e0639116f3ec79c7c9d52b6d72",
+      "larger": "850e5b29d35b6d43b5d6171f435a448140444c02fd46eb665657d10b7993a6d5",
+      "wide": "3dff87f71abeede9d5e2a3c08790023a4a3ccfb10325fded6641c0e3828b0f44",
+      "homogeneous": "c61e7fdda8085ff5324bafb8fa7c7e01d3e59143c4ece71b9c5043f8b85e76f8"
+    }
+  },
+  "parameters": 317443,
+  "prepare_s": 216.203,
+  "best": {
+    "step": 17000,
+    "sha": "f882bfabdc31e3aef4317d80b253c344be3fb1cae52aec2cf88b1acbd6b891eb"
+  },
+  "peak_MiB": 100,
+  "last": {
+    "step": 20000,
+    "sha": "710083e08a4bc8df834a1abc6479639df1af18b65c8ae9773528572a3852b4b5"
+  },
+  "duration_s": 435.891
+}
