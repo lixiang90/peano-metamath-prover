@@ -1,0 +1,15 @@
+{
+  "verification": "passed",
+  "hashes": {
+    "proofs.mm": "d71ce960fa0d46673b55ba3c4884117969cef284e1adf3122b08ee289253ff6e",
+    "metamath.exe": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "peano-number-theory.mm": "66b7f6643ea7f1827c353242f3e0e9a41a6c9a2e8716be80224fcb8b355a1a07",
+    "peano-pa-plus.mm": "d3dcb055b8716c735c3583f60a5dc31eebdb3653a65e73ef5c09f692f7ef5845",
+    "peano.mm": "c3a29ffe37fcf1c8eb795dbde15036d8adaffd5127291eb78b4c5d0e4dbe24cc"
+  },
+  "log": "1566b470105d9e912ce694ad8881b439b07bf8df0b636570ecf7c6a484662f59",
+  "count": 51,
+  "last_label": "o31_nonsquare_result",
+  "last_statement": "forall x0 implies and < 0 x0 and not = x0 S S 0 and not = x0 S S S S S 0 not = x0 S S S S S S S S S S S S S 0 exists x1 exists x2 and or = x1 S S 0 or = x1 S S S S S 0 or = x1 S S S S S S S S S S S S S 0 = x1 x0 and or = x2 S S 0 or = x2 S S S S S 0 or = x2 S S S S S S S S S S S S S 0 = x2 x0 and not = x1 x2 not exists x3 = * x1 x2 + * x3 x3 S 0",
+  "verification_s": 0.603
+}
