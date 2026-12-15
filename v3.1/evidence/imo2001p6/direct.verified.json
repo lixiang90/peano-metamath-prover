@@ -1,0 +1,15 @@
+{
+  "verification": "passed",
+  "hashes": {
+    "proofs.mm": "62f151d80b8dda1c4b58ad0783846d82cc7abd13ac7612fc87e4076377f2bdf5",
+    "metamath.exe": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "peano-number-theory.mm": "66b7f6643ea7f1827c353242f3e0e9a41a6c9a2e8716be80224fcb8b355a1a07",
+    "peano-pa-plus.mm": "d3dcb055b8716c735c3583f60a5dc31eebdb3653a65e73ef5c09f692f7ef5845",
+    "peano.mm": "c3a29ffe37fcf1c8eb795dbde15036d8adaffd5127291eb78b4c5d0e4dbe24cc"
+  },
+  "log": "9fbbaf213edac3b130bb8124ff7ce652acb5d9f4762abf280f9ef7f8a46c259b",
+  "count": 50,
+  "last_label": "o31_nonprime",
+  "last_statement": "forall x0 forall x1 forall x2 forall x3 implies and < x1 x0 and < x2 x1 and < x3 x2 < 0 x3 implies = + * + + x1 x3 x0 + + x1 x3 x2 * x2 x0 + + * x0 x2 * x1 x3 + * + + x1 x3 x0 x0 * x2 + + x1 x3 x2 not prime + * x0 x1 * x2 x3",
+  "verification_s": 2.0439
+}

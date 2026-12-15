@@ -140,3 +140,26 @@ python v3.1/verify.py "$r/d03/proofs.mm" "$r/v03/proofs.mm"
 从提交 `980212d` 的人工变换继续撤提示。[多项式约化器](olympiad/lifts.py)只读取 $Su=M,\ Sv=F,\ u\mid v^e$。依次尝试低次单项式 $A$，做整系数多项式除法 $A(F-1)=B(M-1)+R$。检查 $R^e-k(M-1)$ 是否关于两主坐标对称，能否视为首一二次式。通过的首个非平凡约化给出 $A=b,B=a,R=a-b$。这次两个乘数直接进入 `offset` 的形式证明。模型收到的是搜索生成的方程。检查器对变换和换根分别验算。高层仍指定了找对称二次式和对差的平方作下降的路线。
 
 [四个系数的记录](evidence/imo2007p5/lifts.json)包括新等式、检查点指纹、形式陈述与官方校验的证书指纹。S01 对 $m=2,3,4,5$ 的四个方程均首选命中，完整证明逐个通过验证。$m=4$ 与人工变换版证书的 SHA-256 相同。其余三例只用来测试程序泛化，均不增加独立竞赛题计数。复现时给 `olympiad.difference` 加 `--coefficient 3` 等选项，使用空输出目录即可。
+
+## 2001 P6　搜索互相配合的因子和界
+
+[原题](problems.md#第二轮的四个检查)给定 $a>b>c>d>0$ 和 $ac+bd=(b+d+a-c)(b+d-a+c)$，要证明 $p=ab+cd$ 非素。[主定理](evidence/imo2001p6/proofs.mm) `o31_nonprime` 使用整数对直接表示两个差。令 $U=b+d+a,\ V=b+d+c$，假设写成 $UV+ca=ac+bd+Ua+cV$，即使某因子为负也等价。[官方日志](evidence/imo2001p6/proofs.log)和[指纹](evidence/imo2001p6/proofs.verified.json)覆盖 51 条证明。
+
+这一轮使用纯符号搜索。人指定了用素数整除乘积反证的策略，程序[从方程找出因子](olympiad/ideal.py)、[找到加强的界并组合证明](olympiad/composite.py)。将假设写为 $E=a^2-ac+c^2-b^2-bd-d^2=0$。搜索尝试变量、两变量和差、将方程限制到变量子集得到的多项式。对候选乘积 $H$，解整系数恒等式 $H=EU+pV$。只有找到正且严格小于 $p$ 的各因子才能使用。
+
+[第 1,141 个乘积](evidence/imo2001p6/generated.json)通过检查。前面已有三个满足恒等式的乘积，给定的界检查器没能确认它们的全部界。最终得到
+
+$$
+(b^2-c^2)(b^2+bd+d^2)=-b^2 E+(ab+cd)(ab-bc-cd).
+$$
+
+程序依次比较相邻差与最小的数，发现 $a-b\le d$ 时可把整个方程化为正数等于零。因此 $a>b+d$，于是第二因子比 $p$ 小，因为 $p-(b^2+bd+d^2)=b(a-b-d)+d(c-d)>0$。第一因子也严格介于 0 和 $p$ 之间。若 $p$ 是素数，它整除这两个因子的乘积，依次消去两因子便得到 $p\mid1$，矛盾。
+
+[素数整除引理](olympiad/euclid.py)在同一文件里从 `df-prime` 和两次强归纳推导。若 $p\nmid y$，寻找满足 $p\mid my$ 的最小正数 $m<p$。反复减 $m$ 证明每个满足 $p\mid ny$ 的数都被 $m$ 整除，因而 $m\mid p$，只能为 1，矛盾。强归纳本身由普通 PA 归纳证明。实现中把四次恒等式先证明成单独引理，只在二次的界和因子表示上代入序关系，避免对高次式全面展开。
+
+```powershell
+python -m olympiad.composite "$r/p02" --verbose
+python v3.1/verify.py "$r/p02/proofs.mm"
+```
+
+同机一次对照。加 `--direct` 后[全面展开](evidence/imo2001p6/direct.json)耗时 265.8 秒，证书 4,062,060 字节，[验证通过](evidence/imo2001p6/direct.verified.json)。先证明乘积引理时为 16.6 秒、1,169,248 字节。两次搜索找到同一乘积，时间差主要来自构造 PA 证明。两次运行有部分重叠，不作为正式计时对照。
