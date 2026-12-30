@@ -1,0 +1,2458 @@
+{
+  "panel": "f63416e5074f81a31306ea74f3860f1b448ec8c10c0ec6d1c356d05c53ffce07",
+  "source": "2f3626c85d1a9c38d4d5c125796e8b90eb67ac015f622dd90a92c505ef04e3e5",
+  "cases": [
+    {
+      "source": {
+        "seed": 3701400,
+        "arm": "short",
+        "id": "89f1609ca22d499a6d33dc11f4abb42c",
+        "mechanism": "behavior",
+        "q": [
+          [
+            "=",
+            [
+              "*",
+              [
+                "S",
+                "0"
+              ],
+              [
+                "*",
+                [
+                  "S",
+                  "lv0"
+                ],
+                "lv0"
+              ]
+            ],
+            [
+              "*",
+              [
+                "+",
+                "0",
+                "lv0"
+              ],
+              [
+                "S",
+                "lv0"
+              ]
+            ]
+          ],
+          [],
+          [
+            [
+              "lv0",
+              "term"
+            ]
+          ],
+          []
+        ],
+        "statement_shape": "0be90e56af0097a851e41134a46544fe",
+        "initial": false,
+        "words": 14,
+        "steps": 15,
+        "use": [
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.4d1fb739088e8a7431776b26d6c340c4",
+          "closed.dee3938012aa1ddf7fa8477a14daada4",
+          "closed.f3c2745cd1502a455e43bbd3311b021f"
+        ],
+        "new_formula": false,
+        "composed": true,
+        "depth_three": true,
+        "depth": 3
+      },
+      "config": {
+        "cap": 32,
+        "preference": "walk",
+        "rounds": 4
+      },
+      "file": "behavior-short.mm.gz",
+      "compressed": "542514282817331cc352152138607d5d48a753112d2b9835931d4ef022844add",
+      "certificate": {
+        "file": "trace.mm",
+        "sha256": "e2d851462f6c95928d9ed1b8e11f6b721d56b2af788ddb2baae86c5f25f2ef75",
+        "proofs": 648,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "acac2dcdce41b009efdaf4b4a29267f7912d8b39ad33b03252143884979074c1"
+      },
+      "library": "1d07cf0646c4244c6224f42c2db6070f3355751854834006028570d9f8f0d0bc",
+      "baseline_library": "6d4168073fe378d00e9dbf81116772d6bb6f09d189848f533da15c3290fa968e",
+      "alternatives": [
+        {
+          "removed": "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "alternative": true,
+          "steps": 18,
+          "trials": [
+            "chart"
+          ]
+        },
+        {
+          "removed": "closed.4d1fb739088e8a7431776b26d6c340c4",
+          "alternative": false,
+          "steps": 0,
+          "trials": [
+            "failed_1"
+          ]
+        },
+        {
+          "removed": "closed.dee3938012aa1ddf7fa8477a14daada4",
+          "alternative": false,
+          "steps": 0,
+          "trials": [
+            "failed_1"
+          ]
+        },
+        {
+          "removed": "closed.f3c2745cd1502a455e43bbd3311b021f",
+          "alternative": true,
+          "steps": 22,
+          "trials": [
+            "chart"
+          ]
+        }
+      ],
+      "verification": [
+        {
+          "file": "proof.mm",
+          "sha256": "9c8dd8d71f92aad7bbeb0a9ca7e1b1a8cf3245cb9bb38b183d42fa2f4dc3888a",
+          "proofs": 653,
+          "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+          "log": "d9b17814af77259d9eaa7d5faa477e1b0c2272cb0ddf0465add695fb464fc177"
+        }
+      ],
+      "trial": [
+        "chart"
+      ],
+      "opposing_trial": [
+        "failed_1"
+      ],
+      "chain": [
+        {
+          "name": "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "generation": 1,
+          "statement": [
+            [
+              "=",
+              "lv0",
+              [
+                "+",
+                "0",
+                "lv0"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 5,
+          "first_opportunity": true,
+          "full_window": true,
+          "depth": 1,
+          "parents": [],
+          "steps": 96,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": null,
+          "citations": 6,
+          "ancestor_only": 1,
+          "test": false
+        },
+        {
+          "name": "closed.f3c2745cd1502a455e43bbd3311b021f",
+          "generation": 1,
+          "statement": [
+            [
+              "=",
+              [
+                "*",
+                [
+                  "S",
+                  "0"
+                ],
+                "lv0"
+              ],
+              "lv0"
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 6,
+          "first_opportunity": true,
+          "full_window": true,
+          "depth": 1,
+          "parents": [],
+          "steps": 200,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": null,
+          "citations": 0,
+          "ancestor_only": 0,
+          "test": false
+        },
+        {
+          "name": "closed.1b9610251a0201e49f6ba8f4085f2d67",
+          "generation": 2,
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                [
+                  "S",
+                  "lv0"
+                ],
+                "lv1"
+              ],
+              [
+                "S",
+                [
+                  "+",
+                  "lv0",
+                  "lv1"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 9,
+          "first_opportunity": true,
+          "full_window": true,
+          "depth": 1,
+          "parents": [],
+          "steps": 158,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": null,
+          "citations": 3,
+          "ancestor_only": 0,
+          "test": false
+        },
+        {
+          "name": "closed.4d1fb739088e8a7431776b26d6c340c4",
+          "generation": 3,
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                "lv0",
+                "lv1"
+              ],
+              [
+                "+",
+                "lv1",
+                "lv0"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 7,
+          "first_opportunity": true,
+          "full_window": false,
+          "depth": 2,
+          "parents": [
+            "closed.1b9610251a0201e49f6ba8f4085f2d67",
+            "closed.482c6ec60d054e27f598ab5ed4d9a715"
+          ],
+          "steps": 151,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": null,
+          "citations": 0,
+          "ancestor_only": 0,
+          "test": false
+        },
+        {
+          "name": "closed.48cdbc1dd700e3d97eb457c3c86d1e35",
+          "generation": 3,
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                "lv0",
+                [
+                  "+",
+                  "lv1",
+                  "lv2"
+                ]
+              ],
+              [
+                "+",
+                [
+                  "+",
+                  "lv0",
+                  "lv1"
+                ],
+                "lv2"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ],
+              [
+                "lv2",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 11,
+          "first_opportunity": true,
+          "full_window": false,
+          "depth": 2,
+          "parents": [
+            "closed.1b9610251a0201e49f6ba8f4085f2d67",
+            "closed.482c6ec60d054e27f598ab5ed4d9a715"
+          ],
+          "steps": 164,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": null,
+          "citations": 1,
+          "ancestor_only": 0,
+          "test": false
+        },
+        {
+          "name": "closed.dee3938012aa1ddf7fa8477a14daada4",
+          "generation": 4,
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                "lv0",
+                [
+                  "*",
+                  "lv1",
+                  "lv0"
+                ]
+              ],
+              [
+                "*",
+                [
+                  "S",
+                  "lv1"
+                ],
+                "lv0"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 10,
+          "first_opportunity": false,
+          "full_window": false,
+          "depth": 3,
+          "parents": [
+            "closed.1b9610251a0201e49f6ba8f4085f2d67",
+            "closed.482c6ec60d054e27f598ab5ed4d9a715",
+            "closed.48cdbc1dd700e3d97eb457c3c86d1e35"
+          ],
+          "steps": 178,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": null,
+          "citations": 0,
+          "ancestor_only": 0,
+          "test": false
+        },
+        {
+          "name": "exam.89f1609ca22d499a6d33dc11f4abb42c",
+          "generation": 5,
+          "statement": [
+            [
+              "=",
+              [
+                "*",
+                [
+                  "S",
+                  "0"
+                ],
+                [
+                  "*",
+                  [
+                    "S",
+                    "lv0"
+                  ],
+                  "lv0"
+                ]
+              ],
+              [
+                "*",
+                [
+                  "+",
+                  "0",
+                  "lv0"
+                ],
+                [
+                  "S",
+                  "lv0"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "parents": [
+            "closed.482c6ec60d054e27f598ab5ed4d9a715",
+            "closed.4d1fb739088e8a7431776b26d6c340c4",
+            "closed.dee3938012aa1ddf7fa8477a14daada4",
+            "closed.f3c2745cd1502a455e43bbd3311b021f"
+          ],
+          "steps": 15,
+          "test": true
+        }
+      ]
+    },
+    {
+      "source": {
+        "seed": 3700400,
+        "arm": "value",
+        "id": "62c4c8ce68ecaad3e91671939e1b0e02",
+        "mechanism": "behavior",
+        "q": [
+          [
+            "=",
+            [
+              "*",
+              "lv0",
+              [
+                "+",
+                [
+                  "S",
+                  "0"
+                ],
+                "lv1"
+              ]
+            ],
+            [
+              "*",
+              [
+                "+",
+                "0",
+                [
+                  "S",
+                  "lv1"
+                ]
+              ],
+              "lv0"
+            ]
+          ],
+          [],
+          [
+            [
+              "lv0",
+              "term"
+            ],
+            [
+              "lv1",
+              "term"
+            ]
+          ],
+          []
+        ],
+        "statement_shape": "05b4aca93c0d1bb5578f04040851489f",
+        "initial": false,
+        "words": 13,
+        "steps": 14,
+        "use": [
+          "closed.4d1fb739088e8a7431776b26d6c340c4",
+          "closed.50bec1fd6d9ea8bd646094772c59d223",
+          "closed.9fa2f842fc55ec5e097d205a5318a251",
+          "closed.fcab3ddcdd45318ac027f5fd93c49380"
+        ],
+        "new_formula": true,
+        "composed": true,
+        "depth_three": true,
+        "depth": 4
+      },
+      "config": {
+        "cap": 32,
+        "preference": "walk",
+        "rounds": 4
+      },
+      "file": "behavior-value.mm.gz",
+      "compressed": "05e5c90aec407cce89c7951ed8db5eb528b745b2e7bcd5e49c484bd4220ed8e1",
+      "certificate": {
+        "file": "trace.mm",
+        "sha256": "8fa9ae2b9d6d02e0a677be60871fcdb698e7ea07d4deb6c6bdaacc8d3b68bee9",
+        "proofs": 651,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "960efd4a5c2cba6f928f7eec01e1dd6a7600a39663259ec52e26d6a4aa1edc8a"
+      },
+      "library": "7d48806812bb9ad8f5d0736351b92f5bf7f7564e42719e7c11603fc16d10a215",
+      "baseline_library": "cbd59c228bd2fd61f25a45803a9968135b0bdf0c111d6ba34a10b477e1044b3b",
+      "alternatives": [
+        {
+          "removed": "closed.4d1fb739088e8a7431776b26d6c340c4",
+          "alternative": true,
+          "steps": 11,
+          "trials": [
+            "chart"
+          ]
+        },
+        {
+          "removed": "closed.50bec1fd6d9ea8bd646094772c59d223",
+          "alternative": true,
+          "steps": 20,
+          "trials": [
+            "chart"
+          ]
+        },
+        {
+          "removed": "closed.9fa2f842fc55ec5e097d205a5318a251",
+          "alternative": true,
+          "steps": 20,
+          "trials": [
+            "chart"
+          ]
+        },
+        {
+          "removed": "closed.fcab3ddcdd45318ac027f5fd93c49380",
+          "alternative": true,
+          "steps": 11,
+          "trials": [
+            "chart"
+          ]
+        }
+      ],
+      "verification": [
+        {
+          "file": "proof.mm",
+          "sha256": "67394b90e32955ac61f29a4b6e9702a485086eb16ff500029eaf106e8337095e",
+          "proofs": 658,
+          "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+          "log": "d1b9a8f51c3246cfd2b9c655eca64b8fc77958cd96e16a58875cd89d2611e79a"
+        }
+      ],
+      "trial": [
+        "chart"
+      ],
+      "opposing_trial": [
+        "failed_1",
+        "failed_1"
+      ],
+      "chain": [
+        {
+          "name": "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "generation": 1,
+          "statement": [
+            [
+              "=",
+              "lv0",
+              [
+                "+",
+                "0",
+                "lv0"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 5,
+          "first_opportunity": true,
+          "full_window": true,
+          "depth": 1,
+          "parents": [],
+          "steps": 96,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": [
+            0.9868282079696655,
+            0.9945945143699646,
+            0.7822252511978149,
+            0.8291345834732056,
+            0.5165838599205017,
+            0.7591691613197327,
+            0.9016438126564026,
+            0.9949539303779602,
+            0.8741428852081299,
+            0.4447961449623108
+          ],
+          "citations": 29,
+          "ancestor_only": 10,
+          "test": false
+        },
+        {
+          "name": "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+          "generation": 1,
+          "statement": [
+            [
+              "=",
+              [
+                "*",
+                "0",
+                "lv0"
+              ],
+              "0"
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 5,
+          "first_opportunity": true,
+          "full_window": true,
+          "depth": 1,
+          "parents": [],
+          "steps": 94,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": [
+            0.9573374390602112,
+            0.9652010798454285,
+            0.6283668279647827,
+            0.8734686970710754,
+            0.4429394006729126,
+            0.9134993553161621,
+            0.43260565400123596,
+            0.9899250268936157,
+            0.9576587677001953,
+            0.7507073283195496
+          ],
+          "citations": 5,
+          "ancestor_only": 0,
+          "test": false
+        },
+        {
+          "name": "closed.fcab3ddcdd45318ac027f5fd93c49380",
+          "generation": 1,
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                [
+                  "S",
+                  "lv0"
+                ],
+                "lv1"
+              ],
+              [
+                "+",
+                "lv0",
+                [
+                  "S",
+                  "lv1"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 9,
+          "first_opportunity": true,
+          "full_window": true,
+          "depth": 1,
+          "parents": [],
+          "steps": 159,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": [
+            0.4325549900531769,
+            0.9108090400695801,
+            0.6626764535903931,
+            0.8166046738624573,
+            0.5511449575424194,
+            0.7385140061378479,
+            0.858268678188324,
+            0.8967238068580627,
+            0.7425419688224792,
+            0.5125974416732788
+          ],
+          "citations": 34,
+          "ancestor_only": 8,
+          "test": false
+        },
+        {
+          "name": "closed.f425ea53f4d4ec4fca47ff2d15063a6d",
+          "generation": 2,
+          "statement": [
+            [
+              "=",
+              [
+                "S",
+                [
+                  "+",
+                  "lv0",
+                  "lv1"
+                ]
+              ],
+              [
+                "+",
+                "lv1",
+                [
+                  "S",
+                  "lv0"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 9,
+          "first_opportunity": true,
+          "full_window": true,
+          "depth": 2,
+          "parents": [
+            "closed.482c6ec60d054e27f598ab5ed4d9a715",
+            "closed.fcab3ddcdd45318ac027f5fd93c49380"
+          ],
+          "steps": 160,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": [
+            0.3012973368167877,
+            0.9327716827392578,
+            0.6299208998680115,
+            0.723869264125824,
+            0.39818933606147766,
+            0.5130664706230164,
+            0.852721631526947,
+            0.9134776592254639,
+            0.5813838243484497,
+            0.27913957834243774
+          ],
+          "citations": 3,
+          "ancestor_only": 0,
+          "test": false
+        },
+        {
+          "name": "closed.4d1fb739088e8a7431776b26d6c340c4",
+          "generation": 2,
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                "lv0",
+                "lv1"
+              ],
+              [
+                "+",
+                "lv1",
+                "lv0"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 7,
+          "first_opportunity": true,
+          "full_window": true,
+          "depth": 2,
+          "parents": [
+            "closed.482c6ec60d054e27f598ab5ed4d9a715",
+            "closed.fcab3ddcdd45318ac027f5fd93c49380"
+          ],
+          "steps": 157,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": [
+            0.29280930757522583,
+            0.9603865742683411,
+            0.5638582110404968,
+            0.6093214750289917,
+            0.1902390569448471,
+            0.5205315947532654,
+            0.815631628036499,
+            0.9438193440437317,
+            0.4420487880706787,
+            0.1362292617559433
+          ],
+          "citations": 11,
+          "ancestor_only": 2,
+          "test": false
+        },
+        {
+          "name": "closed.c49ac50c8d9b015b594e588195efeed8",
+          "generation": 2,
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                [
+                  "+",
+                  "lv0",
+                  "lv1"
+                ],
+                "lv2"
+              ],
+              [
+                "+",
+                [
+                  "+",
+                  "lv2",
+                  "lv0"
+                ],
+                "lv1"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ],
+              [
+                "lv2",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 11,
+          "first_opportunity": true,
+          "full_window": true,
+          "depth": 2,
+          "parents": [
+            "closed.482c6ec60d054e27f598ab5ed4d9a715",
+            "closed.fcab3ddcdd45318ac027f5fd93c49380"
+          ],
+          "steps": 218,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": [
+            0.23161843419075012,
+            0.9388730525970459,
+            0.5762221217155457,
+            0.813523530960083,
+            0.3887122571468353,
+            0.6665350794792175,
+            0.8496551513671875,
+            0.9173457622528076,
+            0.6577445268630981,
+            0.32905295491218567
+          ],
+          "citations": 6,
+          "ancestor_only": 5,
+          "test": false
+        },
+        {
+          "name": "closed.0d8f016a1cbf7113cab9147032c68f00",
+          "generation": 3,
+          "statement": [
+            [
+              "=",
+              [
+                "*",
+                [
+                  "S",
+                  "lv0"
+                ],
+                "lv1"
+              ],
+              [
+                "+",
+                "lv1",
+                [
+                  "*",
+                  "lv0",
+                  "lv1"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 10,
+          "first_opportunity": true,
+          "full_window": false,
+          "depth": 3,
+          "parents": [
+            "closed.482c6ec60d054e27f598ab5ed4d9a715",
+            "closed.4d1fb739088e8a7431776b26d6c340c4",
+            "closed.c49ac50c8d9b015b594e588195efeed8",
+            "closed.fcab3ddcdd45318ac027f5fd93c49380"
+          ],
+          "steps": 233,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": [
+            0.0806368961930275,
+            0.9242807030677795,
+            0.6369993686676025,
+            0.8557588458061218,
+            0.4623781144618988,
+            0.7184023857116699,
+            0.7573890089988708,
+            0.9218084216117859,
+            0.6440196633338928,
+            0.34453272819519043
+          ],
+          "citations": 10,
+          "ancestor_only": 0,
+          "test": false
+        },
+        {
+          "name": "closed.9fa2f842fc55ec5e097d205a5318a251",
+          "generation": 4,
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                [
+                  "*",
+                  "lv0",
+                  "lv1"
+                ],
+                [
+                  "*",
+                  "lv1",
+                  "lv2"
+                ]
+              ],
+              [
+                "*",
+                [
+                  "+",
+                  "lv2",
+                  "lv0"
+                ],
+                "lv1"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ],
+              [
+                "lv2",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 13,
+          "first_opportunity": false,
+          "full_window": false,
+          "depth": 4,
+          "parents": [
+            "closed.0d8f016a1cbf7113cab9147032c68f00",
+            "closed.482c6ec60d054e27f598ab5ed4d9a715",
+            "closed.4d1fb739088e8a7431776b26d6c340c4",
+            "closed.c49ac50c8d9b015b594e588195efeed8",
+            "closed.f425ea53f4d4ec4fca47ff2d15063a6d"
+          ],
+          "steps": 186,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": true,
+          "prediction": [
+            0.05188896879553795,
+            0.9128517508506775,
+            0.6343732476234436,
+            0.7737125158309937,
+            0.3960970342159271,
+            0.5320339202880859,
+            0.7551260590553284,
+            0.9168420433998108,
+            0.6057379245758057,
+            0.3199380040168762
+          ],
+          "citations": 0,
+          "ancestor_only": 0,
+          "test": false
+        },
+        {
+          "name": "closed.50bec1fd6d9ea8bd646094772c59d223",
+          "generation": 4,
+          "statement": [
+            [
+              "=",
+              [
+                "*",
+                "lv0",
+                [
+                  "+",
+                  "lv1",
+                  "lv2"
+                ]
+              ],
+              [
+                "+",
+                [
+                  "*",
+                  "lv1",
+                  "lv0"
+                ],
+                [
+                  "*",
+                  "lv0",
+                  "lv2"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ],
+              [
+                "lv2",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 13,
+          "first_opportunity": false,
+          "full_window": false,
+          "depth": 4,
+          "parents": [
+            "closed.0d8f016a1cbf7113cab9147032c68f00",
+            "closed.482c6ec60d054e27f598ab5ed4d9a715",
+            "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+            "closed.4d1fb739088e8a7431776b26d6c340c4",
+            "closed.c49ac50c8d9b015b594e588195efeed8",
+            "closed.f425ea53f4d4ec4fca47ff2d15063a6d"
+          ],
+          "steps": 183,
+          "new_formula": true,
+          "new_shape": true,
+          "new_label": true,
+          "prediction": [
+            0.06888553500175476,
+            0.8553548455238342,
+            0.41106998920440674,
+            0.6377969980239868,
+            0.21338395774364471,
+            0.36656123399734497,
+            0.5178868174552917,
+            0.8260594606399536,
+            0.3806820213794708,
+            0.14922435581684113
+          ],
+          "citations": 0,
+          "ancestor_only": 0,
+          "test": false
+        },
+        {
+          "name": "exam.62c4c8ce68ecaad3e91671939e1b0e02",
+          "generation": 5,
+          "statement": [
+            [
+              "=",
+              [
+                "*",
+                "lv0",
+                [
+                  "+",
+                  [
+                    "S",
+                    "0"
+                  ],
+                  "lv1"
+                ]
+              ],
+              [
+                "*",
+                [
+                  "+",
+                  "0",
+                  [
+                    "S",
+                    "lv1"
+                  ]
+                ],
+                "lv0"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "parents": [
+            "closed.4d1fb739088e8a7431776b26d6c340c4",
+            "closed.50bec1fd6d9ea8bd646094772c59d223",
+            "closed.9fa2f842fc55ec5e097d205a5318a251",
+            "closed.fcab3ddcdd45318ac027f5fd93c49380"
+          ],
+          "steps": 14,
+          "test": true
+        }
+      ]
+    },
+    {
+      "source": {
+        "seed": 3701400,
+        "arm": "short",
+        "id": "28a6ea70cf479a63f0261c4a33b209fa",
+        "mechanism": "mixed",
+        "q": [
+          [
+            "=",
+            [
+              "S",
+              [
+                "+",
+                [
+                  "*",
+                  "lv0",
+                  "lv1"
+                ],
+                "lv0"
+              ]
+            ],
+            [
+              "+",
+              [
+                "*",
+                "lv1",
+                "lv0"
+              ],
+              [
+                "S",
+                "lv0"
+              ]
+            ]
+          ],
+          [],
+          [
+            [
+              "lv0",
+              "term"
+            ],
+            [
+              "lv1",
+              "term"
+            ]
+          ],
+          []
+        ],
+        "statement_shape": "447336bd13c28b47bb14e98c7e12f042",
+        "initial": false,
+        "words": 13,
+        "steps": 192,
+        "use": [
+          "closed.1b9610251a0201e49f6ba8f4085f2d67",
+          "closed.48cdbc1dd700e3d97eb457c3c86d1e35",
+          "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+          "closed.4d1fb739088e8a7431776b26d6c340c4",
+          "closed.dee3938012aa1ddf7fa8477a14daada4"
+        ],
+        "new_formula": false,
+        "composed": true,
+        "depth_three": true,
+        "depth": 3
+      },
+      "config": {
+        "cap": 32,
+        "preference": "walk",
+        "rounds": 4
+      },
+      "file": "mixed-short.mm.gz",
+      "compressed": "958c4b5c17ce0a089b5c7a2b2da8737720a3eaab598e9d59e4abb863e561fead",
+      "certificate": {
+        "file": "trace.mm",
+        "sha256": "8ce0d02d99896d6ba889a1529bedb6e842f50bbbc10e5cfb35c00e5f36760907",
+        "proofs": 648,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "11869207bcec17317e005796f25d9f3a99ff33aa2cf7ffa8215101bea0d82d14"
+      },
+      "library": "1d07cf0646c4244c6224f42c2db6070f3355751854834006028570d9f8f0d0bc",
+      "baseline_library": "6d4168073fe378d00e9dbf81116772d6bb6f09d189848f533da15c3290fa968e",
+      "alternatives": [
+        {
+          "removed": "closed.1b9610251a0201e49f6ba8f4085f2d67",
+          "alternative": true,
+          "steps": 193,
+          "trials": [
+            "failed_1",
+            "structural"
+          ]
+        },
+        {
+          "removed": "closed.48cdbc1dd700e3d97eb457c3c86d1e35",
+          "alternative": false,
+          "steps": 0,
+          "trials": [
+            "failed_1",
+            "failed_1"
+          ]
+        },
+        {
+          "removed": "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+          "alternative": true,
+          "steps": 200,
+          "trials": [
+            "failed_0",
+            "structural"
+          ]
+        },
+        {
+          "removed": "closed.4d1fb739088e8a7431776b26d6c340c4",
+          "alternative": false,
+          "steps": 0,
+          "trials": [
+            "failed_1",
+            "failed_1"
+          ]
+        },
+        {
+          "removed": "closed.dee3938012aa1ddf7fa8477a14daada4",
+          "alternative": false,
+          "steps": 0,
+          "trials": [
+            "failed_1",
+            "failed_1"
+          ]
+        }
+      ],
+      "verification": [
+        {
+          "file": "proof.mm",
+          "sha256": "10a5b975b6bffd5b8b2d48b23087e7f2fd44ffb57507ae5b4fa3be5e0439fded",
+          "proofs": 653,
+          "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+          "log": "d283532d2f85554d7d6aaf0b35485f114105e483ad7c78e6b66bcc8a6707486d"
+        }
+      ],
+      "trial": [
+        "failed_1",
+        "structural"
+      ],
+      "opposing_trial": [
+        "failed_1",
+        "failed_1"
+      ],
+      "chain": [
+        {
+          "name": "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+          "generation": 1,
+          "statement": [
+            [
+              "=",
+              [
+                "*",
+                "0",
+                "lv0"
+              ],
+              "0"
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 5,
+          "first_opportunity": true,
+          "full_window": true,
+          "depth": 1,
+          "parents": [],
+          "steps": 94,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": null,
+          "citations": 9,
+          "ancestor_only": 0,
+          "test": false
+        },
+        {
+          "name": "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "generation": 1,
+          "statement": [
+            [
+              "=",
+              "lv0",
+              [
+                "+",
+                "0",
+                "lv0"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 5,
+          "first_opportunity": true,
+          "full_window": true,
+          "depth": 1,
+          "parents": [],
+          "steps": 96,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": null,
+          "citations": 6,
+          "ancestor_only": 1,
+          "test": false
+        },
+        {
+          "name": "closed.1b9610251a0201e49f6ba8f4085f2d67",
+          "generation": 2,
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                [
+                  "S",
+                  "lv0"
+                ],
+                "lv1"
+              ],
+              [
+                "S",
+                [
+                  "+",
+                  "lv0",
+                  "lv1"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 9,
+          "first_opportunity": true,
+          "full_window": true,
+          "depth": 1,
+          "parents": [],
+          "steps": 158,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": null,
+          "citations": 3,
+          "ancestor_only": 0,
+          "test": false
+        },
+        {
+          "name": "closed.4d1fb739088e8a7431776b26d6c340c4",
+          "generation": 3,
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                "lv0",
+                "lv1"
+              ],
+              [
+                "+",
+                "lv1",
+                "lv0"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 7,
+          "first_opportunity": true,
+          "full_window": false,
+          "depth": 2,
+          "parents": [
+            "closed.1b9610251a0201e49f6ba8f4085f2d67",
+            "closed.482c6ec60d054e27f598ab5ed4d9a715"
+          ],
+          "steps": 151,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": null,
+          "citations": 0,
+          "ancestor_only": 0,
+          "test": false
+        },
+        {
+          "name": "closed.48cdbc1dd700e3d97eb457c3c86d1e35",
+          "generation": 3,
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                "lv0",
+                [
+                  "+",
+                  "lv1",
+                  "lv2"
+                ]
+              ],
+              [
+                "+",
+                [
+                  "+",
+                  "lv0",
+                  "lv1"
+                ],
+                "lv2"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ],
+              [
+                "lv2",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 11,
+          "first_opportunity": true,
+          "full_window": false,
+          "depth": 2,
+          "parents": [
+            "closed.1b9610251a0201e49f6ba8f4085f2d67",
+            "closed.482c6ec60d054e27f598ab5ed4d9a715"
+          ],
+          "steps": 164,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": null,
+          "citations": 1,
+          "ancestor_only": 0,
+          "test": false
+        },
+        {
+          "name": "closed.dee3938012aa1ddf7fa8477a14daada4",
+          "generation": 4,
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                "lv0",
+                [
+                  "*",
+                  "lv1",
+                  "lv0"
+                ]
+              ],
+              [
+                "*",
+                [
+                  "S",
+                  "lv1"
+                ],
+                "lv0"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 10,
+          "first_opportunity": false,
+          "full_window": false,
+          "depth": 3,
+          "parents": [
+            "closed.1b9610251a0201e49f6ba8f4085f2d67",
+            "closed.482c6ec60d054e27f598ab5ed4d9a715",
+            "closed.48cdbc1dd700e3d97eb457c3c86d1e35"
+          ],
+          "steps": 178,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": null,
+          "citations": 0,
+          "ancestor_only": 0,
+          "test": false
+        },
+        {
+          "name": "exam.28a6ea70cf479a63f0261c4a33b209fa",
+          "generation": 5,
+          "statement": [
+            [
+              "=",
+              [
+                "S",
+                [
+                  "+",
+                  [
+                    "*",
+                    "lv0",
+                    "lv1"
+                  ],
+                  "lv0"
+                ]
+              ],
+              [
+                "+",
+                [
+                  "*",
+                  "lv1",
+                  "lv0"
+                ],
+                [
+                  "S",
+                  "lv0"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "parents": [
+            "closed.1b9610251a0201e49f6ba8f4085f2d67",
+            "closed.48cdbc1dd700e3d97eb457c3c86d1e35",
+            "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+            "closed.4d1fb739088e8a7431776b26d6c340c4",
+            "closed.dee3938012aa1ddf7fa8477a14daada4"
+          ],
+          "steps": 192,
+          "test": true
+        }
+      ]
+    },
+    {
+      "source": {
+        "seed": 3700400,
+        "arm": "value",
+        "id": "5f48915b4f88f70c4d940a7d640ab90a",
+        "mechanism": "mixed",
+        "q": [
+          [
+            "=",
+            [
+              "+",
+              [
+                "*",
+                [
+                  "*",
+                  "lv0",
+                  "lv1"
+                ],
+                "lv1"
+              ],
+              [
+                "*",
+                "lv1",
+                "lv0"
+              ]
+            ],
+            [
+              "*",
+              [
+                "*",
+                "lv1",
+                "lv0"
+              ],
+              [
+                "S",
+                "lv1"
+              ]
+            ]
+          ],
+          [],
+          [
+            [
+              "lv0",
+              "term"
+            ],
+            [
+              "lv1",
+              "term"
+            ]
+          ],
+          []
+        ],
+        "statement_shape": "452edbcac77eb098b1499f4ba62a8191",
+        "initial": false,
+        "words": 16,
+        "steps": 17,
+        "use": [
+          "closed.4d1fb739088e8a7431776b26d6c340c4",
+          "closed.50bec1fd6d9ea8bd646094772c59d223",
+          "closed.76649dc5cfd89061bb988f6a3d2bf8c9"
+        ],
+        "new_formula": true,
+        "composed": true,
+        "depth_three": true,
+        "depth": 4
+      },
+      "config": {
+        "cap": 32,
+        "preference": "walk",
+        "rounds": 4
+      },
+      "file": "mixed-value.mm.gz",
+      "compressed": "859dbab92f18815d9296f3c7e672dadab608faa4fb47bb988adc92e79cdba3fe",
+      "certificate": {
+        "file": "trace.mm",
+        "sha256": "edb5cfdb861d0ea2f7515f93425cf945496c793362cc70901eb401f11aca17f4",
+        "proofs": 651,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "b4b4a1577f1a3d2687e4ddddd2450cd4c97496ba8179a5d88f17c817442eda16"
+      },
+      "library": "7d48806812bb9ad8f5d0736351b92f5bf7f7564e42719e7c11603fc16d10a215",
+      "baseline_library": "cbd59c228bd2fd61f25a45803a9968135b0bdf0c111d6ba34a10b477e1044b3b",
+      "alternatives": [
+        {
+          "removed": "closed.4d1fb739088e8a7431776b26d6c340c4",
+          "alternative": true,
+          "steps": 95,
+          "trials": [
+            "structural"
+          ]
+        },
+        {
+          "removed": "closed.50bec1fd6d9ea8bd646094772c59d223",
+          "alternative": true,
+          "steps": 16,
+          "trials": [
+            "chart"
+          ]
+        },
+        {
+          "removed": "closed.76649dc5cfd89061bb988f6a3d2bf8c9",
+          "alternative": true,
+          "steps": 89,
+          "trials": [
+            "failed_1",
+            "structural"
+          ]
+        }
+      ],
+      "verification": [
+        {
+          "file": "proof.mm",
+          "sha256": "e552943e40357ba5f8f1a410bbce3f36ff6fccf21368187951da82182cfeaa64",
+          "proofs": 657,
+          "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+          "log": "c3bdeb03a59d32bbc7761245f0ad176c9ab3cc2c54cbe09c183c75a27eb933cf"
+        }
+      ],
+      "trial": [
+        "chart"
+      ],
+      "opposing_trial": [
+        "failed_1",
+        "failed_1"
+      ],
+      "chain": [
+        {
+          "name": "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "generation": 1,
+          "statement": [
+            [
+              "=",
+              "lv0",
+              [
+                "+",
+                "0",
+                "lv0"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 5,
+          "first_opportunity": true,
+          "full_window": true,
+          "depth": 1,
+          "parents": [],
+          "steps": 96,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": [
+            0.9868282079696655,
+            0.9945945143699646,
+            0.7822252511978149,
+            0.8291345834732056,
+            0.5165838599205017,
+            0.7591691613197327,
+            0.9016438126564026,
+            0.9949539303779602,
+            0.8741428852081299,
+            0.4447961449623108
+          ],
+          "citations": 29,
+          "ancestor_only": 10,
+          "test": false
+        },
+        {
+          "name": "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+          "generation": 1,
+          "statement": [
+            [
+              "=",
+              [
+                "*",
+                "0",
+                "lv0"
+              ],
+              "0"
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 5,
+          "first_opportunity": true,
+          "full_window": true,
+          "depth": 1,
+          "parents": [],
+          "steps": 94,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": [
+            0.9573374390602112,
+            0.9652010798454285,
+            0.6283668279647827,
+            0.8734686970710754,
+            0.4429394006729126,
+            0.9134993553161621,
+            0.43260565400123596,
+            0.9899250268936157,
+            0.9576587677001953,
+            0.7507073283195496
+          ],
+          "citations": 5,
+          "ancestor_only": 0,
+          "test": false
+        },
+        {
+          "name": "closed.fcab3ddcdd45318ac027f5fd93c49380",
+          "generation": 1,
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                [
+                  "S",
+                  "lv0"
+                ],
+                "lv1"
+              ],
+              [
+                "+",
+                "lv0",
+                [
+                  "S",
+                  "lv1"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 9,
+          "first_opportunity": true,
+          "full_window": true,
+          "depth": 1,
+          "parents": [],
+          "steps": 159,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": [
+            0.4325549900531769,
+            0.9108090400695801,
+            0.6626764535903931,
+            0.8166046738624573,
+            0.5511449575424194,
+            0.7385140061378479,
+            0.858268678188324,
+            0.8967238068580627,
+            0.7425419688224792,
+            0.5125974416732788
+          ],
+          "citations": 34,
+          "ancestor_only": 8,
+          "test": false
+        },
+        {
+          "name": "closed.f425ea53f4d4ec4fca47ff2d15063a6d",
+          "generation": 2,
+          "statement": [
+            [
+              "=",
+              [
+                "S",
+                [
+                  "+",
+                  "lv0",
+                  "lv1"
+                ]
+              ],
+              [
+                "+",
+                "lv1",
+                [
+                  "S",
+                  "lv0"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 9,
+          "first_opportunity": true,
+          "full_window": true,
+          "depth": 2,
+          "parents": [
+            "closed.482c6ec60d054e27f598ab5ed4d9a715",
+            "closed.fcab3ddcdd45318ac027f5fd93c49380"
+          ],
+          "steps": 160,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": [
+            0.3012973368167877,
+            0.9327716827392578,
+            0.6299208998680115,
+            0.723869264125824,
+            0.39818933606147766,
+            0.5130664706230164,
+            0.852721631526947,
+            0.9134776592254639,
+            0.5813838243484497,
+            0.27913957834243774
+          ],
+          "citations": 3,
+          "ancestor_only": 0,
+          "test": false
+        },
+        {
+          "name": "closed.4d1fb739088e8a7431776b26d6c340c4",
+          "generation": 2,
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                "lv0",
+                "lv1"
+              ],
+              [
+                "+",
+                "lv1",
+                "lv0"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 7,
+          "first_opportunity": true,
+          "full_window": true,
+          "depth": 2,
+          "parents": [
+            "closed.482c6ec60d054e27f598ab5ed4d9a715",
+            "closed.fcab3ddcdd45318ac027f5fd93c49380"
+          ],
+          "steps": 157,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": [
+            0.29280930757522583,
+            0.9603865742683411,
+            0.5638582110404968,
+            0.6093214750289917,
+            0.1902390569448471,
+            0.5205315947532654,
+            0.815631628036499,
+            0.9438193440437317,
+            0.4420487880706787,
+            0.1362292617559433
+          ],
+          "citations": 11,
+          "ancestor_only": 2,
+          "test": false
+        },
+        {
+          "name": "closed.c49ac50c8d9b015b594e588195efeed8",
+          "generation": 2,
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                [
+                  "+",
+                  "lv0",
+                  "lv1"
+                ],
+                "lv2"
+              ],
+              [
+                "+",
+                [
+                  "+",
+                  "lv2",
+                  "lv0"
+                ],
+                "lv1"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ],
+              [
+                "lv2",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 11,
+          "first_opportunity": true,
+          "full_window": true,
+          "depth": 2,
+          "parents": [
+            "closed.482c6ec60d054e27f598ab5ed4d9a715",
+            "closed.fcab3ddcdd45318ac027f5fd93c49380"
+          ],
+          "steps": 218,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": [
+            0.23161843419075012,
+            0.9388730525970459,
+            0.5762221217155457,
+            0.813523530960083,
+            0.3887122571468353,
+            0.6665350794792175,
+            0.8496551513671875,
+            0.9173457622528076,
+            0.6577445268630981,
+            0.32905295491218567
+          ],
+          "citations": 6,
+          "ancestor_only": 5,
+          "test": false
+        },
+        {
+          "name": "closed.0d8f016a1cbf7113cab9147032c68f00",
+          "generation": 3,
+          "statement": [
+            [
+              "=",
+              [
+                "*",
+                [
+                  "S",
+                  "lv0"
+                ],
+                "lv1"
+              ],
+              [
+                "+",
+                "lv1",
+                [
+                  "*",
+                  "lv0",
+                  "lv1"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 10,
+          "first_opportunity": true,
+          "full_window": false,
+          "depth": 3,
+          "parents": [
+            "closed.482c6ec60d054e27f598ab5ed4d9a715",
+            "closed.4d1fb739088e8a7431776b26d6c340c4",
+            "closed.c49ac50c8d9b015b594e588195efeed8",
+            "closed.fcab3ddcdd45318ac027f5fd93c49380"
+          ],
+          "steps": 233,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": false,
+          "prediction": [
+            0.0806368961930275,
+            0.9242807030677795,
+            0.6369993686676025,
+            0.8557588458061218,
+            0.4623781144618988,
+            0.7184023857116699,
+            0.7573890089988708,
+            0.9218084216117859,
+            0.6440196633338928,
+            0.34453272819519043
+          ],
+          "citations": 10,
+          "ancestor_only": 0,
+          "test": false
+        },
+        {
+          "name": "closed.76649dc5cfd89061bb988f6a3d2bf8c9",
+          "generation": 4,
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                [
+                  "*",
+                  "lv0",
+                  "lv1"
+                ],
+                "lv2"
+              ],
+              [
+                "+",
+                "lv2",
+                [
+                  "*",
+                  "lv1",
+                  "lv0"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ],
+              [
+                "lv2",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 11,
+          "first_opportunity": false,
+          "full_window": false,
+          "depth": 4,
+          "parents": [
+            "closed.0d8f016a1cbf7113cab9147032c68f00",
+            "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+            "closed.4d1fb739088e8a7431776b26d6c340c4",
+            "closed.c49ac50c8d9b015b594e588195efeed8"
+          ],
+          "steps": 179,
+          "new_formula": false,
+          "new_shape": false,
+          "new_label": true,
+          "prediction": [
+            0.19488941133022308,
+            0.943029522895813,
+            0.6136255860328674,
+            0.826328694820404,
+            0.40839555859565735,
+            0.6486164331436157,
+            0.8566555976867676,
+            0.9254233241081238,
+            0.7009848356246948,
+            0.3536745309829712
+          ],
+          "citations": 0,
+          "ancestor_only": 0,
+          "test": false
+        },
+        {
+          "name": "closed.50bec1fd6d9ea8bd646094772c59d223",
+          "generation": 4,
+          "statement": [
+            [
+              "=",
+              [
+                "*",
+                "lv0",
+                [
+                  "+",
+                  "lv1",
+                  "lv2"
+                ]
+              ],
+              [
+                "+",
+                [
+                  "*",
+                  "lv1",
+                  "lv0"
+                ],
+                [
+                  "*",
+                  "lv0",
+                  "lv2"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ],
+              [
+                "lv2",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "words": 13,
+          "first_opportunity": false,
+          "full_window": false,
+          "depth": 4,
+          "parents": [
+            "closed.0d8f016a1cbf7113cab9147032c68f00",
+            "closed.482c6ec60d054e27f598ab5ed4d9a715",
+            "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+            "closed.4d1fb739088e8a7431776b26d6c340c4",
+            "closed.c49ac50c8d9b015b594e588195efeed8",
+            "closed.f425ea53f4d4ec4fca47ff2d15063a6d"
+          ],
+          "steps": 183,
+          "new_formula": true,
+          "new_shape": true,
+          "new_label": true,
+          "prediction": [
+            0.06888553500175476,
+            0.8553548455238342,
+            0.41106998920440674,
+            0.6377969980239868,
+            0.21338395774364471,
+            0.36656123399734497,
+            0.5178868174552917,
+            0.8260594606399536,
+            0.3806820213794708,
+            0.14922435581684113
+          ],
+          "citations": 0,
+          "ancestor_only": 0,
+          "test": false
+        },
+        {
+          "name": "exam.5f48915b4f88f70c4d940a7d640ab90a",
+          "generation": 5,
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                [
+                  "*",
+                  [
+                    "*",
+                    "lv0",
+                    "lv1"
+                  ],
+                  "lv1"
+                ],
+                [
+                  "*",
+                  "lv1",
+                  "lv0"
+                ]
+              ],
+              [
+                "*",
+                [
+                  "*",
+                  "lv1",
+                  "lv0"
+                ],
+                [
+                  "S",
+                  "lv1"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "parents": [
+            "closed.4d1fb739088e8a7431776b26d6c340c4",
+            "closed.50bec1fd6d9ea8bd646094772c59d223",
+            "closed.76649dc5cfd89061bb988f6a3d2bf8c9"
+          ],
+          "steps": 17,
+          "test": true
+        }
+      ]
+    }
+  ]
+}

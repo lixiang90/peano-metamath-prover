@@ -1,0 +1,32 @@
+{
+  "panel": "e047affec6aadd3084de3d5e121986730a15aa5a2652b35aa6123b32557973ed",
+  "methods": {
+    "heuristic": {
+      "solved": 700,
+      "queries": 1152,
+      "ledger_sha256": "dcb682c07d1d2ae2fd02a36ab7dc0b88a3e060ffe7707ed51c7836a04600f20a",
+      "original_sha256": "80f79722cfa139ffb28059015e450b2ba0bba0affe5a6d2b744ffdf5e74ef680",
+      "different_rows_excluding_milliseconds": 0
+    },
+    "short": {
+      "solved": 731,
+      "queries": 1152,
+      "ledger_sha256": "1742c010c03ee5aa522d18aab9db6836cbcf8078c40b402abd77b94023021dc5",
+      "original_sha256": "364a8f534de4fadb36ac9bc6bdc68cc516f6386aff6d0a64758b2410350c6de3",
+      "different_rows_excluding_milliseconds": 0
+    },
+    "F": {
+      "solved": 1011,
+      "queries": 1152,
+      "ledger_sha256": "934353bb1e33d301035faf793512ffc035dafa5f0fa945b235c79db502a947d2",
+      "original_sha256": "934353bb1e33d301035faf793512ffc035dafa5f0fa945b235c79db502a947d2",
+      "different_rows_excluding_milliseconds": 0
+    }
+  },
+  "certificate": {
+    "proofs": 1358,
+    "library": "1f9005082bbfdbe79dd4521ba53088940ebcd70c91d212ce13c96dde0f0c9d28",
+    "sha256": "dcc1ed4ed3652962ba5c8e8580898ba313a454be0a89129a63402bb9edb2d4e6"
+  },
+  "weights": "c6fd3403f65d88caf5b8ce6d97f0a2f176616761448ce2343fb0bcf547c618bd"
+}

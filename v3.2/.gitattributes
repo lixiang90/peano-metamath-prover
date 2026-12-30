@@ -1,0 +1,12 @@
+# Keep published hashes and certificates stable on Windows.
+evidence/*.mm -text
+evidence/*.log -text
+evidence/*.json -text
+evidence/*.npz binary
+evidence/*.zip binary
+long-term/**/*.json text eol=lf
+long-term/**/*.npz binary
+long-term/**/*.zip binary
+long-term/**/*.gz binary
+*.md text eol=lf
+*.py text eol=lf

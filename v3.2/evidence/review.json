@@ -1,0 +1,191 @@
+{
+  "source": "2239bc4895dd5c1f1e9ca4024c964411e1f24ad6be69465831214d16515920cc",
+  "reports": [
+    {
+      "tasks": [
+        "model",
+        "applyA",
+        "applyB",
+        "applyPrior",
+        "openF"
+      ],
+      "seconds": 19.44,
+      "report": [
+        "initial 39a8e46580d716c5c9cfde1c4600df6407324a421cc54a84af3af93ff480c83e optimizer steps on released path 2300 model e6a4093c3424a62e4130a1b1fd423bd431d0d861d8c8c720a153012b9ea6df8f",
+        "applyA/solutions.mm 1089 exact 95b68ac62491e3f7",
+        "applyA 1152 {'heuristic': 485, 'short': 499, 'E2': 693, 'F': 684}",
+        "applyB/solutions.mm 1504 exact 2ecd8aee6c582059",
+        "applyB 1152 {'heuristic': 700, 'short': 731, 'E2': 970, 'F': 1011}",
+        "applyPrior/solutions.mm 777 exact 09ac5b2e6cf6357f",
+        "applyPrior 1152 {'intMix': 777}",
+        "openF/solutions.mm 57 exact c752332b711b3164",
+        "openF 1578 {'heuristic': 20, 'short': 25, 'F': 48}"
+      ]
+    },
+    {
+      "tasks": [
+        "gB"
+      ],
+      "seconds": 8.698,
+      "report": [
+        "gB/before/found.mm 1199 exact f55f4e9b73a6c175",
+        "gB/after/found.mm 1365 exact 929833539703af5a",
+        "gB {'pairs': [{'a': 'after', 'b': 'before', 'gained': 165, 'lost': 3, 'both': 120, 'neither': 1657, 'delta': 162}], 'delta_pp': 8.329, 'cluster_ci': [6.616, 9.841], 'clusters': 8}"
+      ]
+    },
+    {
+      "tasks": [
+        "gC"
+      ],
+      "seconds": 9.233,
+      "report": [
+        "gC/before/found.mm 1393 exact c51f4f40a79d439f",
+        "gC/after/found.mm 1589 exact 083121edf63112eb",
+        "gC {'pairs': [{'a': 'after', 'b': 'before', 'gained': 118, 'lost': 9, 'both': 208, 'neither': 1461, 'delta': 109}], 'delta_pp': 6.069, 'cluster_ci': [5.06, 7.167], 'clusters': 8}"
+      ]
+    },
+    {
+      "tasks": [
+        "gD"
+      ],
+      "seconds": 8.692,
+      "report": [
+        "gD/before/found.mm 1686 exact 1a9438407c64cac0",
+        "gD/after/found.mm 1689 exact b0a79b105d434549",
+        "gD {'pairs': [{'a': 'after', 'b': 'before', 'gained': 5, 'lost': 2, 'both': 384, 'neither': 1785, 'delta': 3}], 'delta_pp': 0.138, 'cluster_ci': [-0.047, 0.366], 'clusters': 8}"
+      ]
+    },
+    {
+      "tasks": [
+        "gR"
+      ],
+      "seconds": 8.208,
+      "report": [
+        "gR/before/found.mm 1414 exact 36bc696cac72ddc7",
+        "gR/after/found.mm 1436 exact dbf9ca3ea66b4295",
+        "gR {'pairs': [{'a': 'after', 'b': 'before', 'gained': 21, 'lost': 2, 'both': 231, 'neither': 1330, 'delta': 19}], 'delta_pp': 1.199, 'cluster_ci': [0.851, 1.553], 'clusters': 8}"
+      ]
+    },
+    {
+      "tasks": [
+        "generations"
+      ],
+      "seconds": 16.885,
+      "report": [
+        "generations/batch1/found.mm 72 exact aeddf028766091b7",
+        "generations/batch2/found.mm 85 exact eea29056a59878e1",
+        "generations/batch3/found.mm 36 exact 88e1c6c89d6af87a",
+        "generations/batch4/found.mm 20 exact a5131a66e71732ef",
+        "generations/batch5/found.mm 29 exact 2b5c8365cea4b8aa",
+        "generations/batch6/found.mm 28 exact 5ce4386ffa7e3c35"
+      ]
+    },
+    {
+      "tasks": [
+        "repeatedA"
+      ],
+      "seconds": 16.842,
+      "report": [
+        "repeatedA/batch1/found.mm 63 exact c25dcce206a7af4f",
+        "repeatedA/batch2/found.mm 80 exact 9c19abd09c0fd02f",
+        "repeatedA/batch3/found.mm 31 exact 3e7a392956b0fd40",
+        "repeatedA/batch4/found.mm 24 exact 2de0267eb7608687",
+        "repeatedA/batch5/found.mm 25 exact e2690a9b0587bbc1",
+        "repeatedA/batch6/found.mm 62 exact cd062436c30756dc"
+      ]
+    },
+    {
+      "tasks": [
+        "repeatedB"
+      ],
+      "seconds": 17.849,
+      "report": [
+        "repeatedB/batch1/found.mm 67 exact 35eb9375fe197240",
+        "repeatedB/batch2/found.mm 85 exact c90098a60c695fea",
+        "repeatedB/batch3/found.mm 26 exact d3670d4107da8b82",
+        "repeatedB/batch4/found.mm 22 exact 2adb8d50e5192f9a",
+        "repeatedB/batch5/found.mm 38 exact fb5fe61f08240906",
+        "repeatedB/batch6/found.mm 64 exact a4df259dbeefca0e"
+      ]
+    },
+    {
+      "tasks": [
+        "corrected"
+      ],
+      "seconds": 24.512,
+      "report": [
+        "corrected/batch1/found.mm 71 exact 6d0e58754a5dd6f0",
+        "corrected/batch2/found.mm 67 exact 6ec776a2ccc237c9",
+        "corrected/batch3/found.mm 26 exact 36f7fccf3c31bc2b",
+        "corrected/batch4/found.mm 69 exact 02e368cbd9b1e02f",
+        "corrected/batch5/found.mm 75 exact 3a669b3c724510ed",
+        "corrected/batch6/found.mm 214 exact c1ff0665ef58793a"
+      ]
+    },
+    {
+      "tasks": [
+        "freshClosure"
+      ],
+      "seconds": 23.172,
+      "report": [
+        "freshClosure/batch1/found.mm 63 exact ad4938c77cb111d4",
+        "freshClosure/batch2/found.mm 62 exact 20662f4ea6853c5b",
+        "freshClosure/batch3/found.mm 21 exact f38b0688a3a52073",
+        "freshClosure/batch4/found.mm 70 exact 1b406cf5a613c935",
+        "freshClosure/batch5/found.mm 79 exact 4ac037dbfe124763",
+        "freshClosure/batch6/found.mm 212 exact a50437cfaff1ea3c"
+      ]
+    },
+    {
+      "tasks": [
+        "continuation"
+      ],
+      "seconds": 8.182,
+      "report": [
+        "continuation/batch1/found.mm 270 exact 994bbfb9fccfe3eb",
+        "continuation/batch2/found.mm 265 exact cfa0727d2e9d3253",
+        "continuation/batch3/found.mm 268 exact 394b03be561aa013"
+      ]
+    },
+    {
+      "tasks": [
+        "survey"
+      ],
+      "seconds": 21.052,
+      "report": [
+        "surveyRun/initial.mm 145 exact 05844865a5318697",
+        "surveyRun/generations.mm 564 exact bed16509f984c474",
+        "surveyRun/repeatedA.mm 627 exact 700cf804660af6fa",
+        "surveyRun/repeatedB.mm 635 exact 440a4fe5e21d32cb"
+      ]
+    },
+    {
+      "tasks": [
+        "joint"
+      ],
+      "seconds": 33.832,
+      "report": [
+        "jointRun/initial.mm 145 exact bb0b1438cb5e7702",
+        "jointRun/generations.mm 566 exact 95727a05ef98846b",
+        "jointRun/repeatedA.mm 624 exact 90ff74df69f9f980",
+        "jointRun/repeatedB.mm 632 exact 9416fff697cb29cb",
+        "jointRun/corrected.mm 632 exact b7cf34a7a8987124",
+        "jointRun/freshClosure.mm 632 exact c6c24129a4d6ae76"
+      ]
+    },
+    {
+      "tasks": [
+        "scale"
+      ],
+      "seconds": 24.393,
+      "report": [
+        "scaleRun/initial.mm 6 exact 8cabd6beaca2c4df",
+        "scaleRun/generations.mm 28 exact 74c86d7b476d3be8",
+        "scaleRun/repeatedA.mm 29 exact e8df13c69ac3f670",
+        "scaleRun/repeatedB.mm 40 exact bb807cf3357891ed",
+        "scaleRun/corrected.mm 40 exact dd49b59d27e52e3c",
+        "scaleRun/freshClosure.mm 36 exact 023ccd03cca24269"
+      ]
+    }
+  ]
+}

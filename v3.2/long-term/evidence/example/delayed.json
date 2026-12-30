@@ -1,0 +1,110 @@
+{
+  "world": "base0",
+  "origin": "bddd4805ea3f6d2e1ae20eaaa0f1f0e9611d03a8dd5c8ef4151a4f7600ec1d15",
+  "certificate": {
+    "file": "delayed.mm",
+    "sha256": "65dd48d6bf8c6878dfba067d2c6f7483cc73b7ecb939ddfe5e65e1dbbeacc956",
+    "proofs": 647,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "d9c9b1a8ab9731dbbe3ea6f2499a506b64be8bcb935cc6c5871e1d830f6ddf05"
+  },
+  "compressed": "6c8d51b01d548d0699c2723a303d1351097bb757fbd5dedb8bf4d98533270842",
+  "parent": "de8725eaa3e30656c9dc0632330056d8feddab5d110c9edecf49909aa2ea9612",
+  "config": {
+    "cap": 32,
+    "preference": "walk",
+    "rounds": 4
+  },
+  "introduced": 1,
+  "used": 3,
+  "rule": "closed.482c6ec60d054e27f598ab5ed4d9a715",
+  "theorem": [
+    [
+      "=",
+      "lv0",
+      [
+        "+",
+        "0",
+        "lv0"
+      ]
+    ],
+    [],
+    [
+      [
+        "lv0",
+        "term"
+      ]
+    ],
+    []
+  ],
+  "introduced_steps": 96,
+  "returns": [
+    {
+      "opportunities": 44
+    },
+    {
+      "cited": 11,
+      "kept": 1,
+      "needed": 10,
+      "needed_kept": 1,
+      "needed_structural": 9,
+      "opportunities": 26,
+      "replaceable": 1,
+      "saved": 0,
+      "steps": 14,
+      "structural": 10
+    }
+  ],
+  "target_label": "closed.f5a14910f90f74efc8b9ec5c824e20df",
+  "target": [
+    [
+      "=",
+      [
+        "+",
+        [
+          "+",
+          "lv0",
+          "lv1"
+        ],
+        "lv2"
+      ],
+      [
+        "+",
+        "lv1",
+        [
+          "+",
+          "lv0",
+          "lv2"
+        ]
+      ]
+    ],
+    [],
+    [
+      [
+        "lv0",
+        "term"
+      ],
+      [
+        "lv1",
+        "term"
+      ],
+      [
+        "lv2",
+        "term"
+      ]
+    ],
+    []
+  ],
+  "steps": 161,
+  "uses": 1,
+  "with_trials": [
+    "structural"
+  ],
+  "without_trials": [
+    "failed_0",
+    "failed_0",
+    "failed_0"
+  ],
+  "without_solved": false,
+  "exposure_source": "5c30bfcccb5496b13e72470295f79d2eb0487e12d6483f28f500381ce22e6a8b"
+}

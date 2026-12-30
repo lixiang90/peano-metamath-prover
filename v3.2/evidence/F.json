@@ -1,0 +1,19 @@
+{
+  "step": 800,
+  "codec": "821360f437e40e87187fc86187268066",
+  "config": {
+    "vocab": 567,
+    "width": 128,
+    "layers": 3,
+    "heads": 4,
+    "dropout": 0.06
+  },
+  "sha256": "c6fd3403f65d88caf5b8ce6d97f0a2f176616761448ce2343fb0bcf547c618bd",
+  "source": {
+    "step": 800,
+    "sha256": "86244fe5cc51cdf8d2befdce234a314fe1d232c9e005c1273b1475c99dade4b5",
+    "hash": "e6a4093c3424a62e4130a1b1fd423bd431d0d861d8c8c720a153012b9ea6df8f"
+  },
+  "run": "daaa12a09a04f73268222f6200e3a2ccfbaa80ace15e7a245c65a644a6807d0d",
+  "parameters": 805379
+}

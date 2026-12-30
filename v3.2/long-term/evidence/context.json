@@ -1,0 +1,862 @@
+{
+  "model": "9b9dbaa449a3b42e58360fa0af7c791de10711a327bccb6309b91dec430fcde9",
+  "training": "6c16f31468f744f7571c91ae1820c48ea03f282fa1b9740f27b7559bd0cf27e8",
+  "cited": {
+    "all": {
+      "n": 194,
+      "positive": 124,
+      "auc": {
+        "short": 0.5605990783410139,
+        "coverage": 0.6869815668202764,
+        "average": 0.7410714285714286,
+        "immediate": 0.6086405529953917,
+        "value": 0.7767281105990783,
+        "withdraw": 0.7761520737327189
+      },
+      "within": {
+        "groups": 39,
+        "worlds": 10,
+        "pairs": 340,
+        "methods": {
+          "short": {
+            "accuracy": 0.6647058823529411,
+            "wins": 226,
+            "ties": 0,
+            "losses": 114
+          },
+          "coverage": {
+            "accuracy": 0.716176450252533,
+            "wins": 231,
+            "ties": 25,
+            "losses": 84
+          },
+          "average": {
+            "accuracy": 0.7617647058823529,
+            "wins": 243,
+            "ties": 32,
+            "losses": 65
+          },
+          "immediate": {
+            "accuracy": 0.5735294222831726,
+            "wins": 195,
+            "ties": 0,
+            "losses": 145
+          },
+          "value": {
+            "accuracy": 0.7823529243469238,
+            "wins": 266,
+            "ties": 0,
+            "losses": 74
+          },
+          "withdraw": {
+            "accuracy": 0.7411764860153198,
+            "wins": 252,
+            "ties": 0,
+            "losses": 88
+          }
+        }
+      }
+    },
+    "seen_label": {
+      "n": 152,
+      "positive": 101,
+      "auc": {
+        "short": 0.5319355464958261,
+        "coverage": 0.6884100174723354,
+        "average": 0.7742185983304214,
+        "immediate": 0.5806639487478159,
+        "value": 0.7775189283634245,
+        "withdraw": 0.7705299941758882
+      },
+      "within": {
+        "groups": 37,
+        "worlds": 10,
+        "pairs": 214,
+        "methods": {
+          "short": {
+            "accuracy": 0.6588785046728972,
+            "wins": 141,
+            "ties": 0,
+            "losses": 73
+          },
+          "coverage": {
+            "accuracy": 0.7032710313796997,
+            "wins": 143,
+            "ties": 15,
+            "losses": 56
+          },
+          "average": {
+            "accuracy": 0.780373831775701,
+            "wins": 166,
+            "ties": 2,
+            "losses": 46
+          },
+          "immediate": {
+            "accuracy": 0.5794392228126526,
+            "wins": 124,
+            "ties": 0,
+            "losses": 90
+          },
+          "value": {
+            "accuracy": 0.7663551568984985,
+            "wins": 164,
+            "ties": 0,
+            "losses": 50
+          },
+          "withdraw": {
+            "accuracy": 0.7196261882781982,
+            "wins": 154,
+            "ties": 0,
+            "losses": 60
+          }
+        }
+      }
+    },
+    "unseen_label": {
+      "n": 42,
+      "positive": 23,
+      "auc": {
+        "short": 0.5720823798627003,
+        "coverage": 0.648741418764302,
+        "average": 0.5,
+        "immediate": 0.6498855835240275,
+        "value": 0.7574370709382151,
+        "withdraw": 0.7734553775743707
+      },
+      "within": {
+        "groups": 13,
+        "worlds": 6,
+        "pairs": 30,
+        "methods": {
+          "short": {
+            "accuracy": 0.6666666666666666,
+            "wins": 20,
+            "ties": 0,
+            "losses": 10
+          },
+          "coverage": {
+            "accuracy": 0.7833333611488342,
+            "wins": 22,
+            "ties": 3,
+            "losses": 5
+          },
+          "average": {
+            "accuracy": 0.5,
+            "wins": 0,
+            "ties": 30,
+            "losses": 0
+          },
+          "immediate": {
+            "accuracy": 0.5333333611488342,
+            "wins": 16,
+            "ties": 0,
+            "losses": 14
+          },
+          "value": {
+            "accuracy": 0.800000011920929,
+            "wins": 24,
+            "ties": 0,
+            "losses": 6
+          },
+          "withdraw": {
+            "accuracy": 0.800000011920929,
+            "wins": 24,
+            "ties": 0,
+            "losses": 6
+          }
+        }
+      }
+    },
+    "same_identity": {
+      "count": {
+        "groups": 29,
+        "worlds": 10,
+        "pairs": 57,
+        "methods": {
+          "short": {
+            "accuracy": 0.5087719298245614,
+            "wins": 10,
+            "ties": 38,
+            "losses": 9
+          },
+          "coverage": {
+            "accuracy": 0.6052631735801697,
+            "wins": 34,
+            "ties": 1,
+            "losses": 22
+          },
+          "average": {
+            "accuracy": 0.5,
+            "wins": 0,
+            "ties": 57,
+            "losses": 0
+          },
+          "immediate": {
+            "accuracy": 0.5438596606254578,
+            "wins": 31,
+            "ties": 0,
+            "losses": 26
+          },
+          "value": {
+            "accuracy": 0.7543859481811523,
+            "wins": 43,
+            "ties": 0,
+            "losses": 14
+          },
+          "withdraw": {
+            "accuracy": 0.7017543911933899,
+            "wins": 40,
+            "ties": 0,
+            "losses": 17
+          }
+        }
+      },
+      "same_age": {
+        "groups": 18,
+        "worlds": 10,
+        "pairs": 23,
+        "methods": {
+          "short": {
+            "accuracy": 0.5217391304347826,
+            "wins": 3,
+            "ties": 18,
+            "losses": 2
+          },
+          "coverage": {
+            "accuracy": 0.5,
+            "wins": 11,
+            "ties": 1,
+            "losses": 11
+          },
+          "average": {
+            "accuracy": 0.5,
+            "wins": 0,
+            "ties": 23,
+            "losses": 0
+          },
+          "immediate": {
+            "accuracy": 0.47826087474823,
+            "wins": 11,
+            "ties": 0,
+            "losses": 12
+          },
+          "value": {
+            "accuracy": 0.739130437374115,
+            "wins": 17,
+            "ties": 0,
+            "losses": 6
+          },
+          "withdraw": {
+            "accuracy": 0.695652186870575,
+            "wins": 16,
+            "ties": 0,
+            "losses": 7
+          }
+        }
+      },
+      "rate": {
+        "groups": 29,
+        "worlds": 10,
+        "pairs": 60,
+        "methods": {
+          "short": {
+            "accuracy": 0.525,
+            "wins": 12,
+            "ties": 39,
+            "losses": 9
+          },
+          "coverage": {
+            "accuracy": 0.5916666388511658,
+            "wins": 35,
+            "ties": 1,
+            "losses": 24
+          },
+          "average": {
+            "accuracy": 0.5,
+            "wins": 0,
+            "ties": 60,
+            "losses": 0
+          },
+          "immediate": {
+            "accuracy": 0.5,
+            "wins": 30,
+            "ties": 0,
+            "losses": 30
+          },
+          "value": {
+            "accuracy": 0.7666666507720947,
+            "wins": 46,
+            "ties": 0,
+            "losses": 14
+          },
+          "withdraw": {
+            "accuracy": 0.6833333373069763,
+            "wins": 41,
+            "ties": 0,
+            "losses": 19
+          }
+        }
+      }
+    },
+    "same_family": {
+      "count": {
+        "groups": 32,
+        "worlds": 10,
+        "pairs": 112,
+        "methods": {
+          "short": {
+            "accuracy": 0.5089285714285714,
+            "wins": 38,
+            "ties": 38,
+            "losses": 36
+          },
+          "coverage": {
+            "accuracy": 0.5803571343421936,
+            "wins": 63,
+            "ties": 4,
+            "losses": 45
+          },
+          "average": {
+            "accuracy": 0.5,
+            "wins": 0,
+            "ties": 112,
+            "losses": 0
+          },
+          "immediate": {
+            "accuracy": 0.5357142686843872,
+            "wins": 60,
+            "ties": 0,
+            "losses": 52
+          },
+          "value": {
+            "accuracy": 0.6428571343421936,
+            "wins": 72,
+            "ties": 0,
+            "losses": 40
+          },
+          "withdraw": {
+            "accuracy": 0.6071428656578064,
+            "wins": 68,
+            "ties": 0,
+            "losses": 44
+          }
+        }
+      },
+      "same_age": {
+        "groups": 24,
+        "worlds": 10,
+        "pairs": 50,
+        "methods": {
+          "short": {
+            "accuracy": 0.52,
+            "wins": 17,
+            "ties": 18,
+            "losses": 15
+          },
+          "coverage": {
+            "accuracy": 0.5299999713897705,
+            "wins": 26,
+            "ties": 1,
+            "losses": 23
+          },
+          "average": {
+            "accuracy": 0.5,
+            "wins": 0,
+            "ties": 50,
+            "losses": 0
+          },
+          "immediate": {
+            "accuracy": 0.5199999809265137,
+            "wins": 26,
+            "ties": 0,
+            "losses": 24
+          },
+          "value": {
+            "accuracy": 0.6000000238418579,
+            "wins": 30,
+            "ties": 0,
+            "losses": 20
+          },
+          "withdraw": {
+            "accuracy": 0.5600000023841858,
+            "wins": 28,
+            "ties": 0,
+            "losses": 22
+          }
+        }
+      },
+      "rate": {
+        "groups": 32,
+        "worlds": 10,
+        "pairs": 118,
+        "methods": {
+          "short": {
+            "accuracy": 0.5296610169491526,
+            "wins": 43,
+            "ties": 39,
+            "losses": 36
+          },
+          "coverage": {
+            "accuracy": 0.5932203531265259,
+            "wins": 68,
+            "ties": 4,
+            "losses": 46
+          },
+          "average": {
+            "accuracy": 0.5,
+            "wins": 0,
+            "ties": 118,
+            "losses": 0
+          },
+          "immediate": {
+            "accuracy": 0.4830508530139923,
+            "wins": 57,
+            "ties": 0,
+            "losses": 61
+          },
+          "value": {
+            "accuracy": 0.6355932354927063,
+            "wins": 75,
+            "ties": 0,
+            "losses": 43
+          },
+          "withdraw": {
+            "accuracy": 0.5847457647323608,
+            "wins": 69,
+            "ties": 0,
+            "losses": 49
+          }
+        }
+      }
+    }
+  },
+  "needed": {
+    "all": {
+      "n": 194,
+      "positive": 71,
+      "auc": {
+        "short": 0.6428489637009046,
+        "coverage": 0.6763998625901753,
+        "average": 0.718596129623268,
+        "immediate": 0.5528455284552846,
+        "value": 0.7735028054505897,
+        "withdraw": 0.7609069048436963
+      },
+      "within": {
+        "groups": 38,
+        "worlds": 10,
+        "pairs": 238,
+        "methods": {
+          "short": {
+            "accuracy": 0.6722689075630253,
+            "wins": 160,
+            "ties": 0,
+            "losses": 78
+          },
+          "coverage": {
+            "accuracy": 0.6617646813392639,
+            "wins": 152,
+            "ties": 11,
+            "losses": 75
+          },
+          "average": {
+            "accuracy": 0.7121848739495799,
+            "wins": 164,
+            "ties": 11,
+            "losses": 63
+          },
+          "immediate": {
+            "accuracy": 0.5168067216873169,
+            "wins": 123,
+            "ties": 0,
+            "losses": 115
+          },
+          "value": {
+            "accuracy": 0.7689075469970703,
+            "wins": 183,
+            "ties": 0,
+            "losses": 55
+          },
+          "withdraw": {
+            "accuracy": 0.7268907427787781,
+            "wins": 173,
+            "ties": 0,
+            "losses": 65
+          }
+        }
+      }
+    },
+    "seen_label": {
+      "n": 152,
+      "positive": 63,
+      "auc": {
+        "short": 0.5849830568931692,
+        "coverage": 0.666131621187801,
+        "average": 0.7436240413768503,
+        "immediate": 0.5157838416265382,
+        "value": 0.7711788835384341,
+        "withdraw": 0.7508471553415373
+      },
+      "within": {
+        "groups": 34,
+        "worlds": 10,
+        "pairs": 159,
+        "methods": {
+          "short": {
+            "accuracy": 0.6289308176100629,
+            "wins": 100,
+            "ties": 0,
+            "losses": 59
+          },
+          "coverage": {
+            "accuracy": 0.6226415038108826,
+            "wins": 97,
+            "ties": 4,
+            "losses": 58
+          },
+          "average": {
+            "accuracy": 0.7484276729559748,
+            "wins": 118,
+            "ties": 2,
+            "losses": 39
+          },
+          "immediate": {
+            "accuracy": 0.5094339847564697,
+            "wins": 81,
+            "ties": 0,
+            "losses": 78
+          },
+          "value": {
+            "accuracy": 0.7358490824699402,
+            "wins": 117,
+            "ties": 0,
+            "losses": 42
+          },
+          "withdraw": {
+            "accuracy": 0.698113203048706,
+            "wins": 111,
+            "ties": 0,
+            "losses": 48
+          }
+        }
+      }
+    },
+    "unseen_label": {
+      "n": 42,
+      "positive": 8,
+      "auc": {
+        "short": 0.7536764705882353,
+        "coverage": 0.5974264705882353,
+        "average": 0.5,
+        "immediate": 0.5477941176470589,
+        "value": 0.6764705882352942,
+        "withdraw": 0.6985294117647058
+      },
+      "within": {
+        "groups": 6,
+        "worlds": 4,
+        "pairs": 9,
+        "methods": {
+          "short": {
+            "accuracy": 0.6666666666666666,
+            "wins": 6,
+            "ties": 0,
+            "losses": 3
+          },
+          "coverage": {
+            "accuracy": 0.9444444179534912,
+            "wins": 8,
+            "ties": 1,
+            "losses": 0
+          },
+          "average": {
+            "accuracy": 0.5,
+            "wins": 0,
+            "ties": 9,
+            "losses": 0
+          },
+          "immediate": {
+            "accuracy": 0.3333333432674408,
+            "wins": 3,
+            "ties": 0,
+            "losses": 6
+          },
+          "value": {
+            "accuracy": 0.8888888955116272,
+            "wins": 8,
+            "ties": 0,
+            "losses": 1
+          },
+          "withdraw": {
+            "accuracy": 0.8888888955116272,
+            "wins": 8,
+            "ties": 0,
+            "losses": 1
+          }
+        }
+      }
+    },
+    "same_identity": {
+      "count": {
+        "groups": 23,
+        "worlds": 10,
+        "pairs": 48,
+        "methods": {
+          "short": {
+            "accuracy": 0.5208333333333334,
+            "wins": 10,
+            "ties": 30,
+            "losses": 8
+          },
+          "coverage": {
+            "accuracy": 0.53125,
+            "wins": 25,
+            "ties": 1,
+            "losses": 22
+          },
+          "average": {
+            "accuracy": 0.5,
+            "wins": 0,
+            "ties": 48,
+            "losses": 0
+          },
+          "immediate": {
+            "accuracy": 0.4583333432674408,
+            "wins": 22,
+            "ties": 0,
+            "losses": 26
+          },
+          "value": {
+            "accuracy": 0.6875,
+            "wins": 33,
+            "ties": 0,
+            "losses": 15
+          },
+          "withdraw": {
+            "accuracy": 0.625,
+            "wins": 30,
+            "ties": 0,
+            "losses": 18
+          }
+        }
+      },
+      "same_age": {
+        "groups": 15,
+        "worlds": 10,
+        "pairs": 19,
+        "methods": {
+          "short": {
+            "accuracy": 0.5789473684210527,
+            "wins": 4,
+            "ties": 14,
+            "losses": 1
+          },
+          "coverage": {
+            "accuracy": 0.34210526943206787,
+            "wins": 6,
+            "ties": 1,
+            "losses": 12
+          },
+          "average": {
+            "accuracy": 0.5,
+            "wins": 0,
+            "ties": 19,
+            "losses": 0
+          },
+          "immediate": {
+            "accuracy": 0.3684210479259491,
+            "wins": 7,
+            "ties": 0,
+            "losses": 12
+          },
+          "value": {
+            "accuracy": 0.5263158082962036,
+            "wins": 10,
+            "ties": 0,
+            "losses": 9
+          },
+          "withdraw": {
+            "accuracy": 0.4736842215061188,
+            "wins": 9,
+            "ties": 0,
+            "losses": 10
+          }
+        }
+      },
+      "rate": {
+        "groups": 23,
+        "worlds": 10,
+        "pairs": 49,
+        "methods": {
+          "short": {
+            "accuracy": 0.5102040816326531,
+            "wins": 10,
+            "ties": 30,
+            "losses": 9
+          },
+          "coverage": {
+            "accuracy": 0.5,
+            "wins": 24,
+            "ties": 1,
+            "losses": 24
+          },
+          "average": {
+            "accuracy": 0.5,
+            "wins": 0,
+            "ties": 49,
+            "losses": 0
+          },
+          "immediate": {
+            "accuracy": 0.4897959232330322,
+            "wins": 24,
+            "ties": 0,
+            "losses": 25
+          },
+          "value": {
+            "accuracy": 0.6938775777816772,
+            "wins": 34,
+            "ties": 0,
+            "losses": 15
+          },
+          "withdraw": {
+            "accuracy": 0.6326530575752258,
+            "wins": 31,
+            "ties": 0,
+            "losses": 18
+          }
+        }
+      }
+    },
+    "same_family": {
+      "count": {
+        "groups": 25,
+        "worlds": 10,
+        "pairs": 92,
+        "methods": {
+          "short": {
+            "accuracy": 0.5434782608695652,
+            "wins": 35,
+            "ties": 30,
+            "losses": 27
+          },
+          "coverage": {
+            "accuracy": 0.5,
+            "wins": 44,
+            "ties": 4,
+            "losses": 44
+          },
+          "average": {
+            "accuracy": 0.5,
+            "wins": 0,
+            "ties": 92,
+            "losses": 0
+          },
+          "immediate": {
+            "accuracy": 0.489130437374115,
+            "wins": 45,
+            "ties": 0,
+            "losses": 47
+          },
+          "value": {
+            "accuracy": 0.6304348111152649,
+            "wins": 58,
+            "ties": 0,
+            "losses": 34
+          },
+          "withdraw": {
+            "accuracy": 0.5869565010070801,
+            "wins": 54,
+            "ties": 0,
+            "losses": 38
+          }
+        }
+      },
+      "same_age": {
+        "groups": 19,
+        "worlds": 10,
+        "pairs": 38,
+        "methods": {
+          "short": {
+            "accuracy": 0.6052631578947368,
+            "wins": 16,
+            "ties": 14,
+            "losses": 8
+          },
+          "coverage": {
+            "accuracy": 0.43421053886413574,
+            "wins": 16,
+            "ties": 1,
+            "losses": 21
+          },
+          "average": {
+            "accuracy": 0.5,
+            "wins": 0,
+            "ties": 38,
+            "losses": 0
+          },
+          "immediate": {
+            "accuracy": 0.3947368562221527,
+            "wins": 15,
+            "ties": 0,
+            "losses": 23
+          },
+          "value": {
+            "accuracy": 0.5789473652839661,
+            "wins": 22,
+            "ties": 0,
+            "losses": 16
+          },
+          "withdraw": {
+            "accuracy": 0.5263158082962036,
+            "wins": 20,
+            "ties": 0,
+            "losses": 18
+          }
+        }
+      },
+      "rate": {
+        "groups": 25,
+        "worlds": 10,
+        "pairs": 94,
+        "methods": {
+          "short": {
+            "accuracy": 0.5425531914893617,
+            "wins": 36,
+            "ties": 30,
+            "losses": 28
+          },
+          "coverage": {
+            "accuracy": 0.4893617033958435,
+            "wins": 44,
+            "ties": 4,
+            "losses": 46
+          },
+          "average": {
+            "accuracy": 0.5,
+            "wins": 0,
+            "ties": 94,
+            "losses": 0
+          },
+          "immediate": {
+            "accuracy": 0.5,
+            "wins": 47,
+            "ties": 0,
+            "losses": 47
+          },
+          "value": {
+            "accuracy": 0.6276595592498779,
+            "wins": 59,
+            "ties": 0,
+            "losses": 35
+          },
+          "withdraw": {
+            "accuracy": 0.585106372833252,
+            "wins": 55,
+            "ties": 0,
+            "losses": 39
+          }
+        }
+      }
+    }
+  }
+}

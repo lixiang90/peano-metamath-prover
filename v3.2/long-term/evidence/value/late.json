@@ -1,0 +1,1407 @@
+{
+  "windows": [
+    3,
+    4
+  ],
+  "model": "9b9dbaa449a3b42e58360fa0af7c791de10711a327bccb6309b91dec430fcde9",
+  "totals": {
+    "cited": 359,
+    "kept": 67,
+    "opportunities": 8686,
+    "replaceable": 262,
+    "saved": 4143,
+    "steps": 441,
+    "structural": 222,
+    "needed": 97,
+    "needed_kept": 19,
+    "needed_structural": 69
+  },
+  "check": "34b98b620e9de7b00ce518cf62cf991906e74a547e7b467d69fdb3999bedbd60",
+  "validation": {
+    "all": {
+      "cited": {
+        "n": 99,
+        "positive": 60,
+        "worlds": 10,
+        "methods": {
+          "short": {
+            "auc": 0.6504273504273504,
+            "pairs": 165,
+            "choices": 18,
+            "accuracy": 0.696969696969697,
+            "top_total": 105,
+            "normalized": 0.5473159465806525
+          },
+          "immediate": {
+            "auc": 0.5256410256410257,
+            "pairs": 165,
+            "choices": 18,
+            "accuracy": 0.5757575757575758,
+            "top_total": 97,
+            "normalized": 0.4716156664686076
+          },
+          "cited": {
+            "auc": 0.7017094017094018,
+            "pairs": 165,
+            "choices": 18,
+            "accuracy": 0.7515151515151515,
+            "top_total": 163,
+            "normalized": 0.8436608734402852
+          },
+          "needed": {
+            "auc": 0.694871794871795,
+            "pairs": 165,
+            "choices": 18,
+            "accuracy": 0.7454545454545455,
+            "top_total": 155,
+            "normalized": 0.7670615468409586
+          },
+          "peer": {
+            "auc": 0.729059829059829,
+            "pairs": 165,
+            "choices": 18,
+            "accuracy": 0.7818181818181819,
+            "top_total": 165,
+            "normalized": 0.8288460586254704
+          },
+          "delayed": {
+            "auc": 0.7102564102564103,
+            "pairs": 165,
+            "choices": 18,
+            "accuracy": 0.7515151515151515,
+            "top_total": 154,
+            "normalized": 0.7640312438106556
+          }
+        }
+      },
+      "needed": {
+        "n": 99,
+        "positive": 26,
+        "worlds": 10,
+        "methods": {
+          "short": {
+            "auc": 0.6896733403582719,
+            "pairs": 94,
+            "choices": 15,
+            "accuracy": 0.648936170212766,
+            "top_total": 35,
+            "normalized": 0.3722222222222222
+          },
+          "immediate": {
+            "auc": 0.5811380400421496,
+            "pairs": 94,
+            "choices": 15,
+            "accuracy": 0.5319148936170213,
+            "top_total": 27,
+            "normalized": 0.28888888888888886
+          },
+          "cited": {
+            "auc": 0.7802950474183351,
+            "pairs": 94,
+            "choices": 15,
+            "accuracy": 0.723404255319149,
+            "top_total": 51,
+            "normalized": 0.6841269841269841
+          },
+          "needed": {
+            "auc": 0.7407797681770285,
+            "pairs": 94,
+            "choices": 15,
+            "accuracy": 0.6914893617021277,
+            "top_total": 44,
+            "normalized": 0.5841269841269842
+          },
+          "peer": {
+            "auc": 0.7655426765015806,
+            "pairs": 94,
+            "choices": 15,
+            "accuracy": 0.7340425531914894,
+            "top_total": 53,
+            "normalized": 0.6555555555555554
+          },
+          "delayed": {
+            "auc": 0.7534246575342466,
+            "pairs": 94,
+            "choices": 15,
+            "accuracy": 0.7340425531914894,
+            "top_total": 54,
+            "normalized": 0.6888888888888888
+          }
+        }
+      },
+      "later": {
+        "n": 99,
+        "positive": 16,
+        "worlds": 10,
+        "methods": {
+          "short": {
+            "auc": 0.7018072289156626,
+            "pairs": 61,
+            "choices": 12,
+            "accuracy": 0.6721311475409836,
+            "top_total": 15,
+            "normalized": 0.5
+          },
+          "immediate": {
+            "auc": 0.5579819277108434,
+            "pairs": 61,
+            "choices": 12,
+            "accuracy": 0.5245901639344263,
+            "top_total": 9,
+            "normalized": 0.3333333333333333
+          },
+          "cited": {
+            "auc": 0.7183734939759037,
+            "pairs": 61,
+            "choices": 12,
+            "accuracy": 0.6885245901639344,
+            "top_total": 12,
+            "normalized": 0.4583333333333333
+          },
+          "needed": {
+            "auc": 0.6844879518072289,
+            "pairs": 61,
+            "choices": 12,
+            "accuracy": 0.7049180327868853,
+            "top_total": 12,
+            "normalized": 0.4166666666666667
+          },
+          "peer": {
+            "auc": 0.733433734939759,
+            "pairs": 61,
+            "choices": 12,
+            "accuracy": 0.7377049180327869,
+            "top_total": 17,
+            "normalized": 0.5416666666666666
+          },
+          "delayed": {
+            "auc": 0.7055722891566265,
+            "pairs": 61,
+            "choices": 12,
+            "accuracy": 0.7540983606557377,
+            "top_total": 18,
+            "normalized": 0.5833333333333334
+          }
+        }
+      },
+      "descendant": {
+        "n": 99,
+        "positive": 37,
+        "worlds": 10,
+        "methods": {
+          "short": {
+            "auc": 0.5806451612903226,
+            "pairs": 111,
+            "choices": 16,
+            "accuracy": 0.6756756756756757,
+            "top_total": 18,
+            "normalized": 0.5020833333333333
+          },
+          "immediate": {
+            "auc": 0.5213600697471665,
+            "pairs": 111,
+            "choices": 16,
+            "accuracy": 0.5945945945945946,
+            "top_total": 17,
+            "normalized": 0.4291666666666667
+          },
+          "cited": {
+            "auc": 0.6813426329555362,
+            "pairs": 111,
+            "choices": 16,
+            "accuracy": 0.7657657657657657,
+            "top_total": 33,
+            "normalized": 0.7708333333333333
+          },
+          "needed": {
+            "auc": 0.6734960767218832,
+            "pairs": 111,
+            "choices": 16,
+            "accuracy": 0.7207207207207207,
+            "top_total": 31,
+            "normalized": 0.7083333333333333
+          },
+          "peer": {
+            "auc": 0.6604184829991281,
+            "pairs": 111,
+            "choices": 16,
+            "accuracy": 0.7297297297297297,
+            "top_total": 31,
+            "normalized": 0.6458333333333333
+          },
+          "delayed": {
+            "auc": 0.6673931996512642,
+            "pairs": 111,
+            "choices": 16,
+            "accuracy": 0.7027027027027027,
+            "top_total": 29,
+            "normalized": 0.5833333333333333
+          }
+        }
+      },
+      "peer": {
+        "n": 0,
+        "positive": 0,
+        "worlds": 0,
+        "methods": {
+          "short": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "immediate": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "cited": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "needed": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "peer": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "delayed": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          }
+        }
+      }
+    },
+    "lottery": {
+      "cited": {
+        "n": 29,
+        "positive": 15,
+        "worlds": 3,
+        "methods": {
+          "short": {
+            "auc": 0.7380952380952381,
+            "pairs": 53,
+            "choices": 5,
+            "accuracy": 0.6792452830188679,
+            "top_total": 36,
+            "normalized": 0.5019607843137255
+          },
+          "immediate": {
+            "auc": 0.5095238095238096,
+            "pairs": 53,
+            "choices": 5,
+            "accuracy": 0.5283018867924528,
+            "top_total": 36,
+            "normalized": 0.4470588235294118
+          },
+          "cited": {
+            "auc": 0.8285714285714285,
+            "pairs": 53,
+            "choices": 5,
+            "accuracy": 0.6981132075471698,
+            "top_total": 42,
+            "normalized": 0.8705882352941176
+          },
+          "needed": {
+            "auc": 0.7952380952380952,
+            "pairs": 53,
+            "choices": 5,
+            "accuracy": 0.6981132075471698,
+            "top_total": 39,
+            "normalized": 0.6705882352941177
+          },
+          "peer": {
+            "auc": 0.8428571428571429,
+            "pairs": 53,
+            "choices": 5,
+            "accuracy": 0.7547169811320755,
+            "top_total": 40,
+            "normalized": 0.7372549019607844
+          },
+          "delayed": {
+            "auc": 0.819047619047619,
+            "pairs": 53,
+            "choices": 5,
+            "accuracy": 0.7358490566037735,
+            "top_total": 39,
+            "normalized": 0.6705882352941177
+          }
+        }
+      },
+      "needed": {
+        "n": 29,
+        "positive": 7,
+        "worlds": 3,
+        "methods": {
+          "short": {
+            "auc": 0.6623376623376623,
+            "pairs": 30,
+            "choices": 4,
+            "accuracy": 0.4666666666666667,
+            "top_total": 11,
+            "normalized": 0.25
+          },
+          "immediate": {
+            "auc": 0.41558441558441556,
+            "pairs": 30,
+            "choices": 4,
+            "accuracy": 0.3,
+            "top_total": 6,
+            "normalized": 0.25
+          },
+          "cited": {
+            "auc": 0.6558441558441559,
+            "pairs": 30,
+            "choices": 4,
+            "accuracy": 0.5666666666666667,
+            "top_total": 8,
+            "normalized": 0.5
+          },
+          "needed": {
+            "auc": 0.5909090909090909,
+            "pairs": 30,
+            "choices": 4,
+            "accuracy": 0.5333333333333333,
+            "top_total": 6,
+            "normalized": 0.25
+          },
+          "peer": {
+            "auc": 0.6103896103896104,
+            "pairs": 30,
+            "choices": 4,
+            "accuracy": 0.5666666666666667,
+            "top_total": 6,
+            "normalized": 0.25
+          },
+          "delayed": {
+            "auc": 0.6038961038961039,
+            "pairs": 30,
+            "choices": 4,
+            "accuracy": 0.5666666666666667,
+            "top_total": 6,
+            "normalized": 0.25
+          }
+        }
+      },
+      "later": {
+        "n": 29,
+        "positive": 4,
+        "worlds": 3,
+        "methods": {
+          "short": {
+            "auc": 0.68,
+            "pairs": 16,
+            "choices": 3,
+            "accuracy": 0.5625,
+            "top_total": 5,
+            "normalized": 0.3333333333333333
+          },
+          "immediate": {
+            "auc": 0.39,
+            "pairs": 16,
+            "choices": 3,
+            "accuracy": 0.25,
+            "top_total": 2,
+            "normalized": 0.3333333333333333
+          },
+          "cited": {
+            "auc": 0.57,
+            "pairs": 16,
+            "choices": 3,
+            "accuracy": 0.5625,
+            "top_total": 2,
+            "normalized": 0.3333333333333333
+          },
+          "needed": {
+            "auc": 0.53,
+            "pairs": 16,
+            "choices": 3,
+            "accuracy": 0.5625,
+            "top_total": 2,
+            "normalized": 0.3333333333333333
+          },
+          "peer": {
+            "auc": 0.6,
+            "pairs": 16,
+            "choices": 3,
+            "accuracy": 0.6875,
+            "top_total": 2,
+            "normalized": 0.3333333333333333
+          },
+          "delayed": {
+            "auc": 0.57,
+            "pairs": 16,
+            "choices": 3,
+            "accuracy": 0.6875,
+            "top_total": 2,
+            "normalized": 0.3333333333333333
+          }
+        }
+      },
+      "descendant": {
+        "n": 29,
+        "positive": 6,
+        "worlds": 3,
+        "methods": {
+          "short": {
+            "auc": 0.7391304347826086,
+            "pairs": 25,
+            "choices": 4,
+            "accuracy": 0.6,
+            "top_total": 2,
+            "normalized": 0.5
+          },
+          "immediate": {
+            "auc": 0.572463768115942,
+            "pairs": 25,
+            "choices": 4,
+            "accuracy": 0.48,
+            "top_total": 3,
+            "normalized": 0.5
+          },
+          "cited": {
+            "auc": 0.746376811594203,
+            "pairs": 25,
+            "choices": 4,
+            "accuracy": 0.72,
+            "top_total": 4,
+            "normalized": 0.75
+          },
+          "needed": {
+            "auc": 0.6666666666666667,
+            "pairs": 25,
+            "choices": 4,
+            "accuracy": 0.68,
+            "top_total": 3,
+            "normalized": 0.5
+          },
+          "peer": {
+            "auc": 0.6666666666666667,
+            "pairs": 25,
+            "choices": 4,
+            "accuracy": 0.64,
+            "top_total": 3,
+            "normalized": 0.5
+          },
+          "delayed": {
+            "auc": 0.6594202898550724,
+            "pairs": 25,
+            "choices": 4,
+            "accuracy": 0.64,
+            "top_total": 3,
+            "normalized": 0.5
+          }
+        }
+      },
+      "peer": {
+        "n": 0,
+        "positive": 0,
+        "worlds": 0,
+        "methods": {
+          "short": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "immediate": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "cited": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "needed": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "peer": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "delayed": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          }
+        }
+      }
+    },
+    "unlabeled_family": {
+      "cited": {
+        "n": 12,
+        "positive": 6,
+        "worlds": 4,
+        "methods": {
+          "short": {
+            "auc": 0.2777777777777778,
+            "pairs": 2,
+            "choices": 2,
+            "accuracy": 0.0,
+            "top_total": 0,
+            "normalized": 0.0
+          },
+          "immediate": {
+            "auc": 0.5277777777777778,
+            "pairs": 2,
+            "choices": 2,
+            "accuracy": 0.5,
+            "top_total": 6,
+            "normalized": 0.5
+          },
+          "cited": {
+            "auc": 0.611111111111111,
+            "pairs": 2,
+            "choices": 2,
+            "accuracy": 1.0,
+            "top_total": 7,
+            "normalized": 1.0
+          },
+          "needed": {
+            "auc": 0.5277777777777778,
+            "pairs": 2,
+            "choices": 2,
+            "accuracy": 1.0,
+            "top_total": 7,
+            "normalized": 1.0
+          },
+          "peer": {
+            "auc": 0.5277777777777778,
+            "pairs": 2,
+            "choices": 2,
+            "accuracy": 1.0,
+            "top_total": 7,
+            "normalized": 1.0
+          },
+          "delayed": {
+            "auc": 0.5277777777777778,
+            "pairs": 2,
+            "choices": 2,
+            "accuracy": 1.0,
+            "top_total": 7,
+            "normalized": 1.0
+          }
+        }
+      },
+      "needed": {
+        "n": 12,
+        "positive": 0,
+        "worlds": 4,
+        "methods": {
+          "short": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "immediate": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "cited": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "needed": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "peer": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "delayed": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          }
+        }
+      },
+      "later": {
+        "n": 12,
+        "positive": 0,
+        "worlds": 4,
+        "methods": {
+          "short": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "immediate": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "cited": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "needed": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "peer": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "delayed": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          }
+        }
+      },
+      "descendant": {
+        "n": 12,
+        "positive": 4,
+        "worlds": 4,
+        "methods": {
+          "short": {
+            "auc": 0.1875,
+            "pairs": 2,
+            "choices": 2,
+            "accuracy": 0.0,
+            "top_total": 0,
+            "normalized": 0.0
+          },
+          "immediate": {
+            "auc": 0.5,
+            "pairs": 2,
+            "choices": 2,
+            "accuracy": 0.5,
+            "top_total": 3,
+            "normalized": 0.5
+          },
+          "cited": {
+            "auc": 0.6875,
+            "pairs": 2,
+            "choices": 2,
+            "accuracy": 1.0,
+            "top_total": 4,
+            "normalized": 1.0
+          },
+          "needed": {
+            "auc": 0.6875,
+            "pairs": 2,
+            "choices": 2,
+            "accuracy": 1.0,
+            "top_total": 4,
+            "normalized": 1.0
+          },
+          "peer": {
+            "auc": 0.65625,
+            "pairs": 2,
+            "choices": 2,
+            "accuracy": 1.0,
+            "top_total": 4,
+            "normalized": 1.0
+          },
+          "delayed": {
+            "auc": 0.6875,
+            "pairs": 2,
+            "choices": 2,
+            "accuracy": 1.0,
+            "top_total": 4,
+            "normalized": 1.0
+          }
+        }
+      },
+      "peer": {
+        "n": 0,
+        "positive": 0,
+        "worlds": 0,
+        "methods": {
+          "short": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "immediate": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "cited": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "needed": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "peer": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "delayed": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          }
+        }
+      }
+    },
+    "unseen_family": {
+      "cited": {
+        "n": 5,
+        "positive": 2,
+        "worlds": 3,
+        "methods": {
+          "short": {
+            "auc": 0.0,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 0.0,
+            "top_total": 0,
+            "normalized": 0.0
+          },
+          "immediate": {
+            "auc": 0.6666666666666666,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 1.0,
+            "top_total": 6,
+            "normalized": 1.0
+          },
+          "cited": {
+            "auc": 1.0,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 1.0,
+            "top_total": 6,
+            "normalized": 1.0
+          },
+          "needed": {
+            "auc": 1.0,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 1.0,
+            "top_total": 6,
+            "normalized": 1.0
+          },
+          "peer": {
+            "auc": 1.0,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 1.0,
+            "top_total": 6,
+            "normalized": 1.0
+          },
+          "delayed": {
+            "auc": 1.0,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 1.0,
+            "top_total": 6,
+            "normalized": 1.0
+          }
+        }
+      },
+      "needed": {
+        "n": 5,
+        "positive": 0,
+        "worlds": 3,
+        "methods": {
+          "short": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "immediate": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "cited": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "needed": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "peer": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "delayed": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          }
+        }
+      },
+      "later": {
+        "n": 5,
+        "positive": 0,
+        "worlds": 3,
+        "methods": {
+          "short": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "immediate": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "cited": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "needed": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "peer": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "delayed": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          }
+        }
+      },
+      "descendant": {
+        "n": 5,
+        "positive": 2,
+        "worlds": 3,
+        "methods": {
+          "short": {
+            "auc": 0.0,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 0.0,
+            "top_total": 0,
+            "normalized": 0.0
+          },
+          "immediate": {
+            "auc": 0.6666666666666666,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 1.0,
+            "top_total": 3,
+            "normalized": 1.0
+          },
+          "cited": {
+            "auc": 1.0,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 1.0,
+            "top_total": 3,
+            "normalized": 1.0
+          },
+          "needed": {
+            "auc": 1.0,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 1.0,
+            "top_total": 3,
+            "normalized": 1.0
+          },
+          "peer": {
+            "auc": 1.0,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 1.0,
+            "top_total": 3,
+            "normalized": 1.0
+          },
+          "delayed": {
+            "auc": 1.0,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 1.0,
+            "top_total": 3,
+            "normalized": 1.0
+          }
+        }
+      },
+      "peer": {
+        "n": 0,
+        "positive": 0,
+        "worlds": 0,
+        "methods": {
+          "short": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "immediate": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "cited": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "needed": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "peer": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "delayed": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          }
+        }
+      }
+    },
+    "unseen_shape": {
+      "cited": {
+        "n": 5,
+        "positive": 2,
+        "worlds": 3,
+        "methods": {
+          "short": {
+            "auc": 0.0,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 0.0,
+            "top_total": 0,
+            "normalized": 0.0
+          },
+          "immediate": {
+            "auc": 0.6666666666666666,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 1.0,
+            "top_total": 6,
+            "normalized": 1.0
+          },
+          "cited": {
+            "auc": 1.0,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 1.0,
+            "top_total": 6,
+            "normalized": 1.0
+          },
+          "needed": {
+            "auc": 1.0,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 1.0,
+            "top_total": 6,
+            "normalized": 1.0
+          },
+          "peer": {
+            "auc": 1.0,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 1.0,
+            "top_total": 6,
+            "normalized": 1.0
+          },
+          "delayed": {
+            "auc": 1.0,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 1.0,
+            "top_total": 6,
+            "normalized": 1.0
+          }
+        }
+      },
+      "needed": {
+        "n": 5,
+        "positive": 0,
+        "worlds": 3,
+        "methods": {
+          "short": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "immediate": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "cited": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "needed": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "peer": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "delayed": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          }
+        }
+      },
+      "later": {
+        "n": 5,
+        "positive": 0,
+        "worlds": 3,
+        "methods": {
+          "short": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "immediate": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "cited": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "needed": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "peer": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "delayed": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          }
+        }
+      },
+      "descendant": {
+        "n": 5,
+        "positive": 2,
+        "worlds": 3,
+        "methods": {
+          "short": {
+            "auc": 0.0,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 0.0,
+            "top_total": 0,
+            "normalized": 0.0
+          },
+          "immediate": {
+            "auc": 0.6666666666666666,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 1.0,
+            "top_total": 3,
+            "normalized": 1.0
+          },
+          "cited": {
+            "auc": 1.0,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 1.0,
+            "top_total": 3,
+            "normalized": 1.0
+          },
+          "needed": {
+            "auc": 1.0,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 1.0,
+            "top_total": 3,
+            "normalized": 1.0
+          },
+          "peer": {
+            "auc": 1.0,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 1.0,
+            "top_total": 3,
+            "normalized": 1.0
+          },
+          "delayed": {
+            "auc": 1.0,
+            "pairs": 1,
+            "choices": 1,
+            "accuracy": 1.0,
+            "top_total": 3,
+            "normalized": 1.0
+          }
+        }
+      },
+      "peer": {
+        "n": 0,
+        "positive": 0,
+        "worlds": 0,
+        "methods": {
+          "short": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "immediate": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "cited": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "needed": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "peer": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          },
+          "delayed": {
+            "auc": null,
+            "pairs": 0,
+            "choices": 0,
+            "accuracy": null,
+            "top_total": 0,
+            "normalized": null
+          }
+        }
+      }
+    }
+  }
+}

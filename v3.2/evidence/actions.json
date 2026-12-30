@@ -1,0 +1,218 @@
+{
+  "study": "2239bc4895dd5c1f1e9ca4024c964411e1f24ad6be69465831214d16515920cc",
+  "control": "447d963c13b6a185798f91e1fa5ccd30286959faf911ca68e5a81548d30e04bd",
+  "tables": {
+    "joint": {
+      "generations": {
+        "common": 145,
+        "before": 19930,
+        "after": 1003,
+        "unfolded": 32657,
+        "median_before": 169,
+        "median_after": 6,
+        "shorter": 116,
+        "longer": 0,
+        "one_copy_of_retained": 1395,
+        "all_structural_candidates": 23168
+      },
+      "repeatedA": {
+        "common": 145,
+        "before": 19930,
+        "after": 1005,
+        "unfolded": 32771,
+        "median_before": 169,
+        "median_after": 6,
+        "shorter": 116,
+        "longer": 0,
+        "one_copy_of_retained": 2211,
+        "all_structural_candidates": 23550
+      },
+      "repeatedB": {
+        "common": 145,
+        "before": 19930,
+        "after": 995,
+        "unfolded": 33650,
+        "median_before": 169,
+        "median_after": 6,
+        "shorter": 116,
+        "longer": 0,
+        "one_copy_of_retained": 2486,
+        "all_structural_candidates": 25649
+      },
+      "corrected": {
+        "common": 145,
+        "before": 19930,
+        "after": 1014,
+        "unfolded": 29371,
+        "median_before": 169,
+        "median_after": 6,
+        "shorter": 116,
+        "longer": 0,
+        "one_copy_of_retained": 1919,
+        "all_structural_candidates": 43984
+      },
+      "freshClosure": {
+        "common": 145,
+        "before": 19930,
+        "after": 1024,
+        "unfolded": 28372,
+        "median_before": 169,
+        "median_after": 6,
+        "shorter": 116,
+        "longer": 0,
+        "one_copy_of_retained": 2429,
+        "all_structural_candidates": 38855
+      }
+    },
+    "scale": {
+      "generations": {
+        "common": 6,
+        "before": 736,
+        "after": 113,
+        "unfolded": 2510,
+        "median_before": 133.5,
+        "median_after": 15.0,
+        "shorter": 3,
+        "longer": 0,
+        "one_copy_of_retained": 1395,
+        "all_structural_candidates": 23168
+      },
+      "repeatedA": {
+        "common": 6,
+        "before": 736,
+        "after": 113,
+        "unfolded": 2518,
+        "median_before": 133.5,
+        "median_after": 15.0,
+        "shorter": 3,
+        "longer": 0,
+        "one_copy_of_retained": 2211,
+        "all_structural_candidates": 23550
+      },
+      "repeatedB": {
+        "common": 6,
+        "before": 736,
+        "after": 104,
+        "unfolded": 2203,
+        "median_before": 133.5,
+        "median_after": 13.0,
+        "shorter": 3,
+        "longer": 0,
+        "one_copy_of_retained": 2486,
+        "all_structural_candidates": 25649
+      },
+      "corrected": {
+        "common": 6,
+        "before": 736,
+        "after": 104,
+        "unfolded": 2207,
+        "median_before": 133.5,
+        "median_after": 13.0,
+        "shorter": 3,
+        "longer": 0,
+        "one_copy_of_retained": 1919,
+        "all_structural_candidates": 43984
+      },
+      "freshClosure": {
+        "common": 6,
+        "before": 736,
+        "after": 114,
+        "unfolded": 2519,
+        "median_before": 133.5,
+        "median_after": 15.0,
+        "shorter": 3,
+        "longer": 0,
+        "one_copy_of_retained": 2429,
+        "all_structural_candidates": 38855
+      }
+    },
+    "paired": {
+      "corrected": {
+        "common": 148,
+        "before": 19343,
+        "after": 944,
+        "unfolded": 34075,
+        "median_before": 169.0,
+        "median_after": 5.0,
+        "shorter": 106,
+        "longer": 0,
+        "one_copy_of_retained": 1919,
+        "all_structural_candidates": 43984
+      },
+      "freshClosure": {
+        "common": 148,
+        "before": 19343,
+        "after": 955,
+        "unfolded": 29562,
+        "median_before": 169.0,
+        "median_after": 5.5,
+        "shorter": 106,
+        "longer": 0,
+        "one_copy_of_retained": 2429,
+        "all_structural_candidates": 38855
+      },
+      "lotteryA": {
+        "common": 144,
+        "before": 18449,
+        "after": 9480,
+        "unfolded": 23883,
+        "median_before": 168.0,
+        "median_after": 9.0,
+        "shorter": 61,
+        "longer": 3,
+        "one_copy_of_retained": 1599,
+        "all_structural_candidates": 37495
+      },
+      "lotteryB": {
+        "common": 140,
+        "before": 17866,
+        "after": 9846,
+        "unfolded": 24266,
+        "median_before": 165.0,
+        "median_after": 10.0,
+        "shorter": 59,
+        "longer": 6,
+        "one_copy_of_retained": 2069,
+        "all_structural_candidates": 32303
+      }
+    },
+    "renew": {
+      "continuation": {
+        "common": 282,
+        "before": 4517,
+        "after": 4615,
+        "unfolded": 6289,
+        "median_before": 13.0,
+        "median_after": 13.0,
+        "shorter": 7,
+        "longer": 1,
+        "one_copy_of_retained": 960,
+        "all_structural_candidates": 960
+      },
+      "wider": {
+        "common": 283,
+        "before": 4548,
+        "after": 4522,
+        "unfolded": 5660,
+        "median_before": 13,
+        "median_after": 13,
+        "shorter": 4,
+        "longer": 0,
+        "one_copy_of_retained": 1244,
+        "all_structural_candidates": 1244
+      },
+      "bridge": {
+        "common": 283,
+        "before": 4548,
+        "after": 4488,
+        "unfolded": 6855,
+        "median_before": 13,
+        "median_after": 13,
+        "shorter": 8,
+        "longer": 0,
+        "one_copy_of_retained": 4150,
+        "all_structural_candidates": 5208
+      }
+    }
+  }
+}

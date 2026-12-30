@@ -1,0 +1,55 @@
+{
+  "sha256": "17587ed2e9023a4d80f8d71e1bf3adc00049b57ee62d6744e7b07fa050f27091",
+  "banks": {
+    "compactMix": {
+      "rows": 26000,
+      "sha": "c66b7a898a2bbcdde9e9930a7e3f0800a163deeaa36e20d89412ef34e17688c3",
+      "codec": "821360f437e40e87187fc86187268066"
+    },
+    "mixedDev": {
+      "rows": 2048,
+      "sha": "cfe9265d144af87222f4f6469441ff13db6c0705350347ea7afd5e216e0af9de",
+      "codec": "821360f437e40e87187fc86187268066"
+    },
+    "E1Data": {
+      "rows": 6500,
+      "sha": "90d9d59d3e8e2ba82213197a135b80f8773b7ea9edc03ff82260ce4812f6a6bc",
+      "codec": "821360f437e40e87187fc86187268066"
+    },
+    "E2Data": {
+      "rows": 6500,
+      "sha": "cf2c1578fc2152bc7681a0ae5a3a570e58aff5be14fd2c0fc7409cfb2c448652",
+      "codec": "821360f437e40e87187fc86187268066"
+    },
+    "intMix": {
+      "rows": 24000,
+      "sha": "c9fd79a7f2d2526100861561f0f6823db8e1bdf733bd4bc79bde3541c5b2313c",
+      "codec": "821360f437e40e87187fc86187268066"
+    }
+  },
+  "expected": {
+    "K1": {
+      "step": 500,
+      "sha256": "523782de40ca77b8ab84b82c884cea043ed47c9ff3f6cae87107aabcc497d6c2",
+      "hash": "0b7b9046381d07628c017ba8a25ad174dcd1b88df20973b9bee986fb2a81b787"
+    },
+    "E1": {
+      "step": 500,
+      "sha256": "667bad3673513442510007330bfbaa5a41873e04eebe81c106825f956d9f4f76",
+      "hash": "e7f6d9d9a500c7350154b1b23c01c37a4895b13245a0416e6c8fadbaeb6636b3"
+    },
+    "E2": {
+      "step": 500,
+      "sha256": "7b14eafd25293182777ce2c069532026ef9dc2d129257ccfe7b0570a839f9fcc",
+      "hash": "866badc57e15bb2fe86064e0863e8d491f9194e9e23ed548d2219751f384caa1"
+    },
+    "F": {
+      "step": 800,
+      "sha256": "86244fe5cc51cdf8d2befdce234a314fe1d232c9e005c1273b1475c99dade4b5",
+      "hash": "e6a4093c3424a62e4130a1b1fd423bd431d0d861d8c8c720a153012b9ea6df8f"
+    }
+  },
+  "initial": "39a8e46580d716c5c9cfde1c4600df6407324a421cc54a84af3af93ff480c83e",
+  "software": "2.10.0+cu130",
+  "device": "NVIDIA GeForce RTX 3090"
+}

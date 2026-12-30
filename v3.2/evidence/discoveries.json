@@ -1,0 +1,2057 @@
+{
+  "removed": 40,
+  "original": 242,
+  "judgments": 127,
+  "base": "e8359b7f73fd226a55c6f98a13221c724c9637ec5e6111250618695ff58fd5a1",
+  "sha256": "abdea771425f15ffa3f8922a6bb7b0b6e5ed163b1aa17a5b30392097be67e28c",
+  "proofs": 88,
+  "roots": [
+    "closed.0f380645e970aaeec0aaf71b23249871",
+    "closed.bfdbc8fac27cd4de2b492e7d9331c08d",
+    "closed.4d1fb739088e8a7431776b26d6c340c4",
+    "closed.96eb09b80d87190e8f9d51818848b38b",
+    "closed.e6c19fba985ed84fbdf43dcaabd63576",
+    "closed.de33978b8623dfd8f3c47eb465acf70a"
+  ],
+  "proof_dag": {
+    "logic.83b54e1f6718d1858a1f56bd37ca122a": {
+      "dependencies": {},
+      "depth": 1,
+      "tokens": 15,
+      "bytes": 659,
+      "hash": "0175c2a41767d69f9dd74cd181703c9e2a0792c5beff11a78c965604bf16da56"
+    },
+    "logic.6765638095f3cbdd7d761b26e5100a0f": {
+      "dependencies": {},
+      "depth": 1,
+      "tokens": 28,
+      "bytes": 1292,
+      "hash": "a925c2cfd33b0b49f8230e1156dd5ccaf0589ab67e3f6bf6610e69b86a13bea2"
+    },
+    "logic.901d52f9bf168ba1df2789751036669b": {
+      "dependencies": {},
+      "depth": 1,
+      "tokens": 13,
+      "bytes": 617,
+      "hash": "48b86c02cc202df9231ce871e4c332b8dedf14e5f30e490acba070ab800f59ac"
+    },
+    "logic.b65c7ac12ede635c141b1507cd7d155d": {
+      "dependencies": {},
+      "depth": 1,
+      "tokens": 20,
+      "bytes": 875,
+      "hash": "f5ec19cda56f680a716eab5aa11bc7d5da32435abd480f6723d00bb42c1eed9e"
+    },
+    "logic.f0c53190b5d0d728d6d46aac3518b3c2": {
+      "dependencies": {},
+      "depth": 1,
+      "tokens": 21,
+      "bytes": 902,
+      "hash": "83f7f72b9434fb4ce28358a504194b28466d642f5271408ed3f078da5916cbaa"
+    },
+    "logic.4177b857d2b1dc3575963d207197da39": {
+      "dependencies": {},
+      "depth": 1,
+      "tokens": 33,
+      "bytes": 1309,
+      "hash": "615db9bbc2e2f62032724fed99360941f33e38013eff7a7d4e8ad12220db5bcd"
+    },
+    "logic.84c4035f6737b297a43900e7c1a493de": {
+      "dependencies": {},
+      "depth": 1,
+      "tokens": 64,
+      "bytes": 1831,
+      "hash": "cce70bb95f0602bb16cddc7fe5fc0493050d05c1f1886232cd8b36fd6d98efa5"
+    },
+    "logic.98e5b41a5766b65a32faa420e2aa062f": {
+      "dependencies": {},
+      "depth": 1,
+      "tokens": 12,
+      "bytes": 776,
+      "hash": "b0c5d8141c9a91b6edfb486e5663897ee586e9cdc16940e4d3755b50a25d72fa"
+    },
+    "logic.89f33f86a92928620beafceb018c522b": {
+      "dependencies": {},
+      "depth": 1,
+      "tokens": 10,
+      "bytes": 552,
+      "hash": "ad5e5819bc395001711262c33cb1e5db583bde61e4fa6ee309205d0bf2eac83c"
+    },
+    "logic.6cb1eed1ada5a7eb1d9df890df7a3af1": {
+      "dependencies": {},
+      "depth": 1,
+      "tokens": 13,
+      "bytes": 626,
+      "hash": "eb023dab2e653ec9967c2ff49131fa470fb43edcbd90b03fedfba0d53a2955ba"
+    },
+    "logic.f9228cae86e7688e6ec461b910004be6": {
+      "dependencies": {},
+      "depth": 1,
+      "tokens": 13,
+      "bytes": 626,
+      "hash": "ea12ea82fd540331c9e7b41c11f45b5a411ac88d4f2b6420293fd32ede47a00a"
+    },
+    "logic.a241c574a22797335c10bec2aa6ad649": {
+      "dependencies": {},
+      "depth": 1,
+      "tokens": 15,
+      "bytes": 633,
+      "hash": "08bd48fc8f08c7ce87b3e3b0093bae3ec20fd695705ce66199722943190c48f7"
+    },
+    "logic.eeaf79e533ce9e3717bf8e93108a9366": {
+      "dependencies": {},
+      "depth": 1,
+      "tokens": 28,
+      "bytes": 1301,
+      "hash": "0b38f1d2b3112292edf74d721d6d60488825d461e0cb9f1971f2497dda553205"
+    },
+    "logic.4931803a7b0c70d6cc805498ffabbbf4": {
+      "dependencies": {},
+      "depth": 1,
+      "tokens": 20,
+      "bytes": 1075,
+      "hash": "5200164e3caa578e134f9bd17a59e4621999e492ea752c7197995329380be1ac"
+    },
+    "logic.4fddf53ed07f1dddfa4d2a94e41a26b2": {
+      "dependencies": {
+        "logic.6cb1eed1ada5a7eb1d9df890df7a3af1": 1
+      },
+      "depth": 2,
+      "tokens": 24,
+      "bytes": 906,
+      "hash": "c33a9bc79d9f0f198a3b7a06a54e30537f0aad09489371960d4e42b1b7c4ad70"
+    },
+    "logic.1f242283ef1ed1bdf2575ead46e278ba": {
+      "dependencies": {
+        "logic.f9228cae86e7688e6ec461b910004be6": 1
+      },
+      "depth": 2,
+      "tokens": 29,
+      "bytes": 1089,
+      "hash": "f99c14cdce24909f9d2b040c8d50c3e752d698764faac9664495b71cbd620926"
+    },
+    "logic.e543e24f53c4b24d5b019ebcd767d72b": {
+      "dependencies": {
+        "logic.6cb1eed1ada5a7eb1d9df890df7a3af1": 1
+      },
+      "depth": 2,
+      "tokens": 38,
+      "bytes": 1514,
+      "hash": "35fbe6697ee7fff16ca2a1fd310fb1b97f3491832a8bc19cc49f081d7287f7ec"
+    },
+    "logic.04bc80100f25546d9b32336582de4046": {
+      "dependencies": {
+        "logic.6cb1eed1ada5a7eb1d9df890df7a3af1": 1
+      },
+      "depth": 2,
+      "tokens": 26,
+      "bytes": 929,
+      "hash": "1b9febd7098f3ed362932211b9e719db8e7420a1e23149a8fbe20459b793176c"
+    },
+    "logic.5d8a5ea3c330d976c25e48a409b454ee": {
+      "dependencies": {
+        "logic.f9228cae86e7688e6ec461b910004be6": 1
+      },
+      "depth": 2,
+      "tokens": 26,
+      "bytes": 929,
+      "hash": "3b8f6c1f45dd19c9974bbffa8a936efe357abf674aa9c62a06b9f19cdf531e5d"
+    },
+    "logic.9c536fcfd0eaba51235e6065173aeef9": {
+      "dependencies": {
+        "logic.4177b857d2b1dc3575963d207197da39": 1
+      },
+      "depth": 2,
+      "tokens": 25,
+      "bytes": 606,
+      "hash": "fae04fbf2a3135450271d83b90c2af4e616e97622463a580a179654030b75898"
+    },
+    "form.cc4ee2bc3ff6173bfb114f61f3b539e3": {
+      "dependencies": {
+        "logic.89f33f86a92928620beafceb018c522b": 4,
+        "logic.9c536fcfd0eaba51235e6065173aeef9": 2,
+        "logic.4177b857d2b1dc3575963d207197da39": 5,
+        "logic.83b54e1f6718d1858a1f56bd37ca122a": 1,
+        "logic.04bc80100f25546d9b32336582de4046": 1
+      },
+      "depth": 3,
+      "tokens": 354,
+      "bytes": 7393,
+      "hash": "e3d3b0a1ffe674397a2a9a73c637bd2de9d59480c236c0cd493604fd95137e3e"
+    },
+    "logic.f1c24f95f23ee97d75d7c083a135de5e": {
+      "dependencies": {
+        "form.cc4ee2bc3ff6173bfb114f61f3b539e3": 1,
+        "logic.84c4035f6737b297a43900e7c1a493de": 1
+      },
+      "depth": 4,
+      "tokens": 48,
+      "bytes": 1643,
+      "hash": "197f022b2cdbd88e82d314a155bad5b21a0343e675b40de49c51e627270af407"
+    },
+    "logic.edc84aa78835fdf06b5b0ea3bed1c253": {
+      "dependencies": {
+        "form.cc4ee2bc3ff6173bfb114f61f3b539e3": 1,
+        "logic.b65c7ac12ede635c141b1507cd7d155d": 1
+      },
+      "depth": 4,
+      "tokens": 15,
+      "bytes": 893,
+      "hash": "1a308dd08d1d490176577a0ac9addf37d003c363a1008b745bc1846a466eaf72"
+    },
+    "logic.f838dff9d5c9acf01958f90436d5a8bf": {
+      "dependencies": {
+        "form.cc4ee2bc3ff6173bfb114f61f3b539e3": 1,
+        "logic.6765638095f3cbdd7d761b26e5100a0f": 1
+      },
+      "depth": 4,
+      "tokens": 17,
+      "bytes": 1128,
+      "hash": "8771637f2b3e9a3efcd351b7dd66eff7400f694898bf7e927944522bddc3d113"
+    },
+    "logic.d891796e315da538f2ef71ac545082c3": {
+      "dependencies": {
+        "form.cc4ee2bc3ff6173bfb114f61f3b539e3": 1,
+        "logic.eeaf79e533ce9e3717bf8e93108a9366": 1
+      },
+      "depth": 4,
+      "tokens": 17,
+      "bytes": 1132,
+      "hash": "c02751a250a4f6bde679f7fd0839d76678df493d95d2489446887f7b0e378463"
+    },
+    "logic.64dd221a5c8b677d3283f40bd11f727d": {
+      "dependencies": {
+        "form.cc4ee2bc3ff6173bfb114f61f3b539e3": 1,
+        "logic.5d8a5ea3c330d976c25e48a409b454ee": 1
+      },
+      "depth": 4,
+      "tokens": 8,
+      "bytes": 652,
+      "hash": "157da1edcb9bc88debc402faa4a29305ef04e6265f0d9be290099a3540f8da68"
+    },
+    "adapter7": {
+      "dependencies": {
+        "logic.64dd221a5c8b677d3283f40bd11f727d": 1
+      },
+      "depth": 5,
+      "tokens": 5,
+      "bytes": 260,
+      "hash": "6e464cc7451c4447a2b7137733572f8df02a8060aef250fe2a8294ce1f8523e7"
+    },
+    "adapter9": {
+      "dependencies": {
+        "logic.1f242283ef1ed1bdf2575ead46e278ba": 1
+      },
+      "depth": 3,
+      "tokens": 5,
+      "bytes": 251,
+      "hash": "ca629c6140056fdb7a5013d8bdbd70921bd88035d61e10662d94cb3d0b304da6"
+    },
+    "adapter10": {
+      "dependencies": {
+        "logic.4fddf53ed07f1dddfa4d2a94e41a26b2": 1
+      },
+      "depth": 3,
+      "tokens": 4,
+      "bytes": 233,
+      "hash": "bfc11e51522352b9c017f985c8925633d88392c718c1e62a5d1fbc29fc9fc396"
+    },
+    "adapter11": {
+      "dependencies": {
+        "logic.901d52f9bf168ba1df2789751036669b": 1
+      },
+      "depth": 2,
+      "tokens": 4,
+      "bytes": 208,
+      "hash": "4529498b8fd73bfea6f9428bfe79d5d035c44330c90ca6697cc97911213b9b3e"
+    },
+    "adapter12": {
+      "dependencies": {
+        "logic.edc84aa78835fdf06b5b0ea3bed1c253": 1
+      },
+      "depth": 5,
+      "tokens": 6,
+      "bytes": 296,
+      "hash": "76a84086dd4c72a79f7419478aa2c116e0684f63b7101d7db83d46fea7f17eb7"
+    },
+    "adapter13": {
+      "dependencies": {
+        "logic.d891796e315da538f2ef71ac545082c3": 1
+      },
+      "depth": 5,
+      "tokens": 8,
+      "bytes": 443,
+      "hash": "3d0bd632bd5f97f754674a4539b100024fabddf4fc0f4c669cfab767eea4557c"
+    },
+    "adapter16": {
+      "dependencies": {
+        "logic.a241c574a22797335c10bec2aa6ad649": 1
+      },
+      "depth": 2,
+      "tokens": 4,
+      "bytes": 212,
+      "hash": "8edfce5ec934ad207bfb6ba8eac014fc9c790f3f3bfa4e150a7674202d903a95"
+    },
+    "adapter17": {
+      "dependencies": {
+        "logic.f838dff9d5c9acf01958f90436d5a8bf": 1
+      },
+      "depth": 5,
+      "tokens": 8,
+      "bytes": 431,
+      "hash": "25b463b06c522928c5c84aadc9d7a91ae051ea410cbbeedf412a4b92cde0af2c"
+    },
+    "adapter21": {
+      "dependencies": {
+        "logic.98e5b41a5766b65a32faa420e2aa062f": 1
+      },
+      "depth": 2,
+      "tokens": 6,
+      "bytes": 328,
+      "hash": "7b4758d61e4ed2909bd19977f483d7df684cb53a976fb5ed577071e960f2aa66"
+    },
+    "adapter25": {
+      "dependencies": {
+        "logic.f0c53190b5d0d728d6d46aac3518b3c2": 1
+      },
+      "depth": 2,
+      "tokens": 5,
+      "bytes": 295,
+      "hash": "6a9776ec2998df07586c07fceab8ce9ccc7c6f9f005c30487c2b38a3bb49e7c8"
+    },
+    "adapter29": {
+      "dependencies": {
+        "logic.4931803a7b0c70d6cc805498ffabbbf4": 1
+      },
+      "depth": 2,
+      "tokens": 7,
+      "bytes": 409,
+      "hash": "7d907bf8b5be0e53d49895cfcff35c299e52bf095b17c4cbb72a009b147c9533"
+    },
+    "adapter35": {
+      "dependencies": {
+        "logic.f1c24f95f23ee97d75d7c083a135de5e": 1
+      },
+      "depth": 5,
+      "tokens": 6,
+      "bytes": 437,
+      "hash": "53d7577487213adcd2550bf06edb63458a5390dab055f85d38285cf1ab060ecf"
+    },
+    "adapter163": {
+      "dependencies": {
+        "logic.e543e24f53c4b24d5b019ebcd767d72b": 1
+      },
+      "depth": 3,
+      "tokens": 6,
+      "bytes": 333,
+      "hash": "a9115d84c6b676576ec7675fe07e35309779547f3b2f7f98aea81e0eed6e31d2"
+    },
+    "lemma.5858290bbd76994c34f9b7129e74b9bc": {
+      "dependencies": {
+        "adapter17": 1,
+        "adapter11": 1
+      },
+      "depth": 6,
+      "tokens": 18,
+      "bytes": 1001,
+      "hash": "0b1d6b6ed162d786f27ed6a2f1ef786328acd80ceecbaabae3046efb78344488"
+    },
+    "lemma.2f68eb826f0bba015f4e47862252d9eb": {
+      "dependencies": {
+        "adapter17": 1
+      },
+      "depth": 6,
+      "tokens": 9,
+      "bytes": 725,
+      "hash": "d1f99c0cae10c607caca3152347e85d0b8c164f914a4337d8d1ee44b3604e6f8"
+    },
+    "lemma.d2824267b7fe34ed77328241b82cc503": {
+      "dependencies": {
+        "adapter11": 1
+      },
+      "depth": 3,
+      "tokens": 9,
+      "bytes": 272,
+      "hash": "1d0751c306051bad714846790dc7ac0c212221c2b900a0a44da57ec159e82380"
+    },
+    "lemma.4425f5c2f5ebcf74bd75d27110593c8b": {
+      "dependencies": {
+        "adapter11": 1
+      },
+      "depth": 3,
+      "tokens": 18,
+      "bytes": 552,
+      "hash": "7960f28dc341c44995efbef0bde26979e17048fdce18d19d3e230fb142538daa"
+    },
+    "lemma.9a0228d991d73bb2dc207bd49e35418d": {
+      "dependencies": {
+        "lemma.2f68eb826f0bba015f4e47862252d9eb": 1,
+        "adapter11": 1
+      },
+      "depth": 7,
+      "tokens": 41,
+      "bytes": 1079,
+      "hash": "c5067b8b7d18b123fe4e512eb4b16a6ad0c2dffa9d90cd66f463865fdc9bd489"
+    },
+    "transport.89f33f86a92928620beafceb018c522b": {
+      "dependencies": {},
+      "depth": 1,
+      "tokens": 10,
+      "bytes": 592,
+      "hash": "86708746e4b8473d44b74f8e310f89da76c9ca6a2017176bc3ff23b711e71634"
+    },
+    "transport.4177b857d2b1dc3575963d207197da39": {
+      "dependencies": {},
+      "depth": 1,
+      "tokens": 33,
+      "bytes": 1397,
+      "hash": "60bed8438687b2929c014a528737acc5447fdc084b20c186d1765ee65e019953"
+    },
+    "map.e2a3f12250f674dc491a41b4eab9e9be": {
+      "dependencies": {
+        "transport.89f33f86a92928620beafceb018c522b": 45,
+        "transport.4177b857d2b1dc3575963d207197da39": 46
+      },
+      "depth": 2,
+      "tokens": 9306,
+      "bytes": 164674,
+      "hash": "7c31ea2136d3e0119d55b767f90d05adc2c5e0340424801acba5e6200885534c"
+    },
+    "map.c33171f676ef0ba1beb57cf0cedb6a09": {
+      "dependencies": {
+        "transport.89f33f86a92928620beafceb018c522b": 1,
+        "transport.4177b857d2b1dc3575963d207197da39": 1
+      },
+      "depth": 2,
+      "tokens": 30,
+      "bytes": 1108,
+      "hash": "0fd7c5ea2d76379ec139bb865c3f3e56e747e2eed88101c035f3c95f8efaab48"
+    },
+    "map.913de48e065968cd0938cb62d2365649": {
+      "dependencies": {
+        "transport.89f33f86a92928620beafceb018c522b": 45,
+        "transport.4177b857d2b1dc3575963d207197da39": 46
+      },
+      "depth": 2,
+      "tokens": 9306,
+      "bytes": 164660,
+      "hash": "5af6af5202f45e3289b2a82b06a05506cdfa1bd0398807b56d3fbf42867925a3"
+    },
+    "map.4951ddf49046a915bdccb729e3072212": {
+      "dependencies": {
+        "transport.89f33f86a92928620beafceb018c522b": 47,
+        "transport.4177b857d2b1dc3575963d207197da39": 47
+      },
+      "depth": 2,
+      "tokens": 9338,
+      "bytes": 165417,
+      "hash": "2f65b76dfff4640be88240ab5b4378303aba31cb7fb67f868004e7b27be4b2c8"
+    },
+    "map.fdfa254875e9b952bd41b31c7b21c7ec": {
+      "dependencies": {
+        "transport.89f33f86a92928620beafceb018c522b": 46,
+        "transport.4177b857d2b1dc3575963d207197da39": 46
+      },
+      "depth": 2,
+      "tokens": 9313,
+      "bytes": 164719,
+      "hash": "55ab1b49ac9d26292d32f30d62319927cb5e3f8f8e61208cd62a47a20e077c02"
+    },
+    "context.3dfdc452d7110fa6c1b038c05b15bb11": {
+      "dependencies": {
+        "transport.89f33f86a92928620beafceb018c522b": 1,
+        "adapter21": 1
+      },
+      "depth": 3,
+      "tokens": 59,
+      "bytes": 1401,
+      "hash": "d0c1073add3e5db8a97a0dc8789d85548069f4961886f485e8c81e91bebb0924"
+    },
+    "lemma.3ee8dc1ed08abc12f97ad360d0ddaa6f": {
+      "dependencies": {
+        "adapter11": 1
+      },
+      "depth": 3,
+      "tokens": 10,
+      "bytes": 314,
+      "hash": "0821da949bf44ac834985b04fb42f946a38f7d68edf1d3594bbcb57fc1e1ac7b"
+    },
+    "lemma.9c536fcfd0eaba51235e6065173aeef9": {
+      "dependencies": {
+        "adapter10": 3,
+        "adapter163": 1,
+        "adapter7": 2,
+        "adapter9": 2
+      },
+      "depth": 6,
+      "tokens": 526,
+      "bytes": 5583,
+      "hash": "81193e6553f3992ef091ccf6581beef7c03e3d6084b1c61a9bea8d43d41c3d29"
+    },
+    "widen.e193a48b32aa08527f2edbb10b09f937": {
+      "dependencies": {
+        "map.4951ddf49046a915bdccb729e3072212": 1,
+        "lemma.9c536fcfd0eaba51235e6065173aeef9": 1,
+        "map.e2a3f12250f674dc491a41b4eab9e9be": 1,
+        "lemma.3ee8dc1ed08abc12f97ad360d0ddaa6f": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter25": 1,
+        "adapter29": 1
+      },
+      "depth": 7,
+      "tokens": 84,
+      "bytes": 2053,
+      "hash": "c84931c822dd66ec77a2936e4deb2b976335694051d6da4ddc2e9a35a694b43b"
+    },
+    "widen.510ee73e387056294d6b7c649933bdd1": {
+      "dependencies": {
+        "transport.89f33f86a92928620beafceb018c522b": 1
+      },
+      "depth": 2,
+      "tokens": 8,
+      "bytes": 455,
+      "hash": "96e3f6ef6a4470e4877273abc17eea05a2f4386132469123267adb63c461a664"
+    },
+    "widen.dfa441310124789c37970b690cd9ffb2": {
+      "dependencies": {
+        "map.4951ddf49046a915bdccb729e3072212": 2,
+        "map.c33171f676ef0ba1beb57cf0cedb6a09": 1,
+        "map.e2a3f12250f674dc491a41b4eab9e9be": 1,
+        "lemma.4425f5c2f5ebcf74bd75d27110593c8b": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter25": 1,
+        "adapter29": 1
+      },
+      "depth": 4,
+      "tokens": 156,
+      "bytes": 3562,
+      "hash": "86e4ad46d4b45bacc0ac4c2497345d3d249a653bbc917afc06431f3e8e405f5c"
+    },
+    "widen.ae4df48b1724703054a16e52d1f5ebd7": {
+      "dependencies": {
+        "map.fdfa254875e9b952bd41b31c7b21c7ec": 2,
+        "lemma.9c536fcfd0eaba51235e6065173aeef9": 1,
+        "map.c33171f676ef0ba1beb57cf0cedb6a09": 1,
+        "map.e2a3f12250f674dc491a41b4eab9e9be": 1,
+        "lemma.4425f5c2f5ebcf74bd75d27110593c8b": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter25": 1,
+        "adapter29": 1
+      },
+      "depth": 7,
+      "tokens": 159,
+      "bytes": 3624,
+      "hash": "3c3dbe45227f404c6f1492e12e18b6bcbd5b723c8a258b928a9c6b086b82f1b9"
+    },
+    "widen.9f6f9306f01346e719d8e3dcd456f853": {
+      "dependencies": {
+        "map.c33171f676ef0ba1beb57cf0cedb6a09": 2,
+        "map.fdfa254875e9b952bd41b31c7b21c7ec": 2,
+        "map.4951ddf49046a915bdccb729e3072212": 2,
+        "map.e2a3f12250f674dc491a41b4eab9e9be": 1,
+        "lemma.9a0228d991d73bb2dc207bd49e35418d": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter25": 1,
+        "adapter29": 1
+      },
+      "depth": 8,
+      "tokens": 245,
+      "bytes": 5540,
+      "hash": "849599e44b72b098f73d2a428edfe92d36082a8bb5c8e2d48452dbfa1e2a53ca"
+    },
+    "widen.bc31906520f8c68af4c747951bdbc35b": {
+      "dependencies": {
+        "map.4951ddf49046a915bdccb729e3072212": 1,
+        "transport.89f33f86a92928620beafceb018c522b": 1,
+        "map.e2a3f12250f674dc491a41b4eab9e9be": 1,
+        "lemma.d2824267b7fe34ed77328241b82cc503": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter25": 1,
+        "adapter29": 1
+      },
+      "depth": 4,
+      "tokens": 86,
+      "bytes": 1876,
+      "hash": "6d3b54f2bced923c1aed0d7a7ede7bb3246f0893b85a0a12ee198a768d36bee7"
+    },
+    "widen.7f4eb48cddd47063a99d00b2402a340f": {
+      "dependencies": {
+        "lemma.9c536fcfd0eaba51235e6065173aeef9": 1,
+        "map.4951ddf49046a915bdccb729e3072212": 1,
+        "map.e2a3f12250f674dc491a41b4eab9e9be": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter25": 1,
+        "adapter29": 1
+      },
+      "depth": 7,
+      "tokens": 84,
+      "bytes": 2021,
+      "hash": "4a874138b51e7d4de9c58f303c433483c7e4b49bf2069e1f10257e682de7771b"
+    },
+    "widen.779f82ffac5db2b2376372414e50dc14": {
+      "dependencies": {
+        "lemma.9c536fcfd0eaba51235e6065173aeef9": 1,
+        "map.fdfa254875e9b952bd41b31c7b21c7ec": 2,
+        "map.c33171f676ef0ba1beb57cf0cedb6a09": 1,
+        "map.e2a3f12250f674dc491a41b4eab9e9be": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter25": 1,
+        "adapter29": 1
+      },
+      "depth": 7,
+      "tokens": 159,
+      "bytes": 3592,
+      "hash": "fd5d9edb591568c1a1a2e81a52ac007e83d0f6e3aebd9833598d29b3af2fced6"
+    },
+    "widen.0912170c1ccb5183dcaac5e5ecea3381": {
+      "dependencies": {
+        "transport.89f33f86a92928620beafceb018c522b": 1,
+        "map.4951ddf49046a915bdccb729e3072212": 1,
+        "map.e2a3f12250f674dc491a41b4eab9e9be": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter25": 1,
+        "adapter29": 1
+      },
+      "depth": 4,
+      "tokens": 86,
+      "bytes": 1844,
+      "hash": "33ba03216a2f83852d0e7dad37b1a20e1af474848a11687cf550ef7543bdce6e"
+    },
+    "widen.6688a0adcb9c59922de006bb6b3f074c": {
+      "dependencies": {
+        "map.4951ddf49046a915bdccb729e3072212": 2,
+        "lemma.9c536fcfd0eaba51235e6065173aeef9": 1,
+        "map.913de48e065968cd0938cb62d2365649": 1,
+        "map.e2a3f12250f674dc491a41b4eab9e9be": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter25": 1,
+        "adapter29": 1
+      },
+      "depth": 7,
+      "tokens": 182,
+      "bytes": 4146,
+      "hash": "25e9aafe8bb89c13572f1a7df1e049ef31d1b08ada9368ee78f6da2e8a9be26c"
+    },
+    "widen.9d97ea73937eedcc536d671c64a5aa66": {
+      "dependencies": {
+        "map.fdfa254875e9b952bd41b31c7b21c7ec": 2,
+        "map.4951ddf49046a915bdccb729e3072212": 1,
+        "map.e2a3f12250f674dc491a41b4eab9e9be": 1,
+        "widen.6688a0adcb9c59922de006bb6b3f074c": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter25": 1,
+        "adapter29": 1
+      },
+      "depth": 8,
+      "tokens": 155,
+      "bytes": 3886,
+      "hash": "26823ea91365c6125354cbcb78c1a69cefbb3e81dbb75c0e9446594b645bddc3"
+    },
+    "widen.d6197bb14b2ea406dddc98580da1a54b": {
+      "dependencies": {
+        "map.4951ddf49046a915bdccb729e3072212": 2,
+        "map.c33171f676ef0ba1beb57cf0cedb6a09": 1,
+        "map.e2a3f12250f674dc491a41b4eab9e9be": 1,
+        "widen.779f82ffac5db2b2376372414e50dc14": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter25": 1,
+        "adapter29": 1
+      },
+      "depth": 8,
+      "tokens": 140,
+      "bytes": 3483,
+      "hash": "f122abe9cfe5cb28d489fb1276979a0eb08d900fa9114f76d906872d3c54ea19"
+    },
+    "widen.185b5a95b2eeead85455b0a48b5f3a6f": {
+      "dependencies": {
+        "lemma.9c536fcfd0eaba51235e6065173aeef9": 2,
+        "map.4951ddf49046a915bdccb729e3072212": 4,
+        "map.c33171f676ef0ba1beb57cf0cedb6a09": 1,
+        "map.e2a3f12250f674dc491a41b4eab9e9be": 1,
+        "widen.9f6f9306f01346e719d8e3dcd456f853": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter25": 1,
+        "adapter29": 1
+      },
+      "depth": 9,
+      "tokens": 219,
+      "bytes": 5308,
+      "hash": "d610f97721cb2c9fda176e0428f59c3219688f629dbd616bd3a0fbf728cfa9ab"
+    },
+    "widen.e186a4382e1baa632b673bc7b9d5edff": {
+      "dependencies": {
+        "map.4951ddf49046a915bdccb729e3072212": 2,
+        "map.c33171f676ef0ba1beb57cf0cedb6a09": 1,
+        "map.e2a3f12250f674dc491a41b4eab9e9be": 1,
+        "widen.ae4df48b1724703054a16e52d1f5ebd7": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter25": 1,
+        "adapter29": 1
+      },
+      "depth": 8,
+      "tokens": 140,
+      "bytes": 3483,
+      "hash": "daeaee084970b94fb7f7b74111c7ca58f11c0e1c779193b4fc310e377ed03350"
+    },
+    "exchange.3f3cfd44fcaef23167f8989038522863": {
+      "dependencies": {
+        "adapter12": 1,
+        "adapter11": 1
+      },
+      "depth": 6,
+      "tokens": 9,
+      "bytes": 743,
+      "hash": "451b4f09012a428c0082c6b477a4877051e166d1ad169e9365a920248feb0854"
+    },
+    "exchange.b6f93db45c23d38c2853ebe7daeb74d4": {
+      "dependencies": {
+        "transport.89f33f86a92928620beafceb018c522b": 4,
+        "lemma.9c536fcfd0eaba51235e6065173aeef9": 2,
+        "transport.4177b857d2b1dc3575963d207197da39": 4
+      },
+      "depth": 7,
+      "tokens": 192,
+      "bytes": 5537,
+      "hash": "c8c7988a04eae462319e38e5b764208a88a067cf917a8bc955f9467469b09f74"
+    },
+    "exchange.533246b10adc9c3d690a6848e44e83c2": {
+      "dependencies": {
+        "adapter11": 2,
+        "adapter13": 1
+      },
+      "depth": 6,
+      "tokens": 14,
+      "bytes": 1094,
+      "hash": "013e3377889ebcee24358d53190d82e4a0f3339597cf52d887439b9cf76377b5"
+    },
+    "relay.be27b8e0d49af996f0c2dddccf8e961c": {
+      "dependencies": {
+        "transport.89f33f86a92928620beafceb018c522b": 1,
+        "transport.4177b857d2b1dc3575963d207197da39": 1,
+        "map.c33171f676ef0ba1beb57cf0cedb6a09": 1
+      },
+      "depth": 3,
+      "tokens": 30,
+      "bytes": 1283,
+      "hash": "d34abb8be46088c8b093e7d0e004e21501503122f502bebc83029b944e5b4aa6"
+    },
+    "relay.91e2b4d9fa0e3ce16975a43e8ea46cb4": {
+      "dependencies": {
+        "transport.89f33f86a92928620beafceb018c522b": 2,
+        "transport.4177b857d2b1dc3575963d207197da39": 2,
+        "map.913de48e065968cd0938cb62d2365649": 1
+      },
+      "depth": 3,
+      "tokens": 59,
+      "bytes": 2460,
+      "hash": "a8f7b6cad111d795c61d17fad3a98c15c7092bc5917035040c82367be2c0abe5"
+    },
+    "relay.5d9fb54182dbeea214e7983aa955fc23": {
+      "dependencies": {
+        "transport.89f33f86a92928620beafceb018c522b": 46,
+        "transport.4177b857d2b1dc3575963d207197da39": 47
+      },
+      "depth": 2,
+      "tokens": 9317,
+      "bytes": 168709,
+      "hash": "98f70bc8b3b4474138999271c9205ebb47872e3e050450455a07f4f3e2f676b3"
+    },
+    "relay.68e975cdb7297126b8d8db898f617c44": {
+      "dependencies": {
+        "transport.89f33f86a92928620beafceb018c522b": 2,
+        "transport.4177b857d2b1dc3575963d207197da39": 2,
+        "map.e2a3f12250f674dc491a41b4eab9e9be": 1
+      },
+      "depth": 3,
+      "tokens": 59,
+      "bytes": 2464,
+      "hash": "0f602caac0848ee6edb5c331ebd1da874cbd99808a0667637dfe26ba624d779a"
+    },
+    "relay.f8a0019dac1c99970aa45200b80b7f37": {
+      "dependencies": {
+        "transport.89f33f86a92928620beafceb018c522b": 37,
+        "transport.4177b857d2b1dc3575963d207197da39": 40,
+        "lemma.9c536fcfd0eaba51235e6065173aeef9": 4
+      },
+      "depth": 7,
+      "tokens": 2403,
+      "bytes": 63511,
+      "hash": "0fe69f1a3a2410c197f71f03048c21fe6b419385415a2c3101eaa97c30d275f5"
+    },
+    "closed.482c6ec60d054e27f598ab5ed4d9a715": {
+      "dependencies": {
+        "widen.7f4eb48cddd47063a99d00b2402a340f": 1,
+        "map.fdfa254875e9b952bd41b31c7b21c7ec": 4,
+        "relay.68e975cdb7297126b8d8db898f617c44": 5,
+        "exchange.b6f93db45c23d38c2853ebe7daeb74d4": 2,
+        "transport.89f33f86a92928620beafceb018c522b": 5,
+        "widen.dfa441310124789c37970b690cd9ffb2": 1,
+        "lemma.9c536fcfd0eaba51235e6065173aeef9": 1,
+        "transport.4177b857d2b1dc3575963d207197da39": 2,
+        "relay.5d9fb54182dbeea214e7983aa955fc23": 2,
+        "map.c33171f676ef0ba1beb57cf0cedb6a09": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter35": 1,
+        "adapter25": 1,
+        "widen.510ee73e387056294d6b7c649933bdd1": 1,
+        "exchange.533246b10adc9c3d690a6848e44e83c2": 1,
+        "relay.f8a0019dac1c99970aa45200b80b7f37": 1
+      },
+      "depth": 8,
+      "tokens": 1029,
+      "bytes": 19303,
+      "hash": "9c5ee2cf868ddd1e9f77e825f77f5c93f1a7f34beb4c4860057cbea7202d7e57",
+      "origin": {
+        "group": "gA",
+        "q": [
+          [
+            "=",
+            "lv0",
+            [
+              "+",
+              "0",
+              "lv0"
+            ]
+          ],
+          [],
+          [
+            [
+              "lv0",
+              "term"
+            ]
+          ],
+          []
+        ],
+        "proposal": {
+          "binds": "lv1",
+          "fields": [],
+          "mode": "shuffle",
+          "origin": "pa_ax3",
+          "slot": "lv2",
+          "source": "adapter35",
+          "value": [
+            "=",
+            "lv1",
+            [
+              "+",
+              "0",
+              "lv1"
+            ]
+          ]
+        },
+        "seed": 3339000,
+        "index": 27,
+        "actions": 49,
+        "earlier": [],
+        "closure": 49
+      }
+    },
+    "closed.497c85c2a0aa248d61ed2a3a7a8b954b": {
+      "dependencies": {
+        "widen.bc31906520f8c68af4c747951bdbc35b": 1,
+        "map.fdfa254875e9b952bd41b31c7b21c7ec": 4,
+        "widen.510ee73e387056294d6b7c649933bdd1": 5,
+        "relay.68e975cdb7297126b8d8db898f617c44": 5,
+        "exchange.b6f93db45c23d38c2853ebe7daeb74d4": 2,
+        "transport.89f33f86a92928620beafceb018c522b": 9,
+        "widen.7f4eb48cddd47063a99d00b2402a340f": 1,
+        "widen.9d97ea73937eedcc536d671c64a5aa66": 1,
+        "exchange.3f3cfd44fcaef23167f8989038522863": 1,
+        "lemma.9c536fcfd0eaba51235e6065173aeef9": 1,
+        "transport.4177b857d2b1dc3575963d207197da39": 8,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter35": 1,
+        "adapter25": 1,
+        "exchange.533246b10adc9c3d690a6848e44e83c2": 1,
+        "relay.f8a0019dac1c99970aa45200b80b7f37": 1
+      },
+      "depth": 9,
+      "tokens": 10648,
+      "bytes": 138030,
+      "hash": "718d98888ecd51ca707d3a5049f083ad707675d23aed19a77f98a0cba93d6d85",
+      "origin": {
+        "group": "gA",
+        "q": [
+          [
+            "=",
+            [
+              "*",
+              "0",
+              "lv0"
+            ],
+            "0"
+          ],
+          [],
+          [
+            [
+              "lv0",
+              "term"
+            ]
+          ],
+          []
+        ],
+        "proposal": {
+          "binds": "lv1",
+          "fields": [],
+          "mode": "mutation",
+          "origin": "lemma.d2824267b7fe34ed77328241b82cc503",
+          "slot": "lv2",
+          "source": "adapter35",
+          "value": [
+            "=",
+            [
+              "*",
+              "0",
+              "lv1"
+            ],
+            "0"
+          ]
+        },
+        "seed": 3339000,
+        "index": 1014,
+        "actions": 142,
+        "earlier": [],
+        "closure": 54
+      }
+    },
+    "closed.74911d6f34e7692dfa9842de27c8971d": {
+      "dependencies": {
+        "widen.e193a48b32aa08527f2edbb10b09f937": 1,
+        "adapter16": 1,
+        "widen.7f4eb48cddd47063a99d00b2402a340f": 1,
+        "exchange.3f3cfd44fcaef23167f8989038522863": 1,
+        "map.fdfa254875e9b952bd41b31c7b21c7ec": 8,
+        "lemma.9c536fcfd0eaba51235e6065173aeef9": 5,
+        "relay.be27b8e0d49af996f0c2dddccf8e961c": 4,
+        "relay.68e975cdb7297126b8d8db898f617c44": 5,
+        "exchange.b6f93db45c23d38c2853ebe7daeb74d4": 2,
+        "transport.89f33f86a92928620beafceb018c522b": 5,
+        "transport.4177b857d2b1dc3575963d207197da39": 2,
+        "relay.5d9fb54182dbeea214e7983aa955fc23": 2,
+        "map.c33171f676ef0ba1beb57cf0cedb6a09": 1,
+        "widen.d6197bb14b2ea406dddc98580da1a54b": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter35": 1,
+        "adapter25": 1,
+        "widen.510ee73e387056294d6b7c649933bdd1": 1,
+        "exchange.533246b10adc9c3d690a6848e44e83c2": 1,
+        "relay.f8a0019dac1c99970aa45200b80b7f37": 1
+      },
+      "depth": 9,
+      "tokens": 1632,
+      "bytes": 30405,
+      "hash": "06493631ae3a698f439e91346b6233deb6f02c2eea1c37cc099f4ef45ea759fc",
+      "origin": {
+        "group": "gA",
+        "q": [
+          [
+            "=",
+            [
+              "+",
+              [
+                "S",
+                "lv0"
+              ],
+              "lv1"
+            ],
+            [
+              "S",
+              [
+                "+",
+                "lv0",
+                "lv1"
+              ]
+            ]
+          ],
+          [],
+          [
+            [
+              "lv0",
+              "var"
+            ],
+            [
+              "lv1",
+              "term"
+            ]
+          ],
+          []
+        ],
+        "proposal": {
+          "binds": "lv1",
+          "fields": [
+            [
+              "pvar1",
+              "var"
+            ]
+          ],
+          "mode": "shuffle",
+          "origin": "lemma.4425f5c2f5ebcf74bd75d27110593c8b",
+          "slot": "lv2",
+          "source": "adapter35",
+          "value": [
+            "=",
+            [
+              "+",
+              [
+                "S",
+                "pvar1"
+              ],
+              "lv1"
+            ],
+            [
+              "S",
+              [
+                "+",
+                "pvar1",
+                "lv1"
+              ]
+            ]
+          ]
+        },
+        "seed": 3339000,
+        "index": 450,
+        "actions": 60,
+        "earlier": [],
+        "closure": 58
+      }
+    },
+    "closed.4d1fb739088e8a7431776b26d6c340c4": {
+      "dependencies": {
+        "widen.e193a48b32aa08527f2edbb10b09f937": 1,
+        "closed.482c6ec60d054e27f598ab5ed4d9a715": 1,
+        "exchange.3f3cfd44fcaef23167f8989038522863": 1,
+        "adapter11": 1,
+        "map.fdfa254875e9b952bd41b31c7b21c7ec": 4,
+        "lemma.9c536fcfd0eaba51235e6065173aeef9": 5,
+        "map.4951ddf49046a915bdccb729e3072212": 4,
+        "relay.68e975cdb7297126b8d8db898f617c44": 5,
+        "exchange.b6f93db45c23d38c2853ebe7daeb74d4": 2,
+        "transport.89f33f86a92928620beafceb018c522b": 11,
+        "widen.dfa441310124789c37970b690cd9ffb2": 1,
+        "closed.74911d6f34e7692dfa9842de27c8971d": 1,
+        "transport.4177b857d2b1dc3575963d207197da39": 8,
+        "relay.5d9fb54182dbeea214e7983aa955fc23": 2,
+        "map.c33171f676ef0ba1beb57cf0cedb6a09": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter35": 1,
+        "adapter25": 1,
+        "widen.510ee73e387056294d6b7c649933bdd1": 1,
+        "exchange.533246b10adc9c3d690a6848e44e83c2": 1,
+        "relay.f8a0019dac1c99970aa45200b80b7f37": 1
+      },
+      "depth": 10,
+      "tokens": 13316,
+      "bytes": 221861,
+      "hash": "925054cdacce52132e85506bc2c679896887b288f163d7490cb239417ec05d74",
+      "origin": {
+        "group": "gB",
+        "q": [
+          [
+            "=",
+            [
+              "+",
+              "lv0",
+              "lv1"
+            ],
+            [
+              "+",
+              "lv1",
+              "lv0"
+            ]
+          ],
+          [],
+          [
+            [
+              "lv0",
+              "term"
+            ],
+            [
+              "lv1",
+              "term"
+            ]
+          ],
+          []
+        ],
+        "proposal": {
+          "binds": "lv1",
+          "fields": [
+            [
+              "pterm0",
+              "term"
+            ]
+          ],
+          "mode": "wiring",
+          "origin": "eq-refl",
+          "slot": "lv2",
+          "source": "adapter35",
+          "value": [
+            "=",
+            [
+              "+",
+              "pterm0",
+              "lv1"
+            ],
+            [
+              "+",
+              "lv1",
+              "pterm0"
+            ]
+          ]
+        },
+        "seed": 3340000,
+        "index": 1356,
+        "actions": 154,
+        "earlier": [
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.74911d6f34e7692dfa9842de27c8971d"
+        ],
+        "closure": 62
+      }
+    },
+    "closed.b803290f9bfc9d1fe50999b466fbbf6b": {
+      "dependencies": {
+        "widen.e193a48b32aa08527f2edbb10b09f937": 1,
+        "adapter17": 1,
+        "widen.7f4eb48cddd47063a99d00b2402a340f": 1,
+        "exchange.3f3cfd44fcaef23167f8989038522863": 2,
+        "map.fdfa254875e9b952bd41b31c7b21c7ec": 8,
+        "lemma.9c536fcfd0eaba51235e6065173aeef9": 5,
+        "map.4951ddf49046a915bdccb729e3072212": 4,
+        "relay.68e975cdb7297126b8d8db898f617c44": 5,
+        "exchange.b6f93db45c23d38c2853ebe7daeb74d4": 2,
+        "transport.89f33f86a92928620beafceb018c522b": 8,
+        "widen.dfa441310124789c37970b690cd9ffb2": 1,
+        "widen.185b5a95b2eeead85455b0a48b5f3a6f": 1,
+        "widen.d6197bb14b2ea406dddc98580da1a54b": 1,
+        "closed.4d1fb739088e8a7431776b26d6c340c4": 2,
+        "adapter12": 1,
+        "transport.4177b857d2b1dc3575963d207197da39": 5,
+        "relay.5d9fb54182dbeea214e7983aa955fc23": 2,
+        "map.c33171f676ef0ba1beb57cf0cedb6a09": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter35": 1,
+        "adapter25": 1,
+        "widen.510ee73e387056294d6b7c649933bdd1": 1,
+        "exchange.533246b10adc9c3d690a6848e44e83c2": 1,
+        "relay.f8a0019dac1c99970aa45200b80b7f37": 1
+      },
+      "depth": 11,
+      "tokens": 10846,
+      "bytes": 199575,
+      "hash": "3c4c6de297a508c0e08bc19b5c9663240aba18c4c268844d839d80b817db2fc7",
+      "origin": {
+        "group": "rotClean",
+        "q": [
+          [
+            "=",
+            [
+              "+",
+              [
+                "+",
+                "lv0",
+                "lv1"
+              ],
+              "lv2"
+            ],
+            [
+              "+",
+              [
+                "+",
+                "lv0",
+                "lv2"
+              ],
+              "lv1"
+            ]
+          ],
+          [],
+          [
+            [
+              "lv0",
+              "term"
+            ],
+            [
+              "lv1",
+              "term"
+            ],
+            [
+              "lv2",
+              "term"
+            ]
+          ],
+          []
+        ],
+        "proposal": {
+          "binds": "lv1",
+          "fields": [
+            [
+              "fresh0",
+              "term"
+            ],
+            [
+              "fresh1",
+              "term"
+            ],
+            [
+              "pterm2",
+              "term"
+            ]
+          ],
+          "mode": "independent",
+          "origin": "eq-refl",
+          "slot": "lv2",
+          "source": "adapter35",
+          "value": [
+            "=",
+            [
+              "+",
+              [
+                "+",
+                "fresh0",
+                "fresh1"
+              ],
+              "lv1"
+            ],
+            [
+              "+",
+              [
+                "+",
+                "fresh0",
+                "lv1"
+              ],
+              "fresh1"
+            ]
+          ]
+        },
+        "seed": 3343000,
+        "index": 1507,
+        "actions": 114,
+        "earlier": [
+          "closed.4d1fb739088e8a7431776b26d6c340c4"
+        ],
+        "closure": 70
+      }
+    },
+    "closed.bfb33465b7e169ea62893f880e2ad60f": {
+      "dependencies": {
+        "widen.0912170c1ccb5183dcaac5e5ecea3381": 1,
+        "adapter11": 5,
+        "widen.e193a48b32aa08527f2edbb10b09f937": 1,
+        "lemma.d2824267b7fe34ed77328241b82cc503": 1,
+        "adapter12": 5,
+        "map.fdfa254875e9b952bd41b31c7b21c7ec": 8,
+        "lemma.9c536fcfd0eaba51235e6065173aeef9": 9,
+        "relay.91e2b4d9fa0e3ce16975a43e8ea46cb4": 4,
+        "relay.68e975cdb7297126b8d8db898f617c44": 5,
+        "exchange.b6f93db45c23d38c2853ebe7daeb74d4": 2,
+        "transport.89f33f86a92928620beafceb018c522b": 13,
+        "widen.6688a0adcb9c59922de006bb6b3f074c": 2,
+        "widen.e186a4382e1baa632b673bc7b9d5edff": 2,
+        "transport.4177b857d2b1dc3575963d207197da39": 11,
+        "map.913de48e065968cd0938cb62d2365649": 1,
+        "map.c33171f676ef0ba1beb57cf0cedb6a09": 1,
+        "adapter17": 1,
+        "adapter16": 2,
+        "closed.b803290f9bfc9d1fe50999b466fbbf6b": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter35": 1,
+        "adapter25": 1,
+        "widen.510ee73e387056294d6b7c649933bdd1": 1,
+        "exchange.533246b10adc9c3d690a6848e44e83c2": 1,
+        "relay.f8a0019dac1c99970aa45200b80b7f37": 1
+      },
+      "depth": 12,
+      "tokens": 25454,
+      "bytes": 403964,
+      "hash": "71648447309c18442e68e6b801bed5ffdd3ef6e63ee3920f833a24b2d8884fd4",
+      "origin": {
+        "group": "walkB",
+        "q": [
+          [
+            "=",
+            [
+              "*",
+              [
+                "S",
+                "lv0"
+              ],
+              "lv1"
+            ],
+            [
+              "+",
+              [
+                "*",
+                "lv0",
+                "lv1"
+              ],
+              "lv1"
+            ]
+          ],
+          [],
+          [
+            [
+              "lv0",
+              "var"
+            ],
+            [
+              "lv1",
+              "term"
+            ]
+          ],
+          []
+        ],
+        "proposal": {
+          "binds": "lv1",
+          "fields": [
+            [
+              "pvar1",
+              "var"
+            ]
+          ],
+          "mode": "shuffle",
+          "origin": "widen.6688a0adcb9c59922de006bb6b3f074c",
+          "slot": "lv2",
+          "source": "adapter35",
+          "value": [
+            "=",
+            [
+              "*",
+              [
+                "S",
+                "pvar1"
+              ],
+              "lv1"
+            ],
+            [
+              "+",
+              [
+                "*",
+                "pvar1",
+                "lv1"
+              ],
+              "lv1"
+            ]
+          ]
+        },
+        "seed": 3346000,
+        "index": 284,
+        "actions": 178,
+        "earlier": [
+          "closed.b803290f9bfc9d1fe50999b466fbbf6b"
+        ],
+        "closure": 78
+      }
+    },
+    "closed.96eb09b80d87190e8f9d51818848b38b": {
+      "dependencies": {
+        "closed.497c85c2a0aa248d61ed2a3a7a8b954b": 1,
+        "widen.0912170c1ccb5183dcaac5e5ecea3381": 1,
+        "adapter12": 1,
+        "lemma.9c536fcfd0eaba51235e6065173aeef9": 5,
+        "map.4951ddf49046a915bdccb729e3072212": 4,
+        "map.fdfa254875e9b952bd41b31c7b21c7ec": 4,
+        "relay.68e975cdb7297126b8d8db898f617c44": 5,
+        "exchange.b6f93db45c23d38c2853ebe7daeb74d4": 2,
+        "transport.89f33f86a92928620beafceb018c522b": 13,
+        "closed.bfb33465b7e169ea62893f880e2ad60f": 1,
+        "transport.4177b857d2b1dc3575963d207197da39": 11,
+        "map.913de48e065968cd0938cb62d2365649": 1,
+        "widen.6688a0adcb9c59922de006bb6b3f074c": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter35": 1,
+        "adapter25": 1,
+        "widen.510ee73e387056294d6b7c649933bdd1": 1,
+        "exchange.533246b10adc9c3d690a6848e44e83c2": 1,
+        "relay.f8a0019dac1c99970aa45200b80b7f37": 1
+      },
+      "depth": 13,
+      "tokens": 16825,
+      "bytes": 312989,
+      "hash": "1e53943235eb1fba5cdbc02aa3f57d6f9975d3c166f7165f3bbf6b8fee0472de",
+      "origin": {
+        "group": "walkC",
+        "q": [
+          [
+            "=",
+            [
+              "*",
+              "lv0",
+              "lv1"
+            ],
+            [
+              "*",
+              "lv1",
+              "lv0"
+            ]
+          ],
+          [],
+          [
+            [
+              "lv0",
+              "term"
+            ],
+            [
+              "lv1",
+              "term"
+            ]
+          ],
+          []
+        ],
+        "proposal": {
+          "binds": "lv1",
+          "fields": [
+            [
+              "pterm2",
+              "term"
+            ]
+          ],
+          "mode": "wiring",
+          "origin": "eq-refl",
+          "slot": "lv2",
+          "source": "adapter35",
+          "value": [
+            "=",
+            [
+              "*",
+              "lv1",
+              "pterm2"
+            ],
+            [
+              "*",
+              "pterm2",
+              "lv1"
+            ]
+          ]
+        },
+        "seed": 3347000,
+        "index": 2198,
+        "actions": 152,
+        "earlier": [
+          "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+          "closed.bfb33465b7e169ea62893f880e2ad60f"
+        ],
+        "closure": 82
+      }
+    },
+    "closed.8c71ae0ad7e4f5c4ff31b4a956620ba0": {
+      "dependencies": {
+        "closed.497c85c2a0aa248d61ed2a3a7a8b954b": 1,
+        "adapter17": 2,
+        "closed.482c6ec60d054e27f598ab5ed4d9a715": 1,
+        "adapter11": 5,
+        "adapter12": 5,
+        "widen.e193a48b32aa08527f2edbb10b09f937": 1,
+        "lemma.5858290bbd76994c34f9b7129e74b9bc": 2,
+        "closed.96eb09b80d87190e8f9d51818848b38b": 1,
+        "map.4951ddf49046a915bdccb729e3072212": 8,
+        "map.fdfa254875e9b952bd41b31c7b21c7ec": 8,
+        "relay.68e975cdb7297126b8d8db898f617c44": 5,
+        "exchange.b6f93db45c23d38c2853ebe7daeb74d4": 2,
+        "transport.89f33f86a92928620beafceb018c522b": 12,
+        "closed.bfb33465b7e169ea62893f880e2ad60f": 1,
+        "closed.b803290f9bfc9d1fe50999b466fbbf6b": 1,
+        "widen.e186a4382e1baa632b673bc7b9d5edff": 1,
+        "widen.9d97ea73937eedcc536d671c64a5aa66": 1,
+        "lemma.9c536fcfd0eaba51235e6065173aeef9": 1,
+        "transport.4177b857d2b1dc3575963d207197da39": 10,
+        "map.913de48e065968cd0938cb62d2365649": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter35": 1,
+        "adapter25": 1,
+        "widen.510ee73e387056294d6b7c649933bdd1": 1,
+        "exchange.533246b10adc9c3d690a6848e44e83c2": 1,
+        "relay.f8a0019dac1c99970aa45200b80b7f37": 1
+      },
+      "depth": 14,
+      "tokens": 24676,
+      "bytes": 474494,
+      "hash": "f994e17ebd388b742e4b6b4404cc14dc3b600bb56762fb7f0cb442c7f40c4dc8",
+      "origin": {
+        "group": "echo1",
+        "q": [
+          [
+            "=",
+            [
+              "+",
+              [
+                "*",
+                "lv0",
+                "lv1"
+              ],
+              [
+                "*",
+                "lv2",
+                "lv1"
+              ]
+            ],
+            [
+              "*",
+              "lv1",
+              [
+                "+",
+                "lv2",
+                "lv0"
+              ]
+            ]
+          ],
+          [],
+          [
+            [
+              "lv0",
+              "term"
+            ],
+            [
+              "lv1",
+              "term"
+            ],
+            [
+              "lv2",
+              "term"
+            ]
+          ],
+          []
+        ],
+        "proposal": {
+          "binds": "lv1",
+          "fields": [
+            [
+              "arg0",
+              "term"
+            ],
+            [
+              "arg1",
+              "term"
+            ],
+            [
+              "arg2",
+              "term"
+            ]
+          ],
+          "mode": "behavior",
+          "origin": "",
+          "slot": "lv2",
+          "source": "adapter35",
+          "value": [
+            "=",
+            [
+              "+",
+              [
+                "*",
+                "lv1",
+                "arg0"
+              ],
+              [
+                "*",
+                "arg1",
+                "arg0"
+              ]
+            ],
+            [
+              "*",
+              "arg0",
+              [
+                "+",
+                "arg1",
+                "lv1"
+              ]
+            ]
+          ]
+        },
+        "seed": 3353003,
+        "index": 72,
+        "actions": 182,
+        "earlier": [
+          "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.96eb09b80d87190e8f9d51818848b38b",
+          "closed.bfb33465b7e169ea62893f880e2ad60f",
+          "closed.b803290f9bfc9d1fe50999b466fbbf6b"
+        ],
+        "closure": 84
+      }
+    },
+    "closed.0f380645e970aaeec0aaf71b23249871": {
+      "dependencies": {
+        "widen.7f4eb48cddd47063a99d00b2402a340f": 2,
+        "lemma.5858290bbd76994c34f9b7129e74b9bc": 2,
+        "exchange.3f3cfd44fcaef23167f8989038522863": 2,
+        "map.fdfa254875e9b952bd41b31c7b21c7ec": 12,
+        "relay.68e975cdb7297126b8d8db898f617c44": 5,
+        "exchange.b6f93db45c23d38c2853ebe7daeb74d4": 2,
+        "transport.89f33f86a92928620beafceb018c522b": 11,
+        "lemma.9c536fcfd0eaba51235e6065173aeef9": 1,
+        "transport.4177b857d2b1dc3575963d207197da39": 8,
+        "relay.5d9fb54182dbeea214e7983aa955fc23": 2,
+        "map.c33171f676ef0ba1beb57cf0cedb6a09": 1,
+        "widen.d6197bb14b2ea406dddc98580da1a54b": 2,
+        "widen.e186a4382e1baa632b673bc7b9d5edff": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter35": 1,
+        "adapter25": 1,
+        "widen.510ee73e387056294d6b7c649933bdd1": 1,
+        "exchange.533246b10adc9c3d690a6848e44e83c2": 1,
+        "relay.f8a0019dac1c99970aa45200b80b7f37": 1
+      },
+      "depth": 9,
+      "tokens": 11309,
+      "bytes": 208212,
+      "hash": "4f239d1daf5a5d252c167b51f5af095596cd8703e6186738a846392bc3257761",
+      "origin": {
+        "group": "rotClean",
+        "q": [
+          [
+            "=",
+            [
+              "+",
+              [
+                "+",
+                "lv0",
+                "lv1"
+              ],
+              "lv2"
+            ],
+            [
+              "+",
+              "lv0",
+              [
+                "+",
+                "lv1",
+                "lv2"
+              ]
+            ]
+          ],
+          [],
+          [
+            [
+              "lv0",
+              "term"
+            ],
+            [
+              "lv1",
+              "term"
+            ],
+            [
+              "lv2",
+              "term"
+            ]
+          ],
+          []
+        ],
+        "proposal": {
+          "binds": "lv1",
+          "fields": [
+            [
+              "fresh0",
+              "term"
+            ],
+            [
+              "fresh1",
+              "term"
+            ],
+            [
+              "pterm0",
+              "term"
+            ],
+            [
+              "pterm1",
+              "term"
+            ]
+          ],
+          "mode": "independent",
+          "origin": "eq-refl",
+          "slot": "lv2",
+          "source": "adapter35",
+          "value": [
+            "=",
+            [
+              "+",
+              [
+                "+",
+                "fresh0",
+                "fresh1"
+              ],
+              "lv1"
+            ],
+            [
+              "+",
+              "fresh0",
+              [
+                "+",
+                "fresh1",
+                "lv1"
+              ]
+            ]
+          ]
+        },
+        "seed": 3343000,
+        "index": 799,
+        "actions": 115,
+        "earlier": [],
+        "closure": 60
+      }
+    },
+    "closed.bfdbc8fac27cd4de2b492e7d9331c08d": {
+      "dependencies": {
+        "widen.0912170c1ccb5183dcaac5e5ecea3381": 2,
+        "adapter11": 6,
+        "widen.e193a48b32aa08527f2edbb10b09f937": 1,
+        "adapter12": 5,
+        "map.fdfa254875e9b952bd41b31c7b21c7ec": 8,
+        "lemma.9c536fcfd0eaba51235e6065173aeef9": 9,
+        "relay.91e2b4d9fa0e3ce16975a43e8ea46cb4": 4,
+        "relay.68e975cdb7297126b8d8db898f617c44": 5,
+        "exchange.b6f93db45c23d38c2853ebe7daeb74d4": 2,
+        "transport.89f33f86a92928620beafceb018c522b": 13,
+        "widen.6688a0adcb9c59922de006bb6b3f074c": 2,
+        "widen.e186a4382e1baa632b673bc7b9d5edff": 2,
+        "transport.4177b857d2b1dc3575963d207197da39": 11,
+        "map.913de48e065968cd0938cb62d2365649": 1,
+        "map.c33171f676ef0ba1beb57cf0cedb6a09": 1,
+        "adapter17": 1,
+        "adapter16": 2,
+        "closed.b803290f9bfc9d1fe50999b466fbbf6b": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter35": 1,
+        "adapter25": 1,
+        "widen.510ee73e387056294d6b7c649933bdd1": 1,
+        "exchange.533246b10adc9c3d690a6848e44e83c2": 1,
+        "relay.f8a0019dac1c99970aa45200b80b7f37": 1
+      },
+      "depth": 12,
+      "tokens": 22724,
+      "bytes": 390369,
+      "hash": "6d39d152b5e3c6e5230090571073a2b653571a9ea0cc2cd5efc16b42786dd0c8",
+      "origin": {
+        "group": "walkB",
+        "q": [
+          [
+            "=",
+            [
+              "*",
+              [
+                "S",
+                "lv0"
+              ],
+              "lv1"
+            ],
+            [
+              "+",
+              [
+                "*",
+                "lv0",
+                "lv1"
+              ],
+              "lv1"
+            ]
+          ],
+          [],
+          [
+            [
+              "lv0",
+              "term"
+            ],
+            [
+              "lv1",
+              "term"
+            ]
+          ],
+          []
+        ],
+        "proposal": {
+          "binds": "lv1",
+          "fields": [
+            [
+              "pterm0",
+              "term"
+            ]
+          ],
+          "mode": "mutation",
+          "origin": "widen.f016044dc17ebe30b4a5f1796449a093",
+          "slot": "lv2",
+          "source": "adapter35",
+          "value": [
+            "=",
+            [
+              "*",
+              [
+                "S",
+                "pterm0"
+              ],
+              "lv1"
+            ],
+            [
+              "+",
+              [
+                "*",
+                "pterm0",
+                "lv1"
+              ],
+              "lv1"
+            ]
+          ]
+        },
+        "seed": 3346001,
+        "index": 1570,
+        "actions": 179,
+        "earlier": [
+          "closed.b803290f9bfc9d1fe50999b466fbbf6b"
+        ],
+        "closure": 77
+      }
+    },
+    "closed.e6c19fba985ed84fbdf43dcaabd63576": {
+      "dependencies": {
+        "widen.e193a48b32aa08527f2edbb10b09f937": 2,
+        "adapter11": 6,
+        "lemma.5858290bbd76994c34f9b7129e74b9bc": 3,
+        "widen.0912170c1ccb5183dcaac5e5ecea3381": 1,
+        "adapter12": 6,
+        "map.fdfa254875e9b952bd41b31c7b21c7ec": 16,
+        "relay.68e975cdb7297126b8d8db898f617c44": 5,
+        "exchange.b6f93db45c23d38c2853ebe7daeb74d4": 2,
+        "transport.89f33f86a92928620beafceb018c522b": 13,
+        "widen.e186a4382e1baa632b673bc7b9d5edff": 1,
+        "widen.9d97ea73937eedcc536d671c64a5aa66": 1,
+        "lemma.9c536fcfd0eaba51235e6065173aeef9": 1,
+        "transport.4177b857d2b1dc3575963d207197da39": 11,
+        "map.913de48e065968cd0938cb62d2365649": 1,
+        "closed.4d1fb739088e8a7431776b26d6c340c4": 2,
+        "widen.6688a0adcb9c59922de006bb6b3f074c": 1,
+        "adapter17": 2,
+        "closed.b803290f9bfc9d1fe50999b466fbbf6b": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter35": 1,
+        "adapter25": 1,
+        "widen.510ee73e387056294d6b7c649933bdd1": 1,
+        "exchange.533246b10adc9c3d690a6848e44e83c2": 1,
+        "relay.f8a0019dac1c99970aa45200b80b7f37": 1
+      },
+      "depth": 12,
+      "tokens": 25054,
+      "bytes": 481872,
+      "hash": "7abeede87f1f08025fce9212aaaadce36fb22ba221fca0d9730754e2b0418800",
+      "origin": {
+        "group": "echo1",
+        "q": [
+          [
+            "=",
+            [
+              "*",
+              "lv0",
+              [
+                "+",
+                "lv1",
+                "lv2"
+              ]
+            ],
+            [
+              "+",
+              [
+                "*",
+                "lv0",
+                "lv1"
+              ],
+              [
+                "*",
+                "lv0",
+                "lv2"
+              ]
+            ]
+          ],
+          [],
+          [
+            [
+              "lv0",
+              "term"
+            ],
+            [
+              "lv1",
+              "term"
+            ],
+            [
+              "lv2",
+              "term"
+            ]
+          ],
+          []
+        ],
+        "proposal": {
+          "binds": "lv1",
+          "fields": [
+            [
+              "arg0",
+              "term"
+            ],
+            [
+              "arg1",
+              "term"
+            ],
+            [
+              "arg2",
+              "term"
+            ]
+          ],
+          "mode": "behavior",
+          "origin": "",
+          "slot": "lv2",
+          "source": "adapter35",
+          "value": [
+            "=",
+            [
+              "*",
+              "arg2",
+              [
+                "+",
+                "arg1",
+                "lv1"
+              ]
+            ],
+            [
+              "+",
+              [
+                "*",
+                "arg2",
+                "arg1"
+              ],
+              [
+                "*",
+                "arg2",
+                "lv1"
+              ]
+            ]
+          ]
+        },
+        "seed": 3353000,
+        "index": 56,
+        "actions": 183,
+        "earlier": [
+          "closed.4d1fb739088e8a7431776b26d6c340c4",
+          "closed.b803290f9bfc9d1fe50999b466fbbf6b"
+        ],
+        "closure": 78
+      }
+    },
+    "closed.de33978b8623dfd8f3c47eb465acf70a": {
+      "dependencies": {
+        "widen.0912170c1ccb5183dcaac5e5ecea3381": 3,
+        "adapter11": 6,
+        "lemma.5858290bbd76994c34f9b7129e74b9bc": 2,
+        "adapter12": 5,
+        "map.fdfa254875e9b952bd41b31c7b21c7ec": 12,
+        "relay.68e975cdb7297126b8d8db898f617c44": 5,
+        "exchange.b6f93db45c23d38c2853ebe7daeb74d4": 2,
+        "transport.89f33f86a92928620beafceb018c522b": 19,
+        "widen.6688a0adcb9c59922de006bb6b3f074c": 2,
+        "lemma.9c536fcfd0eaba51235e6065173aeef9": 1,
+        "transport.4177b857d2b1dc3575963d207197da39": 17,
+        "map.913de48e065968cd0938cb62d2365649": 1,
+        "closed.96eb09b80d87190e8f9d51818848b38b": 2,
+        "adapter17": 2,
+        "closed.8c71ae0ad7e4f5c4ff31b4a956620ba0": 1,
+        "closed.4d1fb739088e8a7431776b26d6c340c4": 1,
+        "context.3dfdc452d7110fa6c1b038c05b15bb11": 1,
+        "adapter35": 1,
+        "adapter25": 1,
+        "widen.510ee73e387056294d6b7c649933bdd1": 1,
+        "exchange.533246b10adc9c3d690a6848e44e83c2": 1,
+        "relay.f8a0019dac1c99970aa45200b80b7f37": 1
+      },
+      "depth": 15,
+      "tokens": 37723,
+      "bytes": 728489,
+      "hash": "f2fb42261688156f674a81256976c399c999eb67ee966e4b8b640db529b1c64c",
+      "origin": {
+        "group": "echo2",
+        "q": [
+          [
+            "=",
+            [
+              "*",
+              [
+                "*",
+                "lv0",
+                "lv1"
+              ],
+              "lv2"
+            ],
+            [
+              "*",
+              "lv0",
+              [
+                "*",
+                "lv1",
+                "lv2"
+              ]
+            ]
+          ],
+          [],
+          [
+            [
+              "lv0",
+              "term"
+            ],
+            [
+              "lv1",
+              "term"
+            ],
+            [
+              "lv2",
+              "term"
+            ]
+          ],
+          []
+        ],
+        "proposal": {
+          "binds": "lv1",
+          "fields": [
+            [
+              "arg0",
+              "term"
+            ],
+            [
+              "arg1",
+              "term"
+            ],
+            [
+              "arg2",
+              "term"
+            ]
+          ],
+          "mode": "behavior",
+          "origin": "",
+          "slot": "lv2",
+          "source": "adapter35",
+          "value": [
+            "=",
+            [
+              "*",
+              [
+                "*",
+                "arg0",
+                "arg1"
+              ],
+              "lv1"
+            ],
+            [
+              "*",
+              "arg0",
+              [
+                "*",
+                "arg1",
+                "lv1"
+              ]
+            ]
+          ]
+        },
+        "seed": 3354003,
+        "index": 2,
+        "actions": 228,
+        "earlier": [
+          "closed.96eb09b80d87190e8f9d51818848b38b",
+          "closed.8c71ae0ad7e4f5c4ff31b4a956620ba0",
+          "closed.4d1fb739088e8a7431776b26d6c340c4"
+        ],
+        "closure": 85
+      }
+    }
+  }
+}

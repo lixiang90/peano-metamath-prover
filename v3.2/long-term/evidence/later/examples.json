@@ -1,0 +1,669 @@
+{
+  "tail": "af2f6337d6d90a903c0cfb4c9c033d4b",
+  "cases": [
+    {
+      "arm": "value",
+      "seed": 3700400,
+      "rule": "closed.50bec1fd6d9ea8bd646094772c59d223",
+      "born": 4,
+      "used": 5,
+      "statement": [
+        [
+          "=",
+          [
+            "*",
+            "lv0",
+            [
+              "+",
+              "lv1",
+              "lv2"
+            ]
+          ],
+          [
+            "+",
+            [
+              "*",
+              "lv1",
+              "lv0"
+            ],
+            [
+              "*",
+              "lv0",
+              "lv2"
+            ]
+          ]
+        ],
+        [],
+        [
+          [
+            "lv0",
+            "term"
+          ],
+          [
+            "lv1",
+            "term"
+          ],
+          [
+            "lv2",
+            "term"
+          ]
+        ],
+        []
+      ],
+      "target": [
+        [
+          "=",
+          [
+            "*",
+            "lv0",
+            [
+              "*",
+              "lv1",
+              [
+                "S",
+                "lv2"
+              ]
+            ]
+          ],
+          [
+            "*",
+            [
+              "S",
+              "lv2"
+            ],
+            [
+              "*",
+              "lv0",
+              "lv1"
+            ]
+          ]
+        ],
+        [],
+        [
+          [
+            "lv0",
+            "term"
+          ],
+          [
+            "lv1",
+            "term"
+          ],
+          [
+            "lv2",
+            "term"
+          ]
+        ],
+        []
+      ],
+      "id": "c3d42d66a6d6dfc70397d1b33e6b2866",
+      "kept": false,
+      "needed": 6,
+      "withdrawal": {
+        "audit": false,
+        "cited": true,
+        "g": 5,
+        "hidden": "closed.50bec1fd6d9ea8bd646094772c59d223",
+        "lag": 1,
+        "original": 173,
+        "steps": [],
+        "target": "c3d42d66a6d6dfc70397d1b33e6b2866",
+        "trials": [
+          "failed_1",
+          "failed_1",
+          "failed_1"
+        ]
+      },
+      "ancestry": {
+        "closed.482c6ec60d054e27f598ab5ed4d9a715": [],
+        "closed.497c85c2a0aa248d61ed2a3a7a8b954b": [],
+        "closed.fcab3ddcdd45318ac027f5fd93c49380": [],
+        "closed.f425ea53f4d4ec4fca47ff2d15063a6d": [
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.fcab3ddcdd45318ac027f5fd93c49380"
+        ],
+        "closed.4d1fb739088e8a7431776b26d6c340c4": [
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.fcab3ddcdd45318ac027f5fd93c49380"
+        ],
+        "closed.c49ac50c8d9b015b594e588195efeed8": [
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.fcab3ddcdd45318ac027f5fd93c49380",
+          "closed.fcab3ddcdd45318ac027f5fd93c49380"
+        ],
+        "closed.0d8f016a1cbf7113cab9147032c68f00": [
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.c49ac50c8d9b015b594e588195efeed8",
+          "closed.4d1fb739088e8a7431776b26d6c340c4",
+          "closed.c49ac50c8d9b015b594e588195efeed8",
+          "closed.fcab3ddcdd45318ac027f5fd93c49380"
+        ],
+        "closed.50bec1fd6d9ea8bd646094772c59d223": [
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.4d1fb739088e8a7431776b26d6c340c4",
+          "closed.f425ea53f4d4ec4fca47ff2d15063a6d",
+          "closed.0d8f016a1cbf7113cab9147032c68f00",
+          "closed.c49ac50c8d9b015b594e588195efeed8"
+        ],
+        "usage.c3d42d66a6d6dfc70397d1b33e6b2866": [
+          "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+          "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+          "closed.0d8f016a1cbf7113cab9147032c68f00",
+          "closed.0d8f016a1cbf7113cab9147032c68f00",
+          "closed.50bec1fd6d9ea8bd646094772c59d223"
+        ]
+      },
+      "source": "abd1eaa7df61794e2ad9ab9b6198c5665414886b82ea70ebb58ea58ef89c09b0",
+      "credit": "cc46116c68d922c396b9544cf23a005c13791877a6d8d00345ed968afde1424c",
+      "file": "value-3700400-50bec1fd.mm.gz",
+      "compressed": "5980ed080cbfb1ccaf1709f870b9466973e75f06a74d158f97b0fe6dc2557eb6",
+      "certificate": {
+        "file": "closure.mm",
+        "sha256": "ee61dafe4c49dd524b1335e0d2db1b85c22ff78a3be44cc1486eab2b4e16cbad",
+        "proofs": 650,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "63fb8bfa4293b744264499b0445c0c06a87c7f79fbebfcd391052d2465a99266"
+      }
+    },
+    {
+      "arm": "value",
+      "seed": 3700500,
+      "rule": "closed.e70a8e9b360ba76d6a969c4c14b0cef6",
+      "born": 4,
+      "used": 6,
+      "statement": [
+        [
+          "=",
+          [
+            "*",
+            [
+              "+",
+              "lv0",
+              "lv1"
+            ],
+            "lv2"
+          ],
+          [
+            "+",
+            [
+              "*",
+              "lv2",
+              "lv0"
+            ],
+            [
+              "*",
+              "lv1",
+              "lv2"
+            ]
+          ]
+        ],
+        [],
+        [
+          [
+            "lv0",
+            "term"
+          ],
+          [
+            "lv1",
+            "term"
+          ],
+          [
+            "lv2",
+            "term"
+          ]
+        ],
+        []
+      ],
+      "target": [
+        [
+          "=",
+          [
+            "*",
+            "lv0",
+            [
+              "+",
+              [
+                "S",
+                "lv1"
+              ],
+              [
+                "S",
+                "lv1"
+              ]
+            ]
+          ],
+          [
+            "*",
+            [
+              "S",
+              "lv1"
+            ],
+            [
+              "+",
+              "lv0",
+              "lv0"
+            ]
+          ]
+        ],
+        [],
+        [
+          [
+            "lv0",
+            "term"
+          ],
+          [
+            "lv1",
+            "term"
+          ]
+        ],
+        []
+      ],
+      "id": "7fe47ebb7a7d2b54975b89cd1fa4b50a",
+      "kept": false,
+      "needed": 15,
+      "withdrawal": {
+        "audit": false,
+        "cited": true,
+        "g": 6,
+        "hidden": "closed.e70a8e9b360ba76d6a969c4c14b0cef6",
+        "lag": 2,
+        "original": 12,
+        "steps": [],
+        "target": "7fe47ebb7a7d2b54975b89cd1fa4b50a",
+        "trials": [
+          "failed_1",
+          "failed_1"
+        ]
+      },
+      "ancestry": {
+        "closed.482c6ec60d054e27f598ab5ed4d9a715": [],
+        "closed.fcab3ddcdd45318ac027f5fd93c49380": [],
+        "closed.ae872c2830486f81ded256e3da995847": [],
+        "closed.d5062cbf51ca4f97c443535cc435f476": [],
+        "closed.4d1fb739088e8a7431776b26d6c340c4": [
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.fcab3ddcdd45318ac027f5fd93c49380"
+        ],
+        "closed.c49ac50c8d9b015b594e588195efeed8": [
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.fcab3ddcdd45318ac027f5fd93c49380",
+          "closed.fcab3ddcdd45318ac027f5fd93c49380"
+        ],
+        "closed.0d8f016a1cbf7113cab9147032c68f00": [
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.c49ac50c8d9b015b594e588195efeed8",
+          "closed.4d1fb739088e8a7431776b26d6c340c4",
+          "closed.c49ac50c8d9b015b594e588195efeed8",
+          "closed.fcab3ddcdd45318ac027f5fd93c49380"
+        ],
+        "closed.e70a8e9b360ba76d6a969c4c14b0cef6": [
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.fcab3ddcdd45318ac027f5fd93c49380",
+          "closed.0d8f016a1cbf7113cab9147032c68f00",
+          "closed.c49ac50c8d9b015b594e588195efeed8",
+          "closed.4d1fb739088e8a7431776b26d6c340c4",
+          "closed.4d1fb739088e8a7431776b26d6c340c4"
+        ],
+        "closed.4e07b161a7c6d47220f633f7b192ac9a": [
+          "closed.ae872c2830486f81ded256e3da995847",
+          "closed.0d8f016a1cbf7113cab9147032c68f00",
+          "closed.4d1fb739088e8a7431776b26d6c340c4"
+        ],
+        "closed.7e47a99ec1c2e2137527bb0505cdb5b8": [
+          "closed.d5062cbf51ca4f97c443535cc435f476",
+          "closed.4e07b161a7c6d47220f633f7b192ac9a"
+        ],
+        "usage.7fe47ebb7a7d2b54975b89cd1fa4b50a": [
+          "closed.7e47a99ec1c2e2137527bb0505cdb5b8",
+          "closed.e70a8e9b360ba76d6a969c4c14b0cef6",
+          "closed.7e47a99ec1c2e2137527bb0505cdb5b8",
+          "closed.e70a8e9b360ba76d6a969c4c14b0cef6",
+          "closed.4d1fb739088e8a7431776b26d6c340c4"
+        ]
+      },
+      "source": "96950665366b65d81432f9a022ad13e7294a0d7b9cf2e68afa68b15f17bcfa98",
+      "credit": "903b43e64305932dc9315497bdd6ab3ffa6ed67d739dbbcc4533bb3436ea0b20",
+      "file": "value-3700500-e70a8e9b.mm.gz",
+      "compressed": "8d0923576f6649c2da7f9d30db9faac8c2a087bf12feeb7ddb8c171037933429",
+      "certificate": {
+        "file": "closure.mm",
+        "sha256": "5d97775a7705712904e8edd66e1295a07d9453d6cef3c8bb1e6a8df9d146e234",
+        "proofs": 652,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "4a1710e137f6ba7586f4444f741317179490850061bbb23a507827cd3f62c9a0"
+      }
+    },
+    {
+      "arm": "value",
+      "seed": 3700800,
+      "rule": "closed.50bec1fd6d9ea8bd646094772c59d223",
+      "born": 4,
+      "used": 5,
+      "statement": [
+        [
+          "=",
+          [
+            "*",
+            "lv0",
+            [
+              "+",
+              "lv1",
+              "lv2"
+            ]
+          ],
+          [
+            "+",
+            [
+              "*",
+              "lv1",
+              "lv0"
+            ],
+            [
+              "*",
+              "lv0",
+              "lv2"
+            ]
+          ]
+        ],
+        [],
+        [
+          [
+            "lv0",
+            "term"
+          ],
+          [
+            "lv1",
+            "term"
+          ],
+          [
+            "lv2",
+            "term"
+          ]
+        ],
+        []
+      ],
+      "target": [
+        [
+          "=",
+          [
+            "*",
+            "lv0",
+            [
+              "*",
+              "lv1",
+              [
+                "S",
+                "lv2"
+              ]
+            ]
+          ],
+          [
+            "*",
+            [
+              "*",
+              "lv1",
+              "lv0"
+            ],
+            [
+              "S",
+              "lv2"
+            ]
+          ]
+        ],
+        [],
+        [
+          [
+            "lv0",
+            "term"
+          ],
+          [
+            "lv1",
+            "term"
+          ],
+          [
+            "lv2",
+            "term"
+          ]
+        ],
+        []
+      ],
+      "id": "ed84e05df8e44eabae93ece26eb8e121",
+      "kept": false,
+      "needed": 20,
+      "withdrawal": {
+        "audit": false,
+        "cited": true,
+        "g": 5,
+        "hidden": "closed.50bec1fd6d9ea8bd646094772c59d223",
+        "lag": 1,
+        "original": 231,
+        "steps": [],
+        "target": "ed84e05df8e44eabae93ece26eb8e121",
+        "trials": [
+          "failed_1",
+          "failed_1",
+          "failed_1"
+        ]
+      },
+      "ancestry": {
+        "closed.482c6ec60d054e27f598ab5ed4d9a715": [],
+        "closed.1b9610251a0201e49f6ba8f4085f2d67": [],
+        "closed.497c85c2a0aa248d61ed2a3a7a8b954b": [],
+        "closed.b803290f9bfc9d1fe50999b466fbbf6b": [
+          "closed.1b9610251a0201e49f6ba8f4085f2d67"
+        ],
+        "closed.79c4fc71bb8aad8ff8ed148367f88556": [
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.1b9610251a0201e49f6ba8f4085f2d67",
+          "closed.1b9610251a0201e49f6ba8f4085f2d67"
+        ],
+        "closed.4d1fb739088e8a7431776b26d6c340c4": [
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.1b9610251a0201e49f6ba8f4085f2d67"
+        ],
+        "closed.1b200cae98b8085c6f0054be8e079b47": [
+          "closed.b803290f9bfc9d1fe50999b466fbbf6b",
+          "closed.1b9610251a0201e49f6ba8f4085f2d67"
+        ],
+        "closed.fe77a74927e03c59ec1540d14500830d": [
+          "closed.4d1fb739088e8a7431776b26d6c340c4",
+          "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+          "closed.4d1fb739088e8a7431776b26d6c340c4",
+          "closed.79c4fc71bb8aad8ff8ed148367f88556",
+          "closed.1b200cae98b8085c6f0054be8e079b47",
+          "closed.b803290f9bfc9d1fe50999b466fbbf6b"
+        ],
+        "closed.50bec1fd6d9ea8bd646094772c59d223": [
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.1b9610251a0201e49f6ba8f4085f2d67",
+          "closed.1b200cae98b8085c6f0054be8e079b47",
+          "closed.b803290f9bfc9d1fe50999b466fbbf6b"
+        ],
+        "closed.d162a738c38daf724a0c1ed80d2b7bcb": [
+          "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.4d1fb739088e8a7431776b26d6c340c4",
+          "closed.1b200cae98b8085c6f0054be8e079b47",
+          "closed.4d1fb739088e8a7431776b26d6c340c4"
+        ],
+        "usage.ed84e05df8e44eabae93ece26eb8e121": [
+          "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+          "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+          "closed.1b200cae98b8085c6f0054be8e079b47",
+          "closed.fe77a74927e03c59ec1540d14500830d",
+          "closed.d162a738c38daf724a0c1ed80d2b7bcb",
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.50bec1fd6d9ea8bd646094772c59d223"
+        ]
+      },
+      "source": "46e58ec5c3c6763990c52c8fbf27fc2b808ea9c13b577b40433e11d626e06262",
+      "credit": "068e45dc604a5d869833844ee240783d49e361072e9d0063be65c43f9dbff578",
+      "file": "value-3700800-50bec1fd.mm.gz",
+      "compressed": "1381a1bf6eecf0800857dc1e81c10af784b8b4e6edfc79ff09731184bc8601e2",
+      "certificate": {
+        "file": "closure.mm",
+        "sha256": "cdba9d99eb4212dc171797632c79b43c4f6ea39ccbb2754941efe5a8abd633a8",
+        "proofs": 652,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "3a3b324d129839b33a74e388f1df3243f5120b60782ac09706ad9209e082b5af"
+      }
+    },
+    {
+      "arm": "value",
+      "seed": 3700800,
+      "rule": "closed.d162a738c38daf724a0c1ed80d2b7bcb",
+      "born": 4,
+      "used": 5,
+      "statement": [
+        [
+          "=",
+          [
+            "*",
+            [
+              "+",
+              "lv0",
+              "lv1"
+            ],
+            "lv2"
+          ],
+          [
+            "*",
+            "lv2",
+            [
+              "+",
+              [
+                "+",
+                "0",
+                "lv1"
+              ],
+              "lv0"
+            ]
+          ]
+        ],
+        [],
+        [
+          [
+            "lv0",
+            "term"
+          ],
+          [
+            "lv1",
+            "term"
+          ],
+          [
+            "lv2",
+            "term"
+          ]
+        ],
+        []
+      ],
+      "target": [
+        [
+          "=",
+          [
+            "*",
+            [
+              "*",
+              "lv0",
+              "lv0"
+            ],
+            "lv1"
+          ],
+          [
+            "*",
+            [
+              "*",
+              "lv0",
+              "lv1"
+            ],
+            "lv0"
+          ]
+        ],
+        [],
+        [
+          [
+            "lv0",
+            "term"
+          ],
+          [
+            "lv1",
+            "term"
+          ]
+        ],
+        []
+      ],
+      "id": "a9b2a03282dc33270bfca22a905be213",
+      "kept": true,
+      "needed": 4,
+      "withdrawal": {
+        "audit": false,
+        "cited": true,
+        "g": 5,
+        "hidden": "closed.d162a738c38daf724a0c1ed80d2b7bcb",
+        "lag": 1,
+        "original": 284,
+        "steps": [],
+        "target": "a9b2a03282dc33270bfca22a905be213",
+        "trials": [
+          "failed_1",
+          "failed_1"
+        ]
+      },
+      "ancestry": {
+        "closed.482c6ec60d054e27f598ab5ed4d9a715": [],
+        "closed.1b9610251a0201e49f6ba8f4085f2d67": [],
+        "closed.497c85c2a0aa248d61ed2a3a7a8b954b": [],
+        "closed.b803290f9bfc9d1fe50999b466fbbf6b": [
+          "closed.1b9610251a0201e49f6ba8f4085f2d67"
+        ],
+        "closed.4d1fb739088e8a7431776b26d6c340c4": [
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.1b9610251a0201e49f6ba8f4085f2d67"
+        ],
+        "closed.1b200cae98b8085c6f0054be8e079b47": [
+          "closed.b803290f9bfc9d1fe50999b466fbbf6b",
+          "closed.1b9610251a0201e49f6ba8f4085f2d67"
+        ],
+        "closed.50bec1fd6d9ea8bd646094772c59d223": [
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.1b9610251a0201e49f6ba8f4085f2d67",
+          "closed.1b200cae98b8085c6f0054be8e079b47",
+          "closed.b803290f9bfc9d1fe50999b466fbbf6b"
+        ],
+        "closed.d162a738c38daf724a0c1ed80d2b7bcb": [
+          "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "closed.4d1fb739088e8a7431776b26d6c340c4",
+          "closed.1b200cae98b8085c6f0054be8e079b47",
+          "closed.4d1fb739088e8a7431776b26d6c340c4"
+        ],
+        "usage.a9b2a03282dc33270bfca22a905be213": [
+          "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+          "closed.50bec1fd6d9ea8bd646094772c59d223",
+          "closed.4d1fb739088e8a7431776b26d6c340c4",
+          "closed.d162a738c38daf724a0c1ed80d2b7bcb",
+          "closed.482c6ec60d054e27f598ab5ed4d9a715"
+        ]
+      },
+      "source": "46e58ec5c3c6763990c52c8fbf27fc2b808ea9c13b577b40433e11d626e06262",
+      "credit": "068e45dc604a5d869833844ee240783d49e361072e9d0063be65c43f9dbff578",
+      "file": "value-3700800-d162a738.mm.gz",
+      "compressed": "655519fcc4b66328832c08bf6fa6b5779419cb5e1753d1d1633f87b7e57ed53a",
+      "certificate": {
+        "file": "closure.mm",
+        "sha256": "c064ef6fff6cb26f46ceeae62ad8778a5844ad57a073a4567dc27a1898b85908",
+        "proofs": 650,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "3a79befe57d9b1ec8a724af31169c468fb5c4778e94d2b2877672bef6efc1eef"
+      }
+    }
+  ]
+}

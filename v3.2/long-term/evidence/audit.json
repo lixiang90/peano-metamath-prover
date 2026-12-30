@@ -1,0 +1,5863 @@
+{
+  "groups": {
+    "all": {
+      "worlds": 55,
+      "unique": 377,
+      "local": {
+        "attempted": 18387,
+        "repeated": 4975,
+        "structural": 5369,
+        "admitted": 1330,
+        "censored": 345,
+        "mature": 985,
+        "audits": 55,
+        "any_cited": 602,
+        "late_cited": 115,
+        "any_needed": 333,
+        "late_needed": 59,
+        "any_structural": 512,
+        "late_structural": 121,
+        "any_kept": 356,
+        "late_kept": 106,
+        "any_needed_kept": 192,
+        "late_needed_kept": 54,
+        "total_opportunities": 78303,
+        "total_cited": 3850,
+        "total_structural": 2612,
+        "total_kept": 809,
+        "total_steps": 4796,
+        "total_needed": 1716,
+        "total_needed_structural": 1269,
+        "total_needed_kept": 391,
+        "total_replaceable": 2134,
+        "total_saved": 64449,
+        "total_audited": 4244,
+        "total_gain": 145,
+        "total_loss": 7
+      },
+      "peer": {
+        "opportunities": 38028,
+        "replaceable": 1382,
+        "cited": 2132,
+        "needed": 750,
+        "any_needed": 277,
+        "any_cited": 559,
+        "observed": 985
+      },
+      "sample": {
+        "asked": 5315,
+        "direct": 176
+      },
+      "cross": {
+        "local_other": 230,
+        "none_other": 47,
+        "none_none": 605,
+        "local_none": 103
+      }
+    },
+    "fit": {
+      "worlds": 45,
+      "unique": 321,
+      "local": {
+        "attempted": 14907,
+        "repeated": 4162,
+        "structural": 4320,
+        "admitted": 1066,
+        "censored": 275,
+        "mature": 791,
+        "audits": 45,
+        "any_cited": 478,
+        "late_cited": 95,
+        "any_needed": 262,
+        "late_needed": 47,
+        "any_structural": 404,
+        "late_structural": 96,
+        "any_kept": 275,
+        "late_kept": 84,
+        "any_needed_kept": 147,
+        "late_needed_kept": 43,
+        "total_opportunities": 61539,
+        "total_cited": 2991,
+        "total_structural": 2020,
+        "total_kept": 639,
+        "total_steps": 3737,
+        "total_needed": 1396,
+        "total_needed_structural": 1010,
+        "total_needed_kept": 311,
+        "total_replaceable": 1595,
+        "total_saved": 49367,
+        "total_audited": 3423,
+        "total_gain": 113,
+        "total_loss": 6
+      },
+      "peer": {
+        "opportunities": 30607,
+        "replaceable": 1139,
+        "cited": 1750,
+        "needed": 611,
+        "any_needed": 223,
+        "any_cited": 451,
+        "observed": 791
+      },
+      "sample": {
+        "asked": 4340,
+        "direct": 139
+      },
+      "cross": {
+        "local_other": 185,
+        "none_other": 38,
+        "none_none": 491,
+        "local_none": 77
+      }
+    },
+    "held": {
+      "worlds": 10,
+      "unique": 147,
+      "local": {
+        "attempted": 3480,
+        "repeated": 813,
+        "structural": 1049,
+        "admitted": 264,
+        "censored": 70,
+        "mature": 194,
+        "audits": 10,
+        "any_cited": 124,
+        "late_cited": 20,
+        "any_needed": 71,
+        "late_needed": 12,
+        "any_structural": 108,
+        "late_structural": 25,
+        "any_kept": 81,
+        "late_kept": 22,
+        "any_needed_kept": 45,
+        "late_needed_kept": 11,
+        "total_opportunities": 16764,
+        "total_cited": 859,
+        "total_structural": 592,
+        "total_kept": 170,
+        "total_steps": 1059,
+        "total_replaceable": 539,
+        "total_saved": 15082,
+        "total_needed": 320,
+        "total_needed_structural": 259,
+        "total_needed_kept": 80,
+        "total_audited": 821,
+        "total_gain": 32,
+        "total_loss": 1
+      },
+      "peer": {
+        "opportunities": 7421,
+        "replaceable": 243,
+        "cited": 382,
+        "any_needed": 54,
+        "any_cited": 108,
+        "observed": 194,
+        "needed": 139
+      },
+      "sample": {
+        "asked": 975,
+        "direct": 37
+      },
+      "cross": {
+        "local_none": 26,
+        "local_other": 45,
+        "none_none": 114,
+        "none_other": 9
+      }
+    }
+  },
+  "worlds": {
+    "base0": {
+      "seed": 3500000,
+      "local": {
+        "attempted": 240,
+        "repeated": 64,
+        "structural": 70,
+        "admitted": 10,
+        "censored": 3,
+        "mature": 7,
+        "audits": 1,
+        "any_cited": 5,
+        "late_cited": 3,
+        "any_needed": 5,
+        "late_needed": 3,
+        "any_structural": 4,
+        "late_structural": 3,
+        "any_kept": 2,
+        "late_kept": 1,
+        "any_needed_kept": 2,
+        "late_needed_kept": 1,
+        "total_opportunities": 454,
+        "total_cited": 31,
+        "total_structural": 23,
+        "total_kept": 2,
+        "total_steps": 48,
+        "total_needed": 27,
+        "total_needed_structural": 21,
+        "total_needed_kept": 2,
+        "total_replaceable": 4,
+        "total_saved": 200,
+        "total_audited": 58,
+        "total_gain": 1,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 254,
+        "replaceable": 24,
+        "cited": 38,
+        "needed": 14,
+        "any_needed": 5,
+        "any_cited": 7,
+        "observed": 7
+      },
+      "sample": {
+        "asked": 80,
+        "direct": 8
+      },
+      "cross": {
+        "local_other": 4,
+        "none_other": 1,
+        "none_none": 1,
+        "local_none": 1
+      },
+      "held": false,
+      "mature": [
+        "closed.1b9610251a0201e49f6ba8f4085f2d67",
+        "closed.3b4edca3cd1d1a5447c04cca8398e7f2",
+        "closed.482c6ec60d054e27f598ab5ed4d9a715",
+        "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+        "closed.4d1fb739088e8a7431776b26d6c340c4",
+        "closed.f3c2745cd1502a455e43bbd3311b021f",
+        "closed.f5a14910f90f74efc8b9ec5c824e20df"
+      ],
+      "examples": [
+        {
+          "world": "base0",
+          "seed": 3500000,
+          "rule": "closed.482c6ec60d054e27f598ab5ed4d9a715",
+          "statement": [
+            [
+              "=",
+              "lv0",
+              [
+                "+",
+                "0",
+                "lv0"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 1,
+          "late": 10
+        },
+        {
+          "world": "base0",
+          "seed": 3500000,
+          "rule": "closed.4d1fb739088e8a7431776b26d6c340c4",
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                "lv0",
+                "lv1"
+              ],
+              [
+                "+",
+                "lv1",
+                "lv0"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 3,
+          "late": 2
+        },
+        {
+          "world": "base0",
+          "seed": 3500000,
+          "rule": "closed.f5a14910f90f74efc8b9ec5c824e20df",
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                [
+                  "+",
+                  "lv0",
+                  "lv1"
+                ],
+                "lv2"
+              ],
+              [
+                "+",
+                "lv1",
+                [
+                  "+",
+                  "lv0",
+                  "lv2"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ],
+              [
+                "lv2",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 3,
+          "late": 1
+        }
+      ],
+      "events": "5c30bfcccb5496b13e72470295f79d2eb0487e12d6483f28f500381ce22e6a8b",
+      "without": "a8181cc6c643567ace1bb6fb036f3f885a43396718b09ca9ab8aa2f07240a0cf",
+      "external": "2515a0ee30bb8eab3e2403c11bf57444344aa6a5ea7240e6fe38a506d06f8b5d"
+    },
+    "base1": {
+      "seed": 3500100,
+      "local": {
+        "attempted": 240,
+        "repeated": 78,
+        "structural": 116,
+        "admitted": 20,
+        "censored": 8,
+        "mature": 12,
+        "audits": 1,
+        "any_cited": 8,
+        "late_cited": 3,
+        "any_needed": 5,
+        "late_needed": 1,
+        "any_structural": 8,
+        "late_structural": 3,
+        "any_kept": 3,
+        "late_kept": 1,
+        "any_needed_kept": 2,
+        "late_needed_kept": 1,
+        "total_opportunities": 688,
+        "total_cited": 37,
+        "total_structural": 36,
+        "total_kept": 7,
+        "total_steps": 49,
+        "total_replaceable": 12,
+        "total_saved": 757,
+        "total_needed": 25,
+        "total_needed_structural": 25,
+        "total_needed_kept": 4,
+        "total_audited": 58,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 480,
+        "replaceable": 6,
+        "cited": 25,
+        "needed": 19,
+        "any_needed": 3,
+        "any_cited": 3,
+        "observed": 12
+      },
+      "sample": {
+        "asked": 80
+      },
+      "cross": {
+        "local_other": 2,
+        "none_other": 1,
+        "none_none": 6,
+        "local_none": 3
+      },
+      "held": false,
+      "mature": [
+        "closed.00fd1c721921d0041a66bca53d4caa39",
+        "closed.031adaa37eaf125d7da8aa0b4bbc6f1a",
+        "closed.0a69b1fd36c2e2bd61f859915bd1a1bc",
+        "closed.1094a734ea664904c63c2fc4068d787f",
+        "closed.1401c6b79583f6f7208eef5754de59ec",
+        "closed.32fc60f84ad15e87ba06717e5068b26a",
+        "closed.482c6ec60d054e27f598ab5ed4d9a715",
+        "closed.d5151296fdd5f1bcfc1c2f82dfa0751d",
+        "closed.da66487b60ebf2cf8f3ce9818297c385",
+        "closed.e87bc5fccef673dee4825103207aeb44",
+        "closed.f3c2745cd1502a455e43bbd3311b021f",
+        "closed.fcab3ddcdd45318ac027f5fd93c49380"
+      ],
+      "examples": [
+        {
+          "world": "base1",
+          "seed": 3500100,
+          "rule": "closed.e87bc5fccef673dee4825103207aeb44",
+          "statement": [
+            [
+              "=",
+              "lv0",
+              [
+                "+",
+                "lv0",
+                [
+                  "*",
+                  "0",
+                  [
+                    "*",
+                    "0",
+                    "lv1"
+                  ]
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 3,
+          "late": 1
+        }
+      ],
+      "events": "6eceffe6f9ef6d6ddd7329ecc01ef55bb61772198a2a36fe336950ace8f0214c",
+      "without": "8f3c029bd0b45c5dcde6fd78c47a2d76a5188c2812f3502fa6e977e263f3c300",
+      "external": "78876d192cf7dfd17ecfb4ef34d5e4c81888d874e37d267f1bea9086de93e965"
+    },
+    "base10": {
+      "seed": 3501000,
+      "local": {
+        "attempted": 432,
+        "repeated": 207,
+        "structural": 204,
+        "admitted": 12,
+        "censored": 4,
+        "mature": 8,
+        "audits": 1,
+        "any_cited": 5,
+        "late_cited": 2,
+        "any_needed": 4,
+        "late_needed": 2,
+        "any_structural": 5,
+        "late_structural": 2,
+        "any_kept": 3,
+        "late_kept": 2,
+        "any_needed_kept": 2,
+        "late_needed_kept": 2,
+        "total_opportunities": 456,
+        "total_cited": 23,
+        "total_structural": 23,
+        "total_kept": 3,
+        "total_steps": 24,
+        "total_audited": 67,
+        "total_gain": 8,
+        "total_loss": 0,
+        "total_replaceable": 8,
+        "total_saved": 467,
+        "total_needed": 15,
+        "total_needed_structural": 15,
+        "total_needed_kept": 2
+      },
+      "peer": {
+        "opportunities": 320,
+        "needed": 3,
+        "cited": 3,
+        "any_needed": 2,
+        "any_cited": 2,
+        "observed": 8
+      },
+      "sample": {
+        "asked": 100
+      },
+      "cross": {
+        "local_other": 2,
+        "none_none": 4,
+        "local_none": 2
+      },
+      "held": false,
+      "mature": [
+        "closed.0055cd6bab9c99e03290b95fd0b080df",
+        "closed.031adaa37eaf125d7da8aa0b4bbc6f1a",
+        "closed.10e3f82dd5fa32af21803730fda2afa1",
+        "closed.32fc60f84ad15e87ba06717e5068b26a",
+        "closed.6a24e0f84b49364f92fa06bdb56b5eee",
+        "closed.778f43e0d4241429515570c8501e3dba",
+        "closed.bbd86ea62458899cced9ed4442103b2f",
+        "closed.cb36ed213fa6659d934ae986ee7877ae"
+      ],
+      "examples": [
+        {
+          "world": "base10",
+          "seed": 3501000,
+          "rule": "closed.32fc60f84ad15e87ba06717e5068b26a",
+          "statement": [
+            [
+              "=",
+              [
+                "S",
+                "lv0"
+              ],
+              [
+                "+",
+                [
+                  "S",
+                  "lv0"
+                ],
+                [
+                  "*",
+                  "0",
+                  "lv1"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 3,
+          "late": 1
+        },
+        {
+          "world": "base10",
+          "seed": 3501000,
+          "rule": "closed.778f43e0d4241429515570c8501e3dba",
+          "statement": [
+            [
+              "=",
+              [
+                "S",
+                [
+                  "+",
+                  [
+                    "S",
+                    "0"
+                  ],
+                  "lv0"
+                ]
+              ],
+              [
+                "S",
+                [
+                  "S",
+                  "lv0"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 3,
+          "late": 2
+        }
+      ],
+      "events": "f8bfc3ae3b7858921c035218212a956d43400bf634498430aa1cb7c0108c5365",
+      "without": "de8c0f668a8c9a10a5a4234edb6463090270d354b42ff9d002bffcaee3dc9a95",
+      "external": "4d09a2ba86bf31e67fd5c7e5472abb77fd068dba247a551e4591ceec065514c7"
+    },
+    "base11": {
+      "seed": 3501100,
+      "local": {
+        "attempted": 432,
+        "repeated": 150,
+        "structural": 118,
+        "admitted": 32,
+        "censored": 7,
+        "mature": 25,
+        "audits": 1,
+        "any_cited": 10,
+        "late_cited": 4,
+        "any_needed": 3,
+        "late_needed": 0,
+        "any_structural": 9,
+        "late_structural": 5,
+        "any_kept": 6,
+        "late_kept": 3,
+        "any_needed_kept": 2,
+        "late_needed_kept": 1,
+        "total_opportunities": 2155,
+        "total_cited": 51,
+        "total_structural": 39,
+        "total_kept": 16,
+        "total_steps": 56,
+        "total_replaceable": 33,
+        "total_saved": 923,
+        "total_audited": 95,
+        "total_gain": 5,
+        "total_loss": 1,
+        "total_needed": 18,
+        "total_needed_structural": 10,
+        "total_needed_kept": 5
+      },
+      "peer": {
+        "opportunities": 967,
+        "needed": 11,
+        "cited": 32,
+        "any_needed": 4,
+        "any_cited": 11,
+        "observed": 25,
+        "replaceable": 21
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 3
+      },
+      "cross": {
+        "local_other": 3,
+        "none_none": 21,
+        "none_other": 1
+      },
+      "held": false,
+      "mature": [
+        "closed.00680093e5ead105ccec7fd14d0e129c",
+        "closed.0c74640ec2f3a73fc76830e99a538719",
+        "closed.1879003f75e47fe2f19a911513a94e98",
+        "closed.1b9610251a0201e49f6ba8f4085f2d67",
+        "closed.1db3cda9694f4ebc92e8f54c0c0b3a82",
+        "closed.22eee98a7bfce89729c23fbb82e5eb94",
+        "closed.329999cb3c94089315a744364a86ff48",
+        "closed.3673504d808cd1fd600fea7c9b7beda7",
+        "closed.45e792ef126e860ab180c935618298aa",
+        "closed.48cdbc1dd700e3d97eb457c3c86d1e35",
+        "closed.53348d51fe9eb3c72a481b76cce61a53",
+        "closed.8098ba43c5a4e00b57b369e0dd6d32f3",
+        "closed.8add2315beedb363e5d4a96736db12ff",
+        "closed.a2bcaf66f32e098d7a899ee088730af1",
+        "closed.a3670143b8fb4f733ebab00224f62ef8",
+        "closed.aaef3177e7bc5595b890873e3733151b",
+        "closed.ac19231c36188e0c2fa1f1a4a87fcf64",
+        "closed.ae872c2830486f81ded256e3da995847",
+        "closed.b8450d54db1b7829f9611218408088f2",
+        "closed.c5f0e9132921e101721d2fb7b581b1e6",
+        "closed.d5062cbf51ca4f97c443535cc435f476",
+        "closed.d914dccffd13669f4c3142cb8b4869f7",
+        "closed.dd0b67311c51fb18f6f79075fbbf8069",
+        "closed.eefdb4cc7c13880a87f12bcabc8e976e",
+        "closed.fcab3ddcdd45318ac027f5fd93c49380"
+      ],
+      "examples": [],
+      "events": "a09721f003793d4abee2b9d37fa269b3a25c1d27423466b07c9affd06ad869a8",
+      "without": "04f5f3e79035b8324fc627bdb251b44c826c59a42c8fb53e1e20b099fceac165",
+      "external": "4f4639f78c8c27a7ddffdc25127230961686d1692d7d65703cd0de8a5aff67c1"
+    },
+    "base12": {
+      "seed": 3501200,
+      "local": {
+        "attempted": 396,
+        "repeated": 123,
+        "structural": 94,
+        "admitted": 36,
+        "censored": 10,
+        "mature": 26,
+        "audits": 1,
+        "any_cited": 15,
+        "late_cited": 2,
+        "any_needed": 7,
+        "late_needed": 0,
+        "any_structural": 10,
+        "late_structural": 1,
+        "any_kept": 9,
+        "late_kept": 0,
+        "any_needed_kept": 4,
+        "late_needed_kept": 0,
+        "total_opportunities": 2140,
+        "total_cited": 84,
+        "total_structural": 57,
+        "total_kept": 28,
+        "total_steps": 93,
+        "total_replaceable": 44,
+        "total_saved": 1156,
+        "total_needed": 40,
+        "total_needed_structural": 27,
+        "total_needed_kept": 11,
+        "total_audited": 100,
+        "total_gain": 14,
+        "total_loss": 1
+      },
+      "peer": {
+        "opportunities": 977,
+        "replaceable": 40,
+        "cited": 60,
+        "needed": 20,
+        "any_needed": 5,
+        "any_cited": 14,
+        "observed": 26
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 6
+      },
+      "cross": {
+        "local_other": 5,
+        "none_none": 19,
+        "local_none": 2
+      },
+      "held": false,
+      "mature": [
+        "closed.0f380645e970aaeec0aaf71b23249871",
+        "closed.10e3f82dd5fa32af21803730fda2afa1",
+        "closed.22eee98a7bfce89729c23fbb82e5eb94",
+        "closed.302a1b207b3746021d2858bfb5336015",
+        "closed.343be6549cbeb9524984ebac319cff32",
+        "closed.3bf97c81e05e6b7d72af1e0454594267",
+        "closed.3fd77b024948d0673513911e901de48c",
+        "closed.44f707bf49cfe608423a1b107342fc2b",
+        "closed.482c6ec60d054e27f598ab5ed4d9a715",
+        "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+        "closed.4f18c89549f42778ecf711f37c53cd41",
+        "closed.5b0b843182ff15c4af59ec1bc48f90c7",
+        "closed.5e8fded9995a8c10247638f10f28ac20",
+        "closed.a74f4d47e5870b113df3ddcbd30adb55",
+        "closed.c49ac50c8d9b015b594e588195efeed8",
+        "closed.c694feb3fc8bf0c8e13fa2bc4af9b698",
+        "closed.d1ffff550fabac5e76e8493dc58a14b9",
+        "closed.d7e0fa7611f0c12bed32526f5b926a83",
+        "closed.dd0b67311c51fb18f6f79075fbbf8069",
+        "closed.df7ff80b6651b4e6c5a9ad3c71af664c",
+        "closed.e100699686188693f9a898b22b160aab",
+        "closed.e983798192ea22fd52a152e23c65aa7c",
+        "closed.eac4a1ccb5ff5674b2a9bf1aaeca50e7",
+        "closed.f347903871034412e24b8ca5bcec5902",
+        "closed.f425ea53f4d4ec4fca47ff2d15063a6d",
+        "closed.fcab3ddcdd45318ac027f5fd93c49380"
+      ],
+      "examples": [],
+      "events": "4d7640b9f706ce2d36261fa92c4750eeca2cf525871c1bdeb3be9797d8452d0f",
+      "without": "4d6ff142d7bda3d62dd85b13a5b41b632533914b3a5213ad9120ee79640ebb6b",
+      "external": "876e9f4d0ee0ea8e75a72d99c442329ef2a346f0b6a18e3dbd6f1a3d29055ad8"
+    },
+    "base13": {
+      "seed": 3501300,
+      "local": {
+        "attempted": 360,
+        "repeated": 107,
+        "structural": 80,
+        "admitted": 35,
+        "censored": 8,
+        "mature": 27,
+        "audits": 1,
+        "any_cited": 14,
+        "late_cited": 0,
+        "any_needed": 7,
+        "late_needed": 0,
+        "any_structural": 13,
+        "late_structural": 2,
+        "any_kept": 10,
+        "late_kept": 4,
+        "any_needed_kept": 4,
+        "late_needed_kept": 2,
+        "total_opportunities": 2209,
+        "total_cited": 111,
+        "total_structural": 41,
+        "total_kept": 16,
+        "total_steps": 120,
+        "total_replaceable": 69,
+        "total_saved": 1163,
+        "total_needed": 42,
+        "total_needed_structural": 16,
+        "total_needed_kept": 5,
+        "total_audited": 87,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 1011,
+        "any_needed": 4,
+        "any_cited": 17,
+        "observed": 27,
+        "replaceable": 62,
+        "cited": 66,
+        "needed": 4
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 6
+      },
+      "cross": {
+        "local_none": 3,
+        "local_other": 4,
+        "none_none": 20
+      },
+      "held": false,
+      "mature": [
+        "closed.0b3a8a5774342c737563a2fcab907f43",
+        "closed.1b9610251a0201e49f6ba8f4085f2d67",
+        "closed.277d79129912382ed10d5cb3ae6f1d31",
+        "closed.2f1da2fa62e8d6cc8550c46e17fe050d",
+        "closed.31846d0dce7948c2540ff713ac5d6dbf",
+        "closed.393a322e58b25b8bae8b79d394bcc298",
+        "closed.3b4edca3cd1d1a5447c04cca8398e7f2",
+        "closed.3fd77b024948d0673513911e901de48c",
+        "closed.44b16b61f86cc563802531f63dcd1aed",
+        "closed.45e792ef126e860ab180c935618298aa",
+        "closed.46262c6e88c8e4ee8b310d63b8fe50b7",
+        "closed.4c52e3658c42df86761941c0cd54e23b",
+        "closed.4d1fb739088e8a7431776b26d6c340c4",
+        "closed.67717318e33520bbedbeb2489c942d81",
+        "closed.6986d36ab210e2df7f19c8df6c30a896",
+        "closed.6ebcb0b94c6cab7260b962137b9702c2",
+        "closed.a1787d5c40a927599da31ec5e8af311f",
+        "closed.a3670143b8fb4f733ebab00224f62ef8",
+        "closed.ac167606c12c9ca3d387de0cae0a3921",
+        "closed.ae872c2830486f81ded256e3da995847",
+        "closed.ba7a027659c86250d7ca86846f5d7b69",
+        "closed.c9acc841a9baa10a696fd64aa4dbb28a",
+        "closed.d26fe0f94314350d8ada97cf567de9c1",
+        "closed.ea8f7f0050b9b5c0465d93ae107b47d7",
+        "closed.f0f78a2b3f4ef4b4c078bdf4f29932d1",
+        "closed.f425ea53f4d4ec4fca47ff2d15063a6d",
+        "closed.f60dd38e7addcbdcd3fc3412a8eda617"
+      ],
+      "examples": [],
+      "events": "9395188e264c67118cef4d032c54b4ec5b2ca2cf887de8b43196a0abda68b0e4",
+      "without": "67992d1c4001b9876db0363f7ce2e72953b1997765e25a2a3901fb2eb02eae50",
+      "external": "c9d59e5846bf6ef69886b041618255197d8bad40f97a40f881c4eded199cf8a0"
+    },
+    "base14": {
+      "seed": 3501400,
+      "local": {
+        "attempted": 504,
+        "repeated": 169,
+        "structural": 161,
+        "admitted": 27,
+        "censored": 8,
+        "mature": 19,
+        "audits": 1,
+        "any_cited": 12,
+        "late_cited": 2,
+        "any_needed": 7,
+        "late_needed": 0,
+        "any_structural": 11,
+        "late_structural": 2,
+        "any_kept": 9,
+        "late_kept": 2,
+        "any_needed_kept": 5,
+        "late_needed_kept": 2,
+        "total_opportunities": 1829,
+        "total_cited": 105,
+        "total_structural": 67,
+        "total_kept": 18,
+        "total_steps": 119,
+        "total_replaceable": 71,
+        "total_saved": 2761,
+        "total_needed": 34,
+        "total_needed_structural": 29,
+        "total_needed_kept": 5,
+        "total_audited": 79,
+        "total_gain": 3,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 749,
+        "replaceable": 14,
+        "cited": 17,
+        "any_needed": 2,
+        "any_cited": 8,
+        "observed": 19,
+        "needed": 3
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 1
+      },
+      "cross": {
+        "local_none": 5,
+        "local_other": 2,
+        "none_none": 12
+      },
+      "held": true,
+      "mature": [
+        "closed.05bd69da23a45a48d05fd466e8cb5ef0",
+        "closed.15008cb145e78363fe4a28871a3376f5",
+        "closed.2a7946c17dcfb14e3a8eeadc5ee9ba51",
+        "closed.45a422de3335cc581f35c6c6e846fb21",
+        "closed.5e8fded9995a8c10247638f10f28ac20",
+        "closed.81e6b841821920cf52a1c323d40f2a50",
+        "closed.83a20abd737e62e1eb34e39b11d243d0",
+        "closed.9eb3f5bd3df7007ef1d3981ee18f6c8a",
+        "closed.a0858681d9805cedf419593bf3bc5781",
+        "closed.a2bcaf66f32e098d7a899ee088730af1",
+        "closed.ae872c2830486f81ded256e3da995847",
+        "closed.bf9f480abc1b30599dd2baa77fe6bef9",
+        "closed.ca62cc207c671866ceb842aa1e014596",
+        "closed.cc533d63bab26b4d37b47e0edef91489",
+        "closed.e100699686188693f9a898b22b160aab",
+        "closed.e835319f63e59bee82dfa8f36bc25c3a",
+        "closed.f74d8816d2703239b60aee7079e68999",
+        "closed.f822dff63acfbe77a45c8d3557aa4377",
+        "closed.fcab3ddcdd45318ac027f5fd93c49380"
+      ],
+      "examples": [],
+      "events": "ac88acce0c0d007f84364502db6f5ab6650cec668d73e5927bed1684c09c6a56",
+      "without": "00f8ea3ced27325a8800fa4a7d64db2174158acd1b8dbf5b49b4ae23408ec804",
+      "external": "8e711cdd1988cbb8b86de8e872fffcd9caa4104a3e13a3cf6da32e9e833241f7"
+    },
+    "base2": {
+      "seed": 3500200,
+      "local": {
+        "attempted": 240,
+        "repeated": 62,
+        "structural": 61,
+        "admitted": 32,
+        "censored": 11,
+        "mature": 21,
+        "audits": 1,
+        "any_cited": 7,
+        "late_cited": 2,
+        "any_needed": 1,
+        "late_needed": 0,
+        "any_structural": 5,
+        "late_structural": 2,
+        "any_kept": 4,
+        "late_kept": 2,
+        "any_needed_kept": 0,
+        "late_needed_kept": 0,
+        "total_opportunities": 1396,
+        "total_cited": 36,
+        "total_structural": 22,
+        "total_kept": 15,
+        "total_steps": 42,
+        "total_replaceable": 29,
+        "total_saved": 225,
+        "total_needed": 7,
+        "total_needed_structural": 0,
+        "total_needed_kept": 0,
+        "total_audited": 67,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 795,
+        "replaceable": 19,
+        "cited": 24,
+        "any_needed": 2,
+        "any_cited": 8,
+        "observed": 21,
+        "needed": 5
+      },
+      "sample": {
+        "asked": 80,
+        "direct": 4
+      },
+      "cross": {
+        "none_none": 19,
+        "none_other": 1,
+        "local_other": 1
+      },
+      "held": false,
+      "mature": [
+        "closed.1579852870837a06a2da2413030fd41f",
+        "closed.1b9610251a0201e49f6ba8f4085f2d67",
+        "closed.32fc60f84ad15e87ba06717e5068b26a",
+        "closed.343be6549cbeb9524984ebac319cff32",
+        "closed.393a322e58b25b8bae8b79d394bcc298",
+        "closed.3b4edca3cd1d1a5447c04cca8398e7f2",
+        "closed.3db2418097169d580ebd9aa078ab3b59",
+        "closed.482c6ec60d054e27f598ab5ed4d9a715",
+        "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+        "closed.5b501a4f83eccad59b0b6c97d5fa4d95",
+        "closed.7fdcca18c715244fe825763d66f562a9",
+        "closed.9043f8f7959cf4d6c6014d13a510424b",
+        "closed.930102d89c91578713aa7c3f727b5697",
+        "closed.a3670143b8fb4f733ebab00224f62ef8",
+        "closed.ac167606c12c9ca3d387de0cae0a3921",
+        "closed.ae872c2830486f81ded256e3da995847",
+        "closed.b8450d54db1b7829f9611218408088f2",
+        "closed.d5151296fdd5f1bcfc1c2f82dfa0751d",
+        "closed.d914dccffd13669f4c3142cb8b4869f7",
+        "closed.f5a5bb347c9c082f206705a255bf8d45",
+        "closed.fcab3ddcdd45318ac027f5fd93c49380"
+      ],
+      "examples": [],
+      "events": "e3d6df740a02d0ba2089e925204a19c91382c491690a7e8b82fc5bd883e4b6ca",
+      "without": "08d6313291663bd9ee225ea2d7d27fd1c81b67ee164e1a66412ea2e59876f66e",
+      "external": "278dc7db874aff33c1aefc6515eef6a0ac7d9899c41165e6b4be680144518f45"
+    },
+    "base3": {
+      "seed": 3500300,
+      "local": {
+        "attempted": 240,
+        "repeated": 73,
+        "structural": 41,
+        "admitted": 8,
+        "censored": 2,
+        "mature": 6,
+        "audits": 1,
+        "any_cited": 3,
+        "late_cited": 0,
+        "any_needed": 3,
+        "late_needed": 1,
+        "any_structural": 2,
+        "late_structural": 1,
+        "any_kept": 1,
+        "late_kept": 1,
+        "any_needed_kept": 0,
+        "late_needed_kept": 0,
+        "total_opportunities": 386,
+        "total_cited": 11,
+        "total_structural": 5,
+        "total_kept": 1,
+        "total_steps": 14,
+        "total_replaceable": 4,
+        "total_saved": 208,
+        "total_needed": 7,
+        "total_needed_structural": 4,
+        "total_needed_kept": 0,
+        "total_audited": 71,
+        "total_gain": 2,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 219,
+        "needed": 15,
+        "cited": 38,
+        "replaceable": 23,
+        "any_needed": 5,
+        "any_cited": 6,
+        "observed": 6
+      },
+      "sample": {
+        "asked": 80,
+        "direct": 8
+      },
+      "cross": {
+        "local_other": 3,
+        "none_other": 2,
+        "none_none": 1
+      },
+      "held": false,
+      "mature": [
+        "closed.277d79129912382ed10d5cb3ae6f1d31",
+        "closed.44b16b61f86cc563802531f63dcd1aed",
+        "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+        "closed.4d1fb739088e8a7431776b26d6c340c4",
+        "closed.ac19231c36188e0c2fa1f1a4a87fcf64",
+        "closed.f3c2745cd1502a455e43bbd3311b021f"
+      ],
+      "examples": [],
+      "events": "6d56ea04668804323359bcc87b96673f7fc74fbe23e367af44e4beca271b7037",
+      "without": "07210a9fae6587b06b1fdf25e16f7e6ba180173fd9beba2d6eb34e441d9bfaf2",
+      "external": "d205f5f99b19ae53b1ea1d5bde4bb14d5bb5acd9c39ea59f431cb35cc4bc20eb"
+    },
+    "base4": {
+      "seed": 3500400,
+      "local": {
+        "attempted": 240,
+        "repeated": 62,
+        "structural": 77,
+        "admitted": 28,
+        "censored": 10,
+        "mature": 18,
+        "audits": 1,
+        "any_cited": 10,
+        "late_cited": 2,
+        "any_needed": 3,
+        "late_needed": 0,
+        "any_structural": 10,
+        "late_structural": 2,
+        "any_kept": 7,
+        "late_kept": 2,
+        "any_needed_kept": 2,
+        "late_needed_kept": 0,
+        "total_opportunities": 1146,
+        "total_cited": 38,
+        "total_structural": 35,
+        "total_kept": 19,
+        "total_steps": 44,
+        "total_needed": 12,
+        "total_needed_structural": 9,
+        "total_needed_kept": 3,
+        "total_replaceable": 26,
+        "total_saved": 227,
+        "total_audited": 61,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 696,
+        "needed": 10,
+        "cited": 16,
+        "any_needed": 5,
+        "any_cited": 8,
+        "observed": 18,
+        "replaceable": 6
+      },
+      "sample": {
+        "asked": 80,
+        "direct": 2
+      },
+      "cross": {
+        "local_other": 3,
+        "none_none": 13,
+        "none_other": 2
+      },
+      "held": true,
+      "mature": [
+        "closed.1052cc97b25844ec8fd577ad1e3cc59c",
+        "closed.10e3f82dd5fa32af21803730fda2afa1",
+        "closed.1dcb49ac900fdbbb86b9b1db0ba75bf8",
+        "closed.329999cb3c94089315a744364a86ff48",
+        "closed.3b4edca3cd1d1a5447c04cca8398e7f2",
+        "closed.409b0f9bacbc768cec1997abc1b583e2",
+        "closed.44b16b61f86cc563802531f63dcd1aed",
+        "closed.4d73191295ed8c104b2b4e1b63f6881e",
+        "closed.544ebb26378bbe6abb96b06527563025",
+        "closed.aa8d6e4285e5a647d42fd169d03b66ab",
+        "closed.aaef3177e7bc5595b890873e3733151b",
+        "closed.d11257efcd174af4932788db19dd9347",
+        "closed.d1cac68cfa8ea5577df11f5ea93dd919",
+        "closed.d5062cbf51ca4f97c443535cc435f476",
+        "closed.da66487b60ebf2cf8f3ce9818297c385",
+        "closed.f3c2745cd1502a455e43bbd3311b021f",
+        "closed.f425ea53f4d4ec4fca47ff2d15063a6d",
+        "closed.fab6db253f10685d4b4c63fd87327e4d"
+      ],
+      "examples": [],
+      "events": "d5aed956b17a6267ea3707a20b089750bf9723075ab9ef1bddd6cbe5b3aed8d6",
+      "without": "eba39d30f1ca3a719c8add30546e744205f14d923b200807f80f185b63b3cd71",
+      "external": "05044421d8bdfc588664abd1c638f41d4cf60f8b274f9ec601d594beeadb67be"
+    },
+    "base5": {
+      "seed": 3500500,
+      "local": {
+        "attempted": 432,
+        "repeated": 220,
+        "structural": 207,
+        "admitted": 18,
+        "censored": 6,
+        "mature": 12,
+        "audits": 1,
+        "any_cited": 7,
+        "late_cited": 2,
+        "any_needed": 4,
+        "late_needed": 0,
+        "any_structural": 6,
+        "late_structural": 2,
+        "any_kept": 1,
+        "late_kept": 1,
+        "any_needed_kept": 1,
+        "late_needed_kept": 1,
+        "total_opportunities": 624,
+        "total_cited": 25,
+        "total_structural": 22,
+        "total_kept": 1,
+        "total_steps": 28,
+        "total_replaceable": 13,
+        "total_saved": 621,
+        "total_needed": 12,
+        "total_needed_structural": 11,
+        "total_needed_kept": 1,
+        "total_audited": 41,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 468,
+        "needed": 7,
+        "cited": 15,
+        "any_needed": 4,
+        "any_cited": 7,
+        "observed": 12,
+        "replaceable": 8
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 2
+      },
+      "cross": {
+        "none_other": 1,
+        "local_none": 1,
+        "none_none": 7,
+        "local_other": 3
+      },
+      "held": false,
+      "mature": [
+        "closed.409b0f9bacbc768cec1997abc1b583e2",
+        "closed.58d60bc22c91aeeb82762990fb63771d",
+        "closed.6a24e0f84b49364f92fa06bdb56b5eee",
+        "closed.8098ba43c5a4e00b57b369e0dd6d32f3",
+        "closed.a40da7de0cceb09a188b7d86e2537f3c",
+        "closed.aaef3177e7bc5595b890873e3733151b",
+        "closed.b8450d54db1b7829f9611218408088f2",
+        "closed.bf9f480abc1b30599dd2baa77fe6bef9",
+        "closed.d11257efcd174af4932788db19dd9347",
+        "closed.d5062cbf51ca4f97c443535cc435f476",
+        "closed.ed3cd307a1111c5085fafe3752b895bf",
+        "closed.f74d8816d2703239b60aee7079e68999"
+      ],
+      "examples": [],
+      "events": "252fc4eb80f0e49e78519f08a2e8f8eaaaa472984a9c1bff73ea43d4b534eff5",
+      "without": "1004ee54babd5097331c12560ee1383d84dd31ef9aa19bf7511d929201bfa6c0",
+      "external": "cc99fc4143d8d47b6fc72de381c2f67200dd9081b6906af4f861d6b012b91873"
+    },
+    "base6": {
+      "seed": 3500600,
+      "local": {
+        "attempted": 504,
+        "repeated": 199,
+        "structural": 163,
+        "admitted": 27,
+        "censored": 7,
+        "mature": 20,
+        "audits": 1,
+        "any_cited": 12,
+        "late_cited": 1,
+        "any_needed": 8,
+        "late_needed": 1,
+        "any_structural": 10,
+        "late_structural": 1,
+        "any_kept": 6,
+        "late_kept": 1,
+        "any_needed_kept": 4,
+        "late_needed_kept": 0,
+        "total_opportunities": 1775,
+        "total_cited": 128,
+        "total_structural": 109,
+        "total_kept": 10,
+        "total_steps": 161,
+        "total_needed": 57,
+        "total_needed_structural": 52,
+        "total_needed_kept": 6,
+        "total_replaceable": 71,
+        "total_saved": 1609,
+        "total_audited": 98,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 750,
+        "replaceable": 22,
+        "cited": 47,
+        "needed": 25,
+        "any_needed": 7,
+        "any_cited": 13,
+        "observed": 20
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 6
+      },
+      "cross": {
+        "local_other": 7,
+        "none_none": 12,
+        "local_none": 1
+      },
+      "held": false,
+      "mature": [
+        "closed.1387bce106e4168133d4e60776ce13e8",
+        "closed.1b9610251a0201e49f6ba8f4085f2d67",
+        "closed.2b1248e73edab2500934bcfcce201a3a",
+        "closed.3fd31b135e2e613ef157337301ed6152",
+        "closed.3fd77b024948d0673513911e901de48c",
+        "closed.45e792ef126e860ab180c935618298aa",
+        "closed.48030784a365ebec0e34bb48694d0f72",
+        "closed.67717318e33520bbedbeb2489c942d81",
+        "closed.67defad4c09ca06ed58e3a3a959b0045",
+        "closed.930102d89c91578713aa7c3f727b5697",
+        "closed.952e1e98c65ef7ba920ade627af921f4",
+        "closed.96f8bbacd2bf88be53e830d1e99c28f9",
+        "closed.ae774a9f77883f503f05adceebdcf456",
+        "closed.b2e4869c24f0a03e7118129b0f4cb470",
+        "closed.c694feb3fc8bf0c8e13fa2bc4af9b698",
+        "closed.d5062cbf51ca4f97c443535cc435f476",
+        "closed.e092b075fa647c2ac23a1f90157f3c19",
+        "closed.e59edcd37f8b21ab48b61ea7f7e831b9",
+        "closed.ecb1718ac29767c7e46a8262d947359d",
+        "closed.f822dff63acfbe77a45c8d3557aa4377"
+      ],
+      "examples": [
+        {
+          "world": "base6",
+          "seed": 3500600,
+          "rule": "closed.67717318e33520bbedbeb2489c942d81",
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                "lv0",
+                "lv1"
+              ],
+              [
+                "+",
+                "lv0",
+                [
+                  "+",
+                  "0",
+                  "lv1"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 1,
+          "late": 1
+        }
+      ],
+      "events": "5daf6a228804e353828cbba2d580741acbd7e1441a491ac3e9a5f6320cc9a76c",
+      "without": "46947155dc420ae54676557f989232ff7cc65c04abc7279443d1a0caf790a484",
+      "external": "a166632a9c4a6f300d6d1b62464f0a66e56b402431fd2c8ece4c1c707e4a8925"
+    },
+    "base7": {
+      "seed": 3500700,
+      "local": {
+        "attempted": 576,
+        "repeated": 224,
+        "structural": 160,
+        "admitted": 28,
+        "censored": 4,
+        "mature": 24,
+        "audits": 1,
+        "any_cited": 15,
+        "late_cited": 5,
+        "any_needed": 7,
+        "late_needed": 1,
+        "any_structural": 13,
+        "late_structural": 3,
+        "any_kept": 7,
+        "late_kept": 2,
+        "any_needed_kept": 3,
+        "late_needed_kept": 1,
+        "total_opportunities": 2643,
+        "total_cited": 73,
+        "total_structural": 58,
+        "total_kept": 10,
+        "total_steps": 86,
+        "total_replaceable": 42,
+        "total_saved": 891,
+        "total_needed": 31,
+        "total_needed_structural": 27,
+        "total_needed_kept": 5,
+        "total_audited": 86,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 941,
+        "replaceable": 9,
+        "cited": 15,
+        "any_needed": 4,
+        "any_cited": 11,
+        "observed": 24,
+        "needed": 6
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 2
+      },
+      "cross": {
+        "none_none": 17,
+        "local_none": 3,
+        "local_other": 4
+      },
+      "held": false,
+      "mature": [
+        "closed.0055cd6bab9c99e03290b95fd0b080df",
+        "closed.1052cc97b25844ec8fd577ad1e3cc59c",
+        "closed.277d79129912382ed10d5cb3ae6f1d31",
+        "closed.29862caf51573eab35d534128c7fec91",
+        "closed.3b017e56faa3b643a30a39b6cf2fb54b",
+        "closed.3bf97c81e05e6b7d72af1e0454594267",
+        "closed.45a422de3335cc581f35c6c6e846fb21",
+        "closed.47edf1e14ac937c03ab8bfe8ef929a8f",
+        "closed.482c6ec60d054e27f598ab5ed4d9a715",
+        "closed.8098ba43c5a4e00b57b369e0dd6d32f3",
+        "closed.93017adda5c254a95ceffca6e7f646c9",
+        "closed.96f8bbacd2bf88be53e830d1e99c28f9",
+        "closed.a2bcaf66f32e098d7a899ee088730af1",
+        "closed.a3670143b8fb4f733ebab00224f62ef8",
+        "closed.ac19231c36188e0c2fa1f1a4a87fcf64",
+        "closed.b0bfcbc5dde9f71c73ef036e24d24f3b",
+        "closed.b28dd1eb2e961157b69eef44b89aa7ba",
+        "closed.b8450d54db1b7829f9611218408088f2",
+        "closed.bf9f480abc1b30599dd2baa77fe6bef9",
+        "closed.cd12b37557c7327e2846bfa41ade6696",
+        "closed.d11257efcd174af4932788db19dd9347",
+        "closed.e06c8c852b54f3bd0e67c30f04fbe337",
+        "closed.e3587e751b910b5cb2631428795b8165",
+        "closed.f5f460d8d416bc1ac858c1d19bcc0804"
+      ],
+      "examples": [
+        {
+          "world": "base7",
+          "seed": 3500700,
+          "rule": "closed.47edf1e14ac937c03ab8bfe8ef929a8f",
+          "statement": [
+            [
+              "=",
+              [
+                "*",
+                "lv0",
+                [
+                  "*",
+                  "0",
+                  "lv1"
+                ]
+              ],
+              [
+                "*",
+                "0",
+                "lv1"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 2,
+          "late": 1
+        }
+      ],
+      "events": "caa953985d145c58af0fc87d1fd7f2a0b9d26bb6e0753fe13480523700da3b4c",
+      "without": "9ba3a9a7126ddcf43ab1b7d634b3918eac13c648d542312388c367fd0869136e",
+      "external": "b2dbd45508a4e4d87b0d286ea2e39302e991ec73bff56e297115730ee507f75b"
+    },
+    "base8": {
+      "seed": 3500800,
+      "local": {
+        "attempted": 576,
+        "repeated": 233,
+        "structural": 155,
+        "admitted": 36,
+        "censored": 12,
+        "mature": 24,
+        "audits": 1,
+        "any_cited": 12,
+        "late_cited": 2,
+        "any_needed": 5,
+        "late_needed": 2,
+        "any_structural": 10,
+        "late_structural": 3,
+        "any_kept": 9,
+        "late_kept": 5,
+        "any_needed_kept": 4,
+        "late_needed_kept": 3,
+        "total_opportunities": 2352,
+        "total_cited": 84,
+        "total_structural": 62,
+        "total_kept": 14,
+        "total_steps": 100,
+        "total_replaceable": 60,
+        "total_saved": 1476,
+        "total_needed": 24,
+        "total_needed_structural": 20,
+        "total_needed_kept": 4,
+        "total_audited": 84,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 954,
+        "replaceable": 20,
+        "cited": 28,
+        "any_needed": 2,
+        "any_cited": 12,
+        "observed": 24,
+        "needed": 8
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 1
+      },
+      "cross": {
+        "local_none": 3,
+        "local_other": 2,
+        "none_none": 19
+      },
+      "held": false,
+      "mature": [
+        "closed.1b9610251a0201e49f6ba8f4085f2d67",
+        "closed.277d79129912382ed10d5cb3ae6f1d31",
+        "closed.32fc60f84ad15e87ba06717e5068b26a",
+        "closed.343be6549cbeb9524984ebac319cff32",
+        "closed.3b4edca3cd1d1a5447c04cca8398e7f2",
+        "closed.43648c6ebb9658f8af40c6fadf418e5b",
+        "closed.4437a6cf01b15a65364c5721ad5de830",
+        "closed.44b16b61f86cc563802531f63dcd1aed",
+        "closed.57fdc40c17a0bca0cde942151b215f64",
+        "closed.8098ba43c5a4e00b57b369e0dd6d32f3",
+        "closed.923d1105b7d267e47a3a3876244a51b9",
+        "closed.a2319c84098487f7957e2db814b6bcbc",
+        "closed.ae872c2830486f81ded256e3da995847",
+        "closed.af2dcc49ae273aa5e376cd180e3d877a",
+        "closed.b778d4e510d743339d9a13980366ba58",
+        "closed.bf9f480abc1b30599dd2baa77fe6bef9",
+        "closed.ca9306e07e2e7e5736c964dc45c58a40",
+        "closed.ccdd31bad267face23c4182d0ec2c075",
+        "closed.cf56090159f960d5e7f95a5b4b54f819",
+        "closed.eac4a1ccb5ff5674b2a9bf1aaeca50e7",
+        "closed.f3c2745cd1502a455e43bbd3311b021f",
+        "closed.f46880516490ed746c719fbadfa7946e",
+        "closed.f822dff63acfbe77a45c8d3557aa4377",
+        "closed.fcab3ddcdd45318ac027f5fd93c49380"
+      ],
+      "examples": [
+        {
+          "world": "base8",
+          "seed": 3500800,
+          "rule": "closed.32fc60f84ad15e87ba06717e5068b26a",
+          "statement": [
+            [
+              "=",
+              [
+                "S",
+                "lv0"
+              ],
+              [
+                "+",
+                [
+                  "S",
+                  "lv0"
+                ],
+                [
+                  "*",
+                  "0",
+                  "lv1"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 1,
+          "late": 2
+        },
+        {
+          "world": "base8",
+          "seed": 3500800,
+          "rule": "closed.b778d4e510d743339d9a13980366ba58",
+          "statement": [
+            [
+              "=",
+              [
+                "*",
+                "0",
+                [
+                  "+",
+                  "0",
+                  "lv0"
+                ]
+              ],
+              "0"
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 2,
+          "late": 1
+        }
+      ],
+      "events": "0299ce232359bf83f4f033039b9587ffa2de5487ebad628b6b253c79507ea8f4",
+      "without": "28eebf28a9c973535794d1323c95d7c5d89e1ce356d4c485cfe4528577d05cb1",
+      "external": "c5d0c2a59c27d90f10f52c3e6eeefe0963ba1cdd285a52e1f1ab418f9d719ad8"
+    },
+    "base9": {
+      "seed": 3500900,
+      "local": {
+        "attempted": 432,
+        "repeated": 79,
+        "structural": 147,
+        "admitted": 29,
+        "censored": 8,
+        "mature": 21,
+        "audits": 1,
+        "any_cited": 13,
+        "late_cited": 1,
+        "any_needed": 7,
+        "late_needed": 2,
+        "any_structural": 13,
+        "late_structural": 3,
+        "any_kept": 8,
+        "late_kept": 1,
+        "any_needed_kept": 4,
+        "late_needed_kept": 0,
+        "total_opportunities": 2332,
+        "total_cited": 140,
+        "total_structural": 127,
+        "total_kept": 18,
+        "total_steps": 182,
+        "total_replaceable": 88,
+        "total_saved": 917,
+        "total_needed": 52,
+        "total_needed_structural": 52,
+        "total_needed_kept": 7,
+        "total_audited": 121,
+        "total_gain": 23,
+        "total_loss": 1
+      },
+      "peer": {
+        "opportunities": 763,
+        "replaceable": 56,
+        "cited": 65,
+        "any_needed": 5,
+        "any_cited": 15,
+        "observed": 21,
+        "needed": 9
+      },
+      "sample": {
+        "asked": 95,
+        "direct": 6
+      },
+      "cross": {
+        "none_none": 14,
+        "local_other": 5,
+        "local_none": 2
+      },
+      "held": true,
+      "mature": [
+        "closed.0f380645e970aaeec0aaf71b23249871",
+        "closed.1d3e7b75625d6182d5cd4681e18fec56",
+        "closed.1db3cda9694f4ebc92e8f54c0c0b3a82",
+        "closed.1e30bf002bead5eaebfa4d7f7c8f0b27",
+        "closed.23226fdbfb9f86826a2545f9f0d02fec",
+        "closed.27ef5ccb3aa33c7a6bdd87908933e0c8",
+        "closed.379e5def24a74fbb52d7cd28e1f20d4d",
+        "closed.3fd77b024948d0673513911e901de48c",
+        "closed.46262c6e88c8e4ee8b310d63b8fe50b7",
+        "closed.a1787d5c40a927599da31ec5e8af311f",
+        "closed.a9606fd04422e08e4e2f64338629ebab",
+        "closed.ac19231c36188e0c2fa1f1a4a87fcf64",
+        "closed.ae872c2830486f81ded256e3da995847",
+        "closed.ba7a027659c86250d7ca86846f5d7b69",
+        "closed.c49ac50c8d9b015b594e588195efeed8",
+        "closed.c7bc3a81fdb93badf1b9373a33b87c7b",
+        "closed.e100699686188693f9a898b22b160aab",
+        "closed.ea51226c991e840e895fa6b0cbe72358",
+        "closed.eac4a1ccb5ff5674b2a9bf1aaeca50e7",
+        "closed.f0f78a2b3f4ef4b4c078bdf4f29932d1",
+        "closed.fcab3ddcdd45318ac027f5fd93c49380"
+      ],
+      "examples": [
+        {
+          "world": "base9",
+          "seed": 3500900,
+          "rule": "closed.e100699686188693f9a898b22b160aab",
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                "lv0",
+                [
+                  "*",
+                  "0",
+                  "lv1"
+                ]
+              ],
+              "lv0"
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 1,
+          "late": 1
+        }
+      ],
+      "events": "9b53ce9a04174dd1d4e88d5b175bbc842072cf392a9447d649a29c289160d3e4",
+      "without": "440089730c50288b906c544fe76f4f3f298fb8dd4d7b8ad67da8b6da64ab7446",
+      "external": "8f8f5b5e1aa1309f0697696e656bfc0579b66d3bfcb8b22e55df5a567a473396"
+    },
+    "train0": {
+      "seed": 3502000,
+      "local": {
+        "attempted": 220,
+        "repeated": 60,
+        "structural": 75,
+        "admitted": 20,
+        "censored": 8,
+        "mature": 12,
+        "audits": 1,
+        "any_cited": 9,
+        "late_cited": 4,
+        "any_needed": 4,
+        "late_needed": 0,
+        "any_structural": 7,
+        "late_structural": 3,
+        "any_kept": 5,
+        "late_kept": 1,
+        "any_needed_kept": 2,
+        "late_needed_kept": 0,
+        "total_opportunities": 684,
+        "total_cited": 28,
+        "total_structural": 23,
+        "total_kept": 10,
+        "total_steps": 37,
+        "total_replaceable": 15,
+        "total_saved": 466,
+        "total_needed": 13,
+        "total_needed_structural": 12,
+        "total_needed_kept": 6,
+        "total_audited": 60,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 464,
+        "replaceable": 12,
+        "cited": 23,
+        "needed": 11,
+        "any_needed": 5,
+        "any_cited": 8,
+        "observed": 12
+      },
+      "sample": {
+        "asked": 80,
+        "direct": 2
+      },
+      "cross": {
+        "local_other": 3,
+        "none_none": 6,
+        "none_other": 2,
+        "local_none": 1
+      },
+      "held": false,
+      "mature": [
+        "closed.3b4edca3cd1d1a5447c04cca8398e7f2",
+        "closed.3bf97c81e05e6b7d72af1e0454594267",
+        "closed.8e194704fd43a43729312aecdcbc10e7",
+        "closed.aaef3177e7bc5595b890873e3733151b",
+        "closed.ba7a027659c86250d7ca86846f5d7b69",
+        "closed.cc9f282019498f3449083415732b547c",
+        "closed.d5062cbf51ca4f97c443535cc435f476",
+        "closed.db4e82a813ce66d2dbdc9a0597b691e0",
+        "closed.e092b075fa647c2ac23a1f90157f3c19",
+        "closed.e6bcf3d7ff79ec8c5e190dd620d4ce86",
+        "closed.fa5a240da2cec3c4633de51a809d1e2a",
+        "closed.fcab3ddcdd45318ac027f5fd93c49380"
+      ],
+      "examples": [],
+      "events": "83f5b4682839108641eb2ee74e8929eec12f074511ccf1533c259a2b1ad92045",
+      "without": "1a9fa4410d8cfbcbb7ac37609ffb54f63f03838547ba6249509e649945cde11d",
+      "external": "9f13a86de0801794223193f4863048ae72b857986aeac9d97c54b8854cfd6abf"
+    },
+    "train1": {
+      "seed": 3502100,
+      "local": {
+        "attempted": 220,
+        "repeated": 29,
+        "structural": 56,
+        "admitted": 23,
+        "censored": 5,
+        "mature": 18,
+        "audits": 1,
+        "any_cited": 10,
+        "late_cited": 5,
+        "any_needed": 6,
+        "late_needed": 2,
+        "any_structural": 8,
+        "late_structural": 3,
+        "any_kept": 5,
+        "late_kept": 2,
+        "any_needed_kept": 4,
+        "late_needed_kept": 2,
+        "total_opportunities": 1326,
+        "total_cited": 52,
+        "total_structural": 42,
+        "total_kept": 15,
+        "total_steps": 63,
+        "total_needed": 28,
+        "total_needed_structural": 28,
+        "total_needed_kept": 11,
+        "total_replaceable": 24,
+        "total_saved": 61,
+        "total_audited": 74,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 678,
+        "needed": 10,
+        "cited": 45,
+        "replaceable": 35,
+        "any_needed": 7,
+        "any_cited": 11,
+        "observed": 18
+      },
+      "sample": {
+        "asked": 80,
+        "direct": 4
+      },
+      "cross": {
+        "local_other": 5,
+        "local_none": 1,
+        "none_other": 2,
+        "none_none": 10
+      },
+      "held": false,
+      "mature": [
+        "closed.00680093e5ead105ccec7fd14d0e129c",
+        "closed.0a06901fe4538d5325bec1dae3f8fe1c",
+        "closed.1d3e7b75625d6182d5cd4681e18fec56",
+        "closed.2a7946c17dcfb14e3a8eeadc5ee9ba51",
+        "closed.343be6549cbeb9524984ebac319cff32",
+        "closed.379e5def24a74fbb52d7cd28e1f20d4d",
+        "closed.3b4edca3cd1d1a5447c04cca8398e7f2",
+        "closed.46262c6e88c8e4ee8b310d63b8fe50b7",
+        "closed.47c5d2b302dbb9f3dfc1152e37bee5e1",
+        "closed.73527ea8aaa93a6e11c1ffb89f4879f5",
+        "closed.7ab86ce94064d2c348905a8ed75fdce3",
+        "closed.923d1105b7d267e47a3a3876244a51b9",
+        "closed.a62db19c59cfda675dfcaa81e37e7a9d",
+        "closed.ac19231c36188e0c2fa1f1a4a87fcf64",
+        "closed.b28dd1eb2e961157b69eef44b89aa7ba",
+        "closed.e3587e751b910b5cb2631428795b8165",
+        "closed.eac4a1ccb5ff5674b2a9bf1aaeca50e7",
+        "closed.fcab3ddcdd45318ac027f5fd93c49380"
+      ],
+      "examples": [
+        {
+          "world": "train1",
+          "seed": 3502100,
+          "rule": "closed.e3587e751b910b5cb2631428795b8165",
+          "statement": [
+            [
+              "=",
+              [
+                "S",
+                "lv0"
+              ],
+              [
+                "S",
+                [
+                  "*",
+                  [
+                    "S",
+                    "0"
+                  ],
+                  "lv0"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 1,
+          "late": 1
+        },
+        {
+          "world": "train1",
+          "seed": 3502100,
+          "rule": "closed.ac19231c36188e0c2fa1f1a4a87fcf64",
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                "0",
+                "lv0"
+              ],
+              "lv0"
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 1,
+          "late": 9
+        }
+      ],
+      "events": "d0fa80bef8844278508ad689fa6f16d13a4526a9394084428c6572e693eea4b5",
+      "without": "9eed5ea6614f0eda95377bcb86c559436b5bd4dd7bd231b54017f93b6a371564",
+      "external": "b941732fafaacb0075315227203aac55ad630feeeccfa187d33cf05bcc923623"
+    },
+    "train2": {
+      "seed": 3502200,
+      "local": {
+        "attempted": 220,
+        "repeated": 36,
+        "structural": 65,
+        "admitted": 18,
+        "censored": 6,
+        "mature": 12,
+        "audits": 1,
+        "any_cited": 11,
+        "late_cited": 4,
+        "any_needed": 5,
+        "late_needed": 1,
+        "any_structural": 10,
+        "late_structural": 3,
+        "any_kept": 6,
+        "late_kept": 2,
+        "any_needed_kept": 4,
+        "late_needed_kept": 0,
+        "total_opportunities": 820,
+        "total_cited": 98,
+        "total_structural": 48,
+        "total_kept": 19,
+        "total_steps": 140,
+        "total_replaceable": 49,
+        "total_saved": 1786,
+        "total_needed": 49,
+        "total_needed_structural": 25,
+        "total_needed_kept": 13,
+        "total_audited": 65,
+        "total_gain": 10,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 468,
+        "needed": 21,
+        "cited": 62,
+        "replaceable": 41,
+        "any_needed": 8,
+        "any_cited": 11,
+        "observed": 12
+      },
+      "sample": {
+        "asked": 80,
+        "direct": 2
+      },
+      "cross": {
+        "none_other": 3,
+        "local_other": 5,
+        "none_none": 4
+      },
+      "held": false,
+      "mature": [
+        "closed.1879003f75e47fe2f19a911513a94e98",
+        "closed.3d26ddba9f32f486d6c4ec5f9422c505",
+        "closed.3db2418097169d580ebd9aa078ab3b59",
+        "closed.42852e26a4c01d4f54d24c925e3f6213",
+        "closed.778f43e0d4241429515570c8501e3dba",
+        "closed.8098ba43c5a4e00b57b369e0dd6d32f3",
+        "closed.9043f8f7959cf4d6c6014d13a510424b",
+        "closed.b8450d54db1b7829f9611218408088f2",
+        "closed.ba7a027659c86250d7ca86846f5d7b69",
+        "closed.d5062cbf51ca4f97c443535cc435f476",
+        "closed.e100699686188693f9a898b22b160aab",
+        "closed.f5a5bb347c9c082f206705a255bf8d45"
+      ],
+      "examples": [
+        {
+          "world": "train2",
+          "seed": 3502200,
+          "rule": "closed.3d26ddba9f32f486d6c4ec5f9422c505",
+          "statement": [
+            [
+              "=",
+              [
+                "*",
+                [
+                  "S",
+                  "0"
+                ],
+                [
+                  "*",
+                  [
+                    "S",
+                    "0"
+                  ],
+                  "lv0"
+                ]
+              ],
+              "lv0"
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 1,
+          "late": 1
+        }
+      ],
+      "events": "de39ea5561b05d62c4fb682b0e228e2f9fb428a6aba7209857eff2d9471c1bc4",
+      "without": "993c756a4a90a21f92edccfe790d0b0f24794169f636b75c0f2111f4aa265125",
+      "external": "1697925160d5938c3eb0ad3217afa08e505895c82309d503daf7b98c160bf142"
+    },
+    "train3": {
+      "seed": 3502300,
+      "local": {
+        "attempted": 220,
+        "repeated": 55,
+        "structural": 87,
+        "admitted": 20,
+        "censored": 8,
+        "mature": 12,
+        "audits": 1,
+        "any_cited": 8,
+        "late_cited": 4,
+        "any_needed": 5,
+        "late_needed": 3,
+        "any_structural": 7,
+        "late_structural": 3,
+        "any_kept": 3,
+        "late_kept": 1,
+        "any_needed_kept": 2,
+        "late_needed_kept": 1,
+        "total_opportunities": 728,
+        "total_cited": 32,
+        "total_structural": 25,
+        "total_kept": 4,
+        "total_steps": 35,
+        "total_needed": 20,
+        "total_needed_structural": 15,
+        "total_needed_kept": 2,
+        "total_replaceable": 12,
+        "total_saved": 623,
+        "total_audited": 61,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 460,
+        "replaceable": 13,
+        "cited": 20,
+        "any_needed": 5,
+        "any_cited": 8,
+        "observed": 12,
+        "needed": 7
+      },
+      "sample": {
+        "asked": 80,
+        "direct": 4
+      },
+      "cross": {
+        "local_none": 2,
+        "none_other": 2,
+        "none_none": 5,
+        "local_other": 3
+      },
+      "held": false,
+      "mature": [
+        "closed.277d79129912382ed10d5cb3ae6f1d31",
+        "closed.3db2418097169d580ebd9aa078ab3b59",
+        "closed.45a422de3335cc581f35c6c6e846fb21",
+        "closed.4d73191295ed8c104b2b4e1b63f6881e",
+        "closed.544ebb26378bbe6abb96b06527563025",
+        "closed.923d1105b7d267e47a3a3876244a51b9",
+        "closed.a0a0ec4739e30df53731bd09a04fe4fe",
+        "closed.ac19231c36188e0c2fa1f1a4a87fcf64",
+        "closed.ae872c2830486f81ded256e3da995847",
+        "closed.d26fe0f94314350d8ada97cf567de9c1",
+        "closed.d5151296fdd5f1bcfc1c2f82dfa0751d",
+        "closed.d5ca4aaad8a88e27b381f4c4b732d0a6"
+      ],
+      "examples": [
+        {
+          "world": "train3",
+          "seed": 3502300,
+          "rule": "closed.277d79129912382ed10d5cb3ae6f1d31",
+          "statement": [
+            [
+              "=",
+              [
+                "S",
+                "lv0"
+              ],
+              [
+                "+",
+                [
+                  "S",
+                  "0"
+                ],
+                "lv0"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 1,
+          "late": 1
+        },
+        {
+          "world": "train3",
+          "seed": 3502300,
+          "rule": "closed.ac19231c36188e0c2fa1f1a4a87fcf64",
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                "0",
+                "lv0"
+              ],
+              "lv0"
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 3,
+          "late": 4
+        },
+        {
+          "world": "train3",
+          "seed": 3502300,
+          "rule": "closed.ae872c2830486f81ded256e3da995847",
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                "0",
+                "lv0"
+              ],
+              [
+                "*",
+                [
+                  "S",
+                  "0"
+                ],
+                "lv0"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 3,
+          "late": 1
+        }
+      ],
+      "events": "cd7d8fb078efdc1b30e4e89ba6dd7019a328ee4fe52d28e69c862df3a88029dc",
+      "without": "495219df31b8d54444a1cd7c0b22b4aeafd21b8b7b51ad17d94aedc62104ffc6",
+      "external": "a4689adc09185bf36b9d1290fd957887a17418b8f031f141907581ed890631af"
+    },
+    "x00": {
+      "seed": 3503000,
+      "local": {
+        "attempted": 288,
+        "repeated": 68,
+        "structural": 71,
+        "admitted": 19,
+        "censored": 5,
+        "mature": 14,
+        "audits": 1,
+        "any_cited": 8,
+        "late_cited": 0,
+        "any_needed": 5,
+        "late_needed": 1,
+        "any_structural": 6,
+        "late_structural": 0,
+        "any_kept": 4,
+        "late_kept": 2,
+        "any_needed_kept": 1,
+        "late_needed_kept": 0,
+        "total_opportunities": 974,
+        "total_cited": 38,
+        "total_structural": 25,
+        "total_kept": 6,
+        "total_steps": 52,
+        "total_needed": 20,
+        "total_needed_structural": 12,
+        "total_needed_kept": 3,
+        "total_replaceable": 18,
+        "total_saved": 657,
+        "total_audited": 71,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 544,
+        "needed": 17,
+        "cited": 24,
+        "replaceable": 7,
+        "any_needed": 4,
+        "any_cited": 4,
+        "observed": 14
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 3
+      },
+      "cross": {
+        "local_other": 3,
+        "none_other": 1,
+        "local_none": 2,
+        "none_none": 8
+      },
+      "held": false,
+      "mature": [
+        "closed.1879003f75e47fe2f19a911513a94e98",
+        "closed.20fbdfc417bb8b60bf497186890e54a7",
+        "closed.3b4edca3cd1d1a5447c04cca8398e7f2",
+        "closed.3f7820aff7c9a12cf5f4126d93fe64d2",
+        "closed.44b16b61f86cc563802531f63dcd1aed",
+        "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+        "closed.666dd2a03e0f3312c3a1d385db22399a",
+        "closed.7fdcca18c715244fe825763d66f562a9",
+        "closed.9043f8f7959cf4d6c6014d13a510424b",
+        "closed.a46b9c21d3ebcebf0e546f95f2dd7b5a",
+        "closed.ac19231c36188e0c2fa1f1a4a87fcf64",
+        "closed.c9acc841a9baa10a696fd64aa4dbb28a",
+        "closed.e100699686188693f9a898b22b160aab",
+        "closed.eac4a1ccb5ff5674b2a9bf1aaeca50e7"
+      ],
+      "examples": [],
+      "events": "97117baa67dd78d4b91087fc157b56879cc62ddd0aa88d3904e9a8f1f32dacbc",
+      "without": "7b856fadbd23637ef3ac3a608cf29fc162dda662e97e2d7fde7e95aff34cde84",
+      "external": "5356f83a04dca713a4579f6c9f66f0a2fa64b19bedf09fec1d0973ab4a858893"
+    },
+    "x01": {
+      "seed": 3503100,
+      "local": {
+        "attempted": 360,
+        "repeated": 55,
+        "structural": 69,
+        "admitted": 23,
+        "censored": 8,
+        "mature": 15,
+        "audits": 1,
+        "any_cited": 10,
+        "late_cited": 0,
+        "any_needed": 9,
+        "late_needed": 1,
+        "any_structural": 8,
+        "late_structural": 0,
+        "any_kept": 8,
+        "late_kept": 0,
+        "any_needed_kept": 6,
+        "late_needed_kept": 1,
+        "total_opportunities": 1550,
+        "total_cited": 98,
+        "total_structural": 41,
+        "total_kept": 28,
+        "total_steps": 128,
+        "total_replaceable": 54,
+        "total_saved": 706,
+        "total_audited": 108,
+        "total_gain": 6,
+        "total_loss": 0,
+        "total_needed": 44,
+        "total_needed_structural": 25,
+        "total_needed_kept": 17
+      },
+      "peer": {
+        "opportunities": 593,
+        "any_needed": 8,
+        "any_cited": 11,
+        "observed": 15,
+        "replaceable": 54,
+        "cited": 74,
+        "needed": 20
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 2
+      },
+      "cross": {
+        "none_none": 6,
+        "local_other": 8,
+        "local_none": 1
+      },
+      "held": false,
+      "mature": [
+        "closed.0d8f016a1cbf7113cab9147032c68f00",
+        "closed.1052cc97b25844ec8fd577ad1e3cc59c",
+        "closed.2974c9a98b7ca2a2d7dd7a8227cd8633",
+        "closed.40625e3d5b5e72fbd46729569f20e76d",
+        "closed.44b16b61f86cc563802531f63dcd1aed",
+        "closed.67717318e33520bbedbeb2489c942d81",
+        "closed.6d337c043000a3daf68f22179df9ed4e",
+        "closed.781ea2656ceec32898f23c404466c709",
+        "closed.a0858681d9805cedf419593bf3bc5781",
+        "closed.b1242af83ab732ac58160bc1d79f52da",
+        "closed.ba7a027659c86250d7ca86846f5d7b69",
+        "closed.c49ac50c8d9b015b594e588195efeed8",
+        "closed.d11257efcd174af4932788db19dd9347",
+        "closed.f24ad25f571005f14e5450227080d4c6",
+        "closed.fb354072661368800f209240b6b4e5ba"
+      ],
+      "examples": [],
+      "events": "af698104cc3827b441c114eb83eb0e294d509c389497f8071ea6a22c6dd88187",
+      "without": "00e19e2cdee65fa2069eca177cefa5c16314bb6c43900109dbe6e0c3c9d8b0fe",
+      "external": "882f563e9791472808fa6b1b33910bb75fce142cb12ea583e2698746280476a6"
+    },
+    "x02": {
+      "seed": 3503200,
+      "local": {
+        "attempted": 324,
+        "repeated": 129,
+        "structural": 91,
+        "admitted": 17,
+        "censored": 3,
+        "mature": 14,
+        "audits": 1,
+        "any_cited": 8,
+        "late_cited": 3,
+        "any_needed": 3,
+        "late_needed": 0,
+        "any_structural": 8,
+        "late_structural": 5,
+        "any_kept": 4,
+        "late_kept": 4,
+        "any_needed_kept": 2,
+        "late_needed_kept": 2,
+        "total_opportunities": 840,
+        "total_cited": 68,
+        "total_structural": 29,
+        "total_kept": 5,
+        "total_steps": 91,
+        "total_replaceable": 43,
+        "total_saved": 1077,
+        "total_needed": 25,
+        "total_needed_structural": 6,
+        "total_needed_kept": 2,
+        "total_audited": 67,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 560,
+        "replaceable": 35,
+        "cited": 52,
+        "any_needed": 4,
+        "any_cited": 8,
+        "observed": 14,
+        "needed": 17
+      },
+      "sample": {
+        "asked": 100
+      },
+      "cross": {
+        "none_none": 10,
+        "none_other": 1,
+        "local_other": 3
+      },
+      "held": false,
+      "mature": [
+        "closed.1dcb49ac900fdbbb86b9b1db0ba75bf8",
+        "closed.31846d0dce7948c2540ff713ac5d6dbf",
+        "closed.4770e25436726f7b52c74cda8d6ea1d6",
+        "closed.47edf1e14ac937c03ab8bfe8ef929a8f",
+        "closed.544ebb26378bbe6abb96b06527563025",
+        "closed.67717318e33520bbedbeb2489c942d81",
+        "closed.7f9262305cfab48fd373f74da4d7b3a4",
+        "closed.ac167606c12c9ca3d387de0cae0a3921",
+        "closed.ae774a9f77883f503f05adceebdcf456",
+        "closed.ba7a027659c86250d7ca86846f5d7b69",
+        "closed.cc9f282019498f3449083415732b547c",
+        "closed.e100699686188693f9a898b22b160aab",
+        "closed.e3587e751b910b5cb2631428795b8165",
+        "closed.fcab3ddcdd45318ac027f5fd93c49380"
+      ],
+      "examples": [],
+      "events": "e6defd0c9847eae232f699c875fb77ea3c5f7cfbc692c817077b81d720e9801f",
+      "without": "332059eba7831fc06b3cf81e10a4ce18f1b71a04b0a7ad70b01643888c743867",
+      "external": "783db0d32c9c4c73890214a7fda61bc3e5058b3066937e19a9ee567e9dcda989"
+    },
+    "x03": {
+      "seed": 3503300,
+      "local": {
+        "attempted": 288,
+        "repeated": 88,
+        "structural": 129,
+        "admitted": 18,
+        "censored": 6,
+        "mature": 12,
+        "audits": 1,
+        "any_cited": 7,
+        "late_cited": 0,
+        "any_needed": 4,
+        "late_needed": 0,
+        "any_structural": 6,
+        "late_structural": 0,
+        "any_kept": 3,
+        "late_kept": 2,
+        "any_needed_kept": 2,
+        "late_needed_kept": 2,
+        "total_opportunities": 717,
+        "total_cited": 52,
+        "total_structural": 33,
+        "total_kept": 3,
+        "total_steps": 64,
+        "total_needed": 28,
+        "total_needed_structural": 17,
+        "total_needed_kept": 2,
+        "total_replaceable": 24,
+        "total_saved": 1641,
+        "total_audited": 54,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 480,
+        "replaceable": 9,
+        "cited": 17,
+        "any_needed": 5,
+        "any_cited": 7,
+        "observed": 12,
+        "needed": 8
+      },
+      "sample": {
+        "asked": 100
+      },
+      "cross": {
+        "none_none": 7,
+        "local_other": 4,
+        "none_other": 1
+      },
+      "held": false,
+      "mature": [
+        "closed.1dcb49ac900fdbbb86b9b1db0ba75bf8",
+        "closed.343be6549cbeb9524984ebac319cff32",
+        "closed.8098ba43c5a4e00b57b369e0dd6d32f3",
+        "closed.84ecbd0cef8a58b7933903a124d7f855",
+        "closed.aa8d6e4285e5a647d42fd169d03b66ab",
+        "closed.ac167606c12c9ca3d387de0cae0a3921",
+        "closed.b0bfcbc5dde9f71c73ef036e24d24f3b",
+        "closed.cff96d357f5ef5e3a051600e153bfe87",
+        "closed.d11257efcd174af4932788db19dd9347",
+        "closed.d26fe0f94314350d8ada97cf567de9c1",
+        "closed.da66487b60ebf2cf8f3ce9818297c385",
+        "closed.f3c2745cd1502a455e43bbd3311b021f"
+      ],
+      "examples": [],
+      "events": "a54ec52aeac3ec7050688f936f9f23293021d2e3a34b8f4448184085d34dad14",
+      "without": "8545e5f0512798f203d8d6757d50115f97fc9fee7c79405e1917d8595f352d54",
+      "external": "e48ac02349659723439e458bdc0dde8cf89e3eb327692670ad07eadb0fd565a0"
+    },
+    "x04": {
+      "seed": 3503400,
+      "local": {
+        "attempted": 360,
+        "repeated": 67,
+        "structural": 75,
+        "admitted": 26,
+        "censored": 4,
+        "mature": 22,
+        "audits": 1,
+        "any_cited": 13,
+        "late_cited": 3,
+        "any_needed": 8,
+        "late_needed": 1,
+        "any_structural": 10,
+        "late_structural": 2,
+        "any_kept": 8,
+        "late_kept": 2,
+        "any_needed_kept": 6,
+        "late_needed_kept": 0,
+        "total_opportunities": 2058,
+        "total_cited": 106,
+        "total_structural": 41,
+        "total_kept": 20,
+        "total_steps": 136,
+        "total_replaceable": 59,
+        "total_saved": 1706,
+        "total_needed": 47,
+        "total_needed_structural": 31,
+        "total_needed_kept": 15,
+        "total_audited": 93,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 854,
+        "replaceable": 40,
+        "cited": 61,
+        "any_needed": 7,
+        "any_cited": 13,
+        "observed": 22,
+        "needed": 21
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 3
+      },
+      "cross": {
+        "none_none": 12,
+        "local_other": 5,
+        "none_other": 2,
+        "local_none": 3
+      },
+      "held": true,
+      "mature": [
+        "closed.031adaa37eaf125d7da8aa0b4bbc6f1a",
+        "closed.126a6aadb47c88aac91cee85621cf0a8",
+        "closed.154f6297cb7d26543207c7b8635fc607",
+        "closed.31846d0dce7948c2540ff713ac5d6dbf",
+        "closed.44f707bf49cfe608423a1b107342fc2b",
+        "closed.46262c6e88c8e4ee8b310d63b8fe50b7",
+        "closed.49f4c437f6a9269668988a71b3b52ecd",
+        "closed.630e75bf75048b31cbdb1391812d69f0",
+        "closed.67c908bbc5807e58381016e3c51429b4",
+        "closed.6ae74f95e939986931352b66ff5ae7cc",
+        "closed.6d337c043000a3daf68f22179df9ed4e",
+        "closed.7ab86ce94064d2c348905a8ed75fdce3",
+        "closed.7b2377c654ad3d1df445659f3f29bd5f",
+        "closed.8098ba43c5a4e00b57b369e0dd6d32f3",
+        "closed.84349f4b751ffcb828b41cd381c7c9cd",
+        "closed.ae872c2830486f81ded256e3da995847",
+        "closed.bb74eb11e024231f5a272c682c312d15",
+        "closed.bddec0cfbc2b312ba908d631e80f2711",
+        "closed.d9348936b13f76d9d843460ea037fffd",
+        "closed.e1d28cf38e9a174a2d7fa14ffb4aedd8",
+        "closed.eac4a1ccb5ff5674b2a9bf1aaeca50e7",
+        "closed.f5a3d6044f3c5a472914e7d188510682"
+      ],
+      "examples": [
+        {
+          "world": "x04",
+          "seed": 3503400,
+          "rule": "closed.8098ba43c5a4e00b57b369e0dd6d32f3",
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                [
+                  "S",
+                  "0"
+                ],
+                "lv0"
+              ],
+              [
+                "+",
+                "0",
+                [
+                  "S",
+                  "lv0"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 1,
+          "late": 2
+        }
+      ],
+      "events": "be979c0ed8e6ffd9e24df936f4fc2e146c141fa9b07f17e69b3cf4d2a5c0200a",
+      "without": "0fda87581b237c713acda0e0e3e5c414080193eae26e90ec09dfa3c78a2de93b",
+      "external": "a069720090c68b6a2e60b1832e755ee2e70264757303f738f90488bf8c612358"
+    },
+    "x05": {
+      "seed": 3503500,
+      "local": {
+        "attempted": 324,
+        "repeated": 78,
+        "structural": 91,
+        "admitted": 24,
+        "censored": 4,
+        "mature": 20,
+        "audits": 1,
+        "any_cited": 15,
+        "late_cited": 2,
+        "any_needed": 5,
+        "late_needed": 0,
+        "any_structural": 14,
+        "late_structural": 2,
+        "any_kept": 6,
+        "late_kept": 2,
+        "any_needed_kept": 3,
+        "late_needed_kept": 0,
+        "total_opportunities": 1535,
+        "total_cited": 77,
+        "total_structural": 62,
+        "total_kept": 15,
+        "total_steps": 91,
+        "total_replaceable": 39,
+        "total_saved": 1683,
+        "total_needed": 38,
+        "total_needed_structural": 31,
+        "total_needed_kept": 12,
+        "total_audited": 77,
+        "total_gain": 12,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 790,
+        "any_needed": 6,
+        "any_cited": 9,
+        "observed": 20,
+        "replaceable": 10,
+        "cited": 23,
+        "needed": 13
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 2
+      },
+      "cross": {
+        "none_none": 14,
+        "local_other": 5,
+        "none_other": 1
+      },
+      "held": false,
+      "mature": [
+        "closed.0828aee0eb9ed203f6e6bcf8cdab349d",
+        "closed.10e3f82dd5fa32af21803730fda2afa1",
+        "closed.32fc60f84ad15e87ba06717e5068b26a",
+        "closed.3db2418097169d580ebd9aa078ab3b59",
+        "closed.40d5a1c2da162be8aa0f4e222c0bf027",
+        "closed.482c6ec60d054e27f598ab5ed4d9a715",
+        "closed.4b4ef37bf25f20771cb5e51d1211b114",
+        "closed.7a01a419115a41b1e6cab6d128fd94d8",
+        "closed.7f9262305cfab48fd373f74da4d7b3a4",
+        "closed.8ce164ac44e4929fe9b5e7b2d458bed8",
+        "closed.9a836fe3ad8cac894e4d915074fb2632",
+        "closed.a3670143b8fb4f733ebab00224f62ef8",
+        "closed.b71b08a64e7eeb563dd3e26e1320c5b6",
+        "closed.c051ee0c468e489f53cc0f442ecc0fe0",
+        "closed.c0bd6114dfd56f9fc80c846e9df148fc",
+        "closed.cd12b37557c7327e2846bfa41ade6696",
+        "closed.d5062cbf51ca4f97c443535cc435f476",
+        "closed.e100699686188693f9a898b22b160aab",
+        "closed.f3c2745cd1502a455e43bbd3311b021f",
+        "closed.fcab3ddcdd45318ac027f5fd93c49380"
+      ],
+      "examples": [],
+      "events": "49a51e34fbe1c92a35ccb80dde9b4c344d1e25f7aefd0d3d6b78ea2e7426191d",
+      "without": "d3b299f15f5ba01098b3d5bb8c461802fd72eba76045f5634aa443e4630bfe85",
+      "external": "12330f237998d3142300789749f94c4faba81c8c1581c34dbbee03aeb5c82165"
+    },
+    "x06": {
+      "seed": 3503600,
+      "local": {
+        "attempted": 288,
+        "repeated": 73,
+        "structural": 38,
+        "admitted": 17,
+        "censored": 0,
+        "mature": 17,
+        "audits": 1,
+        "any_cited": 7,
+        "late_cited": 1,
+        "any_needed": 4,
+        "late_needed": 0,
+        "any_structural": 6,
+        "late_structural": 2,
+        "any_kept": 5,
+        "late_kept": 2,
+        "any_needed_kept": 2,
+        "late_needed_kept": 0,
+        "total_opportunities": 1181,
+        "total_cited": 34,
+        "total_structural": 20,
+        "total_kept": 14,
+        "total_steps": 38,
+        "total_needed": 20,
+        "total_needed_structural": 14,
+        "total_needed_kept": 9,
+        "total_replaceable": 14,
+        "total_saved": 0,
+        "total_audited": 58,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 641,
+        "replaceable": 31,
+        "cited": 42,
+        "needed": 11,
+        "any_needed": 3,
+        "any_cited": 10,
+        "observed": 17
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 6
+      },
+      "cross": {
+        "local_other": 3,
+        "none_none": 13,
+        "local_none": 1
+      },
+      "held": false,
+      "mature": [
+        "closed.0c74640ec2f3a73fc76830e99a538719",
+        "closed.393a322e58b25b8bae8b79d394bcc298",
+        "closed.3b4edca3cd1d1a5447c04cca8398e7f2",
+        "closed.3fd77b024948d0673513911e901de48c",
+        "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+        "closed.4d1fb739088e8a7431776b26d6c340c4",
+        "closed.62fbc981b4fd42c6a136fbfc1401b97c",
+        "closed.9684ac2a8897f8877fae4ac111207fc9",
+        "closed.a1787d5c40a927599da31ec5e8af311f",
+        "closed.ac19231c36188e0c2fa1f1a4a87fcf64",
+        "closed.ad48b99bad6ce0c042244ab70d92facb",
+        "closed.ae872c2830486f81ded256e3da995847",
+        "closed.b8450d54db1b7829f9611218408088f2",
+        "closed.c0796e031cbc65c912ce5c9a869ed7ff",
+        "closed.eefdb4cc7c13880a87f12bcabc8e976e",
+        "closed.f60dd38e7addcbdcd3fc3412a8eda617",
+        "closed.f7993e83cabc5486b079f264f6973f6f"
+      ],
+      "examples": [],
+      "events": "8e6e9cf4c675ba85e388ed0d2de81e0286f55ee535168629ab466e024c56bc51",
+      "without": "fd9e7fdfa1b1f7d915c119730778a85f570b89f1ce07e88e9d3f93157af913e3",
+      "external": "eb3b4d1e76134cb45def2a78e24b41e16e57b55b5cab4f4a7bc11e8a0661ea50"
+    },
+    "x07": {
+      "seed": 3503700,
+      "local": {
+        "attempted": 360,
+        "repeated": 51,
+        "structural": 119,
+        "admitted": 24,
+        "censored": 8,
+        "mature": 16,
+        "audits": 1,
+        "any_cited": 12,
+        "late_cited": 1,
+        "any_needed": 10,
+        "late_needed": 3,
+        "any_structural": 11,
+        "late_structural": 1,
+        "any_kept": 9,
+        "late_kept": 3,
+        "any_needed_kept": 7,
+        "late_needed_kept": 2,
+        "total_opportunities": 1608,
+        "total_cited": 129,
+        "total_structural": 107,
+        "total_kept": 26,
+        "total_steps": 170,
+        "total_needed": 88,
+        "total_needed_structural": 78,
+        "total_needed_kept": 18,
+        "total_replaceable": 41,
+        "total_saved": 2972,
+        "total_audited": 109,
+        "total_gain": 6,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 640,
+        "needed": 25,
+        "cited": 54,
+        "replaceable": 29,
+        "any_needed": 7,
+        "any_cited": 11,
+        "observed": 16
+      },
+      "sample": {
+        "asked": 100
+      },
+      "cross": {
+        "local_other": 6,
+        "local_none": 4,
+        "none_other": 1,
+        "none_none": 5
+      },
+      "held": false,
+      "mature": [
+        "closed.0a69b1fd36c2e2bd61f859915bd1a1bc",
+        "closed.126a6aadb47c88aac91cee85621cf0a8",
+        "closed.1a6b71f0269ea5629d96d96a79dc731e",
+        "closed.1d3e7b75625d6182d5cd4681e18fec56",
+        "closed.58d60bc22c91aeeb82762990fb63771d",
+        "closed.5dd7222b8b4c7361ec1b57c361d7ac41",
+        "closed.66bc129fb550738c8dcb5f3b1dff3ddf",
+        "closed.864551b6753b23899a2b70bb4a4698f4",
+        "closed.ad48b99bad6ce0c042244ab70d92facb",
+        "closed.b38f35e5364d490775211c23c0878043",
+        "closed.b8450d54db1b7829f9611218408088f2",
+        "closed.ca9f731225f3ad1c191e09e195f727a4",
+        "closed.cdd3680ecebf40ea375228e1995245ec",
+        "closed.d5a9f8e81568fd18e351b1e17aa01c1f",
+        "closed.f5a14910f90f74efc8b9ec5c824e20df",
+        "closed.f822dff63acfbe77a45c8d3557aa4377"
+      ],
+      "examples": [],
+      "events": "c307b3f31304ca43803181ae7f5ed4beed4b37464c2dcbbcfe41a0b1a6cf0f8c",
+      "without": "4566da21528d115f16efba01427cc3f325840daf1ed6c331e66505c079c537af",
+      "external": "e8f9ba861aed80997afb852690b61e0f0d5686eda1306485568957c3c6b64d66"
+    },
+    "x08": {
+      "seed": 3503800,
+      "local": {
+        "attempted": 324,
+        "repeated": 121,
+        "structural": 88,
+        "admitted": 34,
+        "censored": 11,
+        "mature": 23,
+        "audits": 1,
+        "any_cited": 9,
+        "late_cited": 4,
+        "any_needed": 4,
+        "late_needed": 1,
+        "any_structural": 8,
+        "late_structural": 4,
+        "any_kept": 6,
+        "late_kept": 2,
+        "any_needed_kept": 3,
+        "late_needed_kept": 1,
+        "total_opportunities": 1366,
+        "total_cited": 51,
+        "total_structural": 31,
+        "total_kept": 12,
+        "total_steps": 61,
+        "total_replaceable": 26,
+        "total_saved": 1060,
+        "total_needed": 25,
+        "total_needed_structural": 16,
+        "total_needed_kept": 6,
+        "total_audited": 68,
+        "total_gain": 9,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 891,
+        "replaceable": 45,
+        "cited": 46,
+        "any_needed": 1,
+        "any_cited": 15,
+        "observed": 23,
+        "needed": 1
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 3
+      },
+      "cross": {
+        "none_none": 19,
+        "local_none": 3,
+        "local_other": 1
+      },
+      "held": false,
+      "mature": [
+        "closed.00680093e5ead105ccec7fd14d0e129c",
+        "closed.1b9610251a0201e49f6ba8f4085f2d67",
+        "closed.22eee98a7bfce89729c23fbb82e5eb94",
+        "closed.343be6549cbeb9524984ebac319cff32",
+        "closed.3b4edca3cd1d1a5447c04cca8398e7f2",
+        "closed.44b16b61f86cc563802531f63dcd1aed",
+        "closed.482c6ec60d054e27f598ab5ed4d9a715",
+        "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+        "closed.4e0e2c21921645e2a905b310f47a61ae",
+        "closed.557f0aecdf9733fdb4a31984565463a4",
+        "closed.5b501a4f83eccad59b0b6c97d5fa4d95",
+        "closed.800baac2ae7756cfe1db171e7f6b0a49",
+        "closed.83f9a22814d4d80a8f3500e7f5d46039",
+        "closed.96f8bbacd2bf88be53e830d1e99c28f9",
+        "closed.a40da7de0cceb09a188b7d86e2537f3c",
+        "closed.ae872c2830486f81ded256e3da995847",
+        "closed.b8450d54db1b7829f9611218408088f2",
+        "closed.d0c05c910aaf373e54c17b776a9f92aa",
+        "closed.d5062cbf51ca4f97c443535cc435f476",
+        "closed.e835319f63e59bee82dfa8f36bc25c3a",
+        "closed.ecb1718ac29767c7e46a8262d947359d",
+        "closed.f108b2c583623789b5d2cfdcd029f997",
+        "closed.fcab3ddcdd45318ac027f5fd93c49380"
+      ],
+      "examples": [
+        {
+          "world": "x08",
+          "seed": 3503800,
+          "rule": "closed.ae872c2830486f81ded256e3da995847",
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                "0",
+                "lv0"
+              ],
+              [
+                "*",
+                [
+                  "S",
+                  "0"
+                ],
+                "lv0"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 2,
+          "late": 4
+        }
+      ],
+      "events": "2c32b173af35cabeb24b82a075c98cf6d01cf3b2930b1dddf906cb48dd497097",
+      "without": "953564275dad95311c2e50d215fdb7b902999de3af18fa262a8c79accaffa4da",
+      "external": "cefdb6737ff006b48018e4eb293752abaa872056ca114f66044400582e22aecf"
+    },
+    "x09": {
+      "seed": 3503900,
+      "local": {
+        "attempted": 288,
+        "repeated": 62,
+        "structural": 74,
+        "admitted": 23,
+        "censored": 8,
+        "mature": 15,
+        "audits": 1,
+        "any_cited": 9,
+        "late_cited": 3,
+        "any_needed": 6,
+        "late_needed": 3,
+        "any_structural": 7,
+        "late_structural": 3,
+        "any_kept": 6,
+        "late_kept": 3,
+        "any_needed_kept": 5,
+        "late_needed_kept": 3,
+        "total_opportunities": 1078,
+        "total_cited": 37,
+        "total_structural": 22,
+        "total_kept": 8,
+        "total_steps": 51,
+        "total_replaceable": 17,
+        "total_saved": 681,
+        "total_needed": 20,
+        "total_needed_structural": 16,
+        "total_needed_kept": 6,
+        "total_audited": 68,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 554,
+        "needed": 20,
+        "cited": 46,
+        "replaceable": 26,
+        "any_needed": 7,
+        "any_cited": 11,
+        "observed": 15
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 8
+      },
+      "cross": {
+        "none_other": 2,
+        "local_other": 5,
+        "none_none": 7,
+        "local_none": 1
+      },
+      "held": true,
+      "mature": [
+        "closed.0352e07640f87992c5699484361fc327",
+        "closed.0c74640ec2f3a73fc76830e99a538719",
+        "closed.1879003f75e47fe2f19a911513a94e98",
+        "closed.2974c9a98b7ca2a2d7dd7a8227cd8633",
+        "closed.31a805bb74c3494357dffb7069b8826a",
+        "closed.3db2418097169d580ebd9aa078ab3b59",
+        "closed.44b16b61f86cc563802531f63dcd1aed",
+        "closed.4d1fb739088e8a7431776b26d6c340c4",
+        "closed.544ebb26378bbe6abb96b06527563025",
+        "closed.a3670143b8fb4f733ebab00224f62ef8",
+        "closed.ac19231c36188e0c2fa1f1a4a87fcf64",
+        "closed.c9acc841a9baa10a696fd64aa4dbb28a",
+        "closed.d11257efcd174af4932788db19dd9347",
+        "closed.eac4a1ccb5ff5674b2a9bf1aaeca50e7",
+        "closed.fee322a13a8defa79c816f863ac59ef5"
+      ],
+      "examples": [
+        {
+          "world": "x09",
+          "seed": 3503900,
+          "rule": "closed.c9acc841a9baa10a696fd64aa4dbb28a",
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                [
+                  "*",
+                  "0",
+                  "lv0"
+                ],
+                "lv0"
+              ],
+              "lv0"
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 2,
+          "late": 1
+        },
+        {
+          "world": "x09",
+          "seed": 3503900,
+          "rule": "closed.2974c9a98b7ca2a2d7dd7a8227cd8633",
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                "lv0",
+                [
+                  "+",
+                  "lv1",
+                  "lv2"
+                ]
+              ],
+              [
+                "+",
+                [
+                  "+",
+                  "lv1",
+                  "lv0"
+                ],
+                "lv2"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ],
+              [
+                "lv2",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 4,
+          "late": 2
+        }
+      ],
+      "events": "e19df1c79ef4aeaaf4d0189e8492c120b588b27112bb41393f7a3b8e1ed24ab1",
+      "without": "6147a35c9fd8eed2a255fcd4f9feabba6d9ff07f3ab3c0a65549432f24f8cca9",
+      "external": "14ac923d9b633038e204d948f453714b8657a5bfda9fc910b324bd34d1361953"
+    },
+    "x10": {
+      "seed": 3504000,
+      "local": {
+        "attempted": 360,
+        "repeated": 60,
+        "structural": 61,
+        "admitted": 17,
+        "censored": 5,
+        "mature": 12,
+        "audits": 1,
+        "any_cited": 6,
+        "late_cited": 1,
+        "any_needed": 2,
+        "late_needed": 1,
+        "any_structural": 6,
+        "late_structural": 1,
+        "any_kept": 4,
+        "late_kept": 1,
+        "any_needed_kept": 2,
+        "late_needed_kept": 1,
+        "total_opportunities": 1152,
+        "total_cited": 13,
+        "total_structural": 13,
+        "total_kept": 6,
+        "total_steps": 19,
+        "total_replaceable": 10,
+        "total_saved": -58,
+        "total_audited": 106,
+        "total_gain": 0,
+        "total_loss": 0,
+        "total_needed": 3,
+        "total_needed_structural": 3,
+        "total_needed_kept": 3
+      },
+      "peer": {
+        "opportunities": 477,
+        "any_needed": 3,
+        "any_cited": 3,
+        "observed": 12,
+        "needed": 3,
+        "cited": 5,
+        "replaceable": 2
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 1
+      },
+      "cross": {
+        "none_none": 8,
+        "none_other": 2,
+        "local_none": 1,
+        "local_other": 1
+      },
+      "held": false,
+      "mature": [
+        "closed.1d3e7b75625d6182d5cd4681e18fec56",
+        "closed.3db2418097169d580ebd9aa078ab3b59",
+        "closed.48cdbc1dd700e3d97eb457c3c86d1e35",
+        "closed.5c4fd90745a1bf49d259c0ef5dd61329",
+        "closed.83c685290e52a958e8a40fa408964dbb",
+        "closed.8add2315beedb363e5d4a96736db12ff",
+        "closed.a2bcaf66f32e098d7a899ee088730af1",
+        "closed.b5c1fe0713d9d1ab8784ba094f67443b",
+        "closed.cf481c309af6ea57316097e9d8c12bb7",
+        "closed.e100699686188693f9a898b22b160aab",
+        "closed.f3c2745cd1502a455e43bbd3311b021f",
+        "closed.f60dd38e7addcbdcd3fc3412a8eda617"
+      ],
+      "examples": [
+        {
+          "world": "x10",
+          "seed": 3504000,
+          "rule": "closed.48cdbc1dd700e3d97eb457c3c86d1e35",
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                "lv0",
+                [
+                  "+",
+                  "lv1",
+                  "lv2"
+                ]
+              ],
+              [
+                "+",
+                [
+                  "+",
+                  "lv0",
+                  "lv1"
+                ],
+                "lv2"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ],
+              [
+                "lv2",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 3,
+          "late": 1
+        }
+      ],
+      "events": "21b649c82671f28c0c168d00ebc378c0fb9768d285cfbeab750c3750f4a1cb76",
+      "without": "7c66d62aebf31dcf7b48e5f3e7d62830cbc0e2f059ffb66f4e15566a97ba16e2",
+      "external": "f92869743b7c7bd0943d4ba550b5c94a2053b4925b2b6006929f41b5eb56598a"
+    },
+    "x11": {
+      "seed": 3504100,
+      "local": {
+        "attempted": 324,
+        "repeated": 50,
+        "structural": 120,
+        "admitted": 36,
+        "censored": 12,
+        "mature": 24,
+        "audits": 1,
+        "any_cited": 16,
+        "late_cited": 6,
+        "any_needed": 8,
+        "late_needed": 5,
+        "any_structural": 13,
+        "late_structural": 4,
+        "any_kept": 10,
+        "late_kept": 6,
+        "any_needed_kept": 7,
+        "late_needed_kept": 4,
+        "total_opportunities": 2052,
+        "total_audited": 87,
+        "total_gain": 0,
+        "total_loss": 0,
+        "total_cited": 135,
+        "total_structural": 104,
+        "total_kept": 27,
+        "total_steps": 165,
+        "total_replaceable": 89,
+        "total_saved": 1719,
+        "total_needed": 46,
+        "total_needed_structural": 44,
+        "total_needed_kept": 12
+      },
+      "peer": {
+        "opportunities": 912,
+        "replaceable": 41,
+        "cited": 56,
+        "any_needed": 5,
+        "any_cited": 12,
+        "observed": 24,
+        "needed": 15
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 5
+      },
+      "cross": {
+        "none_none": 16,
+        "local_none": 3,
+        "local_other": 5
+      },
+      "held": false,
+      "mature": [
+        "closed.1b200cae98b8085c6f0054be8e079b47",
+        "closed.274c351e042fc6f0c307df35e49ebe44",
+        "closed.346c22840563e1d58d00fc4bc13038bd",
+        "closed.3d8e7718d688ee3ee7173b921812a1b1",
+        "closed.482c6ec60d054e27f598ab5ed4d9a715",
+        "closed.5c4fd90745a1bf49d259c0ef5dd61329",
+        "closed.7bd267dbec846a110d9fa804a853866a",
+        "closed.9ca02fb9661102522167314ccfc6e443",
+        "closed.ac19231c36188e0c2fa1f1a4a87fcf64",
+        "closed.b803290f9bfc9d1fe50999b466fbbf6b",
+        "closed.b8450d54db1b7829f9611218408088f2",
+        "closed.c0796e031cbc65c912ce5c9a869ed7ff",
+        "closed.c9acc841a9baa10a696fd64aa4dbb28a",
+        "closed.d11257efcd174af4932788db19dd9347",
+        "closed.d5062cbf51ca4f97c443535cc435f476",
+        "closed.dd0b67311c51fb18f6f79075fbbf8069",
+        "closed.df7ff80b6651b4e6c5a9ad3c71af664c",
+        "closed.e3587e751b910b5cb2631428795b8165",
+        "closed.e4c6e46ac5ed458bc27d4262684ce835",
+        "closed.ecb1718ac29767c7e46a8262d947359d",
+        "closed.eea516afc2df486946c9ecae31015acc",
+        "closed.f3c2745cd1502a455e43bbd3311b021f",
+        "closed.f60dd38e7addcbdcd3fc3412a8eda617",
+        "closed.fee322a13a8defa79c816f863ac59ef5"
+      ],
+      "examples": [
+        {
+          "world": "x11",
+          "seed": 3504100,
+          "rule": "closed.d11257efcd174af4932788db19dd9347",
+          "statement": [
+            [
+              "=",
+              "lv0",
+              [
+                "+",
+                "lv0",
+                [
+                  "*",
+                  "0",
+                  "lv1"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 1,
+          "late": 1
+        },
+        {
+          "world": "x11",
+          "seed": 3504100,
+          "rule": "closed.b803290f9bfc9d1fe50999b466fbbf6b",
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                [
+                  "+",
+                  "lv0",
+                  "lv1"
+                ],
+                "lv2"
+              ],
+              [
+                "+",
+                [
+                  "+",
+                  "lv0",
+                  "lv2"
+                ],
+                "lv1"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ],
+              [
+                "lv2",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 3,
+          "late": 1
+        }
+      ],
+      "events": "8e5c8b3d807b3744fb1d1f6ce828b25ae2642a84e351160f5d1ea24a8d3c7804",
+      "without": "842b522811403decffb876c43294d044ffd1b67a673b741a01da3e4c1e19dd1c",
+      "external": "97de634b29557778432fbf86709e98cdb5a625b5da8f289d417a824459d4a0eb"
+    },
+    "x12": {
+      "seed": 3504200,
+      "local": {
+        "attempted": 288,
+        "repeated": 74,
+        "structural": 89,
+        "admitted": 23,
+        "censored": 3,
+        "mature": 20,
+        "audits": 1,
+        "any_cited": 15,
+        "late_cited": 2,
+        "any_needed": 12,
+        "late_needed": 3,
+        "any_structural": 12,
+        "late_structural": 2,
+        "any_kept": 7,
+        "late_kept": 1,
+        "any_needed_kept": 5,
+        "late_needed_kept": 1,
+        "total_opportunities": 1330,
+        "total_cited": 61,
+        "total_structural": 49,
+        "total_kept": 11,
+        "total_steps": 70,
+        "total_replaceable": 25,
+        "total_saved": 1081,
+        "total_needed": 36,
+        "total_needed_structural": 30,
+        "total_needed_kept": 6,
+        "total_audited": 69,
+        "total_gain": 14,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 775,
+        "replaceable": 26,
+        "cited": 37,
+        "any_needed": 7,
+        "any_cited": 14,
+        "observed": 20,
+        "needed": 11
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 3
+      },
+      "cross": {
+        "none_none": 8,
+        "local_other": 7,
+        "local_none": 5
+      },
+      "held": false,
+      "mature": [
+        "closed.126a6aadb47c88aac91cee85621cf0a8",
+        "closed.13970a23dc6c266ff2dec8205236d7eb",
+        "closed.1b9610251a0201e49f6ba8f4085f2d67",
+        "closed.3b4edca3cd1d1a5447c04cca8398e7f2",
+        "closed.3db2418097169d580ebd9aa078ab3b59",
+        "closed.48030784a365ebec0e34bb48694d0f72",
+        "closed.58d60bc22c91aeeb82762990fb63771d",
+        "closed.5a80daa8a28d077ee641ad91b8bb2b74",
+        "closed.67717318e33520bbedbeb2489c942d81",
+        "closed.67defad4c09ca06ed58e3a3a959b0045",
+        "closed.96f8bbacd2bf88be53e830d1e99c28f9",
+        "closed.a3670143b8fb4f733ebab00224f62ef8",
+        "closed.a3dcc9550ec3d222fc506185d83f0098",
+        "closed.a57b9d7c17eef5d2bcc634c5722ea7dd",
+        "closed.ac167606c12c9ca3d387de0cae0a3921",
+        "closed.d11257efcd174af4932788db19dd9347",
+        "closed.d5062cbf51ca4f97c443535cc435f476",
+        "closed.e325299de6edaa4174c2518c3b0eb6e9",
+        "closed.e4da829df643001dbdf91d52df1f5590",
+        "closed.f425ea53f4d4ec4fca47ff2d15063a6d"
+      ],
+      "examples": [
+        {
+          "world": "x12",
+          "seed": 3504200,
+          "rule": "closed.13970a23dc6c266ff2dec8205236d7eb",
+          "statement": [
+            [
+              "=",
+              [
+                "*",
+                [
+                  "+",
+                  "0",
+                  "lv0"
+                ],
+                [
+                  "S",
+                  "0"
+                ]
+              ],
+              "lv0"
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 2,
+          "late": 1
+        }
+      ],
+      "events": "80b92d78bbe3e1799c1805bb5a01034f6351bb93516b12e6c4e977e858950a96",
+      "without": "7a6928b040cfb30c5b56297398f40b15a9dad8cbe111375270c71ed38bb80bc4",
+      "external": "c85943b8ce48a66bb2236d1b9deb6287bd4bbb4d6f428133b98efa9cc777ce68"
+    },
+    "x13": {
+      "seed": 3504300,
+      "local": {
+        "attempted": 360,
+        "repeated": 46,
+        "structural": 65,
+        "admitted": 37,
+        "censored": 9,
+        "mature": 28,
+        "audits": 1,
+        "any_cited": 17,
+        "late_cited": 2,
+        "any_needed": 8,
+        "late_needed": 2,
+        "any_structural": 13,
+        "late_structural": 3,
+        "any_kept": 11,
+        "late_kept": 1,
+        "any_needed_kept": 4,
+        "late_needed_kept": 1,
+        "total_opportunities": 2786,
+        "total_cited": 97,
+        "total_structural": 52,
+        "total_kept": 32,
+        "total_steps": 112,
+        "total_needed": 29,
+        "total_needed_structural": 18,
+        "total_needed_kept": 11,
+        "total_replaceable": 68,
+        "total_saved": 709,
+        "total_audited": 107,
+        "total_gain": 1,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 1043,
+        "replaceable": 39,
+        "cited": 60,
+        "any_needed": 7,
+        "any_cited": 14,
+        "observed": 28,
+        "needed": 21
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 7
+      },
+      "cross": {
+        "none_none": 19,
+        "local_none": 2,
+        "none_other": 1,
+        "local_other": 6
+      },
+      "held": false,
+      "mature": [
+        "closed.0352e07640f87992c5699484361fc327",
+        "closed.0d8f016a1cbf7113cab9147032c68f00",
+        "closed.0f380645e970aaeec0aaf71b23249871",
+        "closed.1db3cda9694f4ebc92e8f54c0c0b3a82",
+        "closed.2a2b81cf9399c9657312b56a7d993784",
+        "closed.343be6549cbeb9524984ebac319cff32",
+        "closed.393a322e58b25b8bae8b79d394bcc298",
+        "closed.3ec72c74d066953777726a101e23cb03",
+        "closed.3fd77b024948d0673513911e901de48c",
+        "closed.44b16b61f86cc563802531f63dcd1aed",
+        "closed.46c27326bbaff09e482137ad2f784b05",
+        "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+        "closed.4d1fb739088e8a7431776b26d6c340c4",
+        "closed.5b0b843182ff15c4af59ec1bc48f90c7",
+        "closed.724bf6d62df3b3165d4c82590b53fe01",
+        "closed.862dccc2dc29a2ff4cfc9e2c55c46c82",
+        "closed.9f4300dd3e0215f98c1036260a4b1785",
+        "closed.a0ce2f4ee97e69a30ac6c1271dafdb96",
+        "closed.ab77453939d0d49bb4b3ab3596d508af",
+        "closed.b2e4869c24f0a03e7118129b0f4cb470",
+        "closed.b8450d54db1b7829f9611218408088f2",
+        "closed.bc0e8d3f2386493b35bebeb586742dda",
+        "closed.d914dccffd13669f4c3142cb8b4869f7",
+        "closed.d9348936b13f76d9d843460ea037fffd",
+        "closed.db4e82a813ce66d2dbdc9a0597b691e0",
+        "closed.eac4a1ccb5ff5674b2a9bf1aaeca50e7",
+        "closed.f822dff63acfbe77a45c8d3557aa4377",
+        "closed.fcab3ddcdd45318ac027f5fd93c49380"
+      ],
+      "examples": [
+        {
+          "world": "x13",
+          "seed": 3504300,
+          "rule": "closed.3fd77b024948d0673513911e901de48c",
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                "lv0",
+                "lv0"
+              ],
+              [
+                "*",
+                [
+                  "S",
+                  [
+                    "S",
+                    "0"
+                  ]
+                ],
+                "lv0"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 4,
+          "late": 1
+        }
+      ],
+      "events": "64271476aa87509dc389c012856bfba2bb4f9786f3a2b862171ceba47fa6b4ed",
+      "without": "a64ae0061bc2104aedbca65a8030ad7009a2f63a5089d142ccb9cbfd211eac60",
+      "external": "4e8b2f75b874e4b1188ceed7675d1eaeaa7529bac567a854842fd36e92ee5d38"
+    },
+    "x14": {
+      "seed": 3504400,
+      "local": {
+        "attempted": 324,
+        "repeated": 130,
+        "structural": 114,
+        "admitted": 24,
+        "censored": 8,
+        "mature": 16,
+        "audits": 1,
+        "any_cited": 8,
+        "late_cited": 0,
+        "any_needed": 7,
+        "late_needed": 0,
+        "any_structural": 7,
+        "late_structural": 1,
+        "any_kept": 5,
+        "late_kept": 2,
+        "any_needed_kept": 3,
+        "late_needed_kept": 1,
+        "total_opportunities": 884,
+        "total_cited": 48,
+        "total_structural": 29,
+        "total_kept": 9,
+        "total_steps": 54,
+        "total_replaceable": 23,
+        "total_saved": 901,
+        "total_needed": 25,
+        "total_needed_structural": 11,
+        "total_needed_kept": 5,
+        "total_audited": 56,
+        "total_gain": 6,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 604,
+        "needed": 16,
+        "cited": 33,
+        "replaceable": 17,
+        "any_needed": 8,
+        "any_cited": 12,
+        "observed": 16
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 5
+      },
+      "cross": {
+        "none_other": 3,
+        "local_other": 5,
+        "none_none": 6,
+        "local_none": 2
+      },
+      "held": true,
+      "mature": [
+        "closed.10e3f82dd5fa32af21803730fda2afa1",
+        "closed.22eee98a7bfce89729c23fbb82e5eb94",
+        "closed.277d79129912382ed10d5cb3ae6f1d31",
+        "closed.465ab59ed2a37a5508d4a7290b58c494",
+        "closed.544ebb26378bbe6abb96b06527563025",
+        "closed.5b0b843182ff15c4af59ec1bc48f90c7",
+        "closed.5e8fded9995a8c10247638f10f28ac20",
+        "closed.6a933ad8459b74bdd72a00e259e67382",
+        "closed.730def0d1439005e53cade596a04b423",
+        "closed.a3670143b8fb4f733ebab00224f62ef8",
+        "closed.ae872c2830486f81ded256e3da995847",
+        "closed.ca62cc207c671866ceb842aa1e014596",
+        "closed.d5062cbf51ca4f97c443535cc435f476",
+        "closed.d5151296fdd5f1bcfc1c2f82dfa0751d",
+        "closed.e100699686188693f9a898b22b160aab",
+        "closed.fcab3ddcdd45318ac027f5fd93c49380"
+      ],
+      "examples": [],
+      "events": "2991e16c1b035fbb6628b6e2f163c18019e151b6b99ab1f6a94435c70f2a75ba",
+      "without": "5f03fa6407964aac6fc63b50d4bb55f822456d5b12ceaba07f23a8b0864a056b",
+      "external": "affa04c851d1f62921d9e849c4488c0b44071df7c3bd8a0ceeb101bfd44cd452"
+    },
+    "x15": {
+      "seed": 3504500,
+      "local": {
+        "attempted": 288,
+        "repeated": 39,
+        "structural": 108,
+        "admitted": 34,
+        "censored": 10,
+        "mature": 24,
+        "audits": 1,
+        "any_cited": 17,
+        "late_cited": 3,
+        "any_needed": 10,
+        "late_needed": 2,
+        "any_structural": 17,
+        "late_structural": 5,
+        "any_kept": 13,
+        "late_kept": 5,
+        "any_needed_kept": 7,
+        "late_needed_kept": 2,
+        "total_opportunities": 1932,
+        "total_cited": 173,
+        "total_structural": 121,
+        "total_kept": 46,
+        "total_steps": 228,
+        "total_needed": 69,
+        "total_needed_structural": 53,
+        "total_needed_kept": 27,
+        "total_replaceable": 104,
+        "total_saved": 1944,
+        "total_audited": 78,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 948,
+        "needed": 27,
+        "cited": 60,
+        "replaceable": 33,
+        "any_needed": 7,
+        "any_cited": 14,
+        "observed": 24
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 2
+      },
+      "cross": {
+        "local_other": 7,
+        "none_none": 14,
+        "local_none": 3
+      },
+      "held": false,
+      "mature": [
+        "closed.0a69b1fd36c2e2bd61f859915bd1a1bc",
+        "closed.0c74640ec2f3a73fc76830e99a538719",
+        "closed.154f6297cb7d26543207c7b8635fc607",
+        "closed.272c263106be3dec0132b3b2a62553e2",
+        "closed.277d79129912382ed10d5cb3ae6f1d31",
+        "closed.3bf97c81e05e6b7d72af1e0454594267",
+        "closed.409b0f9bacbc768cec1997abc1b583e2",
+        "closed.46c27326bbaff09e482137ad2f784b05",
+        "closed.48cdbc1dd700e3d97eb457c3c86d1e35",
+        "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+        "closed.4d1fb739088e8a7431776b26d6c340c4",
+        "closed.65fa6f8d9e9741d9618b93e70317d134",
+        "closed.70f3f10f4683f579eb699bc1c4c18b72",
+        "closed.a2bcaf66f32e098d7a899ee088730af1",
+        "closed.a3670143b8fb4f733ebab00224f62ef8",
+        "closed.b9880f60b207e6ce08c5b53e73580987",
+        "closed.c494f1e205fc9632a47ea87140ef6c96",
+        "closed.c82f563b70ce501a972c2f9bec12a2b3",
+        "closed.d5151296fdd5f1bcfc1c2f82dfa0751d",
+        "closed.ddd71d4fae4cc6028f6508eea0ac1bdd",
+        "closed.dee3938012aa1ddf7fa8477a14daada4",
+        "closed.e100699686188693f9a898b22b160aab",
+        "closed.f108b2c583623789b5d2cfdcd029f997",
+        "closed.f3c2745cd1502a455e43bbd3311b021f"
+      ],
+      "examples": [
+        {
+          "world": "x15",
+          "seed": 3504500,
+          "rule": "closed.277d79129912382ed10d5cb3ae6f1d31",
+          "statement": [
+            [
+              "=",
+              [
+                "S",
+                "lv0"
+              ],
+              [
+                "+",
+                [
+                  "S",
+                  "0"
+                ],
+                "lv0"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 1,
+          "late": 9
+        }
+      ],
+      "events": "23bb273db6527428787008f323a49ae773c22d49a4af7bd1cd0451f922651821",
+      "without": "d415fe6bd44af2cac993a2a9798069f96924a70044211fc84f1e4de27c0f01f2",
+      "external": "568597900786e79d2d1888705ca64dd7cacab77150aa7b4ca08237b494ab390b"
+    },
+    "x16": {
+      "seed": 3504600,
+      "local": {
+        "attempted": 360,
+        "repeated": 77,
+        "structural": 99,
+        "admitted": 24,
+        "censored": 8,
+        "mature": 16,
+        "audits": 1,
+        "any_cited": 11,
+        "late_cited": 1,
+        "any_needed": 9,
+        "late_needed": 0,
+        "any_structural": 9,
+        "late_structural": 2,
+        "any_kept": 7,
+        "late_kept": 2,
+        "any_needed_kept": 6,
+        "late_needed_kept": 2,
+        "total_opportunities": 1416,
+        "total_cited": 91,
+        "total_structural": 64,
+        "total_kept": 16,
+        "total_steps": 115,
+        "total_audited": 90,
+        "total_gain": 2,
+        "total_loss": 0,
+        "total_replaceable": 42,
+        "total_saved": 2405,
+        "total_needed": 49,
+        "total_needed_structural": 35,
+        "total_needed_kept": 9
+      },
+      "peer": {
+        "opportunities": 640,
+        "any_needed": 6,
+        "any_cited": 8,
+        "observed": 16,
+        "needed": 17,
+        "cited": 33,
+        "replaceable": 16
+      },
+      "sample": {
+        "asked": 100
+      },
+      "cross": {
+        "none_none": 7,
+        "local_other": 6,
+        "local_none": 3
+      },
+      "held": false,
+      "mature": [
+        "closed.0a69b1fd36c2e2bd61f859915bd1a1bc",
+        "closed.1094a734ea664904c63c2fc4068d787f",
+        "closed.1dcb49ac900fdbbb86b9b1db0ba75bf8",
+        "closed.2365a208f7f8123897beda741a0bf15c",
+        "closed.277d79129912382ed10d5cb3ae6f1d31",
+        "closed.29862caf51573eab35d534128c7fec91",
+        "closed.44b16b61f86cc563802531f63dcd1aed",
+        "closed.465ab59ed2a37a5508d4a7290b58c494",
+        "closed.67717318e33520bbedbeb2489c942d81",
+        "closed.923d1105b7d267e47a3a3876244a51b9",
+        "closed.a3670143b8fb4f733ebab00224f62ef8",
+        "closed.a89b88c9157472b95e4fdc6b3e119bfa",
+        "closed.d11257efcd174af4932788db19dd9347",
+        "closed.d3c6f2de865c054110b10e2cecb9a598",
+        "closed.d914dccffd13669f4c3142cb8b4869f7",
+        "closed.f3c2745cd1502a455e43bbd3311b021f"
+      ],
+      "examples": [],
+      "events": "cd2eda0934884e767949fee030c8146f6e2e110ab0f8f5c186075bdcf08eb5c3",
+      "without": "91b93259f4b363251a8cf4bd6939de4ed5c8fda2deffaa8d555812b59d70b431",
+      "external": "3144fff3d4b5909be3ab7fb729b194692788d8a4f76a2e198934c3b58324454c"
+    },
+    "x17": {
+      "seed": 3504700,
+      "local": {
+        "attempted": 324,
+        "repeated": 115,
+        "structural": 111,
+        "admitted": 17,
+        "censored": 5,
+        "mature": 12,
+        "audits": 1,
+        "any_cited": 6,
+        "late_cited": 3,
+        "any_needed": 3,
+        "late_needed": 1,
+        "any_structural": 6,
+        "late_structural": 3,
+        "any_kept": 4,
+        "late_kept": 4,
+        "any_needed_kept": 0,
+        "late_needed_kept": 0,
+        "total_opportunities": 768,
+        "total_cited": 26,
+        "total_structural": 25,
+        "total_kept": 4,
+        "total_steps": 30,
+        "total_replaceable": 21,
+        "total_saved": 493,
+        "total_needed": 5,
+        "total_needed_structural": 4,
+        "total_needed_kept": 0,
+        "total_audited": 65,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 474,
+        "replaceable": 11,
+        "cited": 18,
+        "any_needed": 2,
+        "any_cited": 7,
+        "observed": 12,
+        "needed": 7
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 1
+      },
+      "cross": {
+        "none_none": 9,
+        "local_other": 2,
+        "local_none": 1
+      },
+      "held": false,
+      "mature": [
+        "closed.277d79129912382ed10d5cb3ae6f1d31",
+        "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+        "closed.544ebb26378bbe6abb96b06527563025",
+        "closed.5cc157f47803c858641e3b823862d05a",
+        "closed.76c12ce95cc3b01f759b5540409a424f",
+        "closed.9043f8f7959cf4d6c6014d13a510424b",
+        "closed.923d1105b7d267e47a3a3876244a51b9",
+        "closed.a3670143b8fb4f733ebab00224f62ef8",
+        "closed.aaef3177e7bc5595b890873e3733151b",
+        "closed.d5151296fdd5f1bcfc1c2f82dfa0751d",
+        "closed.e100699686188693f9a898b22b160aab",
+        "closed.f3c2745cd1502a455e43bbd3311b021f"
+      ],
+      "examples": [
+        {
+          "world": "x17",
+          "seed": 3504700,
+          "rule": "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+          "statement": [
+            [
+              "=",
+              [
+                "*",
+                "0",
+                "lv0"
+              ],
+              "0"
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 4,
+          "late": 1
+        }
+      ],
+      "events": "b1860243c13cae68ecd3674e26debe6ce937d03745c9e8971baf4ba88e633a29",
+      "without": "33ddbc6ce8d067f68220d3cd45b1b4d1b81161c3243c074a793ed7b667719736",
+      "external": "bf1696003dbf76a1e0f228d9a0eaccce0839303d8e6e13c0c40c1e3606e480e6"
+    },
+    "x18": {
+      "seed": 3504800,
+      "local": {
+        "attempted": 288,
+        "repeated": 79,
+        "structural": 56,
+        "admitted": 20,
+        "censored": 0,
+        "mature": 20,
+        "audits": 1,
+        "any_cited": 13,
+        "late_cited": 3,
+        "any_needed": 5,
+        "late_needed": 1,
+        "any_structural": 10,
+        "late_structural": 2,
+        "any_kept": 8,
+        "late_kept": 1,
+        "any_needed_kept": 2,
+        "late_needed_kept": 0,
+        "total_opportunities": 1320,
+        "total_cited": 47,
+        "total_structural": 21,
+        "total_kept": 10,
+        "total_steps": 56,
+        "total_needed": 16,
+        "total_needed_structural": 10,
+        "total_needed_kept": 3,
+        "total_replaceable": 31,
+        "total_saved": 462,
+        "total_audited": 64,
+        "total_gain": 0,
+        "total_loss": 2
+      },
+      "peer": {
+        "opportunities": 758,
+        "replaceable": 36,
+        "cited": 44,
+        "needed": 8,
+        "any_needed": 4,
+        "any_cited": 12,
+        "observed": 20
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 4
+      },
+      "cross": {
+        "local_other": 2,
+        "none_none": 13,
+        "local_none": 3,
+        "none_other": 2
+      },
+      "held": false,
+      "mature": [
+        "closed.031adaa37eaf125d7da8aa0b4bbc6f1a",
+        "closed.0b3a8a5774342c737563a2fcab907f43",
+        "closed.0c74640ec2f3a73fc76830e99a538719",
+        "closed.343be6549cbeb9524984ebac319cff32",
+        "closed.39d3911548a0e67d1287aa14e1e37e47",
+        "closed.3fd77b024948d0673513911e901de48c",
+        "closed.409b0f9bacbc768cec1997abc1b583e2",
+        "closed.48cdbc1dd700e3d97eb457c3c86d1e35",
+        "closed.4d1fb739088e8a7431776b26d6c340c4",
+        "closed.724bf6d62df3b3165d4c82590b53fe01",
+        "closed.a0858681d9805cedf419593bf3bc5781",
+        "closed.a1787d5c40a927599da31ec5e8af311f",
+        "closed.ae872c2830486f81ded256e3da995847",
+        "closed.d11257efcd174af4932788db19dd9347",
+        "closed.d1cac68cfa8ea5577df11f5ea93dd919",
+        "closed.e3587e751b910b5cb2631428795b8165",
+        "closed.eac4a1ccb5ff5674b2a9bf1aaeca50e7",
+        "closed.ecb1718ac29767c7e46a8262d947359d",
+        "closed.f822dff63acfbe77a45c8d3557aa4377",
+        "closed.f97b9903eba95f5411fa218e8138514c"
+      ],
+      "examples": [
+        {
+          "world": "x18",
+          "seed": 3504800,
+          "rule": "closed.a0858681d9805cedf419593bf3bc5781",
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                "lv0",
+                "lv1"
+              ],
+              [
+                "+",
+                "lv0",
+                [
+                  "*",
+                  [
+                    "S",
+                    "0"
+                  ],
+                  "lv1"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 1,
+          "late": 1
+        }
+      ],
+      "events": "05a67041549ca19a46bbaa2e902f51cd281a504a9cddfc87410d8798b5cb7782",
+      "without": "87aa06d6c42509518e9228ab2539a98ae88ea8064c6139d3c53c060e02d73254",
+      "external": "984c6c6ce5df78125ac057c79f9a600c71a8c3268b48376e2a577e8397f1b0a7"
+    },
+    "x19": {
+      "seed": 3504900,
+      "local": {
+        "attempted": 360,
+        "repeated": 61,
+        "structural": 135,
+        "admitted": 29,
+        "censored": 9,
+        "mature": 20,
+        "audits": 1,
+        "any_cited": 17,
+        "late_cited": 1,
+        "any_needed": 10,
+        "late_needed": 1,
+        "any_structural": 17,
+        "late_structural": 1,
+        "any_kept": 13,
+        "late_kept": 2,
+        "any_needed_kept": 3,
+        "late_needed_kept": 0,
+        "total_opportunities": 1895,
+        "total_cited": 179,
+        "total_structural": 132,
+        "total_kept": 22,
+        "total_steps": 224,
+        "total_needed": 42,
+        "total_needed_structural": 35,
+        "total_needed_kept": 5,
+        "total_replaceable": 137,
+        "total_saved": 4023,
+        "total_audited": 88,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 775,
+        "replaceable": 34,
+        "cited": 45,
+        "needed": 11,
+        "any_needed": 4,
+        "any_cited": 12,
+        "observed": 20
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 3
+      },
+      "cross": {
+        "local_other": 4,
+        "local_none": 6,
+        "none_none": 10
+      },
+      "held": true,
+      "mature": [
+        "closed.126a6aadb47c88aac91cee85621cf0a8",
+        "closed.156ff54889e8086969fcdc0f0d416c29",
+        "closed.417cae7b0eef090822ee655d6759f0ea",
+        "closed.42345f3f75d2e749d3986b1f35ca660f",
+        "closed.4892e9bc0308f7b915025b4335c648a6",
+        "closed.80b21f95d843b1141a0157a72d1f852d",
+        "closed.83a20abd737e62e1eb34e39b11d243d0",
+        "closed.8937c3ee88b53d27d53d492e8ca75ad8",
+        "closed.9043f8f7959cf4d6c6014d13a510424b",
+        "closed.930102d89c91578713aa7c3f727b5697",
+        "closed.98c48cebf522c025eefe1b66198ed3b3",
+        "closed.9a75bef5b1034d36bb471b6c140758be",
+        "closed.a1733d6e2df1be41eb8c6f8e334b16d5",
+        "closed.a2319c84098487f7957e2db814b6bcbc",
+        "closed.a2bcaf66f32e098d7a899ee088730af1",
+        "closed.bf9f480abc1b30599dd2baa77fe6bef9",
+        "closed.c587d61baf48258e75b9d61c37decef7",
+        "closed.e40c92612f6482841dd4aef3b96d062f",
+        "closed.ede08b244b7d4c30ce47f94330d9f55e",
+        "closed.fcab3ddcdd45318ac027f5fd93c49380"
+      ],
+      "examples": [],
+      "events": "338747cf2e945da255125df06cc72ef6df9301a9f60e8e68479e0c649d216b60",
+      "without": "05630290650bb46948ca1efd692b7ca17eabc58be0ca164e617881c28724654b",
+      "external": "ee70556c9c77b56ea63329884dd78b8c59c39c6e2740cd831bb451f905dc22fd"
+    },
+    "x20": {
+      "seed": 3505000,
+      "local": {
+        "attempted": 324,
+        "repeated": 121,
+        "structural": 105,
+        "admitted": 28,
+        "censored": 2,
+        "mature": 26,
+        "audits": 1,
+        "any_cited": 11,
+        "late_cited": 0,
+        "any_needed": 6,
+        "late_needed": 0,
+        "any_structural": 8,
+        "late_structural": 0,
+        "any_kept": 6,
+        "late_kept": 0,
+        "any_needed_kept": 5,
+        "late_needed_kept": 0,
+        "total_opportunities": 1520,
+        "total_cited": 68,
+        "total_structural": 37,
+        "total_kept": 13,
+        "total_steps": 101,
+        "total_replaceable": 43,
+        "total_saved": 1050,
+        "total_needed": 25,
+        "total_needed_structural": 17,
+        "total_needed_kept": 7,
+        "total_audited": 46,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 1030,
+        "replaceable": 35,
+        "cited": 45,
+        "needed": 10,
+        "any_needed": 5,
+        "any_cited": 14,
+        "observed": 26
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 2
+      },
+      "cross": {
+        "local_other": 5,
+        "none_none": 20,
+        "local_none": 1
+      },
+      "held": false,
+      "mature": [
+        "closed.031adaa37eaf125d7da8aa0b4bbc6f1a",
+        "closed.1b9610251a0201e49f6ba8f4085f2d67",
+        "closed.22eee98a7bfce89729c23fbb82e5eb94",
+        "closed.2365a208f7f8123897beda741a0bf15c",
+        "closed.31846d0dce7948c2540ff713ac5d6dbf",
+        "closed.341409dcc26b9ad65e113c7e28d77311",
+        "closed.346c22840563e1d58d00fc4bc13038bd",
+        "closed.35dc4bc647816fee714072329dbf181b",
+        "closed.3b4edca3cd1d1a5447c04cca8398e7f2",
+        "closed.409b0f9bacbc768cec1997abc1b583e2",
+        "closed.4437a6cf01b15a65364c5721ad5de830",
+        "closed.44eeae6ea1e278c25be85c38ba314519",
+        "closed.557f0aecdf9733fdb4a31984565463a4",
+        "closed.8fc6f99d7158ae9b2e2ab5d99bc02a8c",
+        "closed.930102d89c91578713aa7c3f727b5697",
+        "closed.a2319c84098487f7957e2db814b6bcbc",
+        "closed.a2bcaf66f32e098d7a899ee088730af1",
+        "closed.a3670143b8fb4f733ebab00224f62ef8",
+        "closed.a40da7de0cceb09a188b7d86e2537f3c",
+        "closed.aa8d6e4285e5a647d42fd169d03b66ab",
+        "closed.ac167606c12c9ca3d387de0cae0a3921",
+        "closed.c44f4678d198ae7a858c73782dbb8693",
+        "closed.cc9f282019498f3449083415732b547c",
+        "closed.d5062cbf51ca4f97c443535cc435f476",
+        "closed.d5151296fdd5f1bcfc1c2f82dfa0751d",
+        "closed.f3c2745cd1502a455e43bbd3311b021f"
+      ],
+      "examples": [],
+      "events": "a1ac5106909b6f529e0a21ec01590ea7c7b87f068d50ab8e4f76c47dd7c22e54",
+      "without": "ed36cc9b1889eda63ce93e8c0be418ae4fbca2a691ddd6924fe842b31dcd9f6a",
+      "external": "2a1f56053aee675dc80aa58044ca3f743095f717a99afdf5bb92d63c85325c13"
+    },
+    "x21": {
+      "seed": 3505100,
+      "local": {
+        "attempted": 288,
+        "repeated": 75,
+        "structural": 68,
+        "admitted": 23,
+        "censored": 7,
+        "mature": 16,
+        "audits": 1,
+        "any_cited": 8,
+        "late_cited": 1,
+        "any_needed": 2,
+        "late_needed": 0,
+        "any_structural": 3,
+        "late_structural": 0,
+        "any_kept": 1,
+        "late_kept": 0,
+        "any_needed_kept": 0,
+        "late_needed_kept": 0,
+        "total_opportunities": 1064,
+        "total_cited": 18,
+        "total_structural": 6,
+        "total_kept": 2,
+        "total_steps": 19,
+        "total_replaceable": 12,
+        "total_saved": 203,
+        "total_needed": 6,
+        "total_needed_structural": 0,
+        "total_needed_kept": 0,
+        "total_audited": 71,
+        "total_gain": 4,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 604,
+        "replaceable": 23,
+        "cited": 34,
+        "needed": 11,
+        "any_needed": 5,
+        "any_cited": 11,
+        "observed": 16
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 6
+      },
+      "cross": {
+        "none_other": 3,
+        "none_none": 11,
+        "local_other": 2
+      },
+      "held": false,
+      "mature": [
+        "closed.0b85a53c10edaf96d90f655991c860e6",
+        "closed.409b0f9bacbc768cec1997abc1b583e2",
+        "closed.8add2315beedb363e5d4a96736db12ff",
+        "closed.a3670143b8fb4f733ebab00224f62ef8",
+        "closed.ac167606c12c9ca3d387de0cae0a3921",
+        "closed.ac19231c36188e0c2fa1f1a4a87fcf64",
+        "closed.b8450d54db1b7829f9611218408088f2",
+        "closed.d0c05c910aaf373e54c17b776a9f92aa",
+        "closed.d1cac68cfa8ea5577df11f5ea93dd919",
+        "closed.d5062cbf51ca4f97c443535cc435f476",
+        "closed.d50fc5f13170d2180b2b3395b326a32b",
+        "closed.e3587e751b910b5cb2631428795b8165",
+        "closed.eac4a1ccb5ff5674b2a9bf1aaeca50e7",
+        "closed.f108b2c583623789b5d2cfdcd029f997",
+        "closed.f60dd38e7addcbdcd3fc3412a8eda617",
+        "closed.fcab3ddcdd45318ac027f5fd93c49380"
+      ],
+      "examples": [],
+      "events": "18a0d5aa5726f824810d19ecb62665cbbb2e7672b948886dda95b96f1fdbf2d0",
+      "without": "0e2a93ef8c2763e794a7777f4be604421f3368a1a2fc293b4b784ebe0451d6b3",
+      "external": "3365facde3b27cbc1b404635a89032958474deb13e3d58a7b9daf4cfb5a6a8ce"
+    },
+    "x22": {
+      "seed": 3505200,
+      "local": {
+        "attempted": 360,
+        "repeated": 51,
+        "structural": 74,
+        "admitted": 28,
+        "censored": 8,
+        "mature": 20,
+        "audits": 1,
+        "any_cited": 12,
+        "late_cited": 0,
+        "any_needed": 7,
+        "late_needed": 0,
+        "any_structural": 9,
+        "late_structural": 1,
+        "any_kept": 5,
+        "late_kept": 1,
+        "any_needed_kept": 5,
+        "late_needed_kept": 1,
+        "total_opportunities": 2005,
+        "total_cited": 85,
+        "total_structural": 63,
+        "total_kept": 19,
+        "total_steps": 101,
+        "total_replaceable": 36,
+        "total_saved": 2039,
+        "total_needed": 49,
+        "total_needed_structural": 36,
+        "total_needed_kept": 14,
+        "total_audited": 94,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 800,
+        "replaceable": 26,
+        "cited": 49,
+        "any_needed": 6,
+        "any_cited": 10,
+        "observed": 20,
+        "needed": 23
+      },
+      "sample": {
+        "asked": 100
+      },
+      "cross": {
+        "none_none": 13,
+        "local_none": 1,
+        "local_other": 6
+      },
+      "held": false,
+      "mature": [
+        "closed.1246df42fa8efb7e62fdaf740d24e390",
+        "closed.2b1248e73edab2500934bcfcce201a3a",
+        "closed.34091576255ff89c391f5d4683f372e5",
+        "closed.482c6ec60d054e27f598ab5ed4d9a715",
+        "closed.7a01a419115a41b1e6cab6d128fd94d8",
+        "closed.8724e5350d99a5cd5e8cfde3c54841ad",
+        "closed.9ca02fb9661102522167314ccfc6e443",
+        "closed.b3a04ac62760b3599d5ff3de7d15e3cd",
+        "closed.b4db39c7af9dd855aac7aed6e0718431",
+        "closed.b8450d54db1b7829f9611218408088f2",
+        "closed.b91daeeefbe1db290c39cccc8f7ac6ef",
+        "closed.c0796e031cbc65c912ce5c9a869ed7ff",
+        "closed.ca62cc207c671866ceb842aa1e014596",
+        "closed.d0c05c910aaf373e54c17b776a9f92aa",
+        "closed.d5062cbf51ca4f97c443535cc435f476",
+        "closed.d5151296fdd5f1bcfc1c2f82dfa0751d",
+        "closed.e64881d5431a94ce54fea67cb44a4522",
+        "closed.ed3cd307a1111c5085fafe3752b895bf",
+        "closed.f3c2745cd1502a455e43bbd3311b021f",
+        "closed.f425ea53f4d4ec4fca47ff2d15063a6d"
+      ],
+      "examples": [],
+      "events": "d4702383f59899ee93c04dbd29e121573de91852143de883d6c566c22580e53c",
+      "without": "3dc79adf9facabff64064e5b6b013cbe639eca5e211aff12029996c721a8ff88",
+      "external": "50bc4b5d42ab3a6b3a2dbc9d5a88ebb4f8a131ab6b86e44ed4048b6613560f27"
+    },
+    "x23": {
+      "seed": 3505300,
+      "local": {
+        "attempted": 324,
+        "repeated": 89,
+        "structural": 109,
+        "admitted": 22,
+        "censored": 6,
+        "mature": 16,
+        "audits": 1,
+        "any_cited": 11,
+        "late_cited": 4,
+        "any_needed": 7,
+        "late_needed": 2,
+        "any_structural": 8,
+        "late_structural": 2,
+        "any_kept": 7,
+        "late_kept": 3,
+        "any_needed_kept": 5,
+        "late_needed_kept": 2,
+        "total_opportunities": 1148,
+        "total_cited": 67,
+        "total_structural": 50,
+        "total_kept": 14,
+        "total_steps": 78,
+        "total_needed": 39,
+        "total_needed_structural": 33,
+        "total_needed_kept": 6,
+        "total_replaceable": 28,
+        "total_saved": 1530,
+        "total_audited": 84,
+        "total_gain": 7,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 640,
+        "replaceable": 20,
+        "cited": 43,
+        "needed": 23,
+        "any_needed": 8,
+        "any_cited": 12,
+        "observed": 16
+      },
+      "sample": {
+        "asked": 100
+      },
+      "cross": {
+        "none_other": 3,
+        "local_none": 2,
+        "local_other": 5,
+        "none_none": 6
+      },
+      "held": false,
+      "mature": [
+        "closed.1b9610251a0201e49f6ba8f4085f2d67",
+        "closed.277d79129912382ed10d5cb3ae6f1d31",
+        "closed.32fc60f84ad15e87ba06717e5068b26a",
+        "closed.393a322e58b25b8bae8b79d394bcc298",
+        "closed.3fd77b024948d0673513911e901de48c",
+        "closed.40d5a1c2da162be8aa0f4e222c0bf027",
+        "closed.544ebb26378bbe6abb96b06527563025",
+        "closed.5c4fd90745a1bf49d259c0ef5dd61329",
+        "closed.6b3505176bf3161193331089d1110824",
+        "closed.a1787d5c40a927599da31ec5e8af311f",
+        "closed.ae9e275535be74d7288d729b5627498f",
+        "closed.b28dd1eb2e961157b69eef44b89aa7ba",
+        "closed.bb644379c5e9a04745e189676f1dfb5e",
+        "closed.c0bd6114dfd56f9fc80c846e9df148fc",
+        "closed.f108b2c583623789b5d2cfdcd029f997",
+        "closed.f3c2745cd1502a455e43bbd3311b021f"
+      ],
+      "examples": [
+        {
+          "world": "x23",
+          "seed": 3505300,
+          "rule": "closed.277d79129912382ed10d5cb3ae6f1d31",
+          "statement": [
+            [
+              "=",
+              [
+                "S",
+                "lv0"
+              ],
+              [
+                "+",
+                [
+                  "S",
+                  "0"
+                ],
+                "lv0"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 1,
+          "late": 6
+        },
+        {
+          "world": "x23",
+          "seed": 3505300,
+          "rule": "closed.32fc60f84ad15e87ba06717e5068b26a",
+          "statement": [
+            [
+              "=",
+              [
+                "S",
+                "lv0"
+              ],
+              [
+                "+",
+                [
+                  "S",
+                  "lv0"
+                ],
+                [
+                  "*",
+                  "0",
+                  "lv1"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 2,
+          "late": 2
+        }
+      ],
+      "events": "bb82bb979843f7aa8d19f9a7b7fd1566a393618f02028ff8e10b1448acb4e8d1",
+      "without": "f5cc9b7fd70e5e7ad00184b98910e3cc18293bc3faa91417759e3d1a33d9056c",
+      "external": "52ba721ac7733c12d30d24babe6fafefe7a3fcbf373ca6283288210462fb6f43"
+    },
+    "x24": {
+      "seed": 3505400,
+      "local": {
+        "attempted": 288,
+        "repeated": 71,
+        "structural": 103,
+        "admitted": 18,
+        "censored": 6,
+        "mature": 12,
+        "audits": 1,
+        "any_cited": 11,
+        "late_cited": 4,
+        "any_needed": 8,
+        "late_needed": 2,
+        "any_structural": 10,
+        "late_structural": 3,
+        "any_kept": 5,
+        "late_kept": 0,
+        "any_needed_kept": 5,
+        "late_needed_kept": 0,
+        "total_opportunities": 810,
+        "total_cited": 69,
+        "total_structural": 55,
+        "total_kept": 8,
+        "total_steps": 82,
+        "total_replaceable": 40,
+        "total_saved": 2279,
+        "total_needed": 29,
+        "total_needed_structural": 27,
+        "total_needed_kept": 7,
+        "total_audited": 67,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 474,
+        "replaceable": 24,
+        "cited": 50,
+        "any_needed": 8,
+        "any_cited": 11,
+        "observed": 12,
+        "needed": 26
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 1
+      },
+      "cross": {
+        "none_none": 4,
+        "local_other": 8
+      },
+      "held": true,
+      "mature": [
+        "closed.341409dcc26b9ad65e113c7e28d77311",
+        "closed.3b4edca3cd1d1a5447c04cca8398e7f2",
+        "closed.3db2418097169d580ebd9aa078ab3b59",
+        "closed.3fd77b024948d0673513911e901de48c",
+        "closed.4d1fb739088e8a7431776b26d6c340c4",
+        "closed.96f8bbacd2bf88be53e830d1e99c28f9",
+        "closed.b2e4869c24f0a03e7118129b0f4cb470",
+        "closed.ba7a027659c86250d7ca86846f5d7b69",
+        "closed.c5f0e9132921e101721d2fb7b581b1e6",
+        "closed.d11257efcd174af4932788db19dd9347",
+        "closed.f5a14910f90f74efc8b9ec5c824e20df",
+        "closed.fcab3ddcdd45318ac027f5fd93c49380"
+      ],
+      "examples": [
+        {
+          "world": "x24",
+          "seed": 3505400,
+          "rule": "closed.ba7a027659c86250d7ca86846f5d7b69",
+          "statement": [
+            [
+              "=",
+              [
+                "*",
+                [
+                  "S",
+                  "0"
+                ],
+                "lv0"
+              ],
+              [
+                "+",
+                "0",
+                "lv0"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 3,
+          "late": 1
+        },
+        {
+          "world": "x24",
+          "seed": 3505400,
+          "rule": "closed.f5a14910f90f74efc8b9ec5c824e20df",
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                [
+                  "+",
+                  "lv0",
+                  "lv1"
+                ],
+                "lv2"
+              ],
+              [
+                "+",
+                "lv1",
+                [
+                  "+",
+                  "lv0",
+                  "lv2"
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ],
+              [
+                "lv2",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 4,
+          "late": 1
+        }
+      ],
+      "events": "b592661e52074b18e9f632a6071ff525a95910b47fd4bf06ad78b5468a1b4118",
+      "without": "35dff70d22a51f7ef71f679029bf5ff20041a0902b29b7eceeb73669050d782f",
+      "external": "bd05761ffaeefc97eb6e3bc515fc2267ed314b966e08c4204c7614bcffa38a8f"
+    },
+    "x25": {
+      "seed": 3505500,
+      "local": {
+        "attempted": 360,
+        "repeated": 51,
+        "structural": 85,
+        "admitted": 28,
+        "censored": 4,
+        "mature": 24,
+        "audits": 1,
+        "any_cited": 17,
+        "late_cited": 1,
+        "any_needed": 10,
+        "late_needed": 1,
+        "any_structural": 14,
+        "late_structural": 1,
+        "any_kept": 11,
+        "late_kept": 0,
+        "any_needed_kept": 6,
+        "late_needed_kept": 1,
+        "total_opportunities": 2328,
+        "total_cited": 98,
+        "total_structural": 78,
+        "total_kept": 31,
+        "total_steps": 124,
+        "total_needed": 44,
+        "total_needed_structural": 33,
+        "total_needed_kept": 12,
+        "total_replaceable": 54,
+        "total_saved": 2091,
+        "total_audited": 93,
+        "total_gain": 0,
+        "total_loss": 1
+      },
+      "peer": {
+        "opportunities": 942,
+        "needed": 27,
+        "cited": 74,
+        "replaceable": 47,
+        "any_needed": 7,
+        "any_cited": 13,
+        "observed": 24
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 2
+      },
+      "cross": {
+        "local_other": 7,
+        "none_none": 14,
+        "local_none": 3
+      },
+      "held": false,
+      "mature": [
+        "closed.031adaa37eaf125d7da8aa0b4bbc6f1a",
+        "closed.1052cc97b25844ec8fd577ad1e3cc59c",
+        "closed.1b9610251a0201e49f6ba8f4085f2d67",
+        "closed.40d5a1c2da162be8aa0f4e222c0bf027",
+        "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+        "closed.57b9e491729fa6017c0cff670c2986f0",
+        "closed.67717318e33520bbedbeb2489c942d81",
+        "closed.6b3505176bf3161193331089d1110824",
+        "closed.7bbe2faee41d0faddc6ed2fbc2f550a1",
+        "closed.8620c8ec51a05ae5188fcb889ed22af8",
+        "closed.a1787d5c40a927599da31ec5e8af311f",
+        "closed.a3670143b8fb4f733ebab00224f62ef8",
+        "closed.ac19231c36188e0c2fa1f1a4a87fcf64",
+        "closed.b28dd1eb2e961157b69eef44b89aa7ba",
+        "closed.bf9f480abc1b30599dd2baa77fe6bef9",
+        "closed.cde90d05dd4db7a6c0eed0aa68966375",
+        "closed.d180dee79863d046dc160d60ad80a501",
+        "closed.d53e99f996a9daa21535369b2daf1c7a",
+        "closed.da73bde04b59eb66ae0b33450708e2ac",
+        "closed.ede08b244b7d4c30ce47f94330d9f55e",
+        "closed.f0f78a2b3f4ef4b4c078bdf4f29932d1",
+        "closed.f425ea53f4d4ec4fca47ff2d15063a6d",
+        "closed.f6d554693c4989009f3cb9a99d59ee31",
+        "closed.fabb9dff9f4a8fa1d9d76c4f24545432"
+      ],
+      "examples": [
+        {
+          "world": "x25",
+          "seed": 3505500,
+          "rule": "closed.031adaa37eaf125d7da8aa0b4bbc6f1a",
+          "statement": [
+            [
+              "=",
+              [
+                "S",
+                [
+                  "S",
+                  "0"
+                ]
+              ],
+              [
+                "S",
+                [
+                  "S",
+                  [
+                    "*",
+                    "0",
+                    "lv0"
+                  ]
+                ]
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 1,
+          "late": 1
+        }
+      ],
+      "events": "9c148538e133893f32c7faaf2be494f0b32b1bcc30ac72da84ccf2d1aa2258ec",
+      "without": "b90b45605bde07a026b13d664a48c2d64d29073e0c62b4a4c2dd265b805115ab",
+      "external": "72d2fc6f55c1a23602094eef8e1197ddf55bb1afd0f8233869bb245e16c44e83"
+    },
+    "x26": {
+      "seed": 3505600,
+      "local": {
+        "attempted": 324,
+        "repeated": 120,
+        "structural": 81,
+        "admitted": 25,
+        "censored": 5,
+        "mature": 20,
+        "audits": 1,
+        "any_cited": 7,
+        "late_cited": 1,
+        "any_needed": 2,
+        "late_needed": 0,
+        "any_structural": 4,
+        "late_structural": 1,
+        "any_kept": 3,
+        "late_kept": 1,
+        "any_needed_kept": 0,
+        "late_needed_kept": 0,
+        "total_opportunities": 1245,
+        "total_cited": 39,
+        "total_structural": 21,
+        "total_kept": 8,
+        "total_steps": 48,
+        "total_replaceable": 29,
+        "total_saved": 445,
+        "total_needed": 10,
+        "total_needed_structural": 2,
+        "total_needed_kept": 0,
+        "total_audited": 59,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 765,
+        "needed": 7,
+        "cited": 30,
+        "replaceable": 23,
+        "any_needed": 3,
+        "any_cited": 9,
+        "observed": 20
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 4
+      },
+      "cross": {
+        "local_other": 2,
+        "none_none": 17,
+        "none_other": 1
+      },
+      "held": false,
+      "mature": [
+        "closed.1afc37799d5c3d0ac4a812d624c051d9",
+        "closed.1b9610251a0201e49f6ba8f4085f2d67",
+        "closed.1db3cda9694f4ebc92e8f54c0c0b3a82",
+        "closed.277d79129912382ed10d5cb3ae6f1d31",
+        "closed.343be6549cbeb9524984ebac319cff32",
+        "closed.393a322e58b25b8bae8b79d394bcc298",
+        "closed.3fd31b135e2e613ef157337301ed6152",
+        "closed.45a422de3335cc581f35c6c6e846fb21",
+        "closed.482c6ec60d054e27f598ab5ed4d9a715",
+        "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+        "closed.557f0aecdf9733fdb4a31984565463a4",
+        "closed.923d1105b7d267e47a3a3876244a51b9",
+        "closed.b8450d54db1b7829f9611218408088f2",
+        "closed.c0bd6114dfd56f9fc80c846e9df148fc",
+        "closed.c5f0e9132921e101721d2fb7b581b1e6",
+        "closed.d00b4adc01921b6b9d20741fcfc26dd2",
+        "closed.e3587e751b910b5cb2631428795b8165",
+        "closed.f3c2745cd1502a455e43bbd3311b021f",
+        "closed.fcab3ddcdd45318ac027f5fd93c49380",
+        "closed.fe30164c33359c0c1b7cb0e0a667e0c1"
+      ],
+      "examples": [],
+      "events": "ec3c4c873a06c1da504ee54fd2af352b54655a20e1f4c2e25c92b6aac4f720c8",
+      "without": "1d037b24092f8e6f5ff49861e82edf9f8302fdb98e515827477561b988243138",
+      "external": "6293d686ade8eff4533500db4a9caee6e8dbc55c411ab42f6486c7f83bb0b5d7"
+    },
+    "x27": {
+      "seed": 3505700,
+      "local": {
+        "attempted": 287,
+        "repeated": 32,
+        "structural": 92,
+        "admitted": 27,
+        "censored": 5,
+        "mature": 22,
+        "audits": 1,
+        "any_cited": 18,
+        "late_cited": 4,
+        "any_needed": 8,
+        "late_needed": 0,
+        "any_structural": 16,
+        "late_structural": 3,
+        "any_kept": 14,
+        "late_kept": 3,
+        "any_needed_kept": 7,
+        "late_needed_kept": 0,
+        "total_opportunities": 1798,
+        "total_cited": 123,
+        "total_structural": 92,
+        "total_kept": 45,
+        "total_steps": 153,
+        "total_replaceable": 57,
+        "total_saved": 787,
+        "total_needed": 66,
+        "total_needed_structural": 60,
+        "total_needed_kept": 22,
+        "total_audited": 84,
+        "total_gain": 5,
+        "total_loss": 1
+      },
+      "peer": {
+        "opportunities": 842,
+        "needed": 13,
+        "cited": 67,
+        "replaceable": 54,
+        "any_needed": 6,
+        "any_cited": 17,
+        "observed": 22
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 4
+      },
+      "cross": {
+        "none_other": 2,
+        "none_none": 12,
+        "local_none": 4,
+        "local_other": 4
+      },
+      "held": false,
+      "mature": [
+        "closed.0223e6de35322628f004cc066f96c587",
+        "closed.154f6297cb7d26543207c7b8635fc607",
+        "closed.22e0fca8d530447149bf698b116a676d",
+        "closed.3b4edca3cd1d1a5447c04cca8398e7f2",
+        "closed.3d03300873072678e204d284c622f502",
+        "closed.409b0f9bacbc768cec1997abc1b583e2",
+        "closed.48cdbc1dd700e3d97eb457c3c86d1e35",
+        "closed.67717318e33520bbedbeb2489c942d81",
+        "closed.814390d23f2ef7c17bf932589abefc59",
+        "closed.930102d89c91578713aa7c3f727b5697",
+        "closed.96f8bbacd2bf88be53e830d1e99c28f9",
+        "closed.b803290f9bfc9d1fe50999b466fbbf6b",
+        "closed.b8450d54db1b7829f9611218408088f2",
+        "closed.bddec0cfbc2b312ba908d631e80f2711",
+        "closed.bfdbc8fac27cd4de2b492e7d9331c08d",
+        "closed.d11257efcd174af4932788db19dd9347",
+        "closed.d5062cbf51ca4f97c443535cc435f476",
+        "closed.e9f77f43cfb8e615e55d4fe86c0e2c17",
+        "closed.f3c2745cd1502a455e43bbd3311b021f",
+        "closed.fa3de22d63d22bea7870df17e543e698",
+        "closed.fb05057a98d027089c4b1072ab1313c7",
+        "closed.fcb8707194e6adfc937df1e6f7756524"
+      ],
+      "examples": [],
+      "events": "a8fbe1c9ab7b4bf5ee4e8294c147f4d0c12233609ed9a81016ba0af9eb4910d9",
+      "without": "ef7bb8739022cb46af7e2b571171d569e13b1c606a172ab4bad3191c59082e79",
+      "external": "93248f8f8082d492fff2eb8b91246e5fedb06c9c13d95abcb6e16d6f2c7f59e9"
+    },
+    "x28": {
+      "seed": 3505800,
+      "local": {
+        "attempted": 360,
+        "repeated": 77,
+        "structural": 90,
+        "admitted": 22,
+        "censored": 6,
+        "mature": 16,
+        "audits": 1,
+        "any_cited": 11,
+        "late_cited": 2,
+        "any_needed": 6,
+        "late_needed": 1,
+        "any_structural": 10,
+        "late_structural": 1,
+        "any_kept": 5,
+        "late_kept": 1,
+        "any_needed_kept": 4,
+        "late_needed_kept": 1,
+        "total_opportunities": 1436,
+        "total_cited": 63,
+        "total_structural": 47,
+        "total_kept": 9,
+        "total_steps": 84,
+        "total_replaceable": 23,
+        "total_saved": 1063,
+        "total_needed": 40,
+        "total_needed_structural": 34,
+        "total_needed_kept": 7,
+        "total_audited": 104,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 616,
+        "needed": 23,
+        "cited": 34,
+        "any_needed": 6,
+        "any_cited": 8,
+        "observed": 16,
+        "replaceable": 11
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 3
+      },
+      "cross": {
+        "local_other": 5,
+        "none_none": 9,
+        "none_other": 1,
+        "local_none": 1
+      },
+      "held": false,
+      "mature": [
+        "closed.031adaa37eaf125d7da8aa0b4bbc6f1a",
+        "closed.35be66138468a95f16e69331276b7d3b",
+        "closed.453ef03a9e3f74a3ae4949d9f9ae66b0",
+        "closed.482c6ec60d054e27f598ab5ed4d9a715",
+        "closed.48cdbc1dd700e3d97eb457c3c86d1e35",
+        "closed.57b082f035e2673304d8bdeca7412024",
+        "closed.649df64ef3dd1fd4435c127e22ece26a",
+        "closed.67c908bbc5807e58381016e3c51429b4",
+        "closed.778f43e0d4241429515570c8501e3dba",
+        "closed.af81700896612558d6f4bc8736b68d3c",
+        "closed.b8450d54db1b7829f9611218408088f2",
+        "closed.bbd86ea62458899cced9ed4442103b2f",
+        "closed.c0796e031cbc65c912ce5c9a869ed7ff",
+        "closed.c9047f81dc2c7cf797ed102e3e2b5ab3",
+        "closed.ca5cc2ea5e3e64672c15ea1a124afcb7",
+        "closed.eac4a1ccb5ff5674b2a9bf1aaeca50e7"
+      ],
+      "examples": [
+        {
+          "world": "x28",
+          "seed": 3505800,
+          "rule": "closed.453ef03a9e3f74a3ae4949d9f9ae66b0",
+          "statement": [
+            [
+              "=",
+              [
+                "S",
+                [
+                  "+",
+                  "lv0",
+                  [
+                    "*",
+                    "0",
+                    "lv1"
+                  ]
+                ]
+              ],
+              [
+                "S",
+                "lv0"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 1,
+          "late": 1
+        }
+      ],
+      "events": "dcedc5ec5e69204b976f273e5e87eb00045f54cead280a18c23f517993192c1b",
+      "without": "78c09fdfbd99d47a153ae2d181a81edd9a9122029382c6ad3c7970749d693bd1",
+      "external": "148c83288813ad34870898c638e71dcd5418aad1c18b1192c83b0c507c4321b9"
+    },
+    "x29": {
+      "seed": 3505900,
+      "local": {
+        "attempted": 324,
+        "repeated": 71,
+        "structural": 88,
+        "admitted": 28,
+        "censored": 5,
+        "mature": 23,
+        "audits": 1,
+        "any_cited": 11,
+        "late_cited": 1,
+        "any_needed": 5,
+        "late_needed": 0,
+        "any_structural": 8,
+        "late_structural": 1,
+        "any_kept": 6,
+        "late_kept": 1,
+        "any_needed_kept": 4,
+        "late_needed_kept": 0,
+        "total_opportunities": 1841,
+        "total_cited": 41,
+        "total_structural": 31,
+        "total_kept": 12,
+        "total_steps": 50,
+        "total_needed": 23,
+        "total_needed_structural": 22,
+        "total_needed_kept": 8,
+        "total_replaceable": 18,
+        "total_saved": 362,
+        "total_audited": 81,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 874,
+        "replaceable": 14,
+        "cited": 19,
+        "any_needed": 3,
+        "any_cited": 9,
+        "observed": 23,
+        "needed": 5
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 5
+      },
+      "cross": {
+        "local_none": 2,
+        "none_none": 18,
+        "local_other": 3
+      },
+      "held": true,
+      "mature": [
+        "closed.1b9610251a0201e49f6ba8f4085f2d67",
+        "closed.277d79129912382ed10d5cb3ae6f1d31",
+        "closed.3db2418097169d580ebd9aa078ab3b59",
+        "closed.4437a6cf01b15a65364c5721ad5de830",
+        "closed.4776cedbdc80bc31fc5d0163bf8d1b6d",
+        "closed.4bfefc5213064b8cdefb7f9b8e784dfa",
+        "closed.4d1fb739088e8a7431776b26d6c340c4",
+        "closed.5c3e909383c0230fee516dcba22053ae",
+        "closed.97a036d6f168b411f3c8b1d702e32324",
+        "closed.a0858681d9805cedf419593bf3bc5781",
+        "closed.ac167606c12c9ca3d387de0cae0a3921",
+        "closed.ac19231c36188e0c2fa1f1a4a87fcf64",
+        "closed.acc11e0731a2509e3f71a1252457a741",
+        "closed.ad43d7715422b31c03f5be067d3e0297",
+        "closed.b7aa16014e0b54e9e6c0c3fcd39d7005",
+        "closed.d11257efcd174af4932788db19dd9347",
+        "closed.d1ffff550fabac5e76e8493dc58a14b9",
+        "closed.d5151296fdd5f1bcfc1c2f82dfa0751d",
+        "closed.d7e0fa7611f0c12bed32526f5b926a83",
+        "closed.dd0b67311c51fb18f6f79075fbbf8069",
+        "closed.dd8df30cbc4e2e282e79dbfcaf7b2821",
+        "closed.de89b15c6760cbcf4c3d6957f32065c0",
+        "closed.f3c2745cd1502a455e43bbd3311b021f"
+      ],
+      "examples": [],
+      "events": "f699f1e7decb00eef0cec438abe467c241c8373ac6b41cbb4a0b1623ec4dfd07",
+      "without": "8ec600c166f3cdc1192999981d01750284529fd7dbf3b0b134f4c4e26f303c4b",
+      "external": "50c10f4dc07da4c4e00ce37921efd1944070118d0618145aeb1426409ac67b9d"
+    },
+    "x30": {
+      "seed": 3506000,
+      "local": {
+        "attempted": 288,
+        "repeated": 65,
+        "structural": 80,
+        "admitted": 18,
+        "censored": 5,
+        "mature": 13,
+        "audits": 1,
+        "any_cited": 9,
+        "late_cited": 1,
+        "any_needed": 9,
+        "late_needed": 3,
+        "any_structural": 9,
+        "late_structural": 2,
+        "any_kept": 7,
+        "late_kept": 2,
+        "any_needed_kept": 3,
+        "late_needed_kept": 2,
+        "total_opportunities": 868,
+        "total_cited": 73,
+        "total_structural": 49,
+        "total_kept": 11,
+        "total_steps": 86,
+        "total_replaceable": 34,
+        "total_saved": 1948,
+        "total_needed": 39,
+        "total_needed_structural": 29,
+        "total_needed_kept": 4,
+        "total_audited": 74,
+        "total_gain": 6,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 486,
+        "replaceable": 26,
+        "cited": 41,
+        "needed": 15,
+        "any_needed": 7,
+        "any_cited": 10,
+        "observed": 13
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 6
+      },
+      "cross": {
+        "local_other": 7,
+        "none_none": 4,
+        "local_none": 2
+      },
+      "held": false,
+      "mature": [
+        "closed.0a69b1fd36c2e2bd61f859915bd1a1bc",
+        "closed.1b9610251a0201e49f6ba8f4085f2d67",
+        "closed.3b4edca3cd1d1a5447c04cca8398e7f2",
+        "closed.48cdbc1dd700e3d97eb457c3c86d1e35",
+        "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+        "closed.4d1fb739088e8a7431776b26d6c340c4",
+        "closed.50540e90bd51e7f5661161fbd49b50f9",
+        "closed.8098ba43c5a4e00b57b369e0dd6d32f3",
+        "closed.923d1105b7d267e47a3a3876244a51b9",
+        "closed.a2bcaf66f32e098d7a899ee088730af1",
+        "closed.c80f1ccecf56809bda4ad6c0ce0051a2",
+        "closed.eac4a1ccb5ff5674b2a9bf1aaeca50e7",
+        "closed.fb354072661368800f209240b6b4e5ba"
+      ],
+      "examples": [
+        {
+          "world": "x30",
+          "seed": 3506000,
+          "rule": "closed.0a69b1fd36c2e2bd61f859915bd1a1bc",
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                "0",
+                [
+                  "+",
+                  "0",
+                  "lv0"
+                ]
+              ],
+              "lv0"
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 2,
+          "late": 4
+        }
+      ],
+      "events": "f5d7f926656a57ad1e900366e6448ec745a220080e3c43623af9578f7006ecc7",
+      "without": "34f4bc2d568f00f00af3e9af944dc5b62e3fc0ad3ac4a50413d8fe32b536eb24",
+      "external": "1aed2959487ba0743ee459bdba7006edceb85dbe4527945989bf10b668958020"
+    },
+    "x31": {
+      "seed": 3506100,
+      "local": {
+        "attempted": 360,
+        "repeated": 92,
+        "structural": 102,
+        "admitted": 18,
+        "censored": 6,
+        "mature": 12,
+        "audits": 1,
+        "any_cited": 9,
+        "late_cited": 0,
+        "any_needed": 6,
+        "late_needed": 1,
+        "any_structural": 8,
+        "late_structural": 1,
+        "any_kept": 5,
+        "late_kept": 1,
+        "any_needed_kept": 3,
+        "late_needed_kept": 0,
+        "total_opportunities": 993,
+        "total_cited": 61,
+        "total_structural": 18,
+        "total_kept": 7,
+        "total_steps": 96,
+        "total_replaceable": 40,
+        "total_saved": 2883,
+        "total_needed": 21,
+        "total_needed_structural": 9,
+        "total_needed_kept": 4,
+        "total_audited": 82,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 471,
+        "needed": 3,
+        "cited": 11,
+        "any_needed": 3,
+        "any_cited": 5,
+        "observed": 12,
+        "replaceable": 8
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 2
+      },
+      "cross": {
+        "local_other": 3,
+        "local_none": 3,
+        "none_none": 6
+      },
+      "held": false,
+      "mature": [
+        "closed.1d01783d8cf1eb28d0f3af28f8202c93",
+        "closed.2a7946c17dcfb14e3a8eeadc5ee9ba51",
+        "closed.302a1b207b3746021d2858bfb5336015",
+        "closed.34c452928cb33b3d0edee89f5b3d471d",
+        "closed.393a322e58b25b8bae8b79d394bcc298",
+        "closed.4cfddcbc9f59151543aa6d912538027e",
+        "closed.4e3cd260693d36ddd345a7976623b0ef",
+        "closed.d26fe0f94314350d8ada97cf567de9c1",
+        "closed.dd8df30cbc4e2e282e79dbfcaf7b2821",
+        "closed.e100699686188693f9a898b22b160aab",
+        "closed.e4da829df643001dbdf91d52df1f5590",
+        "closed.fe30164c33359c0c1b7cb0e0a667e0c1"
+      ],
+      "examples": [],
+      "events": "1cc290843411729c1799d05692d8c84b85c64c884ffc83545a950d5a64465e65",
+      "without": "79c8cba0f93d0e188d0515985612191396b9ac3d24e38ae367b86984853544fb",
+      "external": "e5bf61027467a58f045174aff85178ce515936c0713dd35e8114a7441473ef5d"
+    },
+    "x32": {
+      "seed": 3506200,
+      "local": {
+        "attempted": 324,
+        "repeated": 110,
+        "structural": 97,
+        "admitted": 24,
+        "censored": 5,
+        "mature": 19,
+        "audits": 1,
+        "any_cited": 11,
+        "late_cited": 3,
+        "any_needed": 7,
+        "late_needed": 1,
+        "any_structural": 11,
+        "late_structural": 3,
+        "any_kept": 8,
+        "late_kept": 2,
+        "any_needed_kept": 4,
+        "late_needed_kept": 1,
+        "total_opportunities": 1370,
+        "total_cited": 54,
+        "total_structural": 36,
+        "total_kept": 14,
+        "total_steps": 69,
+        "total_replaceable": 23,
+        "total_saved": 1271,
+        "total_needed": 31,
+        "total_needed_structural": 16,
+        "total_needed_kept": 6,
+        "total_audited": 49,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 711,
+        "any_needed": 7,
+        "any_cited": 11,
+        "observed": 19,
+        "needed": 21,
+        "cited": 55,
+        "replaceable": 34
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 8
+      },
+      "cross": {
+        "none_none": 11,
+        "none_other": 1,
+        "local_other": 6,
+        "local_none": 1
+      },
+      "held": false,
+      "mature": [
+        "closed.0a06901fe4538d5325bec1dae3f8fe1c",
+        "closed.31846d0dce7948c2540ff713ac5d6dbf",
+        "closed.32fc60f84ad15e87ba06717e5068b26a",
+        "closed.3db2418097169d580ebd9aa078ab3b59",
+        "closed.3fd77b024948d0673513911e901de48c",
+        "closed.482c6ec60d054e27f598ab5ed4d9a715",
+        "closed.497c85c2a0aa248d61ed2a3a7a8b954b",
+        "closed.4f18c89549f42778ecf711f37c53cd41",
+        "closed.67defad4c09ca06ed58e3a3a959b0045",
+        "closed.930102d89c91578713aa7c3f727b5697",
+        "closed.a3670143b8fb4f733ebab00224f62ef8",
+        "closed.c49ac50c8d9b015b594e588195efeed8",
+        "closed.d11257efcd174af4932788db19dd9347",
+        "closed.d7e0fa7611f0c12bed32526f5b926a83",
+        "closed.d914dccffd13669f4c3142cb8b4869f7",
+        "closed.eefdb4cc7c13880a87f12bcabc8e976e",
+        "closed.f3c2745cd1502a455e43bbd3311b021f",
+        "closed.f60dd38e7addcbdcd3fc3412a8eda617",
+        "closed.fcab3ddcdd45318ac027f5fd93c49380"
+      ],
+      "examples": [
+        {
+          "world": "x32",
+          "seed": 3506200,
+          "rule": "closed.c49ac50c8d9b015b594e588195efeed8",
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                [
+                  "+",
+                  "lv0",
+                  "lv1"
+                ],
+                "lv2"
+              ],
+              [
+                "+",
+                [
+                  "+",
+                  "lv2",
+                  "lv0"
+                ],
+                "lv1"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ],
+              [
+                "lv2",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 4,
+          "late": 2
+        }
+      ],
+      "events": "856f31ad3625c63076c641e280c3bb9c4a2bef8e68dd3fdde45a0b175ccca698",
+      "without": "8d79bce2d9bd8e313d20c26671410c919a6b11333cee7364b736057e34510fd9",
+      "external": "de6faf8e5f805c2a01b314c3d0da9d2f9e37df2f9a1d7c8c0008d6158b3c4e41"
+    },
+    "x33": {
+      "seed": 3506300,
+      "local": {
+        "attempted": 288,
+        "repeated": 86,
+        "structural": 57,
+        "admitted": 22,
+        "censored": 2,
+        "mature": 20,
+        "audits": 1,
+        "any_cited": 15,
+        "late_cited": 2,
+        "any_needed": 5,
+        "late_needed": 0,
+        "any_structural": 13,
+        "late_structural": 2,
+        "any_kept": 8,
+        "late_kept": 2,
+        "any_needed_kept": 3,
+        "late_needed_kept": 0,
+        "total_opportunities": 1255,
+        "total_cited": 69,
+        "total_structural": 30,
+        "total_kept": 18,
+        "total_steps": 93,
+        "total_replaceable": 34,
+        "total_saved": 531,
+        "total_needed": 35,
+        "total_needed_structural": 8,
+        "total_needed_kept": 4,
+        "total_audited": 47,
+        "total_gain": 0,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 790,
+        "needed": 19,
+        "cited": 54,
+        "any_needed": 6,
+        "any_cited": 14,
+        "observed": 20,
+        "replaceable": 35
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 1
+      },
+      "cross": {
+        "none_other": 1,
+        "local_other": 5,
+        "none_none": 14
+      },
+      "held": false,
+      "mature": [
+        "closed.0352e07640f87992c5699484361fc327",
+        "closed.06f85b7ba8693283834059840ab57dbf",
+        "closed.10bc64ccd2ac9509bfd65aea521ad5fc",
+        "closed.31846d0dce7948c2540ff713ac5d6dbf",
+        "closed.3b4edca3cd1d1a5447c04cca8398e7f2",
+        "closed.3de5ad3adf24a4c6d498e12db78f48f2",
+        "closed.409b0f9bacbc768cec1997abc1b583e2",
+        "closed.45a422de3335cc581f35c6c6e846fb21",
+        "closed.4b4ef37bf25f20771cb5e51d1211b114",
+        "closed.52e77f3e3cf63fd90d5efa7c77210f5b",
+        "closed.557f0aecdf9733fdb4a31984565463a4",
+        "closed.8e74cefe577de4017eedc047990a1afe",
+        "closed.abe4dedbf56a91f9dbf26c6ccd5373d0",
+        "closed.b38b84a0e329be51879d0b4359c20714",
+        "closed.d550423e6578d0cb62f1c23feb7a7e29",
+        "closed.e092b075fa647c2ac23a1f90157f3c19",
+        "closed.f3c2745cd1502a455e43bbd3311b021f",
+        "closed.f5a14910f90f74efc8b9ec5c824e20df",
+        "closed.fcab3ddcdd45318ac027f5fd93c49380",
+        "closed.ff542debfcb4646e9019e4ddd9ac3a1a"
+      ],
+      "examples": [],
+      "events": "8208e1ab078260a7e71e1b8d6d83142d2ad2182ec4680e16f561b051bf035d68",
+      "without": "3937a808e4060a1ed5589b6e0280ecbad82a70e5b8af5841ea8baba4576eecf8",
+      "external": "5a39e4d9a081b26bedc7ea29fb1d312e75cba5356ec77400aadbd694794638e5"
+    },
+    "x34": {
+      "seed": 3506400,
+      "local": {
+        "attempted": 360,
+        "repeated": 41,
+        "structural": 75,
+        "admitted": 32,
+        "censored": 4,
+        "mature": 28,
+        "audits": 1,
+        "any_cited": 20,
+        "late_cited": 3,
+        "any_needed": 10,
+        "late_needed": 3,
+        "any_structural": 15,
+        "late_structural": 7,
+        "any_kept": 14,
+        "late_kept": 7,
+        "any_needed_kept": 8,
+        "late_needed_kept": 5,
+        "total_opportunities": 2891,
+        "total_cited": 96,
+        "total_structural": 53,
+        "total_kept": 36,
+        "total_steps": 117,
+        "total_audited": 107,
+        "total_gain": 0,
+        "total_loss": 0,
+        "total_replaceable": 60,
+        "total_saved": 1225,
+        "total_needed": 36,
+        "total_needed_structural": 27,
+        "total_needed_kept": 19
+      },
+      "peer": {
+        "opportunities": 1078,
+        "replaceable": 12,
+        "cited": 30,
+        "any_needed": 5,
+        "any_cited": 9,
+        "observed": 28,
+        "needed": 18
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 3
+      },
+      "cross": {
+        "none_none": 18,
+        "local_other": 5,
+        "local_none": 5
+      },
+      "held": true,
+      "mature": [
+        "closed.1183898cfe4fa72488c261be6e76f4ec",
+        "closed.1b9610251a0201e49f6ba8f4085f2d67",
+        "closed.1dbce39fe97a3142b857771c02213d53",
+        "closed.29324222aa9c8dcef58f45d613c587cb",
+        "closed.29862caf51573eab35d534128c7fec91",
+        "closed.2a2b81cf9399c9657312b56a7d993784",
+        "closed.36284eb4755b4ddf2b3be2a9a678038d",
+        "closed.39d3911548a0e67d1287aa14e1e37e47",
+        "closed.4d9a5f45dd638ddd2b21212dc30a498a",
+        "closed.6374849af7d4d8829bcfb69a7081c5d2",
+        "closed.65b021d8c476c2ad218c10fe3289ea76",
+        "closed.65ed71245ad816256319a9898dba4580",
+        "closed.878f9555d10359230cf3df0c06538f7d",
+        "closed.93017adda5c254a95ceffca6e7f646c9",
+        "closed.96f8bbacd2bf88be53e830d1e99c28f9",
+        "closed.a3670143b8fb4f733ebab00224f62ef8",
+        "closed.a7d7a08311583951847b392535be6c88",
+        "closed.aaef3177e7bc5595b890873e3733151b",
+        "closed.b2fe63e9de8049e6e37d99c2716cde09",
+        "closed.b71b08a64e7eeb563dd3e26e1320c5b6",
+        "closed.ba7a027659c86250d7ca86846f5d7b69",
+        "closed.c49ac50c8d9b015b594e588195efeed8",
+        "closed.c7d6f8f84f931a5277fe2d8255fe1fce",
+        "closed.d5062cbf51ca4f97c443535cc435f476",
+        "closed.db4e82a813ce66d2dbdc9a0597b691e0",
+        "closed.dd40a80ed323d80f1cd9f278e9c8ec3d",
+        "closed.f108b2c583623789b5d2cfdcd029f997",
+        "closed.faa328de2e237f1113a1778f77070286"
+      ],
+      "examples": [
+        {
+          "world": "x34",
+          "seed": 3506400,
+          "rule": "closed.96f8bbacd2bf88be53e830d1e99c28f9",
+          "statement": [
+            [
+              "=",
+              [
+                "+",
+                "lv0",
+                "lv1"
+              ],
+              [
+                "+",
+                [
+                  "+",
+                  "0",
+                  "lv0"
+                ],
+                "lv1"
+              ]
+            ],
+            [],
+            [
+              [
+                "lv0",
+                "term"
+              ],
+              [
+                "lv1",
+                "term"
+              ]
+            ],
+            []
+          ],
+          "generation": 2,
+          "late": 5
+        }
+      ],
+      "events": "e0d2ecbaf04903df49d4eb6a103e41d1b77e93025073f1c9db8c53f901a46db1",
+      "without": "5e5f8e6250f27c7797f251a899856acd8f102a646dc2f998f0e000df2bb43b1b",
+      "external": "81d70dc4de42402ac8cda100539a53096ea543d8eeaac22aa50017a1d49c55f2"
+    },
+    "x35": {
+      "seed": 3506500,
+      "local": {
+        "attempted": 324,
+        "repeated": 70,
+        "structural": 123,
+        "admitted": 22,
+        "censored": 8,
+        "mature": 14,
+        "audits": 1,
+        "any_cited": 11,
+        "late_cited": 1,
+        "any_needed": 7,
+        "late_needed": 0,
+        "any_structural": 11,
+        "late_structural": 3,
+        "any_kept": 6,
+        "late_kept": 1,
+        "any_needed_kept": 3,
+        "late_needed_kept": 1,
+        "total_opportunities": 1146,
+        "total_cited": 79,
+        "total_structural": 61,
+        "total_kept": 16,
+        "total_steps": 99,
+        "total_needed": 35,
+        "total_needed_structural": 29,
+        "total_needed_kept": 8,
+        "total_replaceable": 44,
+        "total_saved": 2343,
+        "total_audited": 86,
+        "total_gain": 1,
+        "total_loss": 0
+      },
+      "peer": {
+        "opportunities": 538,
+        "needed": 9,
+        "cited": 27,
+        "replaceable": 18,
+        "any_needed": 3,
+        "any_cited": 9,
+        "observed": 14
+      },
+      "sample": {
+        "asked": 100,
+        "direct": 4
+      },
+      "cross": {
+        "local_other": 3,
+        "none_none": 7,
+        "local_none": 4
+      },
+      "held": false,
+      "mature": [
+        "closed.10ef87e4317af91acea2ee5683670a5b",
+        "closed.190038590cde3ba4e6386f3ec5f4dbe3",
+        "closed.277d79129912382ed10d5cb3ae6f1d31",
+        "closed.3db2418097169d580ebd9aa078ab3b59",
+        "closed.482c6ec60d054e27f598ab5ed4d9a715",
+        "closed.4d73191295ed8c104b2b4e1b63f6881e",
+        "closed.8add2315beedb363e5d4a96736db12ff",
+        "closed.8afe88af56073da39e657a821812c7c8",
+        "closed.930102d89c91578713aa7c3f727b5697",
+        "closed.ae872c2830486f81ded256e3da995847",
+        "closed.c0796e031cbc65c912ce5c9a869ed7ff",
+        "closed.d5062cbf51ca4f97c443535cc435f476",
+        "closed.dd40a80ed323d80f1cd9f278e9c8ec3d",
+        "closed.fcab3ddcdd45318ac027f5fd93c49380"
+      ],
+      "examples": [],
+      "events": "54985643c462eda4f00fbf1048983651e41b32ce72e07ca55e2ca54d2716e023",
+      "without": "42da0b4b0d3c23302bd758c58ba1f2dbd8d5e625721657c07e56e40f347f27e4",
+      "external": "73c723f45300f38aa3d967827732bd65d83cd61bbac1d0c3fb820f36d74f0346"
+    }
+  }
+}

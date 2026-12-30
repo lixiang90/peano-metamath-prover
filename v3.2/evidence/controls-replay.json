@@ -1,0 +1,927 @@
+{
+  "study": "2239bc4895dd5c1f1e9ca4024c964411e1f24ad6be69465831214d16515920cc",
+  "supplement": "447d963c13b6a185798f91e1fa5ccd30286959faf911ca68e5a81548d30e04bd",
+  "stats": {
+    "wider": {
+      "kept": [
+        4,
+        1,
+        1
+      ],
+      "counts": {
+        "chart": 801,
+        "failed_1": 52,
+        "structural": 6,
+        "failed_0": 2
+      },
+      "within_calls": 1
+    },
+    "bridge": {
+      "kept": [
+        6,
+        12,
+        12
+      ],
+      "counts": {
+        "chart": 429,
+        "failed_1": 300,
+        "structural": 38,
+        "failed_0": 81
+      },
+      "within_calls": 17
+    },
+    "outside": {
+      "all": {
+        "n": 1152,
+        "scores": {
+          "heuristic": {
+            "paired": {
+              "pairs": [
+                {
+                  "a": "B_heuristic",
+                  "b": "A_heuristic",
+                  "gained": 0,
+                  "lost": 1,
+                  "both": 632,
+                  "neither": 519,
+                  "delta": -1
+                }
+              ],
+              "delta_pp": -0.087,
+              "cluster_ci": [
+                -0.26,
+                0.0
+              ],
+              "clusters": 36
+            },
+            "initial": 633,
+            "final": 632,
+            "called": 0,
+            "gain_called": 0
+          },
+          "short": {
+            "paired": {
+              "pairs": [
+                {
+                  "a": "B_short",
+                  "b": "A_short",
+                  "gained": 0,
+                  "lost": 0,
+                  "both": 653,
+                  "neither": 499,
+                  "delta": 0
+                }
+              ],
+              "delta_pp": 0.0,
+              "cluster_ci": [
+                0.0,
+                0.0
+              ],
+              "clusters": 36
+            },
+            "initial": 653,
+            "final": 653,
+            "called": 0,
+            "gain_called": 0
+          },
+          "E2": {
+            "paired": {
+              "pairs": [
+                {
+                  "a": "B_E2",
+                  "b": "A_E2",
+                  "gained": 1,
+                  "lost": 4,
+                  "both": 858,
+                  "neither": 289,
+                  "delta": -3
+                }
+              ],
+              "delta_pp": -0.26,
+              "cluster_ci": [
+                -0.608,
+                0.087
+              ],
+              "clusters": 36
+            },
+            "initial": 862,
+            "final": 859,
+            "called": 4,
+            "gain_called": 0
+          },
+          "F": {
+            "paired": {
+              "pairs": [
+                {
+                  "a": "B_F",
+                  "b": "A_F",
+                  "gained": 2,
+                  "lost": 5,
+                  "both": 944,
+                  "neither": 201,
+                  "delta": -3
+                }
+              ],
+              "delta_pp": -0.26,
+              "cluster_ci": [
+                -0.781,
+                0.174
+              ],
+              "clusters": 36
+            },
+            "initial": 949,
+            "final": 946,
+            "called": 4,
+            "gain_called": 0
+          }
+        }
+      },
+      "relation": {
+        "n": 288,
+        "scores": {
+          "heuristic": {
+            "paired": {
+              "pairs": [
+                {
+                  "a": "B_heuristic",
+                  "b": "A_heuristic",
+                  "gained": 0,
+                  "lost": 0,
+                  "both": 173,
+                  "neither": 115,
+                  "delta": 0
+                }
+              ],
+              "delta_pp": 0.0,
+              "cluster_ci": [
+                0.0,
+                0.0
+              ],
+              "clusters": 36
+            },
+            "initial": 173,
+            "final": 173,
+            "called": 0,
+            "gain_called": 0
+          },
+          "short": {
+            "paired": {
+              "pairs": [
+                {
+                  "a": "B_short",
+                  "b": "A_short",
+                  "gained": 0,
+                  "lost": 0,
+                  "both": 193,
+                  "neither": 95,
+                  "delta": 0
+                }
+              ],
+              "delta_pp": 0.0,
+              "cluster_ci": [
+                0.0,
+                0.0
+              ],
+              "clusters": 36
+            },
+            "initial": 193,
+            "final": 193,
+            "called": 0,
+            "gain_called": 0
+          },
+          "E2": {
+            "paired": {
+              "pairs": [
+                {
+                  "a": "B_E2",
+                  "b": "A_E2",
+                  "gained": 0,
+                  "lost": 1,
+                  "both": 232,
+                  "neither": 55,
+                  "delta": -1
+                }
+              ],
+              "delta_pp": -0.347,
+              "cluster_ci": [
+                -1.115,
+                0.0
+              ],
+              "clusters": 36
+            },
+            "initial": 233,
+            "final": 232,
+            "called": 0,
+            "gain_called": 0
+          },
+          "F": {
+            "paired": {
+              "pairs": [
+                {
+                  "a": "B_F",
+                  "b": "A_F",
+                  "gained": 1,
+                  "lost": 2,
+                  "both": 240,
+                  "neither": 45,
+                  "delta": -1
+                }
+              ],
+              "delta_pp": -0.347,
+              "cluster_ci": [
+                -1.613,
+                0.766
+              ],
+              "clusters": 36
+            },
+            "initial": 242,
+            "final": 241,
+            "called": 2,
+            "gain_called": 0
+          }
+        }
+      },
+      "other": {
+        "n": 864,
+        "scores": {
+          "heuristic": {
+            "paired": {
+              "pairs": [
+                {
+                  "a": "B_heuristic",
+                  "b": "A_heuristic",
+                  "gained": 0,
+                  "lost": 1,
+                  "both": 459,
+                  "neither": 404,
+                  "delta": -1
+                }
+              ],
+              "delta_pp": -0.116,
+              "cluster_ci": [
+                -0.355,
+                0.0
+              ],
+              "clusters": 36
+            },
+            "initial": 460,
+            "final": 459,
+            "called": 0,
+            "gain_called": 0
+          },
+          "short": {
+            "paired": {
+              "pairs": [
+                {
+                  "a": "B_short",
+                  "b": "A_short",
+                  "gained": 0,
+                  "lost": 0,
+                  "both": 460,
+                  "neither": 404,
+                  "delta": 0
+                }
+              ],
+              "delta_pp": 0.0,
+              "cluster_ci": [
+                0.0,
+                0.0
+              ],
+              "clusters": 36
+            },
+            "initial": 460,
+            "final": 460,
+            "called": 0,
+            "gain_called": 0
+          },
+          "E2": {
+            "paired": {
+              "pairs": [
+                {
+                  "a": "B_E2",
+                  "b": "A_E2",
+                  "gained": 1,
+                  "lost": 3,
+                  "both": 626,
+                  "neither": 234,
+                  "delta": -2
+                }
+              ],
+              "delta_pp": -0.231,
+              "cluster_ci": [
+                -0.699,
+                0.229
+              ],
+              "clusters": 36
+            },
+            "initial": 629,
+            "final": 627,
+            "called": 4,
+            "gain_called": 0
+          },
+          "F": {
+            "paired": {
+              "pairs": [
+                {
+                  "a": "B_F",
+                  "b": "A_F",
+                  "gained": 1,
+                  "lost": 3,
+                  "both": 704,
+                  "neither": 156,
+                  "delta": -2
+                }
+              ],
+              "delta_pp": -0.231,
+              "cluster_ci": [
+                -0.715,
+                0.227
+              ],
+              "clusters": 36
+            },
+            "initial": 707,
+            "final": 705,
+            "called": 2,
+            "gain_called": 0
+          }
+        }
+      }
+    },
+    "substitution": {
+      "reference": {
+        "proofs": 1152,
+        "n": 11340,
+        "with_n": 1152,
+        "local": 1467,
+        "with_local": 320,
+        "complete": 424,
+        "with_complete": 131,
+        "shorter": 201,
+        "with_shorter": 100,
+        "saved": 304,
+        "with_saved": 100
+      },
+      "model": {
+        "proofs": 949,
+        "n": 5284,
+        "with_n": 949,
+        "local": 99,
+        "with_local": 81,
+        "complete": 35,
+        "with_complete": 34,
+        "shorter": 2,
+        "with_shorter": 2,
+        "saved": 2,
+        "with_saved": 2
+      },
+      "reference_only": {
+        "proofs": 203,
+        "n": 2951,
+        "with_n": 203,
+        "local": 464,
+        "with_local": 90,
+        "complete": 84,
+        "with_complete": 21,
+        "shorter": 37,
+        "with_shorter": 17,
+        "saved": 76,
+        "with_saved": 17
+      }
+    },
+    "renew": {
+      "all": {
+        "n": 768,
+        "results": {
+          "initial": {
+            "solved": 283,
+            "modes": {
+              "chart": 280,
+              "failed_0": 259,
+              "failed_1": 226,
+              "structural": 3
+            },
+            "uses": 0,
+            "gain_called": 0,
+            "missing": 0,
+            "paired": null
+          },
+          "continuation": {
+            "solved": 302,
+            "modes": {
+              "chart": 295,
+              "failed_0": 244,
+              "failed_1": 222,
+              "structural": 7
+            },
+            "uses": 28,
+            "gain_called": 20,
+            "missing": 0,
+            "paired": {
+              "pairs": [
+                {
+                  "a": "continuation",
+                  "b": "initial",
+                  "gained": 20,
+                  "lost": 1,
+                  "both": 282,
+                  "neither": 465,
+                  "delta": 19
+                }
+              ],
+              "delta_pp": 2.474,
+              "cluster_ci": [
+                1.299,
+                3.776
+              ],
+              "clusters": 12
+            }
+          },
+          "wider": {
+            "solved": 288,
+            "modes": {
+              "chart": 284,
+              "failed_0": 254,
+              "failed_1": 226,
+              "structural": 4
+            },
+            "uses": 10,
+            "gain_called": 5,
+            "missing": 0,
+            "paired": {
+              "pairs": [
+                {
+                  "a": "wider",
+                  "b": "initial",
+                  "gained": 5,
+                  "lost": 0,
+                  "both": 283,
+                  "neither": 480,
+                  "delta": 5
+                }
+              ],
+              "delta_pp": 0.651,
+              "cluster_ci": [
+                0.13,
+                1.302
+              ],
+              "clusters": 12
+            }
+          },
+          "bridge": {
+            "solved": 312,
+            "modes": {
+              "chart": 302,
+              "failed_0": 248,
+              "failed_1": 208,
+              "structural": 10
+            },
+            "uses": 37,
+            "gain_called": 29,
+            "missing": 0,
+            "paired": {
+              "pairs": [
+                {
+                  "a": "bridge",
+                  "b": "initial",
+                  "gained": 29,
+                  "lost": 0,
+                  "both": 283,
+                  "neither": 456,
+                  "delta": 29
+                }
+              ],
+              "delta_pp": 3.776,
+              "cluster_ci": [
+                2.865,
+                4.818
+              ],
+              "clusters": 12
+            }
+          }
+        },
+        "common_new": 2
+      },
+      "behavior": {
+        "n": 384,
+        "results": {
+          "initial": {
+            "solved": 172,
+            "modes": {
+              "chart": 169,
+              "failed_0": 49,
+              "failed_1": 163,
+              "structural": 3
+            },
+            "uses": 0,
+            "gain_called": 0,
+            "missing": 0,
+            "paired": null
+          },
+          "continuation": {
+            "solved": 191,
+            "modes": {
+              "chart": 184,
+              "failed_0": 34,
+              "failed_1": 159,
+              "structural": 7
+            },
+            "uses": 28,
+            "gain_called": 20,
+            "missing": 0,
+            "paired": {
+              "pairs": [
+                {
+                  "a": "continuation",
+                  "b": "initial",
+                  "gained": 20,
+                  "lost": 1,
+                  "both": 171,
+                  "neither": 192,
+                  "delta": 19
+                }
+              ],
+              "delta_pp": 4.948,
+              "cluster_ci": [
+                2.598,
+                7.552
+              ],
+              "clusters": 12
+            }
+          },
+          "wider": {
+            "solved": 177,
+            "modes": {
+              "chart": 173,
+              "failed_0": 44,
+              "failed_1": 163,
+              "structural": 4
+            },
+            "uses": 10,
+            "gain_called": 5,
+            "missing": 0,
+            "paired": {
+              "pairs": [
+                {
+                  "a": "wider",
+                  "b": "initial",
+                  "gained": 5,
+                  "lost": 0,
+                  "both": 172,
+                  "neither": 207,
+                  "delta": 5
+                }
+              ],
+              "delta_pp": 1.302,
+              "cluster_ci": [
+                0.26,
+                2.604
+              ],
+              "clusters": 12
+            }
+          },
+          "bridge": {
+            "solved": 201,
+            "modes": {
+              "chart": 191,
+              "failed_0": 38,
+              "failed_1": 145,
+              "structural": 10
+            },
+            "uses": 37,
+            "gain_called": 29,
+            "missing": 0,
+            "paired": {
+              "pairs": [
+                {
+                  "a": "bridge",
+                  "b": "initial",
+                  "gained": 29,
+                  "lost": 0,
+                  "both": 172,
+                  "neither": 183,
+                  "delta": 29
+                }
+              ],
+              "delta_pp": 7.552,
+              "cluster_ci": [
+                5.729,
+                9.635
+              ],
+              "clusters": 12
+            }
+          }
+        },
+        "common_new": 2
+      },
+      "mixed": {
+        "n": 384,
+        "results": {
+          "initial": {
+            "solved": 111,
+            "modes": {
+              "failed_0": 210,
+              "failed_1": 63,
+              "chart": 111
+            },
+            "uses": 0,
+            "gain_called": 0,
+            "missing": 0,
+            "paired": null
+          },
+          "continuation": {
+            "solved": 111,
+            "modes": {
+              "failed_0": 210,
+              "failed_1": 63,
+              "chart": 111
+            },
+            "uses": 0,
+            "gain_called": 0,
+            "missing": 0,
+            "paired": {
+              "pairs": [
+                {
+                  "a": "continuation",
+                  "b": "initial",
+                  "gained": 0,
+                  "lost": 0,
+                  "both": 111,
+                  "neither": 273,
+                  "delta": 0
+                }
+              ],
+              "delta_pp": 0.0,
+              "cluster_ci": [
+                0.0,
+                0.0
+              ],
+              "clusters": 12
+            }
+          },
+          "wider": {
+            "solved": 111,
+            "modes": {
+              "failed_0": 210,
+              "failed_1": 63,
+              "chart": 111
+            },
+            "uses": 0,
+            "gain_called": 0,
+            "missing": 0,
+            "paired": {
+              "pairs": [
+                {
+                  "a": "wider",
+                  "b": "initial",
+                  "gained": 0,
+                  "lost": 0,
+                  "both": 111,
+                  "neither": 273,
+                  "delta": 0
+                }
+              ],
+              "delta_pp": 0.0,
+              "cluster_ci": [
+                0.0,
+                0.0
+              ],
+              "clusters": 12
+            }
+          },
+          "bridge": {
+            "solved": 111,
+            "modes": {
+              "failed_0": 210,
+              "failed_1": 63,
+              "chart": 111
+            },
+            "uses": 0,
+            "gain_called": 0,
+            "missing": 0,
+            "paired": {
+              "pairs": [
+                {
+                  "a": "bridge",
+                  "b": "initial",
+                  "gained": 0,
+                  "lost": 0,
+                  "both": 111,
+                  "neither": 273,
+                  "delta": 0
+                }
+              ],
+              "delta_pp": 0.0,
+              "cluster_ci": [
+                0.0,
+                0.0
+              ],
+              "clusters": 12
+            }
+          }
+        },
+        "common_new": 0
+      }
+    },
+    "lotteryA": {
+      "quotas": [
+        5,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "kept": [
+        5,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "depth": 2,
+      "counts": {
+        "structural": 309,
+        "failed_0": 336,
+        "failed_1": 276,
+        "chart": 1
+      }
+    },
+    "lotteryB": {
+      "quotas": [
+        5,
+        2,
+        2,
+        2,
+        1,
+        3
+      ],
+      "kept": [
+        5,
+        2,
+        2,
+        2,
+        1,
+        3
+      ],
+      "depth": 2,
+      "counts": {
+        "structural": 248,
+        "failed_1": 355,
+        "failed_0": 334,
+        "chart": 25,
+        "direct": 2
+      }
+    },
+    "all": {
+      "n": 960,
+      "solved": {
+        "initial": 148,
+        "corrected": 630,
+        "freshClosure": 630,
+        "lotteryA": 238,
+        "lotteryB": 261
+      },
+      "paired": [
+        {
+          "pairs": [
+            {
+              "a": "corrected",
+              "b": "lotteryA",
+              "gained": 392,
+              "lost": 0,
+              "both": 238,
+              "neither": 330,
+              "delta": 392
+            }
+          ],
+          "delta_pp": 40.833,
+          "cluster_ci": [
+            37.5,
+            44.271
+          ],
+          "clusters": 12
+        },
+        {
+          "pairs": [
+            {
+              "a": "freshClosure",
+              "b": "lotteryB",
+              "gained": 369,
+              "lost": 0,
+              "both": 261,
+              "neither": 330,
+              "delta": 369
+            }
+          ],
+          "delta_pp": 38.438,
+          "cluster_ci": [
+            36.042,
+            40.833
+          ],
+          "clusters": 12
+        }
+      ]
+    },
+    "mixed": {
+      "n": 480,
+      "solved": {
+        "initial": 65,
+        "corrected": 153,
+        "freshClosure": 153,
+        "lotteryA": 66,
+        "lotteryB": 78
+      },
+      "paired": [
+        {
+          "pairs": [
+            {
+              "a": "corrected",
+              "b": "lotteryA",
+              "gained": 87,
+              "lost": 0,
+              "both": 66,
+              "neither": 327,
+              "delta": 87
+            }
+          ],
+          "delta_pp": 18.125,
+          "cluster_ci": [
+            14.375,
+            21.875
+          ],
+          "clusters": 12
+        },
+        {
+          "pairs": [
+            {
+              "a": "freshClosure",
+              "b": "lotteryB",
+              "gained": 75,
+              "lost": 0,
+              "both": 78,
+              "neither": 327,
+              "delta": 75
+            }
+          ],
+          "delta_pp": 15.625,
+          "cluster_ci": [
+            12.292,
+            18.542
+          ],
+          "clusters": 12
+        }
+      ]
+    },
+    "behavior": {
+      "n": 480,
+      "solved": {
+        "initial": 83,
+        "corrected": 477,
+        "freshClosure": 477,
+        "lotteryA": 172,
+        "lotteryB": 183
+      },
+      "paired": [
+        {
+          "pairs": [
+            {
+              "a": "corrected",
+              "b": "lotteryA",
+              "gained": 305,
+              "lost": 0,
+              "both": 172,
+              "neither": 3,
+              "delta": 305
+            }
+          ],
+          "delta_pp": 63.542,
+          "cluster_ci": [
+            59.375,
+            67.5
+          ],
+          "clusters": 12
+        },
+        {
+          "pairs": [
+            {
+              "a": "freshClosure",
+              "b": "lotteryB",
+              "gained": 294,
+              "lost": 0,
+              "both": 183,
+              "neither": 3,
+              "delta": 294
+            }
+          ],
+          "delta_pp": 61.25,
+          "cluster_ci": [
+            58.125,
+            64.167
+          ],
+          "clusters": 12
+        }
+      ]
+    }
+  }
+}
