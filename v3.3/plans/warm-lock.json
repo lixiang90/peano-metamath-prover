@@ -1,0 +1,30 @@
+{
+  "start": 470000,
+  "count": 96,
+  "model": "adapted",
+  "systems": [
+    "pa",
+    "hol",
+    "ql",
+    "set",
+    "trim-pa",
+    "trim-hol",
+    "nf",
+    "iset"
+  ],
+  "growth": "growth-warm",
+  "panel": "cold-panel",
+  "search": "search-warm",
+  "contrasts": [
+    "mean/short",
+    "mean/table_mean",
+    "mean/policy",
+    "joint/solo",
+    "shrink/table_mean",
+    "mean_effect/mean_overlap",
+    "history/policy",
+    "history_effect/history_overlap"
+  ],
+  "family": "Holm",
+  "seed_cluster": true
+}

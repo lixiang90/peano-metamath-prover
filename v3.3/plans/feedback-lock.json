@@ -1,0 +1,44 @@
+{
+  "scope": "measured feedback",
+  "theories": [
+    "pa",
+    "hol",
+    "ql",
+    "set",
+    "trim-pa",
+    "trim-hol",
+    "nf",
+    "iset"
+  ],
+  "generator": "plans/feedback.json",
+  "control": "branchModels",
+  "updated": "adapted",
+  "training": [
+    450000,
+    192
+  ],
+  "evaluation": [
+    453000,
+    96
+  ],
+  "update": {
+    "steps": 560,
+    "seed": 451299,
+    "rate": 0.00055
+  },
+  "preference": {
+    "extension": 0,
+    "paired": 0.5,
+    "shrink": 2
+  },
+  "primary": [
+    "background/updated/previous",
+    "background/updated/history",
+    "background/updated/old_table",
+    "background/updated/short",
+    "usual/joint/solo",
+    "fusion/joint/solo"
+  ],
+  "correction": "Holm",
+  "seed_unit": "episode index shared across inputs"
+}

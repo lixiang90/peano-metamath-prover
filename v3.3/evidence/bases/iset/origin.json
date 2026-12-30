@@ -1,0 +1,27 @@
+{
+  "inputs": {
+    "iset.mm": "5217f1df7f49889146c533ce31e80084a9ad8adee79feb6abe9acb9a58b5cf97"
+  },
+  "removed_proofs": 16404,
+  "removed_metadata": 0,
+  "excluded": [],
+  "omitted": 0,
+  "axioms": 909,
+  "logic": 495,
+  "premises": {
+    "2": 4,
+    "0": 479,
+    "1": 11,
+    "3": 1
+  },
+  "judgment": "|-",
+  "sha": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b",
+  "check": {
+    "file": "axioms.mm",
+    "sha": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b",
+    "proofs": 0,
+    "axioms": 909,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "118ae92b9cae60f4d539b4bd6809ef8fec985f8e2cb3032349869a71aab34280"
+  }
+}

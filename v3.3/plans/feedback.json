@@ -1,0 +1,10 @@
+{
+  "mode": "fork",
+  "models": "branchModels",
+  "mix": "half",
+  "draws": 120,
+  "decisions": {
+    "agenda": 3.2,
+    "rank_cap": 12
+  }
+}

@@ -1,0 +1,1448 @@
+{
+  "systems": {
+    "cold": {
+      "totals": {
+        "admissions": 61440,
+        "proposals_verified": 700789,
+        "repeated": 12,
+        "worlds": 768,
+        "public_pool": 1159388,
+        "witnesses": 24566,
+        "targets": 24566,
+        "source_verified": 24566,
+        "solutions_verified": 194222,
+        "runs": 540452
+      },
+      "systems": {
+        "pa": {
+          "admissions": 7680,
+          "proposals_verified": 82585,
+          "repeated": 2,
+          "worlds": 96,
+          "public_pool": 104477,
+          "witnesses": 3072,
+          "targets": 3072,
+          "source_verified": 3072,
+          "solutions_verified": 20757,
+          "runs": 67584
+        },
+        "hol": {
+          "admissions": 7680,
+          "proposals_verified": 92150,
+          "repeated": 2,
+          "worlds": 96,
+          "public_pool": 171871,
+          "witnesses": 3072,
+          "targets": 3072,
+          "source_verified": 3072,
+          "solutions_verified": 19519,
+          "runs": 67584
+        },
+        "ql": {
+          "admissions": 7680,
+          "proposals_verified": 87554,
+          "repeated": 1,
+          "worlds": 96,
+          "public_pool": 127121,
+          "witnesses": 3072,
+          "targets": 3072,
+          "source_verified": 3072,
+          "solutions_verified": 22038,
+          "runs": 67584
+        },
+        "set": {
+          "admissions": 7680,
+          "proposals_verified": 90235,
+          "repeated": 4,
+          "worlds": 96,
+          "public_pool": 126702,
+          "witnesses": 3072,
+          "targets": 3072,
+          "source_verified": 3072,
+          "solutions_verified": 30461,
+          "runs": 67584
+        },
+        "trim-pa": {
+          "admissions": 7680,
+          "proposals_verified": 81476,
+          "repeated": 1,
+          "worlds": 96,
+          "public_pool": 103854,
+          "witnesses": 3072,
+          "targets": 3072,
+          "source_verified": 3072,
+          "solutions_verified": 20237,
+          "runs": 67584
+        },
+        "trim-hol": {
+          "admissions": 7680,
+          "proposals_verified": 92058,
+          "repeated": 1,
+          "worlds": 96,
+          "public_pool": 189379,
+          "witnesses": 3072,
+          "targets": 3072,
+          "source_verified": 3072,
+          "solutions_verified": 23872,
+          "runs": 67584
+        },
+        "nf": {
+          "admissions": 7680,
+          "proposals_verified": 82571,
+          "repeated": 0,
+          "worlds": 96,
+          "public_pool": 107106,
+          "witnesses": 3062,
+          "targets": 3062,
+          "source_verified": 3062,
+          "solutions_verified": 25891,
+          "runs": 67364
+        },
+        "iset": {
+          "admissions": 7680,
+          "proposals_verified": 92160,
+          "repeated": 1,
+          "worlds": 96,
+          "public_pool": 228878,
+          "witnesses": 3072,
+          "targets": 3072,
+          "source_verified": 3072,
+          "solutions_verified": 31447,
+          "runs": 67584
+        }
+      },
+      "programs": {
+        "growth": "d9ed3a6bbe081a2f7984ef2f76de52f369b274254a7043a5ed88e7bd45302c07",
+        "panel": "f5a182c9a5ea84ca71f907526a4103653ca39b82968ee1eef7938526430ed548",
+        "search": "6889b0e696f940ca47de7731a3f18382b2f1a9b7293ee396d975dbf7b2b537ad"
+      }
+    },
+    "warm": {
+      "totals": {
+        "admissions": 49152,
+        "proposals_verified": 589716,
+        "worlds": 768,
+        "public_pool": 484847,
+        "witnesses": 24564,
+        "targets": 24564,
+        "source_verified": 24564,
+        "solutions_verified": 163707,
+        "runs": 491280,
+        "repeated": 2
+      },
+      "systems": {
+        "pa": {
+          "admissions": 6144,
+          "proposals_verified": 73712,
+          "repeated": 0,
+          "worlds": 96,
+          "public_pool": 41093,
+          "witnesses": 3072,
+          "targets": 3072,
+          "source_verified": 3072,
+          "solutions_verified": 19439,
+          "runs": 61440
+        },
+        "hol": {
+          "admissions": 6144,
+          "proposals_verified": 73728,
+          "repeated": 0,
+          "worlds": 96,
+          "public_pool": 71371,
+          "witnesses": 3072,
+          "targets": 3072,
+          "source_verified": 3072,
+          "solutions_verified": 15275,
+          "runs": 61440
+        },
+        "ql": {
+          "admissions": 6144,
+          "proposals_verified": 73728,
+          "repeated": 1,
+          "worlds": 96,
+          "public_pool": 45483,
+          "witnesses": 3072,
+          "targets": 3072,
+          "source_verified": 3072,
+          "solutions_verified": 17251,
+          "runs": 61440
+        },
+        "set": {
+          "admissions": 6144,
+          "proposals_verified": 73717,
+          "repeated": 1,
+          "worlds": 96,
+          "public_pool": 56118,
+          "witnesses": 3072,
+          "targets": 3072,
+          "source_verified": 3072,
+          "solutions_verified": 25461,
+          "runs": 61440
+        },
+        "trim-pa": {
+          "admissions": 6144,
+          "proposals_verified": 73686,
+          "repeated": 0,
+          "worlds": 96,
+          "public_pool": 41514,
+          "witnesses": 3072,
+          "targets": 3072,
+          "source_verified": 3072,
+          "solutions_verified": 19789,
+          "runs": 61440
+        },
+        "trim-hol": {
+          "admissions": 6144,
+          "proposals_verified": 73728,
+          "repeated": 0,
+          "worlds": 96,
+          "public_pool": 75042,
+          "witnesses": 3072,
+          "targets": 3072,
+          "source_verified": 3072,
+          "solutions_verified": 19982,
+          "runs": 61440
+        },
+        "nf": {
+          "admissions": 6144,
+          "proposals_verified": 73689,
+          "repeated": 0,
+          "worlds": 96,
+          "public_pool": 58574,
+          "witnesses": 3060,
+          "targets": 3060,
+          "source_verified": 3060,
+          "solutions_verified": 20534,
+          "runs": 61200
+        },
+        "iset": {
+          "admissions": 6144,
+          "proposals_verified": 73728,
+          "repeated": 0,
+          "worlds": 96,
+          "public_pool": 95652,
+          "witnesses": 3072,
+          "targets": 3072,
+          "source_verified": 3072,
+          "solutions_verified": 25976,
+          "runs": 61440
+        }
+      },
+      "programs": {
+        "growth": "774d1ebf24ffadbd0cce3b0c521ffba4545a9b2595fbd162e9671ac089f15646",
+        "panel": "e537c9915e9402d266aa83d59a8dd559f30225100f90cab488cea878d283724b",
+        "search": "f121245912f72759a25a2e3d5e5e0fa6f535917ebba372eecb583432e331067b"
+      }
+    },
+    "mutFinal": {
+      "totals": {
+        "admissions": 49152,
+        "proposals_verified": 589716,
+        "worlds": 768,
+        "public_pool": 484847,
+        "conjectures": 30446,
+        "targets": 30446,
+        "source_verified": 30446,
+        "solutions_verified": 37819,
+        "runs": 395798
+      },
+      "systems": {
+        "pa": {
+          "admissions": 6144,
+          "proposals_verified": 73712,
+          "repeated": 0,
+          "worlds": 96,
+          "public_pool": 41093,
+          "conjectures": 3840,
+          "targets": 3840,
+          "source_verified": 3840,
+          "solutions_verified": 3946,
+          "runs": 49920
+        },
+        "hol": {
+          "admissions": 6144,
+          "proposals_verified": 73728,
+          "repeated": 0,
+          "worlds": 96,
+          "public_pool": 71371,
+          "conjectures": 3840,
+          "targets": 3840,
+          "source_verified": 3840,
+          "solutions_verified": 4960,
+          "runs": 49920
+        },
+        "ql": {
+          "admissions": 6144,
+          "proposals_verified": 73728,
+          "repeated": 0,
+          "worlds": 96,
+          "public_pool": 45483,
+          "conjectures": 3840,
+          "targets": 3840,
+          "source_verified": 3840,
+          "solutions_verified": 4038,
+          "runs": 49920
+        },
+        "set": {
+          "admissions": 6144,
+          "proposals_verified": 73717,
+          "repeated": 0,
+          "worlds": 96,
+          "public_pool": 56118,
+          "conjectures": 3826,
+          "targets": 3826,
+          "source_verified": 3826,
+          "solutions_verified": 4224,
+          "runs": 49738
+        },
+        "trim-pa": {
+          "admissions": 6144,
+          "proposals_verified": 73686,
+          "repeated": 0,
+          "worlds": 96,
+          "public_pool": 41514,
+          "conjectures": 3840,
+          "targets": 3840,
+          "source_verified": 3840,
+          "solutions_verified": 4024,
+          "runs": 49920
+        },
+        "trim-hol": {
+          "admissions": 6144,
+          "proposals_verified": 73728,
+          "repeated": 0,
+          "worlds": 96,
+          "public_pool": 75042,
+          "conjectures": 3840,
+          "targets": 3840,
+          "source_verified": 3840,
+          "solutions_verified": 5296,
+          "runs": 49920
+        },
+        "nf": {
+          "admissions": 6144,
+          "proposals_verified": 73689,
+          "repeated": 0,
+          "worlds": 96,
+          "public_pool": 58574,
+          "conjectures": 3580,
+          "targets": 3580,
+          "source_verified": 3580,
+          "solutions_verified": 6998,
+          "runs": 46540
+        },
+        "iset": {
+          "admissions": 6144,
+          "proposals_verified": 73728,
+          "repeated": 0,
+          "worlds": 96,
+          "public_pool": 95652,
+          "conjectures": 3840,
+          "targets": 3840,
+          "source_verified": 3840,
+          "solutions_verified": 4333,
+          "runs": 49920
+        }
+      },
+      "programs": {
+        "growth": "774d1ebf24ffadbd0cce3b0c521ffba4545a9b2595fbd162e9671ac089f15646",
+        "panel": "f13da6c2a966a10258f44694a7e26e03f147e07d3a7f03070748787b63b7587f",
+        "search": "20e3abda7105008c2af2aaef145d44924e700ddfd4e263f4bf1b248d771b87e8"
+      }
+    },
+    "shelf": {
+      "totals": {
+        "proposals_verified": 12288,
+        "admissions": 2816,
+        "selected_verified": 2816,
+        "public_pool": 12288,
+        "worlds": 640,
+        "witnesses": 20478,
+        "targets": 20478,
+        "source_verified": 20478,
+        "solutions_verified": 370386,
+        "runs": 593862,
+        "repeated": 1
+      },
+      "systems": {
+        "pa": {
+          "proposals_verified": 1536,
+          "admissions": 352,
+          "selected_verified": 352,
+          "public_pool": 1536,
+          "worlds": 80,
+          "witnesses": 2560,
+          "targets": 2560,
+          "source_verified": 2560,
+          "solutions_verified": 44243,
+          "repeated": 0,
+          "runs": 74240
+        },
+        "hol": {
+          "proposals_verified": 1536,
+          "admissions": 352,
+          "selected_verified": 352,
+          "public_pool": 1536,
+          "worlds": 80,
+          "witnesses": 2560,
+          "targets": 2560,
+          "source_verified": 2560,
+          "solutions_verified": 40182,
+          "repeated": 1,
+          "runs": 74240
+        },
+        "ql": {
+          "proposals_verified": 1536,
+          "admissions": 352,
+          "selected_verified": 352,
+          "public_pool": 1536,
+          "worlds": 80,
+          "witnesses": 2560,
+          "targets": 2560,
+          "source_verified": 2560,
+          "solutions_verified": 43256,
+          "repeated": 0,
+          "runs": 74240
+        },
+        "set": {
+          "proposals_verified": 1536,
+          "admissions": 352,
+          "selected_verified": 352,
+          "public_pool": 1536,
+          "worlds": 80,
+          "witnesses": 2560,
+          "targets": 2560,
+          "source_verified": 2560,
+          "solutions_verified": 52759,
+          "repeated": 0,
+          "runs": 74240
+        },
+        "trim-pa": {
+          "proposals_verified": 1536,
+          "admissions": 352,
+          "selected_verified": 352,
+          "public_pool": 1536,
+          "worlds": 80,
+          "witnesses": 2560,
+          "targets": 2560,
+          "source_verified": 2560,
+          "solutions_verified": 45192,
+          "repeated": 0,
+          "runs": 74240
+        },
+        "trim-hol": {
+          "proposals_verified": 1536,
+          "admissions": 352,
+          "selected_verified": 352,
+          "public_pool": 1536,
+          "worlds": 80,
+          "witnesses": 2560,
+          "targets": 2560,
+          "source_verified": 2560,
+          "solutions_verified": 46658,
+          "repeated": 0,
+          "runs": 74240
+        },
+        "nf": {
+          "proposals_verified": 1536,
+          "admissions": 352,
+          "selected_verified": 352,
+          "public_pool": 1536,
+          "worlds": 80,
+          "witnesses": 2558,
+          "targets": 2558,
+          "source_verified": 2558,
+          "solutions_verified": 45437,
+          "repeated": 0,
+          "runs": 74182
+        },
+        "iset": {
+          "proposals_verified": 1536,
+          "admissions": 352,
+          "selected_verified": 352,
+          "public_pool": 1536,
+          "worlds": 80,
+          "witnesses": 2560,
+          "targets": 2560,
+          "source_verified": 2560,
+          "solutions_verified": 52659,
+          "repeated": 0,
+          "runs": 74240
+        }
+      },
+      "programs": {
+        "growth": "174760ab469b73e554f25494ec2a3f472abdf59ce5eae58e3d89c84b4fdc4938",
+        "panel": "4712090de803a36e2fdba096d55fa3078616a0796ae0f2da6f14a6294bb36563",
+        "search": "bb47ed045aa75ee5573d3670c325e96cab03eca1da5997af925bb5fc871fc47d"
+      }
+    },
+    "later": {
+      "totals": {
+        "training_searches": 73728,
+        "new_proposals": 2096,
+        "training_verified": 58890,
+        "public_pool": 2018,
+        "worlds": 384,
+        "witnesses": 12279,
+        "targets": 12279,
+        "source_verified": 12279,
+        "solutions_verified": 100289,
+        "repeated": 1,
+        "runs": 196464
+      },
+      "systems": {
+        "pa": {
+          "training_searches": 9216,
+          "new_proposals": 113,
+          "training_verified": 6958,
+          "public_pool": 117,
+          "worlds": 48,
+          "witnesses": 1536,
+          "targets": 1536,
+          "source_verified": 1536,
+          "solutions_verified": 11949,
+          "repeated": 1,
+          "runs": 24576
+        },
+        "hol": {
+          "training_searches": 9216,
+          "new_proposals": 91,
+          "training_verified": 5745,
+          "public_pool": 108,
+          "worlds": 48,
+          "witnesses": 1536,
+          "targets": 1536,
+          "source_verified": 1536,
+          "solutions_verified": 10327,
+          "repeated": 0,
+          "runs": 24576
+        },
+        "ql": {
+          "training_searches": 9216,
+          "new_proposals": 270,
+          "training_verified": 7074,
+          "public_pool": 244,
+          "worlds": 48,
+          "witnesses": 1536,
+          "targets": 1536,
+          "source_verified": 1536,
+          "solutions_verified": 11769,
+          "repeated": 0,
+          "runs": 24576
+        },
+        "set": {
+          "training_searches": 9216,
+          "new_proposals": 465,
+          "training_verified": 8861,
+          "public_pool": 429,
+          "worlds": 48,
+          "witnesses": 1536,
+          "targets": 1536,
+          "source_verified": 1536,
+          "solutions_verified": 13603,
+          "repeated": 0,
+          "runs": 24576
+        },
+        "trim-pa": {
+          "training_searches": 9216,
+          "new_proposals": 36,
+          "training_verified": 6681,
+          "public_pool": 63,
+          "worlds": 48,
+          "witnesses": 1536,
+          "targets": 1536,
+          "source_verified": 1536,
+          "solutions_verified": 12955,
+          "repeated": 0,
+          "runs": 24576
+        },
+        "trim-hol": {
+          "training_searches": 9216,
+          "new_proposals": 315,
+          "training_verified": 7419,
+          "public_pool": 276,
+          "worlds": 48,
+          "witnesses": 1536,
+          "targets": 1536,
+          "source_verified": 1536,
+          "solutions_verified": 12874,
+          "repeated": 0,
+          "runs": 24576
+        },
+        "nf": {
+          "training_searches": 9216,
+          "new_proposals": 38,
+          "training_verified": 7026,
+          "public_pool": 63,
+          "worlds": 48,
+          "witnesses": 1527,
+          "targets": 1527,
+          "source_verified": 1527,
+          "solutions_verified": 12766,
+          "repeated": 0,
+          "runs": 24432
+        },
+        "iset": {
+          "training_searches": 9216,
+          "new_proposals": 768,
+          "training_verified": 9126,
+          "public_pool": 718,
+          "worlds": 48,
+          "witnesses": 1536,
+          "targets": 1536,
+          "source_verified": 1536,
+          "solutions_verified": 14046,
+          "repeated": 0,
+          "runs": 24576
+        }
+      },
+      "programs": {
+        "growth": "28a2c2843de0dfc16231362ae09a3d643c97f08eb9805fdab88a1482995af3a9",
+        "panel": "5e4a6d485292901ac1abe3baef66900126ac2834eb03c288bc41986ced9466c6",
+        "search": "e4008d16206cd5c99f6c535d6bad360c9f51f22bd41bbf8a5438a69ad53cfb5f"
+      }
+    },
+    "ret": {
+      "totals": {
+        "selected_verified": 3738,
+        "public_pool": 1848,
+        "worlds": 512,
+        "witnesses": 16375,
+        "targets": 16375,
+        "source_verified": 16375,
+        "solutions_verified": 310994,
+        "runs": 278375,
+        "repeated": 1
+      },
+      "systems": {
+        "pa": {
+          "selected_verified": 492,
+          "public_pool": 221,
+          "worlds": 64,
+          "witnesses": 2048,
+          "targets": 2048,
+          "source_verified": 2048,
+          "solutions_verified": 39727,
+          "repeated": 0,
+          "runs": 34816
+        },
+        "hol": {
+          "selected_verified": 462,
+          "public_pool": 206,
+          "worlds": 64,
+          "witnesses": 2048,
+          "targets": 2048,
+          "source_verified": 2048,
+          "solutions_verified": 34158,
+          "repeated": 0,
+          "runs": 34816
+        },
+        "ql": {
+          "selected_verified": 526,
+          "public_pool": 287,
+          "worlds": 64,
+          "witnesses": 2048,
+          "targets": 2048,
+          "source_verified": 2048,
+          "solutions_verified": 40607,
+          "repeated": 0,
+          "runs": 34816
+        },
+        "set": {
+          "selected_verified": 527,
+          "public_pool": 326,
+          "worlds": 64,
+          "witnesses": 2048,
+          "targets": 2048,
+          "source_verified": 2048,
+          "solutions_verified": 45830,
+          "repeated": 0,
+          "runs": 34816
+        },
+        "trim-pa": {
+          "selected_verified": 331,
+          "public_pool": 112,
+          "worlds": 64,
+          "witnesses": 2048,
+          "targets": 2048,
+          "source_verified": 2048,
+          "solutions_verified": 29664,
+          "repeated": 0,
+          "runs": 34816
+        },
+        "trim-hol": {
+          "selected_verified": 531,
+          "public_pool": 273,
+          "worlds": 64,
+          "witnesses": 2048,
+          "targets": 2048,
+          "source_verified": 2048,
+          "solutions_verified": 43106,
+          "repeated": 0,
+          "runs": 34816
+        },
+        "nf": {
+          "selected_verified": 330,
+          "public_pool": 113,
+          "worlds": 64,
+          "witnesses": 2039,
+          "targets": 2039,
+          "source_verified": 2039,
+          "solutions_verified": 31666,
+          "repeated": 1,
+          "runs": 34663
+        },
+        "iset": {
+          "selected_verified": 539,
+          "public_pool": 310,
+          "worlds": 64,
+          "witnesses": 2048,
+          "targets": 2048,
+          "source_verified": 2048,
+          "solutions_verified": 46236,
+          "repeated": 0,
+          "runs": 34816
+        }
+      },
+      "programs": {
+        "growth": "5e47e1fa9ccdd7c87a24d4c96541a152d44d6914fb479e68aabd9f0c3c8571fe",
+        "panel": "57556ef949af9a41289db7300cadd5a24c96a00044753f8f687b5b6d8c9c9b13",
+        "search": "a2fe6bac0c042ae0e728ebf384e708a14abcca539e8b4fcfebaebea390c8bf57"
+      }
+    },
+    "idea": {
+      "totals": {
+        "proposals_verified": 12288,
+        "admissions": 256,
+        "selected_verified": 256,
+        "public_pool": 12288,
+        "worlds": 512,
+        "conjectures": 18144,
+        "targets": 18144,
+        "source_verified": 19441,
+        "solutions_verified": 17078,
+        "runs": 181440
+      },
+      "systems": {
+        "pa": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 64,
+          "conjectures": 2304,
+          "targets": 2304,
+          "source_verified": 2453,
+          "solutions_verified": 2071,
+          "repeated": 0,
+          "runs": 23040
+        },
+        "hol": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 64,
+          "conjectures": 2304,
+          "targets": 2304,
+          "source_verified": 2497,
+          "solutions_verified": 2160,
+          "repeated": 0,
+          "runs": 23040
+        },
+        "ql": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 64,
+          "conjectures": 2304,
+          "targets": 2304,
+          "source_verified": 2465,
+          "solutions_verified": 2079,
+          "repeated": 0,
+          "runs": 23040
+        },
+        "set": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 64,
+          "conjectures": 2283,
+          "targets": 2283,
+          "source_verified": 2383,
+          "solutions_verified": 2122,
+          "repeated": 0,
+          "runs": 22830
+        },
+        "trim-pa": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 64,
+          "conjectures": 2304,
+          "targets": 2304,
+          "source_verified": 2463,
+          "solutions_verified": 2071,
+          "repeated": 0,
+          "runs": 23040
+        },
+        "trim-hol": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 64,
+          "conjectures": 2304,
+          "targets": 2304,
+          "source_verified": 2504,
+          "solutions_verified": 2198,
+          "repeated": 0,
+          "runs": 23040
+        },
+        "nf": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 64,
+          "conjectures": 2292,
+          "targets": 2292,
+          "source_verified": 2384,
+          "solutions_verified": 2151,
+          "repeated": 0,
+          "runs": 22920
+        },
+        "iset": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 64,
+          "conjectures": 2049,
+          "targets": 2049,
+          "source_verified": 2292,
+          "solutions_verified": 2226,
+          "repeated": 0,
+          "runs": 20490
+        }
+      },
+      "programs": {
+        "growth": "1699026d4c3e985549080fda1927ebdaf8f6e7b05a95f79de705608104815a5a",
+        "panel": "ae621d1150e4c8f1b6c641088f53990b3f4e773e13daeb2aa4b4ae09366a6a17",
+        "search": "c9e72b74bce9d2acc83820e6a7b2f2a8424dad808f3304709f4db8cb22de1370"
+      }
+    },
+    "learnOpen": {
+      "totals": {
+        "proposals_verified": 12288,
+        "admissions": 256,
+        "selected_verified": 256,
+        "public_pool": 12288,
+        "worlds": 1152,
+        "conjectures": 41302,
+        "targets": 41302,
+        "source_verified": 34636,
+        "solutions_verified": 810,
+        "runs": 41302,
+        "repeated": 2
+      },
+      "systems": {
+        "pa": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 144,
+          "conjectures": 5184,
+          "targets": 5184,
+          "source_verified": 4290,
+          "solutions_verified": 27,
+          "repeated": 0,
+          "runs": 5184
+        },
+        "hol": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 144,
+          "conjectures": 5184,
+          "targets": 5184,
+          "source_verified": 4360,
+          "solutions_verified": 106,
+          "repeated": 0,
+          "runs": 5184
+        },
+        "ql": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 144,
+          "conjectures": 5184,
+          "targets": 5184,
+          "source_verified": 4325,
+          "solutions_verified": 34,
+          "repeated": 0,
+          "runs": 5184
+        },
+        "set": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 144,
+          "conjectures": 5064,
+          "targets": 5064,
+          "source_verified": 4264,
+          "solutions_verified": 91,
+          "repeated": 2,
+          "runs": 5064
+        },
+        "trim-pa": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 144,
+          "conjectures": 5184,
+          "targets": 5184,
+          "source_verified": 4352,
+          "solutions_verified": 33,
+          "repeated": 0,
+          "runs": 5184
+        },
+        "trim-hol": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 144,
+          "conjectures": 5184,
+          "targets": 5184,
+          "source_verified": 4313,
+          "solutions_verified": 202,
+          "repeated": 0,
+          "runs": 5184
+        },
+        "nf": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 144,
+          "conjectures": 5134,
+          "targets": 5134,
+          "source_verified": 4278,
+          "solutions_verified": 156,
+          "repeated": 0,
+          "runs": 5134
+        },
+        "iset": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 144,
+          "conjectures": 5184,
+          "targets": 5184,
+          "source_verified": 4454,
+          "solutions_verified": 161,
+          "repeated": 0,
+          "runs": 5184
+        }
+      },
+      "programs": {
+        "growth": "a229c0a1d74f2b29f91cb1615f3ed6bd61e617f5f6fc5dcc986a471ae9ea185a",
+        "panel": "b64c1c21bd10db38472c495d64f62dd735e426571cec713a536a49990631ce82",
+        "search": "7d3bf6e1a0651c1e71f45fa8c6e597b55af1858588cf8d2185939251ea93e2d7"
+      }
+    },
+    "testOpen": {
+      "totals": {
+        "proposals_verified": 12288,
+        "admissions": 256,
+        "selected_verified": 256,
+        "public_pool": 12288,
+        "worlds": 768,
+        "conjectures": 36524,
+        "targets": 36524,
+        "source_verified": 34136,
+        "solutions_verified": 26909,
+        "runs": 146096
+      },
+      "systems": {
+        "pa": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 96,
+          "conjectures": 4608,
+          "targets": 4608,
+          "source_verified": 4204,
+          "solutions_verified": 3226,
+          "repeated": 0,
+          "runs": 18432
+        },
+        "hol": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 96,
+          "conjectures": 4608,
+          "targets": 4608,
+          "source_verified": 4423,
+          "solutions_verified": 3268,
+          "repeated": 0,
+          "runs": 18432
+        },
+        "ql": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 96,
+          "conjectures": 4608,
+          "targets": 4608,
+          "source_verified": 4217,
+          "solutions_verified": 3166,
+          "repeated": 0,
+          "runs": 18432
+        },
+        "set": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 96,
+          "conjectures": 4608,
+          "targets": 4608,
+          "source_verified": 4286,
+          "solutions_verified": 3334,
+          "repeated": 0,
+          "runs": 18432
+        },
+        "trim-pa": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 96,
+          "conjectures": 4608,
+          "targets": 4608,
+          "source_verified": 4277,
+          "solutions_verified": 3236,
+          "repeated": 0,
+          "runs": 18432
+        },
+        "trim-hol": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 96,
+          "conjectures": 4608,
+          "targets": 4608,
+          "source_verified": 4308,
+          "solutions_verified": 3413,
+          "repeated": 0,
+          "runs": 18432
+        },
+        "nf": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 96,
+          "conjectures": 4608,
+          "targets": 4608,
+          "source_verified": 4227,
+          "solutions_verified": 3411,
+          "repeated": 0,
+          "runs": 18432
+        },
+        "iset": {
+          "proposals_verified": 1536,
+          "admissions": 32,
+          "selected_verified": 32,
+          "public_pool": 1536,
+          "worlds": 96,
+          "conjectures": 4268,
+          "targets": 4268,
+          "source_verified": 4194,
+          "solutions_verified": 3855,
+          "repeated": 0,
+          "runs": 17072
+        }
+      },
+      "programs": {
+        "growth": "06c14d50d1977e0f8317e3d301a97c3eabb39cab2999f8288d8b4c20a3b2423a",
+        "panel": "912a87be06c199e0352602d4a2a7dd704c3c7e46375cf4806d65dfb031ff58f7",
+        "search": "ad80e21062eb95b0d5b6ba10818962cffd634783a534f995cb15d7303f399793"
+      }
+    },
+    "fair": {
+      "totals": {
+        "selected_verified": 2009,
+        "worlds": 512,
+        "public_pool": 1052,
+        "witnesses": 16384,
+        "targets": 16384,
+        "source_verified": 16384,
+        "solutions_verified": 174274,
+        "repeated": 1,
+        "runs": 327680
+      },
+      "systems": {
+        "pa": {
+          "selected_verified": 245,
+          "worlds": 64,
+          "public_pool": 133,
+          "witnesses": 2048,
+          "targets": 2048,
+          "source_verified": 2048,
+          "solutions_verified": 21072,
+          "repeated": 1,
+          "runs": 40960
+        },
+        "hol": {
+          "selected_verified": 262,
+          "worlds": 64,
+          "public_pool": 137,
+          "witnesses": 2048,
+          "targets": 2048,
+          "source_verified": 2048,
+          "solutions_verified": 20498,
+          "repeated": 0,
+          "runs": 40960
+        },
+        "ql": {
+          "selected_verified": 242,
+          "worlds": 64,
+          "public_pool": 137,
+          "witnesses": 2048,
+          "targets": 2048,
+          "source_verified": 2048,
+          "solutions_verified": 19979,
+          "repeated": 0,
+          "runs": 40960
+        },
+        "set": {
+          "selected_verified": 288,
+          "worlds": 64,
+          "public_pool": 160,
+          "witnesses": 2048,
+          "targets": 2048,
+          "source_verified": 2048,
+          "solutions_verified": 25611,
+          "repeated": 0,
+          "runs": 40960
+        },
+        "trim-pa": {
+          "selected_verified": 187,
+          "worlds": 64,
+          "public_pool": 77,
+          "witnesses": 2048,
+          "targets": 2048,
+          "source_verified": 2048,
+          "solutions_verified": 17391,
+          "repeated": 0,
+          "runs": 40960
+        },
+        "trim-hol": {
+          "selected_verified": 288,
+          "worlds": 64,
+          "public_pool": 160,
+          "witnesses": 2048,
+          "targets": 2048,
+          "source_verified": 2048,
+          "solutions_verified": 24310,
+          "repeated": 0,
+          "runs": 40960
+        },
+        "nf": {
+          "selected_verified": 209,
+          "worlds": 64,
+          "public_pool": 88,
+          "witnesses": 2048,
+          "targets": 2048,
+          "source_verified": 2048,
+          "solutions_verified": 19187,
+          "repeated": 0,
+          "runs": 40960
+        },
+        "iset": {
+          "selected_verified": 288,
+          "worlds": 64,
+          "public_pool": 160,
+          "witnesses": 2048,
+          "targets": 2048,
+          "source_verified": 2048,
+          "solutions_verified": 26226,
+          "repeated": 0,
+          "runs": 40960
+        }
+      },
+      "programs": {
+        "growth": "ba8e61f03ac976eb007d516c67bb1b96fbabac2db5a6a935107685fcb5206662",
+        "panel": "67e3f951f8a3a26d94691eb37ba8c2b165f52d90351e9e138eab5d3e1c85830f",
+        "search": "8bedcae90985e2ba625440f1cc94978c93fb9dd48b9c9c1bae83869e3bd82878"
+      }
+    },
+    "reach": {
+      "totals": {
+        "proposals_verified": 3072,
+        "training_verified": 35468,
+        "selected_verified": 2560,
+        "worlds": 384,
+        "public_pool": 753,
+        "witnesses": 12279,
+        "targets": 12279,
+        "source_verified": 12279,
+        "solutions_verified": 160006,
+        "runs": 110511,
+        "repeated": 2
+      },
+      "systems": {
+        "pa": {
+          "proposals_verified": 384,
+          "training_verified": 4463,
+          "selected_verified": 320,
+          "worlds": 48,
+          "public_pool": 91,
+          "witnesses": 1536,
+          "targets": 1536,
+          "source_verified": 1536,
+          "solutions_verified": 19408,
+          "repeated": 0,
+          "runs": 13824
+        },
+        "hol": {
+          "proposals_verified": 384,
+          "training_verified": 3186,
+          "selected_verified": 320,
+          "worlds": 48,
+          "public_pool": 91,
+          "witnesses": 1536,
+          "targets": 1536,
+          "source_verified": 1536,
+          "solutions_verified": 17859,
+          "repeated": 0,
+          "runs": 13824
+        },
+        "ql": {
+          "proposals_verified": 384,
+          "training_verified": 4199,
+          "selected_verified": 320,
+          "worlds": 48,
+          "public_pool": 101,
+          "witnesses": 1536,
+          "targets": 1536,
+          "source_verified": 1536,
+          "solutions_verified": 19401,
+          "repeated": 0,
+          "runs": 13824
+        },
+        "set": {
+          "proposals_verified": 384,
+          "training_verified": 5024,
+          "selected_verified": 320,
+          "worlds": 48,
+          "public_pool": 92,
+          "witnesses": 1536,
+          "targets": 1536,
+          "source_verified": 1536,
+          "solutions_verified": 21743,
+          "repeated": 0,
+          "runs": 13824
+        },
+        "trim-pa": {
+          "proposals_verified": 384,
+          "training_verified": 4263,
+          "selected_verified": 320,
+          "worlds": 48,
+          "public_pool": 93,
+          "witnesses": 1536,
+          "targets": 1536,
+          "source_verified": 1536,
+          "solutions_verified": 19322,
+          "repeated": 2,
+          "runs": 13824
+        },
+        "trim-hol": {
+          "proposals_verified": 384,
+          "training_verified": 4700,
+          "selected_verified": 320,
+          "worlds": 48,
+          "public_pool": 92,
+          "witnesses": 1536,
+          "targets": 1536,
+          "source_verified": 1536,
+          "solutions_verified": 19903,
+          "repeated": 0,
+          "runs": 13824
+        },
+        "nf": {
+          "proposals_verified": 384,
+          "training_verified": 4430,
+          "selected_verified": 320,
+          "worlds": 48,
+          "public_pool": 92,
+          "witnesses": 1527,
+          "targets": 1527,
+          "source_verified": 1527,
+          "solutions_verified": 21737,
+          "repeated": 0,
+          "runs": 13743
+        },
+        "iset": {
+          "proposals_verified": 384,
+          "training_verified": 5203,
+          "selected_verified": 320,
+          "worlds": 48,
+          "public_pool": 101,
+          "witnesses": 1536,
+          "targets": 1536,
+          "source_verified": 1536,
+          "solutions_verified": 20633,
+          "repeated": 0,
+          "runs": 13824
+        }
+      },
+      "programs": {
+        "growth": "30a50a8ce4d041968ddb4ae2fbb7dd7a8af67e74154293118162e10a1966b9c8",
+        "panel": "c9dd06e5e3228577646531236ca0f8d75105a74d0a9d6618f50bb9aa8a537b17",
+        "search": "de0ebdb3a1ad8b606a165a1e5993935fccc2fd317ab3e6dbc6eac58f4a7a124f"
+      }
+    },
+    "stress": {
+      "totals": {
+        "selected_verified": 2009,
+        "worlds": 256,
+        "public_pool": 1052,
+        "witnesses": 5981,
+        "targets": 5981,
+        "source_verified": 5981,
+        "solutions_verified": 30898,
+        "runs": 59810
+      },
+      "systems": {
+        "pa": {
+          "selected_verified": 245,
+          "worlds": 32,
+          "public_pool": 133,
+          "witnesses": 760,
+          "targets": 760,
+          "source_verified": 760,
+          "solutions_verified": 4091,
+          "repeated": 0,
+          "runs": 7600
+        },
+        "hol": {
+          "selected_verified": 262,
+          "worlds": 32,
+          "public_pool": 137,
+          "witnesses": 687,
+          "targets": 687,
+          "source_verified": 687,
+          "solutions_verified": 3691,
+          "repeated": 0,
+          "runs": 6870
+        },
+        "ql": {
+          "selected_verified": 242,
+          "worlds": 32,
+          "public_pool": 137,
+          "witnesses": 761,
+          "targets": 761,
+          "source_verified": 761,
+          "solutions_verified": 4451,
+          "repeated": 0,
+          "runs": 7610
+        },
+        "set": {
+          "selected_verified": 288,
+          "worlds": 32,
+          "public_pool": 160,
+          "witnesses": 762,
+          "targets": 762,
+          "source_verified": 762,
+          "solutions_verified": 4650,
+          "repeated": 0,
+          "runs": 7620
+        },
+        "trim-pa": {
+          "selected_verified": 187,
+          "worlds": 32,
+          "public_pool": 77,
+          "witnesses": 760,
+          "targets": 760,
+          "source_verified": 760,
+          "solutions_verified": 2252,
+          "repeated": 0,
+          "runs": 7600
+        },
+        "trim-hol": {
+          "selected_verified": 288,
+          "worlds": 32,
+          "public_pool": 160,
+          "witnesses": 720,
+          "targets": 720,
+          "source_verified": 720,
+          "solutions_verified": 4510,
+          "repeated": 0,
+          "runs": 7200
+        },
+        "nf": {
+          "selected_verified": 209,
+          "worlds": 32,
+          "public_pool": 88,
+          "witnesses": 763,
+          "targets": 763,
+          "source_verified": 763,
+          "solutions_verified": 2484,
+          "repeated": 0,
+          "runs": 7630
+        },
+        "iset": {
+          "selected_verified": 288,
+          "worlds": 32,
+          "public_pool": 160,
+          "witnesses": 768,
+          "targets": 768,
+          "source_verified": 768,
+          "solutions_verified": 4769,
+          "repeated": 0,
+          "runs": 7680
+        }
+      },
+      "programs": {
+        "growth": "fa89d996eb808728823ab72009bdbcb2e07e463622dcc4c2c841cb51e3f9d19e",
+        "panel": "4804b79dc273a486c241f543aadb3d1a48f562648e980202c882c59380d667ac",
+        "search": "d016b64d8f6853549bbf897fb7b5e197b99134bed911928c4878e34d0bfc8e4d"
+      }
+    }
+  },
+  "totals": {
+    "admissions": 163328,
+    "proposals_verified": 1932445,
+    "repeated": 22,
+    "worlds": 7424,
+    "public_pool": 2184957,
+    "witnesses": 132906,
+    "targets": 259322,
+    "source_verified": 251565,
+    "solutions_verified": 1587392,
+    "runs": 3363070,
+    "conjectures": 126416,
+    "selected_verified": 13900,
+    "training_searches": 73728,
+    "new_proposals": 2096,
+    "training_verified": 94358
+  }
+}

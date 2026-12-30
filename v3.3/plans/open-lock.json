@@ -1,0 +1,37 @@
+{
+  "method": "policywide",
+  "solvers": [
+    "wide",
+    "freqwide",
+    "policywide",
+    "use_wide"
+  ],
+  "primary": [
+    "policywide_feedback/policywide_model",
+    "policywide_feedback/policywide_uniform",
+    "policywide_feedback/policywide_short",
+    "policywide_feedback/policywide_scarce"
+  ],
+  "all_attempts": [
+    "policywide/freqwide",
+    "policywide/wide",
+    "use_wide/policywide"
+  ],
+  "generation": [
+    "contract/abstract",
+    "contract/erase",
+    "contract/common"
+  ],
+  "transfer": [
+    "policywide_feedback/policywide_model",
+    "policywide_feedback/policywide_uniform",
+    "policywide_feedback/policywide_short",
+    "policywide_feedback/policywide_scarce"
+  ],
+  "novel": [
+    "contract",
+    "common"
+  ],
+  "quotient": 2,
+  "penalty": 4
+}

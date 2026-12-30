@@ -1,0 +1,26 @@
+{
+  "start": 477000,
+  "count": 12,
+  "systems": [
+    "pa",
+    "hol",
+    "ql",
+    "set",
+    "trim-pa",
+    "trim-hol",
+    "nf",
+    "iset"
+  ],
+  "methods": [
+    "uniform",
+    "short",
+    "use",
+    "mean",
+    "history",
+    "compress",
+    "fail",
+    "coverage",
+    "unseen"
+  ],
+  "size": 32
+}

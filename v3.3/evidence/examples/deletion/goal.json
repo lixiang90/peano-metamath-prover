@@ -1,0 +1,45 @@
+{
+  "variables": {
+    "v0": "QUANT",
+    "v1": "var",
+    "v2": "QUANT",
+    "v3": "var",
+    "v4": "term",
+    "v5": "term",
+    "v6": "term",
+    "v7": "var",
+    "v8": "var"
+  },
+  "goal": "iff v0 v1 v2 v3 valuation v4 v5 v6 v0 v1 v2 v3 and prime v4 and positive v5 exists v7 exists v8 and pow v4 v6 v7 and pow v4 S v6 v8 and divides v7 v5 not divides v8 v5",
+  "premises": [],
+  "distinct": [
+    [
+      "v4",
+      "v7"
+    ],
+    [
+      "v4",
+      "v8"
+    ],
+    [
+      "v5",
+      "v7"
+    ],
+    [
+      "v5",
+      "v8"
+    ],
+    [
+      "v6",
+      "v7"
+    ],
+    [
+      "v6",
+      "v8"
+    ],
+    [
+      "v7",
+      "v8"
+    ]
+  ]
+}

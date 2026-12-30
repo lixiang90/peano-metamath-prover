@@ -1,0 +1,605 @@
+{
+  "checked": {
+    "pa": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "523da9d1094cc2e9ab2e9f6053b66f50343a45aad6a6d0b2dd9d58e3ff13efed",
+        "proofs": 84,
+        "axioms": 242,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "63c89bc5f63935f161083ed42975ac6fa2267632e7c65911a99401f302f97fb9"
+      },
+      "counts": {
+        "freqwide": {
+          "n": 4608,
+          "solved": 54,
+          "expanded": 82634,
+          "tested": 316153,
+          "complete": 45
+        },
+        "freqwide_uniform": {
+          "n": 2304,
+          "complete": 23
+        },
+        "freqwide_short": {
+          "n": 2304,
+          "complete": 21
+        },
+        "freqwide_scarce": {
+          "n": 2304,
+          "complete": 22
+        },
+        "freqwide_model": {
+          "n": 2304,
+          "complete": 22
+        },
+        "freqwide_feedback": {
+          "n": 2304,
+          "complete": 33
+        },
+        "policywide": {
+          "n": 4608,
+          "solved": 70,
+          "expanded": 82431,
+          "tested": 348360,
+          "complete": 60
+        },
+        "policywide_uniform": {
+          "n": 2304,
+          "complete": 30
+        },
+        "policywide_short": {
+          "n": 2304,
+          "complete": 28
+        },
+        "policywide_scarce": {
+          "n": 2304,
+          "complete": 30
+        },
+        "policywide_model": {
+          "n": 2304,
+          "complete": 30
+        },
+        "policywide_feedback": {
+          "n": 2304,
+          "complete": 41
+        }
+      },
+      "digest": "e77933b5ef408b69442fd181a1feee63531bd258a02bdb1eaca9d8333f72b485",
+      "public": "d9c2509816dead4cede1ac4225ccfd194cca5546a43ad7321bbc245720042338"
+    },
+    "hol": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "5210314494658a4cc78fed70def56f236571d9bed72a33f8a8658d095e50ebd0",
+        "proofs": 112,
+        "axioms": 71,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "d0b3f48eb473df826e311e150a70057ef92366abbe46318393fd68a6f7826c27"
+      },
+      "counts": {
+        "freqwide": {
+          "n": 4608,
+          "solved": 76,
+          "expanded": 82306,
+          "tested": 653511,
+          "complete": 23
+        },
+        "freqwide_uniform": {
+          "n": 2304,
+          "complete": 9
+        },
+        "freqwide_short": {
+          "n": 2304,
+          "complete": 9
+        },
+        "freqwide_scarce": {
+          "n": 2304,
+          "complete": 19
+        },
+        "freqwide_model": {
+          "n": 2304,
+          "complete": 17
+        },
+        "freqwide_feedback": {
+          "n": 2304,
+          "complete": 23
+        },
+        "policywide": {
+          "n": 4608,
+          "solved": 73,
+          "expanded": 82304,
+          "tested": 695372,
+          "complete": 25
+        },
+        "policywide_uniform": {
+          "n": 2304,
+          "complete": 12
+        },
+        "policywide_short": {
+          "n": 2304,
+          "complete": 9
+        },
+        "policywide_scarce": {
+          "n": 2304,
+          "complete": 19
+        },
+        "policywide_model": {
+          "n": 2304,
+          "complete": 14
+        },
+        "policywide_feedback": {
+          "n": 2304,
+          "complete": 22
+        }
+      },
+      "digest": "1489a9afe9b00d4d4b704e2d79e440b8876d72e7c4169ed31cdcf56e283bc5b2",
+      "public": "205450b4035cbeaaa5e8a1dc31fdd96b1ff6612f1a62b781ecb60a025a7d92c6"
+    },
+    "ql": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "250123844b289a33edc951bc771213d6bce58cd494d13a039a022f9a53b59296",
+        "proofs": 54,
+        "axioms": 77,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "ce104f8dc0d71fa77db185c2506095f481bc9704b139308b80e46255ccbe4981"
+      },
+      "counts": {
+        "freqwide": {
+          "n": 4608,
+          "solved": 18,
+          "expanded": 82843,
+          "tested": 433049,
+          "complete": 13
+        },
+        "freqwide_uniform": {
+          "n": 2304,
+          "complete": 5
+        },
+        "freqwide_short": {
+          "n": 2304,
+          "complete": 4
+        },
+        "freqwide_scarce": {
+          "n": 2304,
+          "complete": 9
+        },
+        "freqwide_model": {
+          "n": 2304,
+          "complete": 6
+        },
+        "freqwide_feedback": {
+          "n": 2304,
+          "complete": 12
+        },
+        "policywide": {
+          "n": 4608,
+          "solved": 37,
+          "expanded": 82638,
+          "tested": 521528,
+          "complete": 30
+        },
+        "policywide_uniform": {
+          "n": 2304,
+          "complete": 14
+        },
+        "policywide_short": {
+          "n": 2304,
+          "complete": 11
+        },
+        "policywide_scarce": {
+          "n": 2304,
+          "complete": 18
+        },
+        "policywide_model": {
+          "n": 2304,
+          "complete": 13
+        },
+        "policywide_feedback": {
+          "n": 2304,
+          "complete": 29
+        }
+      },
+      "digest": "418f5417e0fa002884eecdef28a06b80a43131a015c194530e76928d8698116b",
+      "public": "6314e0d077b183e5baf01b4c7cbe63cf6083fa27e58507eb42fe2d18fa322dd3"
+    },
+    "set": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "26467f5a3841383299a5406facd64b9c4ba30f87e306eb18a07a8a97de3889cd",
+        "proofs": 141,
+        "axioms": 3062,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "400134fbca9bd0fe60118ac28d6f021b3e9607744fb2286a85ef5f7da4673a75"
+      },
+      "counts": {
+        "freqwide": {
+          "n": 4608,
+          "solved": 107,
+          "expanded": 81897,
+          "tested": 474449,
+          "complete": 75
+        },
+        "freqwide_uniform": {
+          "n": 2304,
+          "complete": 36
+        },
+        "freqwide_short": {
+          "n": 2304,
+          "complete": 42
+        },
+        "freqwide_scarce": {
+          "n": 2304,
+          "complete": 47
+        },
+        "freqwide_model": {
+          "n": 2304,
+          "complete": 50
+        },
+        "freqwide_feedback": {
+          "n": 2304,
+          "complete": 55
+        },
+        "policywide": {
+          "n": 4608,
+          "solved": 121,
+          "expanded": 81735,
+          "tested": 492644,
+          "complete": 97
+        },
+        "policywide_uniform": {
+          "n": 2304,
+          "complete": 47
+        },
+        "policywide_short": {
+          "n": 2304,
+          "complete": 43
+        },
+        "policywide_scarce": {
+          "n": 2304,
+          "complete": 53
+        },
+        "policywide_model": {
+          "n": 2304,
+          "complete": 57
+        },
+        "policywide_feedback": {
+          "n": 2304,
+          "complete": 72
+        }
+      },
+      "digest": "10933086569e9a2d2d3aa8ff6a645286d171b9c9c1337f37fc27585fbd4fa2eb",
+      "public": "68a7be59b216ac7e0472eb65aafc3a79a1014a185bae2d8d4c68ffc8658c1d4a"
+    },
+    "trim-pa": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "accc92ffb25959bdd614aebb1cbc4256dcee9995e19a3f26119214467c02f7bd",
+        "proofs": 89,
+        "axioms": 179,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "66d9080f19a68abb2bbe1fd5621647aaba9e950249bfd7bc942f230aba009334"
+      },
+      "counts": {
+        "freqwide": {
+          "n": 4608,
+          "solved": 64,
+          "expanded": 82455,
+          "tested": 257359,
+          "complete": 51
+        },
+        "freqwide_uniform": {
+          "n": 2304,
+          "complete": 25
+        },
+        "freqwide_short": {
+          "n": 2304,
+          "complete": 12
+        },
+        "freqwide_scarce": {
+          "n": 2304,
+          "complete": 23
+        },
+        "freqwide_model": {
+          "n": 2304,
+          "complete": 24
+        },
+        "freqwide_feedback": {
+          "n": 2304,
+          "complete": 42
+        },
+        "policywide": {
+          "n": 4608,
+          "solved": 73,
+          "expanded": 82421,
+          "tested": 296699,
+          "complete": 60
+        },
+        "policywide_uniform": {
+          "n": 2304,
+          "complete": 29
+        },
+        "policywide_short": {
+          "n": 2304,
+          "complete": 15
+        },
+        "policywide_scarce": {
+          "n": 2304,
+          "complete": 26
+        },
+        "policywide_model": {
+          "n": 2304,
+          "complete": 22
+        },
+        "policywide_feedback": {
+          "n": 2304,
+          "complete": 46
+        }
+      },
+      "digest": "2b4c63bd1b72ebcad7d2aa7509426ae97c04b83f789a251f82f2a7b6613be14e",
+      "public": "05105eb64b1a8f470fa097c8848c15505cc1a61e9b63e109e044e7c337a252f9"
+    },
+    "trim-hol": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "ad548c425e99b75b95aec487b699731b896956638649b2e6e50c8ad858b3a7ef",
+        "proofs": 176,
+        "axioms": 43,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "33e5e0eaefcc332879a72ab89edfeb5d0073613f0c0e9417f911a846977bd6e9"
+      },
+      "counts": {
+        "freqwide": {
+          "n": 4608,
+          "solved": 107,
+          "expanded": 69478,
+          "tested": 354036,
+          "complete": 55
+        },
+        "freqwide_uniform": {
+          "n": 2304,
+          "complete": 25
+        },
+        "freqwide_short": {
+          "n": 2304,
+          "complete": 19
+        },
+        "freqwide_scarce": {
+          "n": 2304,
+          "complete": 39
+        },
+        "freqwide_model": {
+          "n": 2304,
+          "complete": 43
+        },
+        "freqwide_feedback": {
+          "n": 2304,
+          "complete": 52
+        },
+        "policywide": {
+          "n": 4608,
+          "solved": 152,
+          "expanded": 69105,
+          "tested": 355886,
+          "complete": 72
+        },
+        "policywide_uniform": {
+          "n": 2304,
+          "complete": 38
+        },
+        "policywide_short": {
+          "n": 2304,
+          "complete": 20
+        },
+        "policywide_scarce": {
+          "n": 2304,
+          "complete": 55
+        },
+        "policywide_model": {
+          "n": 2304,
+          "complete": 48
+        },
+        "policywide_feedback": {
+          "n": 2304,
+          "complete": 69
+        }
+      },
+      "digest": "48ed6be90414193fd9e5650a370d1e7b466f886b2cd41d8c7cd5fcd1ae9da2e8",
+      "public": "b2bcebec52cbdc07adfd075fda230ab86ba531828309b44201156c7851a87e60"
+    },
+    "nf": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "4744dd435526c9600505bea040f774b5879548f775bd417daa29731bf17ae902",
+        "proofs": 203,
+        "axioms": 363,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "e90fe719853357b578c1d98448c7ccc8d4e05de0a1bc7d284eb8106a00a990dc"
+      },
+      "counts": {
+        "freqwide": {
+          "n": 4608,
+          "solved": 143,
+          "expanded": 81545,
+          "tested": 423545,
+          "complete": 38
+        },
+        "freqwide_uniform": {
+          "n": 2304,
+          "complete": 19
+        },
+        "freqwide_short": {
+          "n": 2304,
+          "complete": 21
+        },
+        "freqwide_scarce": {
+          "n": 2304,
+          "complete": 24
+        },
+        "freqwide_model": {
+          "n": 2304,
+          "complete": 24
+        },
+        "freqwide_feedback": {
+          "n": 2304,
+          "complete": 24
+        },
+        "policywide": {
+          "n": 4608,
+          "solved": 135,
+          "expanded": 81712,
+          "tested": 427392,
+          "complete": 61
+        },
+        "policywide_uniform": {
+          "n": 2304,
+          "complete": 30
+        },
+        "policywide_short": {
+          "n": 2304,
+          "complete": 23
+        },
+        "policywide_scarce": {
+          "n": 2304,
+          "complete": 36
+        },
+        "policywide_model": {
+          "n": 2304,
+          "complete": 28
+        },
+        "policywide_feedback": {
+          "n": 2304,
+          "complete": 44
+        }
+      },
+      "digest": "f9e88ddc24f6ceaa1885bdd742cfb58bd18fad1d38bddbdac99f9c8e8c597670",
+      "public": "d95b1b212891fee1db83e7bbc6dc061754d75199b563e16947b3b1b1d267264c"
+    },
+    "iset": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "0a5fc020746ae15ecdc7586ab97c1bbafeea10c291e4158170f3d7678962f097",
+        "proofs": 422,
+        "axioms": 909,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "b53688a2b8b1f5018c1654bef8efaf13a2784d15825d5e29decf952782b4de4a"
+      },
+      "counts": {
+        "freqwide": {
+          "n": 4268,
+          "solved": 407,
+          "expanded": 72688,
+          "tested": 253859,
+          "complete": 231
+        },
+        "freqwide_uniform": {
+          "n": 2134,
+          "complete": 120
+        },
+        "freqwide_short": {
+          "n": 2134,
+          "complete": 48
+        },
+        "freqwide_scarce": {
+          "n": 2134,
+          "complete": 67
+        },
+        "freqwide_model": {
+          "n": 2134,
+          "complete": 88
+        },
+        "freqwide_feedback": {
+          "n": 2134,
+          "complete": 114
+        },
+        "policywide": {
+          "n": 4268,
+          "solved": 374,
+          "expanded": 73334,
+          "tested": 312314,
+          "complete": 223
+        },
+        "policywide_uniform": {
+          "n": 2134,
+          "complete": 114
+        },
+        "policywide_short": {
+          "n": 2134,
+          "complete": 46
+        },
+        "policywide_scarce": {
+          "n": 2134,
+          "complete": 67
+        },
+        "policywide_model": {
+          "n": 2134,
+          "complete": 81
+        },
+        "policywide_feedback": {
+          "n": 2134,
+          "complete": 105
+        }
+      },
+      "digest": "9abc9f0a1051d21a62509994adb201917b589f81eb2ac2c67c1cd26b650a9d2c",
+      "public": "8abcdf1c65e12c6a682c47bdfe7fea9fe33d6d6bd266fb0ea7546d6fc311d5c1"
+    }
+  },
+  "totals": {
+    "freqwide": {
+      "n": 36524,
+      "solved": 976,
+      "expanded": 635846,
+      "tested": 3165961,
+      "complete": 531
+    },
+    "freqwide_uniform": {
+      "n": 18262,
+      "complete": 262
+    },
+    "freqwide_short": {
+      "n": 18262,
+      "complete": 176
+    },
+    "freqwide_scarce": {
+      "n": 18262,
+      "complete": 250
+    },
+    "freqwide_model": {
+      "n": 18262,
+      "complete": 274
+    },
+    "freqwide_feedback": {
+      "n": 18262,
+      "complete": 355
+    },
+    "policywide": {
+      "n": 36524,
+      "solved": 1035,
+      "expanded": 635680,
+      "tested": 3450195,
+      "complete": 628
+    },
+    "policywide_uniform": {
+      "n": 18262,
+      "complete": 314
+    },
+    "policywide_short": {
+      "n": 18262,
+      "complete": 195
+    },
+    "policywide_scarce": {
+      "n": 18262,
+      "complete": 304
+    },
+    "policywide_model": {
+      "n": 18262,
+      "complete": 293
+    },
+    "policywide_feedback": {
+      "n": 18262,
+      "complete": 428
+    }
+  },
+  "panel": "testOpen"
+}

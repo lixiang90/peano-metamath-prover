@@ -1,0 +1,395 @@
+{
+  "system": "pa",
+  "axioms": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+  "origin": {
+    "archive": "testOpenSearch",
+    "seed": 520054,
+    "item": 40,
+    "arm": "policywide",
+    "settings": {
+      "engine": "stable",
+      "using": "base",
+      "guide": "fork",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    },
+    "mask": null,
+    "details": {
+      "direct": false,
+      "draw": 54,
+      "edit": {
+        "contracted": 0,
+        "left": 3357
+      },
+      "height": 0,
+      "mode": "contract",
+      "newshape": true,
+      "premises": 0,
+      "shape": "77c57d825e36ad7a1e0271f956c55625",
+      "tag": "ce6d2a98d285f087942d1636069c4c0b"
+    },
+    "limits": {
+      "expansions": 9,
+      "tests": 176,
+      "width": 9,
+      "height": 20,
+      "max_pending": 12
+    },
+    "alternatives": {
+      "freqwide": [
+        7,
+        24,
+        "solved"
+      ],
+      "policywide": [
+        7,
+        24,
+        "solved"
+      ],
+      "use_wide": [
+        5,
+        50,
+        "solved"
+      ],
+      "wide": [
+        7,
+        24,
+        "solved"
+      ]
+    },
+    "sha": "05f543a358e402e5d16a84372d5d41810e71182806f3c8a60691655a917f3f1d"
+  },
+  "kept": [],
+  "lemmas": [],
+  "target": {
+    "raw": [
+      [
+        [
+          16,
+          [
+            8
+          ],
+          [
+            14,
+            [
+              10
+            ],
+            [
+              2,
+              0
+            ],
+            1
+          ],
+          [
+            16,
+            [
+              8
+            ],
+            2,
+            [
+              14,
+              [
+                10
+              ],
+              [
+                5,
+                [
+                  0
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3
+                ]
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          ]
+        ],
+        [],
+        [
+          0,
+          1,
+          4,
+          0
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      [
+        3,
+        3,
+        3,
+        24,
+        10,
+        0,
+        0
+      ]
+    ],
+    "display": " |- implies = v0 v1 implies v2 = + v3 0 v3",
+    "steps": [
+      "ax-mp",
+      "ax-mp",
+      "ax-mp",
+      "pa_ax3",
+      "eq-sym",
+      "ax-1",
+      "ax-1"
+    ],
+    "types": [
+      "var",
+      "term",
+      "wff",
+      "var"
+    ],
+    "dv": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "calls": 7
+  },
+  "expansion": {
+    "raw": [
+      [
+        [
+          16,
+          [
+            8
+          ],
+          [
+            14,
+            [
+              10
+            ],
+            [
+              2,
+              0
+            ],
+            1
+          ],
+          [
+            16,
+            [
+              8
+            ],
+            2,
+            [
+              14,
+              [
+                10
+              ],
+              [
+                5,
+                [
+                  0
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3
+                ]
+              ],
+              [
+                2,
+                3
+              ]
+            ]
+          ]
+        ],
+        [],
+        [
+          0,
+          1,
+          4,
+          0
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      [
+        3,
+        3,
+        3,
+        24,
+        10,
+        0,
+        0
+      ]
+    ],
+    "display": " |- implies = v0 v1 implies v2 = + v3 0 v3",
+    "steps": [
+      "ax-mp",
+      "ax-mp",
+      "ax-mp",
+      "pa_ax3",
+      "eq-sym",
+      "ax-1",
+      "ax-1"
+    ],
+    "types": [
+      "var",
+      "term",
+      "wff",
+      "var"
+    ],
+    "dv": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "calls": 7
+  },
+  "primitive_depth": 4,
+  "parent": {
+    "raw": [
+      [
+        [
+          17,
+          [
+            12
+          ],
+          0,
+          [
+            16,
+            [
+              8
+            ],
+            [
+              14,
+              [
+                10
+              ],
+              [
+                2,
+                0
+              ],
+              1
+            ],
+            [
+              16,
+              [
+                8
+              ],
+              2,
+              [
+                14,
+                [
+                  10
+                ],
+                [
+                  5,
+                  [
+                    0
+                  ],
+                  [
+                    2,
+                    3
+                  ],
+                  [
+                    3
+                  ]
+                ],
+                [
+                  2,
+                  3
+                ]
+              ]
+            ]
+          ]
+        ],
+        [],
+        [
+          0,
+          1,
+          4,
+          0
+        ],
+        [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      [
+        3,
+        3,
+        3,
+        24,
+        10,
+        16,
+        0,
+        18
+      ]
+    ],
+    "display": " |- forall v0 implies = v0 v1 implies v2 = + v3 0 v3",
+    "steps": [
+      "ax-mp",
+      "ax-mp",
+      "ax-mp",
+      "pa_ax3",
+      "eq-sym",
+      "alpha_2",
+      "ax-1",
+      "all_elim"
+    ],
+    "types": [
+      "var",
+      "term",
+      "wff",
+      "var"
+    ],
+    "dv": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "calls": 8
+  },
+  "certificate": "a25b1dd2ad2759786487148570f20736008118de046d5adbb5271e72e6611ea9"
+}

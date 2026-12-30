@@ -1,0 +1,76 @@
+{
+  "phase": "slate",
+  "fit": [
+    420000,
+    512
+  ],
+  "development": [
+    430000,
+    64
+  ],
+  "evaluation": [
+    440000,
+    256
+  ],
+  "systems": [
+    "pa",
+    "hol",
+    "ql",
+    "set",
+    "trim-pa",
+    "trim-hol",
+    "nf",
+    "iset"
+  ],
+  "marginal": {
+    "order": "mean",
+    "against": [
+      "table_mean",
+      "short",
+      "base"
+    ],
+    "background": 0,
+    "extension": 1
+  },
+  "contrast": {
+    "weights": [
+      0,
+      0.5,
+      1
+    ],
+    "primary": 0.5,
+    "coefficient": 1,
+    "methods": [
+      "joint",
+      "solo",
+      "mean",
+      "last",
+      "combined"
+    ]
+  },
+  "novelty": [
+    "public_unseen",
+    "shape_unseen",
+    "cold"
+  ],
+  "windows": [
+    1,
+    2
+  ],
+  "diagnostic": [
+    "pair-sign",
+    "pair-shuffle",
+    "mask-synergy",
+    "both-cited",
+    "opportunity",
+    "split-by-initialization"
+  ],
+  "uncertainty": {
+    "cluster": "seed",
+    "bootstrap": 10000,
+    "sign": "two-sided",
+    "family": "Holm",
+    "tests": 6
+  },
+  "reuse_of_weights": false
+}

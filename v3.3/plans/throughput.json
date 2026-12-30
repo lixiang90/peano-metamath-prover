@@ -1,0 +1,26 @@
+{
+  "batches": 8,
+  "repeats": 3,
+  "budgets_ms": [
+    4,
+    8
+  ],
+  "random_seed": 481111,
+  "methods": [
+    "base",
+    "wide",
+    "frequency",
+    "freqwide",
+    "policy",
+    "policywide",
+    "fast",
+    "fastwide",
+    "cascade",
+    "cascadewide",
+    "use",
+    "use_cascade",
+    "evolve",
+    "evolve_cascade",
+    "evolve_wide"
+  ]
+}

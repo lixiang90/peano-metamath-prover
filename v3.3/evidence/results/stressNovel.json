@@ -1,0 +1,115 @@
+{
+  "systems": {
+    "pa": "6d64604dbc610d62df59cdd88427dead465d3184751155f42545aa1773377f3f",
+    "hol": "cb87277adb18e4a891ee83821c0b6342e8aa254e5ed5beb529f8c9f5d18100ff",
+    "ql": "37bea22223f70dcc51c8aa685facea75c7c9461373d8d91310bdf3879b98c280",
+    "set": "b70b6da1571bbf74eadf1480039f84fe6e79a12a99be327ae2751c4bc8a47e90",
+    "trim-pa": "581fa3ac37ec3d5bc6faddf42432d63d26d851e23c9db8dfd5cd167f42b74e8b",
+    "trim-hol": "d07d86811ce25cfe04511e2a5ecbcb2d949326dfd078ac641563817f38f1f7ac",
+    "nf": "7d8237ed1b44e37e314235b6598bb495e5122d9a1cdd71c9bfde9ba4e505ba77",
+    "iset": "ff8ab0716b3fce7e9a6a84068c03b4274a046db2c874351c700f833c48841453"
+  },
+  "plan": "2b720629ec489ee6ec75872276b4872d985fce410772f78cb91787c00b91cca7",
+  "totals": {
+    "cascade": {
+      "won": 1997,
+      "unknown": 1499,
+      "unknown_shape": 1476,
+      "unmatched": 1498,
+      "complete": 1234,
+      "all_conditions": 1211,
+      "conditional": 530,
+      "closed": 704
+    },
+    "p14": {
+      "won": 2042,
+      "unknown": 1525,
+      "unknown_shape": 1502,
+      "unmatched": 1524,
+      "complete": 1268,
+      "all_conditions": 1245,
+      "conditional": 524,
+      "closed": 744
+    },
+    "p32": {
+      "won": 2091,
+      "unknown": 1573,
+      "unknown_shape": 1549,
+      "unmatched": 1572,
+      "complete": 1309,
+      "all_conditions": 1285,
+      "conditional": 554,
+      "closed": 755
+    },
+    "p64": {
+      "won": 2112,
+      "unknown": 1599,
+      "unknown_shape": 1574,
+      "unmatched": 1598,
+      "complete": 1330,
+      "all_conditions": 1305,
+      "conditional": 568,
+      "closed": 762
+    },
+    "f64": {
+      "won": 1462,
+      "unknown": 1024,
+      "unknown_shape": 1007,
+      "unmatched": 1024,
+      "complete": 819,
+      "all_conditions": 802,
+      "conditional": 408,
+      "closed": 411
+    },
+    "base": {
+      "won": 1310,
+      "unknown": 913,
+      "unknown_shape": 892,
+      "unmatched": 912,
+      "complete": 737,
+      "all_conditions": 716,
+      "conditional": 275,
+      "closed": 462
+    },
+    "f06": {
+      "won": 1373,
+      "unknown": 924,
+      "unknown_shape": 905,
+      "unmatched": 923,
+      "complete": 735,
+      "all_conditions": 716,
+      "conditional": 337,
+      "closed": 398
+    },
+    "f14": {
+      "won": 1397,
+      "unknown": 946,
+      "unknown_shape": 928,
+      "unmatched": 945,
+      "complete": 737,
+      "all_conditions": 719,
+      "conditional": 341,
+      "closed": 396
+    },
+    "f32": {
+      "won": 1466,
+      "unknown": 1020,
+      "unknown_shape": 1002,
+      "unmatched": 1019,
+      "complete": 805,
+      "all_conditions": 787,
+      "conditional": 389,
+      "closed": 416
+    },
+    "p06": {
+      "won": 1892,
+      "unknown": 1396,
+      "unknown_shape": 1374,
+      "unmatched": 1395,
+      "complete": 1170,
+      "all_conditions": 1148,
+      "conditional": 465,
+      "closed": 705
+    }
+  }
+}

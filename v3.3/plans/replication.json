@@ -1,0 +1,18 @@
+{
+  "cohort": "coldPanel",
+  "seeds": [
+    413875,
+    413876,
+    413877
+  ],
+  "steps": 1600,
+  "actions": "policy",
+  "counterfactual": [
+    "base",
+    "frequency",
+    "wide",
+    "freqwide"
+  ],
+  "pool_weights": false,
+  "per_theory": true
+}

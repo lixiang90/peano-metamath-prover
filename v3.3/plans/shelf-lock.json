@@ -1,0 +1,26 @@
+{
+  "growth": "fragment-final",
+  "panel": "cold-panel",
+  "search": "access-final",
+  "primary": [
+    "use/policy",
+    "use/use_open",
+    "use/short",
+    "mean/history",
+    "unseen/policy",
+    "evolve/resample",
+    "evolve/use",
+    "fast/frequency",
+    "cascade/frequency",
+    "use_cascade/policy"
+  ],
+  "main_population": "all",
+  "conditional_population": "indirect",
+  "family": "Holm",
+  "seed_cluster": true,
+  "withdrawals": [
+    "use",
+    "evolve"
+  ],
+  "selection": "exactly 2 cited and base policy failure"
+}

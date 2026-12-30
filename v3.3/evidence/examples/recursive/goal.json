@@ -1,0 +1,12 @@
+{
+  "variables": {
+    "v0": "term",
+    "v1": "term",
+    "v2": "term",
+    "v3": "term",
+    "v4": "term"
+  },
+  "goal": "( ( ( v0 ==2 v1 ) v v2 ) v v3 ) ' ' ' ' ' = ( ( ( ( ( v0 v v1 ' ) ^ ( v1 v ( v0 ' ^ v1 ' ) ) ) v v2 ) v v3 ) ' ' v ( ( ( ( ( v0 v v1 ' ) ^ ( v1 v ( v0 ' ^ v1 ' ) ) ) v v2 ) v v3 ) ' ' ' v v4 ) ' ) '",
+  "premises": [],
+  "distinct": []
+}

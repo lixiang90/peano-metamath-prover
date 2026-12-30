@@ -1,0 +1,22 @@
+{
+  "compare": [
+    "transfer/short",
+    "transfer/random",
+    "transfer/prior",
+    "credit/short",
+    "credit/historic",
+    "credit/retained",
+    "prior/short",
+    "credit/transfer"
+  ],
+  "by": [
+    "all",
+    "indirect",
+    "deep",
+    "novelShape",
+    "mode_closed",
+    "mode_pool",
+    "mode_splice",
+    "mode_walk"
+  ]
+}

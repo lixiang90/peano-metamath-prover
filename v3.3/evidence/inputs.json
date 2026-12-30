@@ -1,0 +1,106 @@
+{
+  "pa": {
+    "base": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+    "logic": 127,
+    "syntax": 115,
+    "skipped": [],
+    "params": 103850,
+    "libraries": {
+      "use": 32,
+      "historic": 32,
+      "large": 117,
+      "recursive": 32
+    }
+  },
+  "hol": {
+    "base": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+    "logic": 47,
+    "syntax": 24,
+    "skipped": [],
+    "params": 103850,
+    "libraries": {
+      "use": 32,
+      "historic": 32,
+      "large": 108,
+      "recursive": 32
+    }
+  },
+  "ql": {
+    "base": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+    "logic": 48,
+    "syntax": 29,
+    "skipped": [],
+    "params": 103850,
+    "libraries": {
+      "use": 32,
+      "historic": 32,
+      "large": 128,
+      "recursive": 32
+    }
+  },
+  "set": {
+    "base": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+    "logic": 1590,
+    "syntax": 1472,
+    "skipped": [],
+    "params": 103850,
+    "libraries": {
+      "use": 32,
+      "historic": 32,
+      "large": 128,
+      "recursive": 32
+    }
+  },
+  "trim-pa": {
+    "base": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+    "logic": 65,
+    "syntax": 114,
+    "skipped": [],
+    "params": 103850,
+    "libraries": {
+      "use": 32,
+      "historic": 32,
+      "large": 63,
+      "recursive": 32
+    }
+  },
+  "trim-hol": {
+    "base": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+    "logic": 20,
+    "syntax": 23,
+    "skipped": [],
+    "params": 103850,
+    "libraries": {
+      "use": 32,
+      "historic": 32,
+      "large": 128,
+      "recursive": 32
+    }
+  },
+  "nf": {
+    "base": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+    "logic": 201,
+    "syntax": 162,
+    "skipped": [],
+    "params": 103850,
+    "libraries": {
+      "use": 32,
+      "historic": 32,
+      "large": 63,
+      "recursive": 32
+    }
+  },
+  "iset": {
+    "base": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b",
+    "logic": 495,
+    "syntax": 414,
+    "skipped": [],
+    "params": 103850,
+    "libraries": {
+      "use": 32,
+      "historic": 32,
+      "large": 128,
+      "recursive": 32
+    }
+  }
+}

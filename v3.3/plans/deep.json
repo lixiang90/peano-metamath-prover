@@ -1,0 +1,16 @@
+{
+  "per_mode": 8,
+  "min_steps": 7,
+  "hard": 8,
+  "min_hard": 4,
+  "draws": 5200,
+  "modes": [
+    "pool",
+    "walk",
+    "splice",
+    "closed"
+  ],
+  "open": 4,
+  "scale": 124,
+  "actions": 21
+}

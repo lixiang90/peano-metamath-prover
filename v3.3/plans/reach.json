@@ -1,0 +1,36 @@
+{
+  "systems": [
+    "pa",
+    "hol",
+    "ql",
+    "set",
+    "trim-pa",
+    "trim-hol",
+    "nf",
+    "iset"
+  ],
+  "seed": 539219,
+  "modes": [
+    "pool",
+    "walk",
+    "branch",
+    "closed"
+  ],
+  "blocks": 20,
+  "draws": 512,
+  "min_actions": 4,
+  "max_actions": 9,
+  "scale": 90,
+  "open": 4,
+  "per_split": 192,
+  "group": 48,
+  "quota": 16,
+  "penalty": 4,
+  "search_budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "start": 540000,
+  "count": 48
+}

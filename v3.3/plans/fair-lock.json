@@ -1,0 +1,27 @@
+{
+  "compare": [
+    "policy/frequency",
+    "s_policy/s_frequency",
+    "s_policy/s_base",
+    "s_policywide/s_freqwide",
+    "s_cascade/s_frequency",
+    "s_cascadewide/s_freqwide",
+    "s_policy/policy",
+    "s_frequency/frequency",
+    "s_policywide/s_long",
+    "fresh/historic",
+    "fresh/matched"
+  ],
+  "by": [
+    "all",
+    "indirect",
+    "novelShape",
+    "deep",
+    "closed",
+    "multi",
+    "mode_closed",
+    "mode_pool",
+    "mode_splice",
+    "mode_walk"
+  ]
+}

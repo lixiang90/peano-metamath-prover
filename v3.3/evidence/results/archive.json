@@ -1,0 +1,240 @@
+{
+  "plan": "9edd088dd460ecde9080ab958c0d30e3aada35e081750c8549708468afb33776",
+  "totals": {
+    "fit": {
+      "groups": 4096,
+      "proofs": 1359444,
+      "retried": 4
+    },
+    "development": {
+      "groups": 512,
+      "proofs": 169699
+    },
+    "test": {
+      "groups": 2048,
+      "proofs": 680659,
+      "retried": 5
+    },
+    "feedback": {
+      "groups": 1536,
+      "proofs": 660889,
+      "retried": 8
+    },
+    "feedbackTest": {
+      "groups": 768,
+      "proofs": 327826
+    }
+  },
+  "by_system": {
+    "fit": {
+      "pa": {
+        "groups": 512,
+        "proofs": 187246,
+        "retried": 1
+      },
+      "hol": {
+        "groups": 512,
+        "proofs": 141515,
+        "retried": 0
+      },
+      "ql": {
+        "groups": 512,
+        "proofs": 145238,
+        "retried": 0
+      },
+      "set": {
+        "groups": 512,
+        "proofs": 164193,
+        "retried": 2
+      },
+      "trim-pa": {
+        "groups": 512,
+        "proofs": 189087,
+        "retried": 0
+      },
+      "trim-hol": {
+        "groups": 512,
+        "proofs": 167219,
+        "retried": 1
+      },
+      "nf": {
+        "groups": 512,
+        "proofs": 149277,
+        "retried": 0
+      },
+      "iset": {
+        "groups": 512,
+        "proofs": 215669,
+        "retried": 0
+      }
+    },
+    "development": {
+      "pa": {
+        "groups": 64,
+        "proofs": 23650,
+        "retried": 0
+      },
+      "hol": {
+        "groups": 64,
+        "proofs": 17585,
+        "retried": 0
+      },
+      "ql": {
+        "groups": 64,
+        "proofs": 18056,
+        "retried": 0
+      },
+      "set": {
+        "groups": 64,
+        "proofs": 20218,
+        "retried": 0
+      },
+      "trim-pa": {
+        "groups": 64,
+        "proofs": 23701,
+        "retried": 0
+      },
+      "trim-hol": {
+        "groups": 64,
+        "proofs": 20804,
+        "retried": 0
+      },
+      "nf": {
+        "groups": 64,
+        "proofs": 19152,
+        "retried": 0
+      },
+      "iset": {
+        "groups": 64,
+        "proofs": 26533,
+        "retried": 0
+      }
+    },
+    "test": {
+      "pa": {
+        "groups": 256,
+        "proofs": 95083,
+        "retried": 2
+      },
+      "hol": {
+        "groups": 256,
+        "proofs": 70858,
+        "retried": 0
+      },
+      "ql": {
+        "groups": 256,
+        "proofs": 72673,
+        "retried": 0
+      },
+      "set": {
+        "groups": 256,
+        "proofs": 82230,
+        "retried": 0
+      },
+      "trim-pa": {
+        "groups": 256,
+        "proofs": 94100,
+        "retried": 1
+      },
+      "trim-hol": {
+        "groups": 256,
+        "proofs": 84366,
+        "retried": 0
+      },
+      "nf": {
+        "groups": 256,
+        "proofs": 74907,
+        "retried": 1
+      },
+      "iset": {
+        "groups": 256,
+        "proofs": 106442,
+        "retried": 1
+      }
+    },
+    "feedback": {
+      "pa": {
+        "groups": 192,
+        "proofs": 87403,
+        "retried": 0
+      },
+      "hol": {
+        "groups": 192,
+        "proofs": 66699,
+        "retried": 0
+      },
+      "ql": {
+        "groups": 192,
+        "proofs": 80009,
+        "retried": 1
+      },
+      "set": {
+        "groups": 192,
+        "proofs": 84031,
+        "retried": 6
+      },
+      "trim-pa": {
+        "groups": 192,
+        "proofs": 88216,
+        "retried": 1
+      },
+      "trim-hol": {
+        "groups": 192,
+        "proofs": 79212,
+        "retried": 0
+      },
+      "nf": {
+        "groups": 192,
+        "proofs": 77266,
+        "retried": 0
+      },
+      "iset": {
+        "groups": 192,
+        "proofs": 98053,
+        "retried": 0
+      }
+    },
+    "feedbackTest": {
+      "pa": {
+        "groups": 96,
+        "proofs": 43212,
+        "retried": 0
+      },
+      "hol": {
+        "groups": 96,
+        "proofs": 33707,
+        "retried": 0
+      },
+      "ql": {
+        "groups": 96,
+        "proofs": 39758,
+        "retried": 0
+      },
+      "set": {
+        "groups": 96,
+        "proofs": 41616,
+        "retried": 0
+      },
+      "trim-pa": {
+        "groups": 96,
+        "proofs": 43655,
+        "retried": 0
+      },
+      "trim-hol": {
+        "groups": 96,
+        "proofs": 39598,
+        "retried": 0
+      },
+      "nf": {
+        "groups": 96,
+        "proofs": 38078,
+        "retried": 0
+      },
+      "iset": {
+        "groups": 96,
+        "proofs": 48202,
+        "retried": 0
+      }
+    }
+  }
+}

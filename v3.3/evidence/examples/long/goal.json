@@ -1,0 +1,77 @@
+{
+  "variables": {
+    "v0": "var",
+    "v1": "term",
+    "v2": "QUANT",
+    "v3": "var",
+    "v4": "QUANT",
+    "v5": "var",
+    "v6": "wff",
+    "v7": "wff",
+    "v8": "var",
+    "v9": "term",
+    "v10": "term",
+    "v11": "term",
+    "v12": "term",
+    "v13": "term",
+    "v14": "term",
+    "v15": "term",
+    "v16": "term",
+    "v17": "wff"
+  },
+  "goal": "implies = v0 v1 iff v2 v3 v4 v5 v6 v2 v3 v4 v5 v7",
+  "premises": [
+    "implies forall v8 implies = v8 v9 implies = v8 v10 implies = v8 v11 implies = v8 v12 implies = v8 v13 implies = v8 v14 implies = v8 v15 implies = v8 v16 v17 iff iff v6 v7 = v0 v1",
+    "forall v8 v17"
+  ],
+  "distinct": [
+    [
+      "v0",
+      "v3"
+    ],
+    [
+      "v0",
+      "v5"
+    ],
+    [
+      "v1",
+      "v3"
+    ],
+    [
+      "v1",
+      "v5"
+    ],
+    [
+      "v8",
+      "v9"
+    ],
+    [
+      "v8",
+      "v10"
+    ],
+    [
+      "v8",
+      "v11"
+    ],
+    [
+      "v8",
+      "v12"
+    ],
+    [
+      "v8",
+      "v13"
+    ],
+    [
+      "v8",
+      "v14"
+    ],
+    [
+      "v8",
+      "v15"
+    ],
+    [
+      "v8",
+      "v16"
+    ]
+  ]
+}

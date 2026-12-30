@@ -1,0 +1,20 @@
+{
+  "variables": {
+    "v0": "var",
+    "v1": "term",
+    "v2": "wff",
+    "v3": "var"
+  },
+  "goal": "implies = v0 v1 implies v2 = + v3 0 v3",
+  "premises": [],
+  "distinct": [
+    [
+      "v0",
+      "v1"
+    ],
+    [
+      "v0",
+      "v3"
+    ]
+  ]
+}

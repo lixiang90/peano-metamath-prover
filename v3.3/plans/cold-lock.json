@@ -1,0 +1,30 @@
+{
+  "start": 460000,
+  "count": 96,
+  "model": "branchModels",
+  "systems": [
+    "pa",
+    "hol",
+    "ql",
+    "set",
+    "trim-pa",
+    "trim-hol",
+    "nf",
+    "iset"
+  ],
+  "growth": "growth-cold",
+  "panel": "cold-panel",
+  "search": "search-cold",
+  "contrasts": [
+    "policy/base",
+    "policy/wide",
+    "policy/frequency",
+    "mean/short",
+    "mean/uniform",
+    "mean/policy",
+    "joint/solo",
+    "mean_effect/mean_overlap"
+  ],
+  "family": "Holm",
+  "seed_cluster": true
+}

@@ -1,0 +1,310 @@
+{
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "decisions": {
+    "extension": 0,
+    "synergy": 1,
+    "agenda": 0.55,
+    "retrieve": 3,
+    "rank_cap": 12
+  },
+  "arms": {
+    "base": {
+      "using": "base",
+      "engine": "board",
+      "guide": "none",
+      "settings": {
+        "agenda": 0.55
+      }
+    },
+    "uniform": {
+      "using": "uniform",
+      "engine": "board",
+      "guide": "none",
+      "settings": {
+        "agenda": 0.55
+      }
+    },
+    "short": {
+      "using": "short",
+      "engine": "board",
+      "guide": "none",
+      "settings": {
+        "agenda": 0.55
+      }
+    },
+    "history": {
+      "using": "history",
+      "engine": "board",
+      "guide": "none",
+      "settings": {
+        "agenda": 0.55
+      }
+    },
+    "solo": {
+      "using": "solo",
+      "engine": "board",
+      "guide": "none",
+      "settings": {
+        "agenda": 0.55
+      }
+    },
+    "joint": {
+      "using": "joint",
+      "engine": "board",
+      "guide": "none",
+      "settings": {
+        "agenda": 0.55
+      }
+    },
+    "mean": {
+      "using": "mean",
+      "engine": "board",
+      "guide": "none",
+      "settings": {
+        "agenda": 0.55
+      }
+    },
+    "mixed": {
+      "using": "mixed",
+      "engine": "board",
+      "guide": "none",
+      "settings": {
+        "agenda": 0.55
+      }
+    },
+    "middle": {
+      "using": "base",
+      "engine": "board",
+      "guide": "none",
+      "settings": {
+        "agenda": 0
+      },
+      "budget": {
+        "expansions": 13,
+        "tests": 264
+      }
+    },
+    "wide": {
+      "using": "base",
+      "engine": "board",
+      "guide": "none",
+      "settings": {
+        "agenda": 0
+      },
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    },
+    "classic": {
+      "using": "base",
+      "engine": "classic",
+      "guide": "none",
+      "settings": {
+        "agenda": 0
+      }
+    },
+    "freq": {
+      "using": "base",
+      "engine": "board",
+      "guide": "frequency",
+      "settings": {
+        "agenda": 0.55
+      }
+    },
+    "freq_strong": {
+      "using": "base",
+      "engine": "board",
+      "guide": "frequency",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "overlap": {
+      "using": "base",
+      "engine": "board",
+      "guide": "overlap",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "old": {
+      "using": "base",
+      "engine": "board",
+      "guide": "legal",
+      "settings": {
+        "agenda": 0.55
+      }
+    },
+    "old_strong": {
+      "using": "base",
+      "engine": "board",
+      "guide": "legal",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "fork_light": {
+      "using": "base",
+      "engine": "board",
+      "guide": "fork",
+      "settings": {
+        "agenda": 0.2
+      }
+    },
+    "fork": {
+      "using": "base",
+      "engine": "board",
+      "guide": "fork",
+      "settings": {
+        "agenda": 0.55
+      }
+    },
+    "fork_strong": {
+      "using": "base",
+      "engine": "board",
+      "guide": "fork",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "fork_max": {
+      "using": "base",
+      "engine": "board",
+      "guide": "fork",
+      "settings": {
+        "agenda": 3.2
+      }
+    },
+    "first": {
+      "using": "base",
+      "engine": "board",
+      "guide": "initial",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "cheap": {
+      "using": "base",
+      "engine": "board",
+      "guide": "close",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "partial": {
+      "using": "base",
+      "engine": "board",
+      "guide": "selective",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "shuffle": {
+      "using": "base",
+      "engine": "board",
+      "guide": "shuffle",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "short_guided": {
+      "using": "short",
+      "engine": "board",
+      "guide": "fork",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "history_guided": {
+      "using": "history",
+      "engine": "board",
+      "guide": "fork",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "solo_guided": {
+      "using": "solo",
+      "engine": "board",
+      "guide": "fork",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "joint_guided": {
+      "using": "joint",
+      "engine": "board",
+      "guide": "fork",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "mean_guided": {
+      "using": "mean",
+      "engine": "board",
+      "guide": "fork",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "solo_short": {
+      "using": "solo",
+      "engine": "board",
+      "guide": "none",
+      "settings": {
+        "agenda": 0
+      },
+      "retrieve": "short"
+    },
+    "guided_short": {
+      "using": "solo",
+      "engine": "board",
+      "guide": "fork",
+      "settings": {
+        "agenda": 1.4
+      },
+      "retrieve": "short"
+    },
+    "solo_overlap": {
+      "using": "solo",
+      "engine": "board",
+      "guide": "none",
+      "settings": {
+        "agenda": 0
+      },
+      "retrieve": "overlap"
+    },
+    "guided_overlap": {
+      "using": "solo",
+      "engine": "board",
+      "guide": "fork",
+      "settings": {
+        "agenda": 1.4
+      },
+      "retrieve": "overlap"
+    },
+    "solo_effect": {
+      "using": "solo",
+      "engine": "board",
+      "guide": "none",
+      "settings": {
+        "agenda": 0
+      },
+      "retrieve": "effect"
+    },
+    "guided_effect": {
+      "using": "solo",
+      "engine": "board",
+      "guide": "fork",
+      "settings": {
+        "agenda": 1.4
+      },
+      "retrieve": "effect"
+    }
+  }
+}

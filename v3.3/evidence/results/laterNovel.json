@@ -1,0 +1,175 @@
+{
+  "systems": {
+    "pa": "3e788211e8cd8114df8d23217d788242f2889bdc7c9d3e530b8099c941e66c86",
+    "hol": "a0362ec6c713c965aed66ba0a353b2e084560b83d6f5e037035949d6df983f9f",
+    "ql": "9199f8ae4764a40a8efd6f20fba885325f296c478bc0a18da9d009b5a78734f8",
+    "set": "1e43f0fcf43852890787a1bc0860965bc7a0eacaa1dc05bce5ab8982b7b52182",
+    "trim-pa": "67824f182b82c3720575e5df1eaa45089c2473ca38075543d51b2d51446f7730",
+    "trim-hol": "13c22d1b2eb7354a0d20916c2a7f09e6f5e1b1eed3565b91295fd18aa3094873",
+    "nf": "beef418de0ca80e52d473703cd9263b7b9f5fc0bfc0e5c7b4e3d9e75d80bcd7b",
+    "iset": "25dbeb1ed7447b036743a19533aee51269b0702d203f4f96eaea8f1dbd110ab2"
+  },
+  "plan": "e435c2f5028ca54a08017755699d92d00ce93251508165d321cf9e14a677c4c4",
+  "totals": {
+    "flat_wide": {
+      "won": 7261,
+      "unknown": 6118,
+      "unknown_shape": 6035,
+      "unmatched": 6116,
+      "complete": 5618,
+      "all_conditions": 5535,
+      "conditional": 3506,
+      "closed": 2112
+    },
+    "initial_wide": {
+      "won": 7251,
+      "unknown": 6105,
+      "unknown_shape": 6023,
+      "unmatched": 6103,
+      "complete": 5613,
+      "all_conditions": 5531,
+      "conditional": 3514,
+      "closed": 2099
+    },
+    "policywide": {
+      "won": 7232,
+      "unknown": 6094,
+      "unknown_shape": 6011,
+      "unmatched": 6093,
+      "complete": 5615,
+      "all_conditions": 5532,
+      "conditional": 3539,
+      "closed": 2076
+    },
+    "recursive_wide": {
+      "won": 7272,
+      "unknown": 6128,
+      "unknown_shape": 6045,
+      "unmatched": 6126,
+      "complete": 5628,
+      "all_conditions": 5545,
+      "conditional": 3517,
+      "closed": 2111
+    },
+    "freqwide": {
+      "won": 5755,
+      "unknown": 4672,
+      "unknown_shape": 4595,
+      "unmatched": 4670,
+      "complete": 4242,
+      "all_conditions": 4165,
+      "conditional": 2454,
+      "closed": 1788
+    },
+    "wide": {
+      "won": 3825,
+      "unknown": 2907,
+      "unknown_shape": 2839,
+      "unmatched": 2907,
+      "complete": 2635,
+      "all_conditions": 2567,
+      "conditional": 1464,
+      "closed": 1171
+    },
+    "cascade": {
+      "won": 3295,
+      "unknown": 2361,
+      "unknown_shape": 2291,
+      "unmatched": 2360,
+      "complete": 2073,
+      "all_conditions": 2003,
+      "conditional": 1067,
+      "closed": 1006
+    },
+    "fast": {
+      "won": 3047,
+      "unknown": 2156,
+      "unknown_shape": 2086,
+      "unmatched": 2155,
+      "complete": 1906,
+      "all_conditions": 1836,
+      "conditional": 950,
+      "closed": 956
+    },
+    "flat": {
+      "won": 4460,
+      "unknown": 3461,
+      "unknown_shape": 3392,
+      "unmatched": 3459,
+      "complete": 3107,
+      "all_conditions": 3038,
+      "conditional": 1660,
+      "closed": 1447
+    },
+    "flat_g2": {
+      "won": 4466,
+      "unknown": 3470,
+      "unknown_shape": 3401,
+      "unmatched": 3468,
+      "complete": 3121,
+      "all_conditions": 3052,
+      "conditional": 1677,
+      "closed": 1444
+    },
+    "frequency": {
+      "won": 2750,
+      "unknown": 1879,
+      "unknown_shape": 1816,
+      "unmatched": 1879,
+      "complete": 1622,
+      "all_conditions": 1559,
+      "conditional": 768,
+      "closed": 854
+    },
+    "initial": {
+      "won": 4446,
+      "unknown": 3449,
+      "unknown_shape": 3380,
+      "unmatched": 3447,
+      "complete": 3105,
+      "all_conditions": 3036,
+      "conditional": 1684,
+      "closed": 1421
+    },
+    "policy": {
+      "won": 3434,
+      "unknown": 2458,
+      "unknown_shape": 2388,
+      "unmatched": 2457,
+      "complete": 2145,
+      "all_conditions": 2075,
+      "conditional": 1166,
+      "closed": 979
+    },
+    "recursive": {
+      "won": 4424,
+      "unknown": 3424,
+      "unknown_shape": 3356,
+      "unmatched": 3422,
+      "complete": 3079,
+      "all_conditions": 3011,
+      "conditional": 1640,
+      "closed": 1439
+    },
+    "recursive_g2": {
+      "won": 4396,
+      "unknown": 3394,
+      "unknown_shape": 3325,
+      "unmatched": 3392,
+      "complete": 3044,
+      "all_conditions": 2975,
+      "conditional": 1618,
+      "closed": 1426
+    },
+    "base": {
+      "won": 2071,
+      "unknown": 1312,
+      "unknown_shape": 1254,
+      "unmatched": 1312,
+      "complete": 1143,
+      "all_conditions": 1085,
+      "conditional": 498,
+      "closed": 645
+    }
+  }
+}

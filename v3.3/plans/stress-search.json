@@ -1,0 +1,100 @@
+{
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "decisions": {
+    "extension": 0,
+    "synergy": 1,
+    "agenda": 3.2,
+    "retrieve": 3,
+    "rank_cap": 12
+  },
+  "arms": {
+    "base": {
+      "engine": "stable",
+      "using": "large",
+      "guide": "none",
+      "access": "smaller"
+    },
+    "f06": {
+      "engine": "stable",
+      "using": "large",
+      "guide": "frequency",
+      "access": "smaller",
+      "settings": {
+        "agenda": 0.6
+      }
+    },
+    "f14": {
+      "engine": "stable",
+      "using": "large",
+      "guide": "frequency",
+      "access": "smaller",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "f32": {
+      "engine": "stable",
+      "using": "large",
+      "guide": "frequency",
+      "access": "smaller",
+      "settings": {
+        "agenda": 3.2
+      }
+    },
+    "f64": {
+      "engine": "stable",
+      "using": "large",
+      "guide": "frequency",
+      "access": "smaller",
+      "settings": {
+        "agenda": 6.4
+      }
+    },
+    "p06": {
+      "engine": "stable",
+      "using": "large",
+      "guide": "fork",
+      "access": "smaller",
+      "settings": {
+        "agenda": 0.6
+      }
+    },
+    "p14": {
+      "engine": "stable",
+      "using": "large",
+      "guide": "fork",
+      "access": "smaller",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "p32": {
+      "engine": "stable",
+      "using": "large",
+      "guide": "fork",
+      "access": "smaller",
+      "settings": {
+        "agenda": 3.2
+      }
+    },
+    "p64": {
+      "engine": "stable",
+      "using": "large",
+      "guide": "fork",
+      "access": "smaller",
+      "settings": {
+        "agenda": 6.4
+      }
+    },
+    "cascade": {
+      "engine": "stable",
+      "using": "large",
+      "guide": "cascade",
+      "access": "smaller"
+    }
+  }
+}

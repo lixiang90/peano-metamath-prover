@@ -1,0 +1,34 @@
+{
+  "seed": 573700,
+  "groups": 96,
+  "group_size": 4,
+  "cap": 6,
+  "attempts": 12,
+  "walks": 1,
+  "steps": 2,
+  "observe": [
+    0,
+    2
+  ],
+  "limit": {
+    "open": 4,
+    "actions": 22,
+    "scale": 105
+  },
+  "penalty": 96,
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "primary": [
+    "context/solo",
+    "together/context",
+    "direct/context",
+    "together/joint",
+    "together/link",
+    "direct/link",
+    "direct/solo",
+    "together/solo"
+  ]
+}

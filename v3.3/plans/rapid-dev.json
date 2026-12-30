@@ -1,0 +1,208 @@
+{
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "decisions": {
+    "extension": 0,
+    "synergy": 1,
+    "agenda": 3.2,
+    "retrieve": 3,
+    "rank_cap": 12
+  },
+  "arms": {
+    "base": {
+      "using": "base",
+      "guide": "none",
+      "engine": "stable"
+    },
+    "wide": {
+      "using": "base",
+      "guide": "none",
+      "engine": "stable",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    },
+    "frequency": {
+      "using": "base",
+      "guide": "frequency",
+      "engine": "stable",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "freqwide": {
+      "using": "base",
+      "guide": "frequency",
+      "engine": "stable",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      },
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "policy": {
+      "using": "base",
+      "guide": "fork",
+      "engine": "stable"
+    },
+    "fast": {
+      "using": "base",
+      "engine": "stable",
+      "guide": "early"
+    },
+    "fast14": {
+      "using": "base",
+      "engine": "stable",
+      "guide": "early",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "fast24": {
+      "using": "base",
+      "engine": "stable",
+      "guide": "early",
+      "settings": {
+        "agenda": 2.4
+      }
+    },
+    "fast48": {
+      "using": "base",
+      "engine": "stable",
+      "guide": "early",
+      "settings": {
+        "agenda": 4.8
+      }
+    },
+    "rootfull": {
+      "using": "base",
+      "engine": "stable",
+      "guide": "rootfull"
+    },
+    "cascade": {
+      "using": "base",
+      "engine": "stable",
+      "guide": "cascade"
+    },
+    "fastwide": {
+      "using": "base",
+      "engine": "stable",
+      "guide": "early",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    },
+    "policywide": {
+      "using": "base",
+      "guide": "fork",
+      "engine": "stable",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    },
+    "short_local": {
+      "using": "short",
+      "engine": "stable",
+      "guide": "early",
+      "access": "smaller"
+    },
+    "use_local": {
+      "using": "use",
+      "engine": "stable",
+      "guide": "early",
+      "access": "smaller"
+    },
+    "use_localwide": {
+      "using": "use",
+      "engine": "stable",
+      "guide": "early",
+      "access": "smaller",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    },
+    "use_normal": {
+      "using": "use",
+      "engine": "stable",
+      "guide": "early"
+    },
+    "mean_local": {
+      "using": "mean",
+      "engine": "stable",
+      "guide": "early",
+      "access": "smaller"
+    },
+    "mean_localwide": {
+      "using": "mean",
+      "engine": "stable",
+      "guide": "early",
+      "access": "smaller",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    },
+    "mean_normal": {
+      "using": "mean",
+      "engine": "stable",
+      "guide": "early"
+    },
+    "history_local": {
+      "using": "history",
+      "engine": "stable",
+      "guide": "early",
+      "access": "smaller"
+    },
+    "history_localwide": {
+      "using": "history",
+      "engine": "stable",
+      "guide": "early",
+      "access": "smaller",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    },
+    "history_normal": {
+      "using": "history",
+      "engine": "stable",
+      "guide": "early"
+    },
+    "coverage_local": {
+      "using": "coverage",
+      "engine": "stable",
+      "guide": "early",
+      "access": "smaller"
+    },
+    "coverage_localwide": {
+      "using": "coverage",
+      "engine": "stable",
+      "guide": "early",
+      "access": "smaller",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    },
+    "coverage_normal": {
+      "using": "coverage",
+      "engine": "stable",
+      "guide": "early"
+    },
+    "unseen_local": {
+      "using": "unseen",
+      "engine": "stable",
+      "guide": "early",
+      "access": "smaller"
+    }
+  }
+}

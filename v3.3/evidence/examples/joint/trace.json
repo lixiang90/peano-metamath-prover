@@ -1,0 +1,363 @@
+{
+  "system": "pa",
+  "axioms": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+  "origin": {
+    "archive": "test",
+    "seed": 440117,
+    "step": 1,
+    "arm": "mixed_joint",
+    "population": "extension",
+    "lag": 2,
+    "item": 22,
+    "selected": [
+      1,
+      3
+    ],
+    "prior": 2,
+    "config": {
+      "actions": 11,
+      "advance": 2,
+      "background": 14,
+      "draws": 120,
+      "expansions": 9,
+      "extension": 12,
+      "future": 2,
+      "keep": 2,
+      "open": 4,
+      "pool": 24,
+      "rounds": 3,
+      "scale": 72,
+      "size": 4,
+      "tests": 176,
+      "width": 9
+    },
+    "observations": [
+      {
+        "mask": 0,
+        "solved": false,
+        "expanded": 9,
+        "tested": 31
+      },
+      {
+        "mask": 2,
+        "solved": false,
+        "expanded": 9,
+        "tested": 33
+      },
+      {
+        "mask": 8,
+        "solved": false,
+        "expanded": 9,
+        "tested": 28
+      },
+      {
+        "mask": 10,
+        "solved": true,
+        "expanded": 3,
+        "tested": 8
+      }
+    ],
+    "joint_labels": [
+      "record.0",
+      "record.1"
+    ]
+  },
+  "kept": [
+    3,
+    5
+  ],
+  "lemmas": [
+    {
+      "raw": [
+        [
+          [
+            14,
+            [
+              10
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          [
+            [
+              14,
+              [
+                10
+              ],
+              [
+                4,
+                [
+                  2,
+                  0
+                ]
+              ],
+              [
+                4,
+                [
+                  2,
+                  1
+                ]
+              ]
+            ]
+          ],
+          [
+            0,
+            0
+          ],
+          []
+        ],
+        [
+          3,
+          -1,
+          23
+        ]
+      ],
+      "display": "= S v0 S v1 |- = v0 v1",
+      "steps": [
+        "ax-mp",
+        "hyp.0",
+        "pa_ax2"
+      ],
+      "types": [
+        "var",
+        "var"
+      ],
+      "dv": [],
+      "calls": 2
+    },
+    {
+      "raw": [
+        [
+          [
+            14,
+            [
+              10
+            ],
+            0,
+            1
+          ],
+          [
+            [
+              16,
+              [
+                7
+              ],
+              [
+                14,
+                [
+                  10
+                ],
+                0,
+                2
+              ],
+              [
+                14,
+                [
+                  10
+                ],
+                2,
+                1
+              ]
+            ]
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          []
+        ],
+        [
+          3,
+          -1,
+          11
+        ]
+      ],
+      "display": "and = v0 v2 = v2 v1 |- = v0 v1",
+      "steps": [
+        "ax-mp",
+        "hyp.0",
+        "eq-trans"
+      ],
+      "types": [
+        "term",
+        "term",
+        "term"
+      ],
+      "dv": [],
+      "calls": 2
+    }
+  ],
+  "target": {
+    "raw": [
+      [
+        [
+          14,
+          [
+            10
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            16,
+            [
+              7
+            ],
+            [
+              14,
+              [
+                10
+              ],
+              [
+                4,
+                [
+                  2,
+                  0
+                ]
+              ],
+              2
+            ],
+            [
+              14,
+              [
+                10
+              ],
+              2,
+              [
+                4,
+                [
+                  2,
+                  1
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        []
+      ],
+      [
+        127,
+        128,
+        -1
+      ]
+    ],
+    "display": "and = S v0 v2 = v2 S v1 |- = v0 v1",
+    "steps": [
+      "record.0",
+      "record.1",
+      "hyp.0"
+    ],
+    "types": [
+      "var",
+      "var",
+      "term"
+    ],
+    "dv": [],
+    "calls": 2
+  },
+  "expansion": {
+    "raw": [
+      [
+        [
+          14,
+          [
+            10
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        [
+          [
+            16,
+            [
+              7
+            ],
+            [
+              14,
+              [
+                10
+              ],
+              [
+                4,
+                [
+                  2,
+                  0
+                ]
+              ],
+              2
+            ],
+            [
+              14,
+              [
+                10
+              ],
+              2,
+              [
+                4,
+                [
+                  2,
+                  1
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        []
+      ],
+      [
+        3,
+        3,
+        -1,
+        11,
+        23
+      ]
+    ],
+    "display": "and = S v0 v2 = v2 S v1 |- = v0 v1",
+    "steps": [
+      "ax-mp",
+      "ax-mp",
+      "hyp.0",
+      "eq-trans",
+      "pa_ax2"
+    ],
+    "types": [
+      "var",
+      "var",
+      "term"
+    ],
+    "dv": [],
+    "calls": 4
+  },
+  "primitive_depth": 3,
+  "certificate": "1e19f3a707e39d3b9acea5dbbbda1c8e1de493dc0f42da25b063af2ae3e08c5d"
+}

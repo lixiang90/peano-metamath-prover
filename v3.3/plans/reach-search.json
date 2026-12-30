@@ -1,0 +1,68 @@
+{
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "decisions": {
+    "extension": 0,
+    "synergy": 1,
+    "agenda": 3.2,
+    "retrieve": 3,
+    "rank_cap": 12
+  },
+  "arms": {
+    "base": {
+      "engine": "stable",
+      "using": "base",
+      "guide": "none"
+    },
+    "policy": {
+      "engine": "stable",
+      "using": "base",
+      "guide": "fork"
+    },
+    "transfer": {
+      "engine": "stable",
+      "using": "transfer",
+      "guide": "fork",
+      "access": "smaller"
+    },
+    "short": {
+      "engine": "stable",
+      "using": "short",
+      "guide": "fork",
+      "access": "smaller"
+    },
+    "random": {
+      "engine": "stable",
+      "using": "random",
+      "guide": "fork",
+      "access": "smaller"
+    },
+    "prior": {
+      "engine": "stable",
+      "using": "prior",
+      "guide": "fork",
+      "access": "smaller"
+    },
+    "credit": {
+      "engine": "stable",
+      "using": "credit",
+      "guide": "fork",
+      "access": "smaller"
+    },
+    "historic": {
+      "engine": "stable",
+      "using": "historic",
+      "guide": "fork",
+      "access": "smaller"
+    },
+    "retained": {
+      "engine": "stable",
+      "using": "retained",
+      "guide": "fork",
+      "access": "smaller"
+    }
+  }
+}

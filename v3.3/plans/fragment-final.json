@@ -1,0 +1,28 @@
+{
+  "start": 480000,
+  "count": 80,
+  "systems": [
+    "pa",
+    "hol",
+    "ql",
+    "set",
+    "trim-pa",
+    "trim-hol",
+    "nf",
+    "iset"
+  ],
+  "methods": [
+    "uniform",
+    "short",
+    "use",
+    "mean",
+    "history",
+    "coverage",
+    "unseen",
+    "evolve",
+    "resample",
+    "evolve_g2",
+    "evolve_g4"
+  ],
+  "size": 32
+}

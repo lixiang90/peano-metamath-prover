@@ -1,0 +1,46 @@
+{
+  "variables": {
+    "v0": "wff",
+    "v1": "var",
+    "v2": "var",
+    "v3": "var",
+    "v4": "var",
+    "v5": "term",
+    "v6": "term",
+    "v7": "var"
+  },
+  "goal": "v0",
+  "premises": [
+    "implies forall v1 forall v2 forall v3 forall v4 implies = v5 v6 = S 0 S * v7 0 v0"
+  ],
+  "distinct": [
+    [
+      "v1",
+      "v4"
+    ],
+    [
+      "v1",
+      "v7"
+    ],
+    [
+      "v2",
+      "v4"
+    ],
+    [
+      "v2",
+      "v7"
+    ],
+    [
+      "v3",
+      "v4"
+    ],
+    [
+      "v3",
+      "v7"
+    ],
+    [
+      "v4",
+      "v6"
+    ]
+  ]
+}

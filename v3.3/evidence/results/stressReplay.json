@@ -1,0 +1,335 @@
+{
+  "checked": {
+    "pa": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "760b4055204c13bd56ad278e769ea2f26ab8710c077fe17e15387dbc7b744265",
+        "proofs": 377,
+        "axioms": 242,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "70db6bc6759b2acd5282392e41dcee7cfe7576d00f73ce9163dc61b56a9da53c"
+      },
+      "counts": {
+        "f14": {
+          "n": 760,
+          "solved": 97,
+          "expanded": 6539,
+          "tested": 41185
+        },
+        "f32": {
+          "n": 760,
+          "solved": 100,
+          "expanded": 6549,
+          "tested": 42142
+        },
+        "p14": {
+          "n": 760,
+          "solved": 163,
+          "expanded": 6431,
+          "tested": 42618
+        },
+        "p32": {
+          "n": 760,
+          "solved": 168,
+          "expanded": 6414,
+          "tested": 42791
+        }
+      },
+      "digest": "dc9d81e7508d0ce42b8285658b378697f0182b52b98b45087ce9143b6718bce5",
+      "public": "106701bf8e838c4e49cb70fd64b0334e6a226ca5078af8eeff4d02437c3000b0"
+    },
+    "hol": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "4aa532639c375cda3e9255b0a6654d1163a023cc13d23135c3abc66ac4ac9695",
+        "proofs": 316,
+        "axioms": 71,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "8f6039e49899eb0f2459725a8943e00cfd82446f10c72859e5e6fc29ec1d35c6"
+      },
+      "counts": {
+        "f14": {
+          "n": 687,
+          "solved": 140,
+          "expanded": 5578,
+          "tested": 53393
+        },
+        "f32": {
+          "n": 687,
+          "solved": 148,
+          "expanded": 5556,
+          "tested": 51679
+        },
+        "p14": {
+          "n": 687,
+          "solved": 141,
+          "expanded": 5534,
+          "tested": 54910
+        },
+        "p32": {
+          "n": 687,
+          "solved": 144,
+          "expanded": 5522,
+          "tested": 55080
+        }
+      },
+      "digest": "49dfccedaaa3864a043d51df51e8e7bf5f2c15fc0d15031d16c4ff0ce521160d",
+      "public": "503df4d923080a371a8df284373cb106066b6aa39a2471b64ee146918f4dc26a"
+    },
+    "ql": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "9ee6abc32dbf48effd121401bf2ff8d1043963bab1cdef7ca91270171f430514",
+        "proofs": 432,
+        "axioms": 77,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "e7597ca7169d88c0571008d5327e42059a07c5f4590857bf8436b4f3fb3b3453"
+      },
+      "counts": {
+        "f14": {
+          "n": 761,
+          "solved": 125,
+          "expanded": 6250,
+          "tested": 63450
+        },
+        "f32": {
+          "n": 761,
+          "solved": 126,
+          "expanded": 6292,
+          "tested": 57913
+        },
+        "p14": {
+          "n": 761,
+          "solved": 194,
+          "expanded": 6068,
+          "tested": 65996
+        },
+        "p32": {
+          "n": 761,
+          "solved": 193,
+          "expanded": 6090,
+          "tested": 65147
+        }
+      },
+      "digest": "374109a6dd185b17ea347e0310f8ad2b73631622d9269248f833ca19aa0b8ff2",
+      "public": "2c1f6bff62d6c6603ca7ae156914b5a53ec0bf2dd87a718b499ec57789ff909b"
+    },
+    "set": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "fbb2a9971b2bac48741991cc5cab4a8ca93aaf29066e619f504b127b1688efb7",
+        "proofs": 639,
+        "axioms": 3062,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "926fec0bea6622e3df9d37e0874f748b0097780cfb91a8cade8c6c18ef3ea9b6"
+      },
+      "counts": {
+        "f14": {
+          "n": 762,
+          "solved": 126,
+          "expanded": 6401,
+          "tested": 46534
+        },
+        "f32": {
+          "n": 762,
+          "solved": 127,
+          "expanded": 6401,
+          "tested": 51914
+        },
+        "p14": {
+          "n": 762,
+          "solved": 427,
+          "expanded": 5239,
+          "tested": 39590
+        },
+        "p32": {
+          "n": 762,
+          "solved": 430,
+          "expanded": 5238,
+          "tested": 40630
+        }
+      },
+      "digest": "a3921694a7e022463e033d05032c959d98e09d7ef72cb6bb9263083e3de93c26",
+      "public": "991c6e837b352527d44921d07b4e4ae54b94d660f82cb7503d203256ae9856b1"
+    },
+    "trim-pa": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "0a764d4fb8d30656c9c094078ae12e9a489d0557ca9f37ac8913f96d48e0fa25",
+        "proofs": 282,
+        "axioms": 179,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "936e169788537131f46f4571984d3d4b54b7ca3678e2f3385596ac5771d04973"
+      },
+      "counts": {
+        "f14": {
+          "n": 760,
+          "solved": 99,
+          "expanded": 6562,
+          "tested": 36366
+        },
+        "f32": {
+          "n": 760,
+          "solved": 105,
+          "expanded": 6557,
+          "tested": 36291
+        },
+        "p14": {
+          "n": 760,
+          "solved": 161,
+          "expanded": 6390,
+          "tested": 35334
+        },
+        "p32": {
+          "n": 760,
+          "solved": 173,
+          "expanded": 6362,
+          "tested": 35252
+        }
+      },
+      "digest": "11648037366e2cd143d8546be5e151f3e36c8bdd904018476907747a1217ced2",
+      "public": "28183bd252b7e2c8280cbfcd17e1802daddbbd3a9ecccc68018310aac858b6cf"
+    },
+    "trim-hol": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "9ffa37a25f5f8220b277613d1b668d6b680db1597e744f237bfdbb95ef01b1f3",
+        "proofs": 498,
+        "axioms": 43,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "296737b1247310b531deefae8a790c36091494e4400448d9e7ec81d0873f3669"
+      },
+      "counts": {
+        "f14": {
+          "n": 720,
+          "solved": 198,
+          "expanded": 5512,
+          "tested": 42922
+        },
+        "f32": {
+          "n": 720,
+          "solved": 218,
+          "expanded": 5529,
+          "tested": 42857
+        },
+        "p14": {
+          "n": 720,
+          "solved": 258,
+          "expanded": 5364,
+          "tested": 42332
+        },
+        "p32": {
+          "n": 720,
+          "solved": 265,
+          "expanded": 5349,
+          "tested": 41902
+        }
+      },
+      "digest": "8dd26fc669a573c41f26d6c32833c618e83a79e56f6a9429f044b6e98903dc09",
+      "public": "dc245040c618d4ccc6a369f53bde555c3bbf1e75d9a8c6b961417ae7c7de5199"
+    },
+    "nf": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "6b21d7e21725169918de4913e16fac939ad4cb77e02f815ec982a936f903a8f3",
+        "proofs": 505,
+        "axioms": 363,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "e2f1713eac0abb8a038a9f1252484d7cf71f33ea8bf7f30a90130b7520abc2b5"
+      },
+      "counts": {
+        "f14": {
+          "n": 763,
+          "solved": 319,
+          "expanded": 5069,
+          "tested": 40853
+        },
+        "f32": {
+          "n": 763,
+          "solved": 341,
+          "expanded": 5005,
+          "tested": 43565
+        },
+        "p14": {
+          "n": 763,
+          "solved": 333,
+          "expanded": 4991,
+          "tested": 41454
+        },
+        "p32": {
+          "n": 763,
+          "solved": 343,
+          "expanded": 4987,
+          "tested": 42836
+        }
+      },
+      "digest": "bf33e7f69181d7780023932e6befb0d6642fbe1a7517daccf684a2252e97eee7",
+      "public": "d762aa38260e5a4475226b7d0d101731ee1cc22a70edf30d3ad86b2ee08533aa"
+    },
+    "iset": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "3e4f86b4ade903c3972c803d09fe238df7f736e5be98f07d8c3bee230da2a4b8",
+        "proofs": 689,
+        "axioms": 909,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "e92fc976e94140e58374d733dcbc3902d09c87a8af8cbc36714637afbb2f401e"
+      },
+      "counts": {
+        "f14": {
+          "n": 768,
+          "solved": 293,
+          "expanded": 6274,
+          "tested": 22020
+        },
+        "f32": {
+          "n": 768,
+          "solved": 301,
+          "expanded": 6270,
+          "tested": 21870
+        },
+        "p14": {
+          "n": 768,
+          "solved": 365,
+          "expanded": 5951,
+          "tested": 21433
+        },
+        "p32": {
+          "n": 768,
+          "solved": 375,
+          "expanded": 5919,
+          "tested": 21382
+        }
+      },
+      "digest": "9b041b225552abe2eb451c135f08b21d6cc7b64ee4ac366e267b0af262d50df0",
+      "public": "bf9efb4e3ae55ca4a86c838f9640c3f05c5bb72c8fc2b5209be54a919591e1b1"
+    }
+  },
+  "totals": {
+    "f14": {
+      "n": 5981,
+      "solved": 1397,
+      "expanded": 48185,
+      "tested": 346723
+    },
+    "f32": {
+      "n": 5981,
+      "solved": 1466,
+      "expanded": 48159,
+      "tested": 348231
+    },
+    "p14": {
+      "n": 5981,
+      "solved": 2042,
+      "expanded": 45968,
+      "tested": 343667
+    },
+    "p32": {
+      "n": 5981,
+      "solved": 2091,
+      "expanded": 45881,
+      "tested": 345020
+    }
+  },
+  "panel": "stress"
+}

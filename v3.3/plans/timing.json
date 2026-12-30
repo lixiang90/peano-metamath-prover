@@ -1,0 +1,13 @@
+{
+  "seeds": 8,
+  "repeats": 3,
+  "methods": [
+    "base",
+    "wide",
+    "frequency",
+    "freqwide",
+    "policy",
+    "mean",
+    "mean_effect"
+  ]
+}

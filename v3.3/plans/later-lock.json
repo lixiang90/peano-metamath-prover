@@ -1,0 +1,13 @@
+{
+  "contrasts": [
+    "initial/policy",
+    "recursive/initial",
+    "flat/initial",
+    "recursive/flat",
+    "recursive_wide/initial_wide",
+    "recursive_wide/flat_wide"
+  ],
+  "seed_cluster": true,
+  "population": "all",
+  "family": "Holm"
+}

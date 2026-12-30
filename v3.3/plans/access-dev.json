@@ -1,0 +1,276 @@
+{
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "decisions": {
+    "extension": 0,
+    "synergy": 1,
+    "agenda": 3.2,
+    "retrieve": 3,
+    "rank_cap": 12
+  },
+  "arms": {
+    "base": {
+      "using": "base",
+      "guide": "none",
+      "engine": "stable"
+    },
+    "wide": {
+      "using": "base",
+      "guide": "none",
+      "engine": "stable",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    },
+    "frequency": {
+      "using": "base",
+      "guide": "frequency",
+      "engine": "stable",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "freqwide": {
+      "using": "base",
+      "guide": "frequency",
+      "engine": "stable",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      },
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "policy": {
+      "using": "base",
+      "guide": "fork",
+      "engine": "stable"
+    },
+    "use": {
+      "using": "use",
+      "guide": "fork",
+      "engine": "stable"
+    },
+    "compress": {
+      "using": "compress",
+      "guide": "fork",
+      "engine": "stable"
+    },
+    "fail": {
+      "using": "fail",
+      "guide": "fork",
+      "engine": "stable"
+    },
+    "coverage": {
+      "using": "coverage",
+      "guide": "fork",
+      "engine": "stable"
+    },
+    "short": {
+      "using": "short",
+      "guide": "fork",
+      "engine": "stable"
+    },
+    "unseen": {
+      "using": "unseen",
+      "guide": "fork",
+      "engine": "stable"
+    },
+    "mean": {
+      "using": "mean",
+      "guide": "fork",
+      "engine": "stable"
+    },
+    "uniform_finish": {
+      "using": "uniform",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "finish"
+    },
+    "short_finish": {
+      "using": "short",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "finish"
+    },
+    "use_finish": {
+      "using": "use",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "finish"
+    },
+    "mean_finish": {
+      "using": "mean",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "finish"
+    },
+    "history_finish": {
+      "using": "history",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "finish"
+    },
+    "compress_finish": {
+      "using": "compress",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "finish"
+    },
+    "fail_finish": {
+      "using": "fail",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "finish"
+    },
+    "coverage_finish": {
+      "using": "coverage",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "finish"
+    },
+    "unseen_finish": {
+      "using": "unseen",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "finish"
+    },
+    "use_rigid": {
+      "using": "use",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "rigid"
+    },
+    "use_local": {
+      "using": "use",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "local"
+    },
+    "use_smaller": {
+      "using": "use",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "smaller"
+    },
+    "use_index": {
+      "using": "use",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "index"
+    },
+    "compress_rigid": {
+      "using": "compress",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "rigid"
+    },
+    "compress_local": {
+      "using": "compress",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "local"
+    },
+    "compress_smaller": {
+      "using": "compress",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "smaller"
+    },
+    "compress_index": {
+      "using": "compress",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "index"
+    },
+    "fail_rigid": {
+      "using": "fail",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "rigid"
+    },
+    "fail_local": {
+      "using": "fail",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "local"
+    },
+    "fail_smaller": {
+      "using": "fail",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "smaller"
+    },
+    "fail_index": {
+      "using": "fail",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "index"
+    },
+    "coverage_rigid": {
+      "using": "coverage",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "rigid"
+    },
+    "coverage_local": {
+      "using": "coverage",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "local"
+    },
+    "coverage_smaller": {
+      "using": "coverage",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "smaller"
+    },
+    "coverage_index": {
+      "using": "coverage",
+      "guide": "fork",
+      "engine": "stable",
+      "access": "index"
+    },
+    "use_none": {
+      "using": "use",
+      "guide": "none",
+      "engine": "stable",
+      "access": "finish",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "use_frequency": {
+      "using": "use",
+      "guide": "frequency",
+      "engine": "stable",
+      "access": "finish",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "coverage_none": {
+      "using": "coverage",
+      "guide": "none",
+      "engine": "stable",
+      "access": "finish",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "coverage_frequency": {
+      "using": "coverage",
+      "guide": "frequency",
+      "engine": "stable",
+      "access": "finish",
+      "settings": {
+        "agenda": 1.4
+      }
+    }
+  }
+}

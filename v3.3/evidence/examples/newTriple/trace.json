@@ -1,0 +1,223 @@
+{
+  "system": "set",
+  "axioms": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+  "origin": {
+    "archive": "testOpenSearch",
+    "seed": 520078,
+    "item": 23,
+    "arm": "policywide",
+    "settings": {
+      "engine": "stable",
+      "using": "base",
+      "guide": "fork",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    },
+    "mask": null,
+    "details": {
+      "direct": false,
+      "draw": 81,
+      "edit": {
+        "contracted": 5,
+        "left": 3361
+      },
+      "height": 0,
+      "mode": "contract",
+      "newshape": false,
+      "premises": 0,
+      "shape": "75a6662d34ed9e0c3345014f7b4bb59f",
+      "tag": "1700675ccc4f642031f011fb63b295e4"
+    },
+    "limits": {
+      "expansions": 9,
+      "tests": 176,
+      "width": 9,
+      "height": 20,
+      "max_pending": 12
+    },
+    "alternatives": {
+      "freqwide": [
+        3,
+        6,
+        "solved"
+      ],
+      "policywide": [
+        3,
+        6,
+        "solved"
+      ],
+      "use_wide": [
+        2,
+        19,
+        "solved"
+      ],
+      "wide": [
+        3,
+        6,
+        "solved"
+      ]
+    },
+    "sha": "bee2b332c49b33cb1a7cb57dd4be806fe26fda4f52ee131c5bf9ebf2cae04e5a"
+  },
+  "kept": [],
+  "lemmas": [],
+  "target": {
+    "raw": [
+      [
+        [
+          11,
+          0,
+          [
+            1133,
+            [
+              13,
+              [
+                70,
+                1
+              ],
+              [
+                69,
+                [
+                  68,
+                  1
+                ]
+              ]
+            ]
+          ]
+        ],
+        [],
+        [
+          1,
+          2
+        ],
+        []
+      ],
+      [
+        19,
+        1213,
+        89
+      ]
+    ],
+    "display": " |- A. v0 Prv ran v1 = dom `' v1",
+    "steps": [
+      "ax-gen",
+      "ax-prv1",
+      "df-rn"
+    ],
+    "types": [
+      "setvar",
+      "class"
+    ],
+    "dv": [],
+    "calls": 3
+  },
+  "expansion": {
+    "raw": [
+      [
+        [
+          11,
+          0,
+          [
+            1133,
+            [
+              13,
+              [
+                70,
+                1
+              ],
+              [
+                69,
+                [
+                  68,
+                  1
+                ]
+              ]
+            ]
+          ]
+        ],
+        [],
+        [
+          1,
+          2
+        ],
+        []
+      ],
+      [
+        19,
+        1213,
+        89
+      ]
+    ],
+    "display": " |- A. v0 Prv ran v1 = dom `' v1",
+    "steps": [
+      "ax-gen",
+      "ax-prv1",
+      "df-rn"
+    ],
+    "types": [
+      "setvar",
+      "class"
+    ],
+    "dv": [],
+    "calls": 3
+  },
+  "primitive_depth": 3,
+  "parent": {
+    "raw": [
+      [
+        [
+          11,
+          0,
+          [
+            1133,
+            [
+              1133,
+              [
+                13,
+                [
+                  70,
+                  1
+                ],
+                [
+                  69,
+                  [
+                    68,
+                    1
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [],
+        [
+          1,
+          2
+        ],
+        []
+      ],
+      [
+        19,
+        1213,
+        1213,
+        89
+      ]
+    ],
+    "display": " |- A. v0 Prv Prv ran v1 = dom `' v1",
+    "steps": [
+      "ax-gen",
+      "ax-prv1",
+      "ax-prv1",
+      "df-rn"
+    ],
+    "types": [
+      "setvar",
+      "class"
+    ],
+    "dv": [],
+    "calls": 4
+  },
+  "certificate": "240047d7afcdd7c5145d8d68f8802a3703cbf8f795347371ba4c038bc29f3b18"
+}

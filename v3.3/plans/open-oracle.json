@@ -1,0 +1,25 @@
+{
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "decisions": {
+    "extension": 0,
+    "synergy": 1,
+    "agenda": 3.2,
+    "retrieve": 3,
+    "rank_cap": 12
+  },
+  "arms": {
+    "policywide": {
+      "engine": "stable",
+      "using": "base",
+      "guide": "fork",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    }
+  }
+}

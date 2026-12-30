@@ -1,0 +1,42 @@
+{
+  "growth": {
+    "generations": 8,
+    "draws": 160,
+    "pool": 24,
+    "cold": true,
+    "modes": [
+      "walk",
+      "pool",
+      "branch"
+    ]
+  },
+  "decisions": {
+    "extension": 0,
+    "synergy": 1,
+    "agenda": 3.2,
+    "retrieve": 3,
+    "rank_cap": 12
+  },
+  "methods": {
+    "uniform": {
+      "policy": "uniform"
+    },
+    "short": {
+      "policy": "short"
+    },
+    "solo": {
+      "policy": "solo"
+    },
+    "joint": {
+      "policy": "joint"
+    },
+    "mean": {
+      "policy": "mean"
+    }
+  },
+  "new_shapes": true,
+  "snapshots": [
+    2,
+    4
+  ]
+}

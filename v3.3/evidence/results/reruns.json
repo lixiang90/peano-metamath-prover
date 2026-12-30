@@ -1,0 +1,34 @@
+{
+  "Fit": {
+    "stride": 64,
+    "also": [
+      "hol/420074"
+    ],
+    "selected": 69,
+    "certificates": 23084
+  },
+  "Dev": {
+    "stride": 64,
+    "also": [],
+    "selected": 8,
+    "certificates": 2657
+  },
+  "Test": {
+    "stride": 128,
+    "also": [],
+    "selected": 21,
+    "certificates": 6754
+  },
+  "Feedback": {
+    "stride": 64,
+    "also": [],
+    "selected": 32,
+    "certificates": 13644
+  },
+  "FeedbackTest": {
+    "stride": 96,
+    "also": [],
+    "selected": 8,
+    "certificates": 3349
+  }
+}

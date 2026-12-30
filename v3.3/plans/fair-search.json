@@ -1,0 +1,179 @@
+{
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "decisions": {
+    "extension": 0,
+    "synergy": 1,
+    "agenda": 3.2,
+    "retrieve": 3,
+    "rank_cap": 12
+  },
+  "arms": {
+    "base": {
+      "engine": "stable",
+      "using": "base",
+      "guide": "none"
+    },
+    "frequency": {
+      "engine": "stable",
+      "using": "base",
+      "guide": "frequency",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "policy": {
+      "engine": "stable",
+      "using": "base",
+      "guide": "fork"
+    },
+    "cascade": {
+      "engine": "stable",
+      "using": "base",
+      "guide": "cascade"
+    },
+    "wide": {
+      "engine": "stable",
+      "using": "base",
+      "guide": "none",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    },
+    "freqwide": {
+      "engine": "stable",
+      "using": "base",
+      "guide": "frequency",
+      "settings": {
+        "agenda": 1.4
+      },
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    },
+    "policywide": {
+      "engine": "stable",
+      "using": "base",
+      "guide": "fork",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    },
+    "cascadewide": {
+      "engine": "stable",
+      "using": "base",
+      "guide": "cascade",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    },
+    "s_base": {
+      "engine": "stable",
+      "using": "large",
+      "guide": "none",
+      "access": "smaller"
+    },
+    "s_frequency": {
+      "engine": "stable",
+      "using": "large",
+      "guide": "frequency",
+      "settings": {
+        "agenda": 1.4
+      },
+      "access": "smaller"
+    },
+    "s_policy": {
+      "engine": "stable",
+      "using": "large",
+      "guide": "fork",
+      "access": "smaller"
+    },
+    "s_cascade": {
+      "engine": "stable",
+      "using": "large",
+      "guide": "cascade",
+      "access": "smaller"
+    },
+    "s_wide": {
+      "engine": "stable",
+      "using": "large",
+      "guide": "none",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      },
+      "access": "smaller"
+    },
+    "s_freqwide": {
+      "engine": "stable",
+      "using": "large",
+      "guide": "frequency",
+      "settings": {
+        "agenda": 1.4
+      },
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      },
+      "access": "smaller"
+    },
+    "s_policywide": {
+      "engine": "stable",
+      "using": "large",
+      "guide": "fork",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      },
+      "access": "smaller"
+    },
+    "s_cascadewide": {
+      "engine": "stable",
+      "using": "large",
+      "guide": "cascade",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      },
+      "access": "smaller"
+    },
+    "historic": {
+      "engine": "stable",
+      "using": "historic",
+      "guide": "fork",
+      "access": "smaller"
+    },
+    "matched": {
+      "engine": "stable",
+      "using": "matched",
+      "guide": "fork",
+      "access": "smaller"
+    },
+    "fresh": {
+      "engine": "stable",
+      "using": "fresh",
+      "guide": "fork",
+      "access": "smaller"
+    },
+    "s_long": {
+      "engine": "stable",
+      "using": "large",
+      "guide": "frequency",
+      "settings": {
+        "agenda": 1.4
+      },
+      "budget": {
+        "expansions": 32,
+        "tests": 627
+      },
+      "access": "smaller"
+    }
+  }
+}

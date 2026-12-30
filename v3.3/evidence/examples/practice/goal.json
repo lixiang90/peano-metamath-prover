@@ -1,0 +1,10 @@
+{
+  "variables": {
+    "v0": "wff",
+    "v1": "term",
+    "v2": "term"
+  },
+  "goal": "implies v0 iff implies = S v1 S v2 = v1 v2 iff = v1 v2 = S v1 S v2",
+  "premises": [],
+  "distinct": []
+}

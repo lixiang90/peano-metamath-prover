@@ -1,0 +1,24 @@
+{
+  "compare": [
+    "p32/f06",
+    "p32/f14",
+    "p32/f32",
+    "p32/f64",
+    "p06/f06",
+    "p14/f14",
+    "p64/f64",
+    "cascade/f32",
+    "p32/base"
+  ],
+  "by": [
+    "all",
+    "deep",
+    "indirect",
+    "novelShape",
+    "closed",
+    "mode_pool",
+    "mode_walk",
+    "mode_splice",
+    "mode_closed"
+  ]
+}

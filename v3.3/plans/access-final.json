@@ -1,0 +1,212 @@
+{
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "decisions": {
+    "extension": 0,
+    "synergy": 1,
+    "agenda": 3.2,
+    "retrieve": 3,
+    "rank_cap": 12
+  },
+  "arms": {
+    "base": {
+      "engine": "stable",
+      "using": "base",
+      "guide": "none"
+    },
+    "wide": {
+      "engine": "stable",
+      "using": "base",
+      "guide": "none",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    },
+    "frequency": {
+      "engine": "stable",
+      "using": "base",
+      "guide": "frequency",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "freqwide": {
+      "engine": "stable",
+      "using": "base",
+      "guide": "frequency",
+      "settings": {
+        "agenda": 1.4
+      },
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    },
+    "policy": {
+      "engine": "stable",
+      "using": "base",
+      "guide": "fork"
+    },
+    "policywide": {
+      "engine": "stable",
+      "using": "base",
+      "guide": "fork",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    },
+    "fast": {
+      "engine": "stable",
+      "using": "base",
+      "guide": "early"
+    },
+    "fastwide": {
+      "engine": "stable",
+      "using": "base",
+      "guide": "early",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    },
+    "cascade": {
+      "engine": "stable",
+      "using": "base",
+      "guide": "cascade"
+    },
+    "cascadewide": {
+      "engine": "stable",
+      "using": "base",
+      "guide": "cascade",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    },
+    "uniform": {
+      "engine": "stable",
+      "using": "uniform",
+      "guide": "fork",
+      "access": "smaller"
+    },
+    "short": {
+      "engine": "stable",
+      "using": "short",
+      "guide": "fork",
+      "access": "smaller"
+    },
+    "use": {
+      "engine": "stable",
+      "using": "use",
+      "guide": "fork",
+      "access": "smaller"
+    },
+    "mean": {
+      "engine": "stable",
+      "using": "mean",
+      "guide": "fork",
+      "access": "smaller"
+    },
+    "history": {
+      "engine": "stable",
+      "using": "history",
+      "guide": "fork",
+      "access": "smaller"
+    },
+    "coverage": {
+      "engine": "stable",
+      "using": "coverage",
+      "guide": "fork",
+      "access": "smaller"
+    },
+    "unseen": {
+      "engine": "stable",
+      "using": "unseen",
+      "guide": "fork",
+      "access": "smaller"
+    },
+    "evolve": {
+      "engine": "stable",
+      "using": "evolve",
+      "guide": "fork",
+      "access": "smaller"
+    },
+    "resample": {
+      "engine": "stable",
+      "using": "resample",
+      "guide": "fork",
+      "access": "smaller"
+    },
+    "evolve_g2": {
+      "engine": "stable",
+      "using": "evolve_g2",
+      "guide": "fork",
+      "access": "smaller"
+    },
+    "evolve_g4": {
+      "engine": "stable",
+      "using": "evolve_g4",
+      "guide": "fork",
+      "access": "smaller"
+    },
+    "use_open": {
+      "engine": "stable",
+      "using": "use",
+      "guide": "fork"
+    },
+    "mean_open": {
+      "engine": "stable",
+      "using": "mean",
+      "guide": "fork"
+    },
+    "use_fast": {
+      "engine": "stable",
+      "using": "use",
+      "guide": "early",
+      "access": "smaller"
+    },
+    "use_cascade": {
+      "engine": "stable",
+      "using": "use",
+      "guide": "cascade",
+      "access": "smaller"
+    },
+    "evolve_fast": {
+      "engine": "stable",
+      "using": "evolve",
+      "guide": "early",
+      "access": "smaller"
+    },
+    "evolve_cascade": {
+      "engine": "stable",
+      "using": "evolve",
+      "guide": "cascade",
+      "access": "smaller"
+    },
+    "use_wide": {
+      "engine": "stable",
+      "using": "use",
+      "guide": "fork",
+      "access": "smaller",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    },
+    "evolve_wide": {
+      "engine": "stable",
+      "using": "evolve",
+      "guide": "fork",
+      "access": "smaller",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    }
+  }
+}

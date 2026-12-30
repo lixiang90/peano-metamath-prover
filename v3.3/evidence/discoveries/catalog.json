@@ -1,0 +1,165 @@
+{
+  "system": {
+    "pa": {
+      "counts": {
+        "solved": 60,
+        "selected": 41,
+        "closed": 9,
+        "unseen": 60,
+        "new_edges": 0,
+        "new_triples": 0
+      },
+      "check": {
+        "file": "proofs.mm",
+        "sha": "fb1ac6a2697396f6e99004097bf3f9755d62f6370e918a27600dd671c2b9a94d",
+        "proofs": 60,
+        "axioms": 242,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "95d4e5d528991323dfed266494ce653386c6d0fa5069ae259652b7f5ddf03feb"
+      },
+      "claims": "90642bce3110a1e3f50c5a40587fd7f187f7f5424fc276787848284e9f17396b"
+    },
+    "hol": {
+      "counts": {
+        "solved": 25,
+        "selected": 22,
+        "closed": 2,
+        "unseen": 23,
+        "new_edges": 0,
+        "new_triples": 0
+      },
+      "check": {
+        "file": "proofs.mm",
+        "sha": "65b1ac30630781dd567d51bc19e19f358677e653af8d6ab0a6a7a06f96a96d41",
+        "proofs": 25,
+        "axioms": 71,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "52af2fc7cf27795e3cc9478ea204071dd8f7fe8f41b12da158d16500de2cac25"
+      },
+      "claims": "33271309544ad714c242c63fb3133f4893338386f694cb0bb47dfde790f50f52"
+    },
+    "ql": {
+      "counts": {
+        "solved": 30,
+        "selected": 29,
+        "closed": 0,
+        "unseen": 28,
+        "new_edges": 0,
+        "new_triples": 0
+      },
+      "check": {
+        "file": "proofs.mm",
+        "sha": "5febbee687ec22e5336c5a6618211bf76e0b8861a73ab11cab57aff1213d0d3b",
+        "proofs": 30,
+        "axioms": 77,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "95e8812e3e6befe6ae24ea568dd1cb3c6e2649c5838eb74fb66c4c504b7ac54f"
+      },
+      "claims": "666b4c1883b46f0452c461b105dc7c3d0c20097c0cd4370503e796088a290772"
+    },
+    "set": {
+      "counts": {
+        "solved": 97,
+        "selected": 72,
+        "closed": 42,
+        "unseen": 88,
+        "new_edges": 0,
+        "new_triples": 9
+      },
+      "check": {
+        "file": "proofs.mm",
+        "sha": "6fac56f1ae497fccd93dd9a949576fa0438cd65178954f80c2ea9bf8d81a2ba7",
+        "proofs": 97,
+        "axioms": 3062,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "6ca4dea8cdf78f2911fd2ecd0cc283ec7b580cb5ce79067d48abdd9bdf75d47d"
+      },
+      "claims": "6e88f00a47441fc41d1f2d5360eb467291f764d0f91f23d8b0e0968efe2b5c2a"
+    },
+    "trim-pa": {
+      "counts": {
+        "solved": 60,
+        "selected": 46,
+        "closed": 7,
+        "unseen": 57,
+        "new_edges": 0,
+        "new_triples": 0
+      },
+      "check": {
+        "file": "proofs.mm",
+        "sha": "7eaf64fcb6552b44fe2975eaeac6e907d0963b54136b457e9243cee74d960521",
+        "proofs": 60,
+        "axioms": 179,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "fb75405ae5d9990fdffc4bf121da8484a93b9f620fcad603984732591ab43487"
+      },
+      "claims": "679e1d226642856731c1b17891be8d977e9c1af418a0d31926957703d2e233e3"
+    },
+    "trim-hol": {
+      "counts": {
+        "solved": 72,
+        "selected": 69,
+        "closed": 5,
+        "unseen": 61,
+        "new_edges": 0,
+        "new_triples": 0
+      },
+      "check": {
+        "file": "proofs.mm",
+        "sha": "d09c4c31d93dca2e8f49d6b6b6b116eadc4bfbae76e753f0318d302c236d1698",
+        "proofs": 72,
+        "axioms": 43,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "44b5d2c24e88c9bfa4c413151725a43131e5b9aa4399a179789220a48f34747c"
+      },
+      "claims": "57444f26bd88b895f341c249785bf1b04d5eae849bc3b428a47d240cd17c25c7"
+    },
+    "nf": {
+      "counts": {
+        "solved": 61,
+        "selected": 44,
+        "closed": 9,
+        "unseen": 51,
+        "new_edges": 0,
+        "new_triples": 0
+      },
+      "check": {
+        "file": "proofs.mm",
+        "sha": "e791e12d960f1638a9ed9389968f9a92ebe4d84bfeba6eb3f55bbe4da5602934",
+        "proofs": 61,
+        "axioms": 363,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "13bd526bedcb05a8a31955d1c63ed9f90080326fef563cce4badbd82ace5a6ac"
+      },
+      "claims": "f225b2cb71eb46fcc264d626a3653bbe7858d6a2e93f1e1c89159623022f1aaf"
+    },
+    "iset": {
+      "counts": {
+        "solved": 223,
+        "selected": 105,
+        "closed": 40,
+        "unseen": 209,
+        "new_edges": 0,
+        "new_triples": 3
+      },
+      "check": {
+        "file": "proofs.mm",
+        "sha": "de04e3bd08f929e4b65920fc46cf5668ffee98feca954959a92dedf010077323",
+        "proofs": 223,
+        "axioms": 909,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "a15146f75ab9c83370db3eab6b60001b56e2c1493c02f13eef8be9d4a53cd371"
+      },
+      "claims": "da0b33118250f7ad9c4df56d1382562cd5cee0026c49bd7102dd34d72dc9a782"
+    }
+  },
+  "totals": {
+    "solved": 628,
+    "selected": 428,
+    "closed": 114,
+    "unseen": 577,
+    "new_edges": 0,
+    "new_triples": 12
+  },
+  "study": "ad80e21062eb95b0d5b6ba10818962cffd634783a534f995cb15d7303f399793"
+}

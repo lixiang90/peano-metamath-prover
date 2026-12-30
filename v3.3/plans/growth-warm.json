@@ -1,0 +1,47 @@
+{
+  "growth": {
+    "generations": 4,
+    "draws": 120,
+    "pool": 24,
+    "cold": false,
+    "modes": [
+      "walk",
+      "pool",
+      "branch"
+    ]
+  },
+  "decisions": {
+    "extension": 0,
+    "synergy": 1,
+    "agenda": 3.2,
+    "retrieve": 3,
+    "rank_cap": 12
+  },
+  "methods": {
+    "uniform": {
+      "policy": "uniform"
+    },
+    "short": {
+      "policy": "short"
+    },
+    "history": {
+      "policy": "history"
+    },
+    "solo": {
+      "policy": "solo"
+    },
+    "joint": {
+      "policy": "joint"
+    },
+    "mean": {
+      "policy": "mean"
+    },
+    "table_mean": {
+      "policy": "table_mean"
+    },
+    "shrink": {
+      "policy": "mean",
+      "shrink": 2
+    }
+  }
+}

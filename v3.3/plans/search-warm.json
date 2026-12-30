@@ -1,0 +1,139 @@
+{
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "decisions": {
+    "extension": 0,
+    "synergy": 1,
+    "agenda": 3.2,
+    "retrieve": 3,
+    "rank_cap": 12
+  },
+  "arms": {
+    "base": {
+      "using": "base",
+      "guide": "none",
+      "engine": "stable"
+    },
+    "wide": {
+      "using": "base",
+      "guide": "none",
+      "engine": "stable",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    },
+    "frequency": {
+      "using": "base",
+      "guide": "frequency",
+      "engine": "stable",
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "freqwide": {
+      "using": "base",
+      "guide": "frequency",
+      "engine": "stable",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      },
+      "settings": {
+        "agenda": 1.4
+      }
+    },
+    "policy": {
+      "using": "base",
+      "guide": "fork",
+      "engine": "stable"
+    },
+    "uniform": {
+      "using": "uniform",
+      "guide": "fork",
+      "engine": "stable"
+    },
+    "short": {
+      "using": "short",
+      "guide": "fork",
+      "engine": "stable"
+    },
+    "mean": {
+      "using": "mean",
+      "guide": "fork",
+      "engine": "stable"
+    },
+    "solo": {
+      "using": "solo",
+      "guide": "fork",
+      "engine": "stable"
+    },
+    "joint": {
+      "using": "joint",
+      "guide": "fork",
+      "engine": "stable"
+    },
+    "mean_effect": {
+      "using": "mean",
+      "guide": "fork",
+      "engine": "stable",
+      "retrieve": "effect"
+    },
+    "mean_short": {
+      "using": "mean",
+      "guide": "fork",
+      "engine": "stable",
+      "retrieve": "short"
+    },
+    "mean_overlap": {
+      "using": "mean",
+      "guide": "fork",
+      "engine": "stable",
+      "retrieve": "overlap"
+    },
+    "history": {
+      "using": "history",
+      "engine": "stable",
+      "guide": "fork"
+    },
+    "table_mean": {
+      "using": "table_mean",
+      "engine": "stable",
+      "guide": "fork"
+    },
+    "shrink": {
+      "using": "shrink",
+      "engine": "stable",
+      "guide": "fork"
+    },
+    "policy_wide": {
+      "using": "base",
+      "guide": "fork",
+      "engine": "stable",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    },
+    "history_plain": {
+      "using": "history",
+      "engine": "stable",
+      "guide": "none"
+    },
+    "history_effect": {
+      "using": "history",
+      "engine": "stable",
+      "guide": "fork",
+      "retrieve": "effect"
+    },
+    "history_overlap": {
+      "using": "history",
+      "engine": "stable",
+      "guide": "fork",
+      "retrieve": "overlap"
+    }
+  }
+}

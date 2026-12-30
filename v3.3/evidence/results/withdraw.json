@@ -1,0 +1,387 @@
+{
+  "conditions": {
+    "pa": {
+      "plan": "e28d35dbc8468a428038294e936eb6c3",
+      "sha": "85047bd400b246f2580d1fc125638871eba91b1cd235f5d5ead98718b9ddda12",
+      "check": {
+        "file": "pairs.mm",
+        "sha": "0115a92afc2a63c663e8e5ff5a882adf9fee80eb00c1b94e2e3be816773db832",
+        "proofs": 3444,
+        "axioms": 242,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "730449b297a023c9e49926fbea357e58a114cb7913f3fb33103e955d0baefff7"
+      },
+      "stats": {
+        "use": {
+          "n": 2560,
+          "won": 1107,
+          "two_cited": 343,
+          "gained": 289,
+          "gained_citing_two": 178,
+          "selected": 107,
+          "searches": 856,
+          "pair": 105,
+          "strong": 26,
+          "entry": 26,
+          "withdraw": 24,
+          "strict": 23
+        },
+        "evolve": {
+          "n": 2560,
+          "won": 1075,
+          "two_cited": 143,
+          "gained": 246,
+          "gained_citing_two": 83,
+          "selected": 72,
+          "searches": 576,
+          "pair": 72,
+          "strong": 19,
+          "entry": 19,
+          "withdraw": 15,
+          "strict": 15
+        }
+      },
+      "seconds": 21.281857599999057
+    },
+    "hol": {
+      "plan": "e28d35dbc8468a428038294e936eb6c3",
+      "sha": "7b974b1c086f992e06fcb5ac51e757279890c2c52a2c079c3be57dd67c7c2662",
+      "check": {
+        "file": "pairs.mm",
+        "sha": "fdc3e118b0ea3ce32018c451ac312ed0d7835ccaa1fef1a9ba696e3c017148e4",
+        "proofs": 588,
+        "axioms": 71,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "f0d7a246976533b0f7bae4944caa01c49a54ea647429fcebad7bd978211c605b"
+      },
+      "stats": {
+        "use": {
+          "n": 2560,
+          "won": 798,
+          "two_cited": 24,
+          "gained": 61,
+          "gained_citing_two": 16,
+          "selected": 12,
+          "searches": 96,
+          "pair": 12,
+          "strong": 2,
+          "entry": 2,
+          "withdraw": 2,
+          "strict": 2
+        },
+        "evolve": {
+          "n": 2560,
+          "won": 803,
+          "two_cited": 10,
+          "gained": 67,
+          "gained_citing_two": 6,
+          "selected": 6,
+          "searches": 48,
+          "pair": 6,
+          "strong": 0,
+          "entry": 0,
+          "withdraw": 0,
+          "strict": 0
+        }
+      },
+      "seconds": 2.7584526000136975
+    },
+    "ql": {
+      "plan": "e28d35dbc8468a428038294e936eb6c3",
+      "sha": "d20ba768b4cffcd28f5fc3b6532f1e47d7467deb1700617809a5c483b42d332f",
+      "check": {
+        "file": "pairs.mm",
+        "sha": "0638f56e6487d1cf9a3d8495b58f94e8e94833846ff91bc5ff54226f17dc16b4",
+        "proofs": 2305,
+        "axioms": 77,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "a76840f7be60794da09d15c2f40ddeeff5e0c1d511bcf4d5c45bf44f7187fe70"
+      },
+      "stats": {
+        "use": {
+          "n": 2560,
+          "won": 1055,
+          "two_cited": 248,
+          "gained": 222,
+          "gained_citing_two": 112,
+          "selected": 79,
+          "searches": 632,
+          "pair": 76,
+          "strong": 21,
+          "entry": 21,
+          "withdraw": 27,
+          "strict": 16
+        },
+        "evolve": {
+          "n": 2560,
+          "won": 1068,
+          "two_cited": 98,
+          "gained": 103,
+          "gained_citing_two": 36,
+          "selected": 35,
+          "searches": 280,
+          "pair": 35,
+          "strong": 4,
+          "entry": 4,
+          "withdraw": 4,
+          "strict": 3
+        }
+      },
+      "seconds": 13.435338600014802
+    },
+    "set": {
+      "plan": "e28d35dbc8468a428038294e936eb6c3",
+      "sha": "c4940027ff15b0065907ed07a0768dcf0388913cf90d8b715ac3aca5684323fe",
+      "check": {
+        "file": "pairs.mm",
+        "sha": "ed2ed3a9b390ee495d78ed9eead847a323d6a2bc909682416f113ec5893cdbb1",
+        "proofs": 2027,
+        "axioms": 3062,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "0eeb99869c582b938373d6bb74b063e243633880de26100638e65b83c2d564c2"
+      },
+      "stats": {
+        "use": {
+          "n": 2560,
+          "won": 1909,
+          "two_cited": 635,
+          "gained": 138,
+          "gained_citing_two": 115,
+          "selected": 35,
+          "searches": 280,
+          "pair": 35,
+          "strong": 5,
+          "entry": 5,
+          "withdraw": 5,
+          "strict": 5
+        },
+        "evolve": {
+          "n": 2560,
+          "won": 1973,
+          "two_cited": 458,
+          "gained": 146,
+          "gained_citing_two": 103,
+          "selected": 49,
+          "searches": 392,
+          "pair": 49,
+          "strong": 10,
+          "entry": 10,
+          "withdraw": 7,
+          "strict": 7
+        }
+      },
+      "seconds": 11.762026500015054
+    },
+    "trim-pa": {
+      "plan": "e28d35dbc8468a428038294e936eb6c3",
+      "sha": "56788452756a3ed54252d49b5c64733e0f9c1b94d2be5cf327cf4a0361ca3cb0",
+      "check": {
+        "file": "pairs.mm",
+        "sha": "8b1e9bc8df512013c6415b1d6be9d096cc21b7ff20cd5f4edd394c7ba4e45289",
+        "proofs": 2944,
+        "axioms": 179,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "d457c2749e6be9d3b048ce3ede5edc4b9cfeafd59bb8df162e0e0d46f6e8da5d"
+      },
+      "stats": {
+        "use": {
+          "n": 2560,
+          "won": 1182,
+          "two_cited": 432,
+          "gained": 394,
+          "gained_citing_two": 250,
+          "selected": 128,
+          "searches": 1024,
+          "pair": 125,
+          "strong": 22,
+          "entry": 22,
+          "withdraw": 13,
+          "strict": 12
+        },
+        "evolve": {
+          "n": 2560,
+          "won": 970,
+          "two_cited": 41,
+          "gained": 149,
+          "gained_citing_two": 36,
+          "selected": 36,
+          "searches": 288,
+          "pair": 36,
+          "strong": 14,
+          "entry": 14,
+          "withdraw": 13,
+          "strict": 13
+        }
+      },
+      "seconds": 20.920038599986583
+    },
+    "trim-hol": {
+      "plan": "e28d35dbc8468a428038294e936eb6c3",
+      "sha": "8bf7515f0f8f8b0af6a8edd80a49c66b6c9d8552d5be83350713a01401b25a84",
+      "check": {
+        "file": "pairs.mm",
+        "sha": "2dc0901e730558aa88d50ce0331ee1376e168bc19c1c3556e433cb3638120af6",
+        "proofs": 2858,
+        "axioms": 43,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "02d1c8d13abf21b93a755c2af79af599463455c8578150fc21964628a0fa1ebd"
+      },
+      "stats": {
+        "use": {
+          "n": 2560,
+          "won": 1362,
+          "two_cited": 276,
+          "gained": 252,
+          "gained_citing_two": 124,
+          "selected": 99,
+          "searches": 792,
+          "pair": 99,
+          "strong": 27,
+          "entry": 27,
+          "withdraw": 16,
+          "strict": 16
+        },
+        "evolve": {
+          "n": 2560,
+          "won": 1349,
+          "two_cited": 147,
+          "gained": 211,
+          "gained_citing_two": 82,
+          "selected": 69,
+          "searches": 552,
+          "pair": 69,
+          "strong": 26,
+          "entry": 26,
+          "withdraw": 26,
+          "strict": 26
+        }
+      },
+      "seconds": 17.04410729999654
+    },
+    "nf": {
+      "plan": "e28d35dbc8468a428038294e936eb6c3",
+      "sha": "f597be17228172f72904c349b44c195e5d89652b4e54b403092de5e471e062cb",
+      "check": {
+        "file": "pairs.mm",
+        "sha": "5166e79c21c0f39ecf76d715942f8dca2a60f51309d1edb7456bf5716dffdaea",
+        "proofs": 2002,
+        "axioms": 363,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "978312f7c30dd59abc726ff4fc2ddb2d5bb366065ce71739ac89c17d7c7265ee"
+      },
+      "stats": {
+        "use": {
+          "n": 2558,
+          "won": 1319,
+          "two_cited": 433,
+          "gained": 189,
+          "gained_citing_two": 118,
+          "selected": 59,
+          "searches": 472,
+          "pair": 59,
+          "strong": 3,
+          "entry": 3,
+          "withdraw": 3,
+          "strict": 3
+        },
+        "evolve": {
+          "n": 2558,
+          "won": 1326,
+          "two_cited": 77,
+          "gained": 157,
+          "gained_citing_two": 29,
+          "selected": 28,
+          "searches": 224,
+          "pair": 28,
+          "strong": 8,
+          "entry": 8,
+          "withdraw": 3,
+          "strict": 3
+        }
+      },
+      "seconds": 11.972148300003028
+    },
+    "iset": {
+      "plan": "e28d35dbc8468a428038294e936eb6c3",
+      "sha": "c803ddc9e0dcc6b5915a4b39888b2a6c3d809e31bf310723461385aac029ab22",
+      "check": {
+        "file": "pairs.mm",
+        "sha": "917175695a67e2c50dc666ca6d24b0d059c64eb2e69464fccd95eb364d2f9ed4",
+        "proofs": 2031,
+        "axioms": 909,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "73551f66b3529e27636c986b8b9ffb500fcfd54be0de595621b1013abe246aa4"
+      },
+      "stats": {
+        "use": {
+          "n": 2560,
+          "won": 1809,
+          "two_cited": 293,
+          "gained": 171,
+          "gained_citing_two": 82,
+          "selected": 46,
+          "searches": 368,
+          "pair": 46,
+          "strong": 11,
+          "entry": 11,
+          "withdraw": 10,
+          "strict": 9
+        },
+        "evolve": {
+          "n": 2560,
+          "won": 1865,
+          "two_cited": 123,
+          "gained": 173,
+          "gained_citing_two": 53,
+          "selected": 45,
+          "searches": 360,
+          "pair": 45,
+          "strong": 7,
+          "entry": 7,
+          "withdraw": 7,
+          "strict": 7
+        }
+      },
+      "seconds": 7.414251200010767
+    }
+  },
+  "totals": {
+    "use": {
+      "n": 20478,
+      "won": 10541,
+      "two_cited": 2684,
+      "gained": 1716,
+      "gained_citing_two": 995,
+      "selected": 565,
+      "searches": 4520,
+      "pair": 557,
+      "strong": 117,
+      "entry": 117,
+      "withdraw": 100,
+      "strict": 86
+    },
+    "evolve": {
+      "n": 20478,
+      "won": 10429,
+      "two_cited": 1097,
+      "gained": 1252,
+      "gained_citing_two": 428,
+      "selected": 340,
+      "searches": 2720,
+      "pair": 340,
+      "strong": 88,
+      "entry": 88,
+      "withdraw": 75,
+      "strict": 74
+    }
+  },
+  "plan": {
+    "search": "bb47ed045aa75ee5573d3670c325e96cab03eca1da5997af925bb5fc871fc47d",
+    "panel": "4712090de803a36e2fdba096d55fa3078616a0796ae0f2da6f14a6294bb36563",
+    "library": "174760ab469b73e554f25494ec2a3f472abdf59ce5eae58e3d89c84b4fdc4938",
+    "arms": [
+      "use",
+      "evolve"
+    ]
+  }
+}

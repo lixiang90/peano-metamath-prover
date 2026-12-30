@@ -1,0 +1,31 @@
+{
+  "seed": 552000,
+  "walks": 3,
+  "attempts": 12,
+  "steps": 3,
+  "observe": [
+    1,
+    3
+  ],
+  "limit": {
+    "open": 4,
+    "actions": 22,
+    "scale": 118
+  },
+  "penalty": 96,
+  "capacity": 2,
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "primary": [
+    "score/short",
+    "score/random",
+    "score/long",
+    "score/prior",
+    "joint/score",
+    "score/empty",
+    "prior/short"
+  ]
+}

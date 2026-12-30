@@ -1,0 +1,410 @@
+{
+  "system": "pa",
+  "axioms": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+  "origin": {
+    "archive": "fairSearch",
+    "seed": 530006,
+    "item": 16,
+    "arm": "s_policy",
+    "settings": {
+      "engine": "stable",
+      "using": "large",
+      "guide": "fork",
+      "access": "smaller"
+    },
+    "mask": null,
+    "details": {
+      "direct": false,
+      "height": 5,
+      "mode": "splice",
+      "newshape": true,
+      "pattern": "6869f5d5bae078092fee9d7b5304fd53",
+      "premises": 2,
+      "shape": "2bea2a1de0424b26caaaad94920e5f75",
+      "steps": 7,
+      "tag": "961c09a0eb1b4ae8a326d95a6f4afd32"
+    },
+    "limits": {
+      "expansions": 9,
+      "tests": 176,
+      "width": 9,
+      "height": 20,
+      "max_pending": 12
+    },
+    "alternatives": {
+      "base": [
+        9,
+        32,
+        "limit"
+      ],
+      "cascade": [
+        9,
+        34,
+        "solved"
+      ],
+      "cascadewide": [
+        9,
+        34,
+        "solved"
+      ],
+      "frequency": [
+        9,
+        32,
+        "limit"
+      ],
+      "freqwide": [
+        18,
+        73,
+        "limit"
+      ],
+      "fresh": [
+        9,
+        39,
+        "solved"
+      ],
+      "historic": [
+        9,
+        39,
+        "solved"
+      ],
+      "matched": [
+        9,
+        39,
+        "solved"
+      ],
+      "policy": [
+        9,
+        34,
+        "solved"
+      ],
+      "policywide": [
+        9,
+        34,
+        "solved"
+      ],
+      "s_base": [
+        9,
+        34,
+        "limit"
+      ],
+      "s_cascade": [
+        9,
+        39,
+        "solved"
+      ],
+      "s_cascadewide": [
+        9,
+        39,
+        "solved"
+      ],
+      "s_frequency": [
+        9,
+        34,
+        "limit"
+      ],
+      "s_freqwide": [
+        18,
+        79,
+        "limit"
+      ],
+      "s_long": [
+        32,
+        139,
+        "limit"
+      ],
+      "s_policy": [
+        9,
+        39,
+        "solved"
+      ],
+      "s_policywide": [
+        9,
+        39,
+        "solved"
+      ],
+      "s_wide": [
+        18,
+        80,
+        "limit"
+      ],
+      "wide": [
+        18,
+        72,
+        "limit"
+      ]
+    },
+    "sha": "853266a747c79fe25c37818f3360a9c0583132a1f19d93b7c24568f368dd105d"
+  },
+  "kept": [],
+  "lemmas": [],
+  "target": {
+    "raw": [
+      [
+        [
+          14,
+          [
+            10
+          ],
+          0,
+          1
+        ],
+        [
+          [
+            16,
+            [
+              7
+            ],
+            [
+              14,
+              [
+                10
+              ],
+              [
+                4,
+                [
+                  2,
+                  2
+                ]
+              ],
+              3
+            ],
+            [
+              14,
+              [
+                10
+              ],
+              3,
+              [
+                4,
+                [
+                  2,
+                  4
+                ]
+              ]
+            ]
+          ],
+          [
+            16,
+            [
+              8
+            ],
+            [
+              14,
+              [
+                10
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              16,
+              [
+                7
+              ],
+              [
+                14,
+                [
+                  10
+                ],
+                0,
+                5
+              ],
+              [
+                14,
+                [
+                  10
+                ],
+                5,
+                1
+              ]
+            ]
+          ]
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        []
+      ],
+      [
+        3,
+        3,
+        3,
+        3,
+        -1,
+        11,
+        23,
+        -2,
+        11
+      ]
+    ],
+    "display": "and = S v2 v3 = v3 S v4, implies = v2 v4 and = v0 v5 = v5 v1 |- = v0 v1",
+    "steps": [
+      "ax-mp",
+      "ax-mp",
+      "ax-mp",
+      "ax-mp",
+      "hyp.0",
+      "eq-trans",
+      "pa_ax2",
+      "hyp.1",
+      "eq-trans"
+    ],
+    "types": [
+      "term",
+      "term",
+      "var",
+      "term",
+      "var",
+      "term"
+    ],
+    "dv": [],
+    "calls": 7
+  },
+  "expansion": {
+    "raw": [
+      [
+        [
+          14,
+          [
+            10
+          ],
+          0,
+          1
+        ],
+        [
+          [
+            16,
+            [
+              7
+            ],
+            [
+              14,
+              [
+                10
+              ],
+              [
+                4,
+                [
+                  2,
+                  2
+                ]
+              ],
+              3
+            ],
+            [
+              14,
+              [
+                10
+              ],
+              3,
+              [
+                4,
+                [
+                  2,
+                  4
+                ]
+              ]
+            ]
+          ],
+          [
+            16,
+            [
+              8
+            ],
+            [
+              14,
+              [
+                10
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                4
+              ]
+            ],
+            [
+              16,
+              [
+                7
+              ],
+              [
+                14,
+                [
+                  10
+                ],
+                0,
+                5
+              ],
+              [
+                14,
+                [
+                  10
+                ],
+                5,
+                1
+              ]
+            ]
+          ]
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        []
+      ],
+      [
+        3,
+        3,
+        3,
+        3,
+        -1,
+        11,
+        23,
+        -2,
+        11
+      ]
+    ],
+    "display": "and = S v2 v3 = v3 S v4, implies = v2 v4 and = v0 v5 = v5 v1 |- = v0 v1",
+    "steps": [
+      "ax-mp",
+      "ax-mp",
+      "ax-mp",
+      "ax-mp",
+      "hyp.0",
+      "eq-trans",
+      "pa_ax2",
+      "hyp.1",
+      "eq-trans"
+    ],
+    "types": [
+      "term",
+      "term",
+      "var",
+      "term",
+      "var",
+      "term"
+    ],
+    "dv": [],
+    "calls": 7
+  },
+  "primitive_depth": 5,
+  "certificate": "cc4ac99c4facff74394ddef55e3225c46703077362723a18e9eca4ba57e70a37"
+}

@@ -1,0 +1,32 @@
+{
+  "cohort": "warmGrowth",
+  "panel": "questions",
+  "search": "conjecture-search",
+  "quota_divisor": 4,
+  "solvers": [
+    "policy",
+    "base",
+    "frequency",
+    "history",
+    "freqwide",
+    "wide",
+    "policy_wide",
+    "mean"
+  ],
+  "primary": [
+    "policy_model/policy_short",
+    "policy_model/policy_scarce",
+    "policy_model/policy_uniform",
+    "policy_model/frequency_model",
+    "policy_model/base_model"
+  ],
+  "all_attempts": [
+    "policy/base",
+    "policy/frequency",
+    "policy/wide",
+    "history/policy",
+    "mean/short"
+  ],
+  "family": "Holm separately for quota and all_attempts",
+  "seed_cluster": true
+}

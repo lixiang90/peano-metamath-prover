@@ -1,0 +1,185 @@
+{
+  "systems": {
+    "pa": "83d98081799990a62c3a68391ab3ba0dda31dab2dc1dd035eed6bb6d9111d1c1",
+    "hol": "469488fc5800c3bb1622c839057ed330fa8654aeece29c9182a4651e25d13dc3",
+    "ql": "342ac37c2382ea75b9760c87c1493267d87a78e8bda092d26f12162fc092ada9",
+    "set": "3a5ef7c63ef0d108ca8ba980beaa86566c8a85a411fe0d135bc747923e2a0431",
+    "trim-pa": "b7abadf9b01992626232960972a59ede8fda0c4808a55fecd5608275842710cd",
+    "trim-hol": "6cdebb573fe0afe55ebec865c536897410f050fb89d64612f74b251f00455ae4",
+    "nf": "b3cc87d65b3c3d6b36f84daa272c392a8c93dba15d0c0305dd0db93ed3b75b81",
+    "iset": "f50454cdcecfd5feb9564e51c33613a26019c63e012f81c421cf342323b1c0e8"
+  },
+  "plan": "46f03ac2f97b8913b49d290098ea79ea5e2ae967a54f526375643173b822f6d9",
+  "totals": {
+    "freqwide": {
+      "won": 1357,
+      "unknown": 487,
+      "unknown_shape": 474,
+      "unmatched": 487,
+      "complete": 241,
+      "all_conditions": 228,
+      "conditional": 105,
+      "closed": 136
+    },
+    "history_wide": {
+      "won": 1290,
+      "unknown": 422,
+      "unknown_shape": 408,
+      "unmatched": 422,
+      "complete": 233,
+      "all_conditions": 219,
+      "conditional": 125,
+      "closed": 108
+    },
+    "policy_wide": {
+      "won": 1291,
+      "unknown": 412,
+      "unknown_shape": 399,
+      "unmatched": 412,
+      "complete": 227,
+      "all_conditions": 214,
+      "conditional": 117,
+      "closed": 110
+    },
+    "history": {
+      "won": 1025,
+      "unknown": 227,
+      "unknown_shape": 216,
+      "unmatched": 227,
+      "complete": 118,
+      "all_conditions": 107,
+      "conditional": 64,
+      "closed": 54
+    },
+    "joint": {
+      "won": 1039,
+      "unknown": 231,
+      "unknown_shape": 220,
+      "unmatched": 231,
+      "complete": 123,
+      "all_conditions": 112,
+      "conditional": 67,
+      "closed": 56
+    },
+    "mean": {
+      "won": 1034,
+      "unknown": 226,
+      "unknown_shape": 215,
+      "unmatched": 226,
+      "complete": 124,
+      "all_conditions": 113,
+      "conditional": 68,
+      "closed": 56
+    },
+    "mean_effect": {
+      "won": 1043,
+      "unknown": 229,
+      "unknown_shape": 218,
+      "unmatched": 229,
+      "complete": 123,
+      "all_conditions": 112,
+      "conditional": 67,
+      "closed": 56
+    },
+    "policy": {
+      "won": 1023,
+      "unknown": 222,
+      "unknown_shape": 212,
+      "unmatched": 222,
+      "complete": 116,
+      "all_conditions": 106,
+      "conditional": 64,
+      "closed": 52
+    },
+    "quota_scarce": {
+      "won": 291,
+      "unknown": 67,
+      "unknown_shape": 62,
+      "unmatched": 67,
+      "complete": 33,
+      "all_conditions": 28,
+      "conditional": 18,
+      "closed": 15
+    },
+    "short": {
+      "won": 1025,
+      "unknown": 221,
+      "unknown_shape": 214,
+      "unmatched": 221,
+      "complete": 118,
+      "all_conditions": 111,
+      "conditional": 69,
+      "closed": 49
+    },
+    "solo": {
+      "won": 1049,
+      "unknown": 235,
+      "unknown_shape": 224,
+      "unmatched": 235,
+      "complete": 124,
+      "all_conditions": 113,
+      "conditional": 70,
+      "closed": 54
+    },
+    "base": {
+      "won": 886,
+      "unknown": 218,
+      "unknown_shape": 208,
+      "unmatched": 218,
+      "complete": 116,
+      "all_conditions": 106,
+      "conditional": 38,
+      "closed": 78
+    },
+    "frequency": {
+      "won": 1095,
+      "unknown": 323,
+      "unknown_shape": 313,
+      "unmatched": 323,
+      "complete": 155,
+      "all_conditions": 145,
+      "conditional": 50,
+      "closed": 105
+    },
+    "quota_uniform": {
+      "won": 264,
+      "unknown": 53,
+      "unknown_shape": 52,
+      "unmatched": 53,
+      "complete": 29,
+      "all_conditions": 28,
+      "conditional": 16,
+      "closed": 13
+    },
+    "wide": {
+      "won": 1218,
+      "unknown": 384,
+      "unknown_shape": 372,
+      "unmatched": 384,
+      "complete": 193,
+      "all_conditions": 181,
+      "conditional": 71,
+      "closed": 122
+    },
+    "quota_model": {
+      "won": 404,
+      "unknown": 46,
+      "unknown_shape": 42,
+      "unmatched": 46,
+      "complete": 30,
+      "all_conditions": 26,
+      "conditional": 15,
+      "closed": 15
+    },
+    "quota_short": {
+      "won": 141,
+      "unknown": 28,
+      "unknown_shape": 25,
+      "unmatched": 28,
+      "complete": 20,
+      "all_conditions": 17,
+      "conditional": 9,
+      "closed": 11
+    }
+  }
+}

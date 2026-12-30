@@ -1,0 +1,665 @@
+{
+  "system": "pa",
+  "axioms": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+  "origin": {
+    "archive": "shelfSearch",
+    "seed": 480063,
+    "item": 29,
+    "arm": "use",
+    "settings": {
+      "engine": "stable",
+      "using": "use",
+      "guide": "fork",
+      "access": "smaller"
+    },
+    "mask": null,
+    "details": {
+      "direct": false,
+      "height": 8,
+      "mode": "closed",
+      "newshape": true,
+      "pattern": "e328a335371017940437b4e164211deb",
+      "premises": 0,
+      "shape": "ad7caf0339449ae5727fe76b0475135d",
+      "steps": 13,
+      "tag": "c381eefe2abb3f0396cd95694f57d23b"
+    },
+    "limits": {
+      "expansions": 9,
+      "tests": 176,
+      "width": 9,
+      "height": 20,
+      "max_pending": 12
+    },
+    "alternatives": {
+      "base": [
+        9,
+        28,
+        "limit"
+      ],
+      "cascade": [
+        9,
+        28,
+        "limit"
+      ],
+      "cascadewide": [
+        13,
+        40,
+        "solved"
+      ],
+      "coverage": [
+        9,
+        94,
+        "solved"
+      ],
+      "evolve": [
+        8,
+        56,
+        "solved"
+      ],
+      "evolve_cascade": [
+        8,
+        56,
+        "solved"
+      ],
+      "evolve_fast": [
+        8,
+        56,
+        "solved"
+      ],
+      "evolve_g2": [
+        9,
+        73,
+        "limit"
+      ],
+      "evolve_g4": [
+        9,
+        70,
+        "limit"
+      ],
+      "evolve_wide": [
+        8,
+        56,
+        "solved"
+      ],
+      "fast": [
+        9,
+        28,
+        "limit"
+      ],
+      "fastwide": [
+        13,
+        40,
+        "solved"
+      ],
+      "frequency": [
+        9,
+        28,
+        "limit"
+      ],
+      "freqwide": [
+        13,
+        40,
+        "solved"
+      ],
+      "history": [
+        9,
+        56,
+        "limit"
+      ],
+      "mean": [
+        9,
+        33,
+        "limit"
+      ],
+      "mean_open": [
+        9,
+        43,
+        "limit"
+      ],
+      "policy": [
+        9,
+        28,
+        "limit"
+      ],
+      "policywide": [
+        13,
+        40,
+        "solved"
+      ],
+      "resample": [
+        9,
+        71,
+        "limit"
+      ],
+      "short": [
+        9,
+        90,
+        "limit"
+      ],
+      "uniform": [
+        9,
+        85,
+        "limit"
+      ],
+      "unseen": [
+        9,
+        88,
+        "limit"
+      ],
+      "use": [
+        9,
+        103,
+        "solved"
+      ],
+      "use_cascade": [
+        9,
+        103,
+        "solved"
+      ],
+      "use_fast": [
+        9,
+        103,
+        "solved"
+      ],
+      "use_open": [
+        8,
+        116,
+        "solved"
+      ],
+      "use_wide": [
+        9,
+        103,
+        "solved"
+      ],
+      "wide": [
+        15,
+        42,
+        "solved"
+      ]
+    },
+    "sha": "7f74874b2630bcb69e7e5c8e1763e70ace7aef34850c06eae18347e6e6dc7a1b"
+  },
+  "kept": [
+    0,
+    15
+  ],
+  "lemmas": [
+    {
+      "raw": [
+        [
+          [
+            16,
+            [
+              8
+            ],
+            0,
+            1
+          ],
+          [
+            1
+          ],
+          [
+            4,
+            4
+          ],
+          []
+        ],
+        [
+          3,
+          -1,
+          0
+        ]
+      ],
+      "display": "v1 |- implies v0 v1",
+      "steps": [
+        "ax-mp",
+        "hyp.0",
+        "ax-1"
+      ],
+      "types": [
+        "wff",
+        "wff"
+      ],
+      "dv": [],
+      "calls": 2
+    },
+    {
+      "raw": [
+        [
+          [
+            17,
+            [
+              12
+            ],
+            0,
+            [
+              16,
+              [
+                8
+              ],
+              [
+                14,
+                [
+                  10
+                ],
+                [
+                  2,
+                  0
+                ],
+                1
+              ],
+              2
+            ]
+          ],
+          [
+            [
+              17,
+              [
+                12
+              ],
+              0,
+              2
+            ]
+          ],
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        [
+          3,
+          -1,
+          18
+        ]
+      ],
+      "display": "forall v0 v2 |- forall v0 implies = v0 v1 v2",
+      "steps": [
+        "ax-mp",
+        "hyp.0",
+        "all_elim"
+      ],
+      "types": [
+        "var",
+        "term",
+        "wff"
+      ],
+      "dv": [
+        [
+          0,
+          1
+        ]
+      ],
+      "calls": 2
+    }
+  ],
+  "target": {
+    "raw": [
+      [
+        [
+          16,
+          [
+            8
+          ],
+          0,
+          [
+            16,
+            [
+              8
+            ],
+            1,
+            [
+              17,
+              [
+                12
+              ],
+              2,
+              [
+                17,
+                [
+                  12
+                ],
+                3,
+                [
+                  16,
+                  [
+                    8
+                  ],
+                  [
+                    14,
+                    [
+                      10
+                    ],
+                    [
+                      2,
+                      3
+                    ],
+                    4
+                  ],
+                  [
+                    16,
+                    [
+                      8
+                    ],
+                    [
+                      14,
+                      [
+                        10
+                      ],
+                      [
+                        2,
+                        3
+                      ],
+                      5
+                    ],
+                    [
+                      14,
+                      [
+                        10
+                      ],
+                      [
+                        4,
+                        [
+                          2,
+                          6
+                        ]
+                      ],
+                      [
+                        4,
+                        [
+                          5,
+                          [
+                            0
+                          ],
+                          [
+                            2,
+                            6
+                          ],
+                          [
+                            3
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [],
+        [
+          4,
+          4,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ]
+        ]
+      ],
+      [
+        127,
+        16,
+        127,
+        128,
+        128,
+        3,
+        24,
+        16,
+        13
+      ]
+    ],
+    "display": " |- implies v0 implies v1 forall v2 forall v3 implies = v3 v4 implies = v3 v5 = S v6 S + v6 0",
+    "steps": [
+      "record.0",
+      "alpha_2",
+      "record.0",
+      "record.1",
+      "record.1",
+      "ax-mp",
+      "pa_ax3",
+      "alpha_2",
+      "eq-suc"
+    ],
+    "types": [
+      "wff",
+      "wff",
+      "var",
+      "var",
+      "term",
+      "term",
+      "var"
+    ],
+    "dv": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "calls": 9
+  },
+  "expansion": {
+    "raw": [
+      [
+        [
+          16,
+          [
+            8
+          ],
+          0,
+          [
+            16,
+            [
+              8
+            ],
+            1,
+            [
+              17,
+              [
+                12
+              ],
+              2,
+              [
+                17,
+                [
+                  12
+                ],
+                3,
+                [
+                  16,
+                  [
+                    8
+                  ],
+                  [
+                    14,
+                    [
+                      10
+                    ],
+                    [
+                      2,
+                      3
+                    ],
+                    4
+                  ],
+                  [
+                    16,
+                    [
+                      8
+                    ],
+                    [
+                      14,
+                      [
+                        10
+                      ],
+                      [
+                        2,
+                        3
+                      ],
+                      5
+                    ],
+                    [
+                      14,
+                      [
+                        10
+                      ],
+                      [
+                        4,
+                        [
+                          2,
+                          6
+                        ]
+                      ],
+                      [
+                        4,
+                        [
+                          5,
+                          [
+                            0
+                          ],
+                          [
+                            2,
+                            6
+                          ],
+                          [
+                            3
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [],
+        [
+          4,
+          4,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ]
+        ]
+      ],
+      [
+        3,
+        16,
+        3,
+        3,
+        3,
+        3,
+        24,
+        16,
+        13,
+        18,
+        18,
+        0,
+        0
+      ]
+    ],
+    "display": " |- implies v0 implies v1 forall v2 forall v3 implies = v3 v4 implies = v3 v5 = S v6 S + v6 0",
+    "steps": [
+      "ax-mp",
+      "alpha_2",
+      "ax-mp",
+      "ax-mp",
+      "ax-mp",
+      "ax-mp",
+      "pa_ax3",
+      "alpha_2",
+      "eq-suc",
+      "all_elim",
+      "all_elim",
+      "ax-1",
+      "ax-1"
+    ],
+    "types": [
+      "wff",
+      "wff",
+      "var",
+      "var",
+      "term",
+      "term",
+      "var"
+    ],
+    "dv": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ]
+    ],
+    "calls": 13
+  },
+  "primitive_depth": 8,
+  "certificate": "d9e307105f5098e9b60a568ffe9299726c020a35e470329e893262663afa3a1f"
+}

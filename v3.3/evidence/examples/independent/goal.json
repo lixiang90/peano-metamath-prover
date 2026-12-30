@@ -1,0 +1,31 @@
+{
+  "variables": {
+    "v0": "wff",
+    "v1": "wff",
+    "v2": "var",
+    "v3": "var",
+    "v4": "term",
+    "v5": "term",
+    "v6": "var"
+  },
+  "goal": "implies v0 implies v1 forall v2 forall v3 implies = v3 v4 implies = v3 v5 = S v6 S + v6 0",
+  "premises": [],
+  "distinct": [
+    [
+      "v1",
+      "v2"
+    ],
+    [
+      "v3",
+      "v4"
+    ],
+    [
+      "v3",
+      "v5"
+    ],
+    [
+      "v3",
+      "v6"
+    ]
+  ]
+}

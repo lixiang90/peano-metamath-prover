@@ -1,0 +1,375 @@
+{
+  "system": "pa",
+  "axioms": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+  "origin": {
+    "archive": "coldSearch",
+    "seed": 460038,
+    "item": 25,
+    "arm": "policy",
+    "settings": {
+      "using": "base",
+      "guide": "fork",
+      "engine": "stable"
+    },
+    "mask": null,
+    "details": {
+      "direct": false,
+      "height": 5,
+      "mode": "closed",
+      "newshape": true,
+      "pattern": "4aa6eee29b3302759c2d8e20515b611b",
+      "premises": 0,
+      "shape": "665597971adf09bc3f5e83604c1c1b3d",
+      "steps": 9,
+      "tag": "46158d8f7460686e29c6097980dfc5b4"
+    },
+    "limits": {
+      "expansions": 9,
+      "tests": 176,
+      "width": 9,
+      "height": 20,
+      "max_pending": 12
+    },
+    "alternatives": {
+      "base": [
+        9,
+        15,
+        "limit"
+      ],
+      "frequency": [
+        9,
+        18,
+        "limit"
+      ],
+      "freqwide": [
+        18,
+        39,
+        "limit"
+      ],
+      "joint": [
+        9,
+        40,
+        "solved"
+      ],
+      "joint_plain": [
+        9,
+        26,
+        "limit"
+      ],
+      "mean": [
+        9,
+        48,
+        "solved"
+      ],
+      "mean_effect": [
+        9,
+        32,
+        "solved"
+      ],
+      "mean_g2": [
+        9,
+        48,
+        "solved"
+      ],
+      "mean_g4": [
+        9,
+        48,
+        "solved"
+      ],
+      "mean_overlap": [
+        9,
+        32,
+        "solved"
+      ],
+      "mean_plain": [
+        9,
+        33,
+        "limit"
+      ],
+      "mean_short": [
+        9,
+        32,
+        "solved"
+      ],
+      "policy": [
+        9,
+        32,
+        "solved"
+      ],
+      "short": [
+        9,
+        48,
+        "solved"
+      ],
+      "short_g2": [
+        9,
+        32,
+        "solved"
+      ],
+      "short_g4": [
+        9,
+        48,
+        "solved"
+      ],
+      "short_plain": [
+        9,
+        35,
+        "limit"
+      ],
+      "solo": [
+        9,
+        48,
+        "solved"
+      ],
+      "solo_plain": [
+        9,
+        33,
+        "limit"
+      ],
+      "uniform": [
+        9,
+        71,
+        "limit"
+      ],
+      "weak": [
+        9,
+        21,
+        "limit"
+      ],
+      "wide": [
+        18,
+        38,
+        "limit"
+      ]
+    },
+    "sha": "85937355350825e86c6294214a4c6998ebc135f2e99ac68845587ecb3b71db41"
+  },
+  "kept": [],
+  "lemmas": [],
+  "target": {
+    "raw": [
+      [
+        [
+          16,
+          [
+            8
+          ],
+          0,
+          [
+            16,
+            [
+              9
+            ],
+            [
+              16,
+              [
+                8
+              ],
+              [
+                14,
+                [
+                  10
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  4,
+                  2
+                ]
+              ],
+              [
+                14,
+                [
+                  10
+                ],
+                1,
+                2
+              ]
+            ],
+            [
+              16,
+              [
+                9
+              ],
+              [
+                14,
+                [
+                  10
+                ],
+                1,
+                2
+              ],
+              [
+                14,
+                [
+                  10
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  4,
+                  2
+                ]
+              ]
+            ]
+          ]
+        ],
+        [],
+        [
+          4,
+          1,
+          1
+        ],
+        []
+      ],
+      [
+        3,
+        3,
+        5,
+        3,
+        3,
+        13,
+        6,
+        6,
+        0
+      ]
+    ],
+    "display": " |- implies v0 iff implies = S v1 S v2 = v1 v2 iff = v1 v2 = S v1 S v2",
+    "steps": [
+      "ax-mp",
+      "ax-mp",
+      "bi2",
+      "ax-mp",
+      "ax-mp",
+      "eq-suc",
+      "bi3",
+      "bi3",
+      "ax-1"
+    ],
+    "types": [
+      "wff",
+      "term",
+      "term"
+    ],
+    "dv": [],
+    "calls": 9
+  },
+  "expansion": {
+    "raw": [
+      [
+        [
+          16,
+          [
+            8
+          ],
+          0,
+          [
+            16,
+            [
+              9
+            ],
+            [
+              16,
+              [
+                8
+              ],
+              [
+                14,
+                [
+                  10
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  4,
+                  2
+                ]
+              ],
+              [
+                14,
+                [
+                  10
+                ],
+                1,
+                2
+              ]
+            ],
+            [
+              16,
+              [
+                9
+              ],
+              [
+                14,
+                [
+                  10
+                ],
+                1,
+                2
+              ],
+              [
+                14,
+                [
+                  10
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  4,
+                  2
+                ]
+              ]
+            ]
+          ]
+        ],
+        [],
+        [
+          4,
+          1,
+          1
+        ],
+        []
+      ],
+      [
+        3,
+        3,
+        5,
+        3,
+        3,
+        13,
+        6,
+        6,
+        0
+      ]
+    ],
+    "display": " |- implies v0 iff implies = S v1 S v2 = v1 v2 iff = v1 v2 = S v1 S v2",
+    "steps": [
+      "ax-mp",
+      "ax-mp",
+      "bi2",
+      "ax-mp",
+      "ax-mp",
+      "eq-suc",
+      "bi3",
+      "bi3",
+      "ax-1"
+    ],
+    "types": [
+      "wff",
+      "term",
+      "term"
+    ],
+    "dv": [],
+    "calls": 9
+  },
+  "primitive_depth": 5,
+  "certificate": "512c5d1daee5fe24b044c75f7e45437a74b2a8fc619992c202b9bba9a948fd9c"
+}

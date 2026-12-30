@@ -1,0 +1,131 @@
+{
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "decisions": {
+    "extension": 0.5,
+    "synergy": 1,
+    "agenda": 0.55,
+    "retrieve": 3,
+    "rank_cap": 80
+  },
+  "arms": {
+    "base": {
+      "using": "base"
+    },
+    "short": {
+      "using": "short"
+    },
+    "history": {
+      "using": "history"
+    },
+    "solo": {
+      "using": "solo"
+    },
+    "joint": {
+      "using": "joint"
+    },
+    "mean": {
+      "using": "mean"
+    },
+    "solo0": {
+      "using": "solo0"
+    },
+    "joint0": {
+      "using": "joint0"
+    },
+    "joint1": {
+      "using": "joint1"
+    },
+    "base_root": {
+      "using": "base",
+      "guide": "root"
+    },
+    "base_dynamic": {
+      "using": "base",
+      "guide": "dynamic"
+    },
+    "joint_root": {
+      "using": "joint",
+      "guide": "root"
+    },
+    "joint_dynamic": {
+      "using": "joint",
+      "guide": "dynamic"
+    },
+    "short_root": {
+      "using": "short",
+      "guide": "root"
+    },
+    "short_dynamic": {
+      "using": "short",
+      "guide": "dynamic"
+    },
+    "joint_effect": {
+      "using": "joint",
+      "retrieve": "effect"
+    },
+    "joint_overlap": {
+      "using": "joint",
+      "retrieve": "overlap"
+    },
+    "joint_short": {
+      "using": "joint",
+      "retrieve": "short"
+    },
+    "joint_gain": {
+      "using": "joint",
+      "retrieve": "gain"
+    },
+    "joint_safe": {
+      "using": "joint",
+      "retrieve": "safe"
+    },
+    "joint_cited": {
+      "using": "joint",
+      "retrieve": "cited"
+    },
+    "joint_weak": {
+      "using": "joint",
+      "guide": "dynamic",
+      "settings": {
+        "agenda": 0.2
+      }
+    },
+    "joint_strong": {
+      "using": "joint",
+      "guide": "dynamic",
+      "settings": {
+        "agenda": 1.5
+      }
+    },
+    "base_weak": {
+      "using": "base",
+      "guide": "dynamic",
+      "settings": {
+        "agenda": 0.2
+      }
+    },
+    "base_strong": {
+      "using": "base",
+      "guide": "dynamic",
+      "settings": {
+        "agenda": 1.5
+      }
+    },
+    "joint_effect_dynamic": {
+      "using": "joint",
+      "retrieve": "effect",
+      "guide": "dynamic"
+    },
+    "base_wide": {
+      "using": "base",
+      "budget": {
+        "expansions": 18,
+        "tests": 352
+      }
+    }
+  }
+}

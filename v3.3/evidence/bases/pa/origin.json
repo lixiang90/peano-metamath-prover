@@ -1,0 +1,28 @@
+{
+  "inputs": {
+    "peano-pa-plus.mm": "d3dcb055b8716c735c3583f60a5dc31eebdb3653a65e73ef5c09f692f7ef5845",
+    "peano-number-theory.mm": "66b7f6643ea7f1827c353242f3e0e9a41a6c9a2e8716be80224fcb8b355a1a07",
+    "peano.mm": "c3a29ffe37fcf1c8eb795dbde15036d8adaffd5127291eb78b4c5d0e4dbe24cc"
+  },
+  "removed_proofs": 0,
+  "removed_metadata": 40,
+  "excluded": [],
+  "omitted": 0,
+  "axioms": 242,
+  "logic": 127,
+  "premises": {
+    "0": 122,
+    "2": 1,
+    "1": 4
+  },
+  "judgment": "|-",
+  "sha": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+  "check": {
+    "file": "axioms.mm",
+    "sha": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+    "proofs": 0,
+    "axioms": 242,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "5d92df578c726360da5e8646fd8585a8a09cd4079235f933bbaa21e34863ea50"
+  }
+}

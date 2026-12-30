@@ -1,0 +1,16 @@
+{
+  "variables": {
+    "v0": "term",
+    "v1": "term",
+    "v2": "var",
+    "v3": "term",
+    "v4": "var",
+    "v5": "term"
+  },
+  "goal": "= v0 v1",
+  "premises": [
+    "and = S v2 v3 = v3 S v4",
+    "implies = v2 v4 and = v0 v5 = v5 v1"
+  ],
+  "distinct": []
+}

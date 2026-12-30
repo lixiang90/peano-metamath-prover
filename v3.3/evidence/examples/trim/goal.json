@@ -1,0 +1,12 @@
+{
+  "variables": {
+    "v0": "var",
+    "v1": "type",
+    "v2": "var",
+    "v3": "type",
+    "v4": "var"
+  },
+  "goal": "( [ [ [ T. v0 : ( bool -> ( bool -> v1 ) ) T. ] v2 : ( v1 -> ( bool -> v3 ) ) T. ] v4 : ( v3 -> ( bool -> bool ) ) T. ] , T. ) |= ( [ [ [ T. v0 : ( bool -> ( bool -> v1 ) ) T. ] v2 : ( v1 -> ( bool -> v3 ) ) T. ] v4 : ( v3 -> ( bool -> bool ) ) T. ] , T. )",
+  "premises": [],
+  "distinct": []
+}

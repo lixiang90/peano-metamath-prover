@@ -1,0 +1,227 @@
+{
+  "checked": {
+    "pa": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "eb0ac421fa37fa9b137fd43884435ccc52e0cca0a5a9dac09691cb5513096e21",
+        "proofs": 1080,
+        "axioms": 242,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "94da25b130ee0247c572c4be511e1822ad69c331fb7e194895f3bf96f0ace185"
+      },
+      "counts": {
+        "s_frequency": {
+          "n": 2048,
+          "solved": 409,
+          "expanded": 17045,
+          "tested": 99179
+        },
+        "s_policy": {
+          "n": 2048,
+          "solved": 812,
+          "expanded": 16054,
+          "tested": 100120
+        }
+      },
+      "digest": "9d2166e2e15446af4376a5a8d2921748a13e3f2e759fcde5a342434bcaefacbc",
+      "public": "877f10a15b11c633cc0f803492066b9ab7987ee3328bd63e1436518d93bbb4f3"
+    },
+    "hol": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "738a44d2055b83de543487be52e1015cdb40ecd5551d5c608577f30089ab5c9a",
+        "proofs": 778,
+        "axioms": 71,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "32210d0ab036e1858fbcf3cc3600eb27fc3ddd7d857146ce3e60b9e8069a2f3b"
+      },
+      "counts": {
+        "s_frequency": {
+          "n": 2048,
+          "solved": 489,
+          "expanded": 16474,
+          "tested": 153928
+        },
+        "s_policy": {
+          "n": 2048,
+          "solved": 492,
+          "expanded": 16330,
+          "tested": 157959
+        }
+      },
+      "digest": "12245e77690e1a5355dd44f3c55f72d67d5c12ae54a54618728da6cab0f4891d",
+      "public": "53c3f1490c868aee1044ab768e1e4b36138e59158e98e82bf082ca7925763201"
+    },
+    "ql": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "577da398be8ea82f317b1b63f65914c9c0e2ab03aae33a8fd79fb5c26dfafd5f",
+        "proofs": 1043,
+        "axioms": 77,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "4f500cc1c7565cf7d0820f545743c65d5e2c816a8f0dc062114db6b3f4aaa1f3"
+      },
+      "counts": {
+        "s_frequency": {
+          "n": 2048,
+          "solved": 448,
+          "expanded": 16543,
+          "tested": 162285
+        },
+        "s_policy": {
+          "n": 2048,
+          "solved": 667,
+          "expanded": 15936,
+          "tested": 165514
+        }
+      },
+      "digest": "c85c00f18855dc13b2c36781eb4a21cac0aafa10e6c06d2729ac26ba0ddba309",
+      "public": "f12811e70e4d0b17c47f0383fe0b6ec9387cc9af5423ca5544de4edfa4db7319"
+    },
+    "set": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "e123a6b03acf43755bcf70d4459eb3d841c8380d1eb7e6dab2d714fcc3452774",
+        "proofs": 1627,
+        "axioms": 3062,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "1fea8caa27b245ac75bf87713017a3ee009748f2128694810ddc5974a87c2121"
+      },
+      "counts": {
+        "s_frequency": {
+          "n": 2048,
+          "solved": 379,
+          "expanded": 17037,
+          "tested": 120278
+        },
+        "s_policy": {
+          "n": 2048,
+          "solved": 1261,
+          "expanded": 13514,
+          "tested": 100625
+        }
+      },
+      "digest": "34fe15aa086509f207a58e49e86e7d35c068460489ae6007e856b54ad4beee36",
+      "public": "abb2101ebbe734ac8531859d526c01d87ccc2b1cd6545cd6f53f49c4308cbb95"
+    },
+    "trim-pa": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "6db96d1248332a1d35c2962709dd90e00255512f38ebd887f0d5d8cd5200387d",
+        "proofs": 903,
+        "axioms": 179,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "364ee9e0fa59c7769840dd3b3fa5d0e1a4949dda52d6ead1299b2fe65f1ede1a"
+      },
+      "counts": {
+        "s_frequency": {
+          "n": 2048,
+          "solved": 368,
+          "expanded": 17422,
+          "tested": 89880
+        },
+        "s_policy": {
+          "n": 2048,
+          "solved": 703,
+          "expanded": 16460,
+          "tested": 86855
+        }
+      },
+      "digest": "945cb57904e630211abb4c695a22804b9f134db72e43f9733145da4e20f92e44",
+      "public": "09f3c4a23e8d8d38916203114978e3790a4517afa1d2f99b5efd429847327c79"
+    },
+    "trim-hol": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "c076716b56a3d172bf3e791b5db22aee36de84cc985fa2f260d01c65b1afe936",
+        "proofs": 1317,
+        "axioms": 43,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "fb437119ad79831c37ae321c55344351c3537c386a169e520dd0a09f65d6463a"
+      },
+      "counts": {
+        "s_frequency": {
+          "n": 2048,
+          "solved": 722,
+          "expanded": 15252,
+          "tested": 109277
+        },
+        "s_policy": {
+          "n": 2048,
+          "solved": 967,
+          "expanded": 14569,
+          "tested": 103976
+        }
+      },
+      "digest": "07aeaffe1a87b0306e54545ab41d565bcecf26a93bf830d514a95f65f9bd2b48",
+      "public": "e40fb0101e8e7bee5f71bed261c78083cede28a4bd0b4e38cb61e89d10660573"
+    },
+    "nf": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "6d85f8bbac4a0b59c2dc01e05888e51ee8bba2156908432579bdc8fb8b9ecbd6",
+        "proofs": 1221,
+        "axioms": 363,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "67a934041300a8bc9128d57ff2fbe5b6a2ce8ca6b6d45a982fffc1ea95237169"
+      },
+      "counts": {
+        "s_frequency": {
+          "n": 2048,
+          "solved": 811,
+          "expanded": 13640,
+          "tested": 102981
+        },
+        "s_policy": {
+          "n": 2048,
+          "solved": 971,
+          "expanded": 13060,
+          "tested": 106746
+        }
+      },
+      "digest": "e80a59e314c49aaa335b12473e0e157a2de95ddde093a4c80761f2391fb838c5",
+      "public": "7eb6ad8405252392efe28aa0218fa07d41767ee056a67a978e6b4a80a545348d"
+    },
+    "iset": {
+      "check": {
+        "file": "answers.mm",
+        "sha": "531e4486a82ef2449014ff6cf5642cbb5184992a6191b3f5e01459344fe00fd8",
+        "proofs": 2047,
+        "axioms": 909,
+        "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "log": "3c25ae3f9f50f2cdcfd89cbae4d20fe2a8ccaecec9d9b7f5583427cc2f4c4d97"
+      },
+      "counts": {
+        "s_frequency": {
+          "n": 2048,
+          "solved": 1129,
+          "expanded": 14901,
+          "tested": 51425
+        },
+        "s_policy": {
+          "n": 2048,
+          "solved": 1438,
+          "expanded": 13831,
+          "tested": 49043
+        }
+      },
+      "digest": "d8db863b383bd24d32ab8d18959276482ad2c1305bdcdc4e1e728a50f99d1ab0",
+      "public": "44cbf952ddb354b6576cfec3205d062cc437334bb9de6f09236516dc51a21778"
+    }
+  },
+  "totals": {
+    "s_frequency": {
+      "n": 16384,
+      "solved": 4755,
+      "expanded": 128314,
+      "tested": 889233
+    },
+    "s_policy": {
+      "n": 16384,
+      "solved": 7311,
+      "expanded": 119754,
+      "tested": 870838
+    }
+  },
+  "panel": "fair"
+}

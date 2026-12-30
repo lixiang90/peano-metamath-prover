@@ -1,0 +1,29 @@
+{
+  "solvers": [
+    "base",
+    "frequency",
+    "policy",
+    "policywide",
+    "freqwide",
+    "use",
+    "use_wide"
+  ],
+  "primary": [
+    "policy_model/policy_uniform",
+    "policy_model/policy_short",
+    "policy_model/policy_scarce"
+  ],
+  "all_attempts": [
+    "policy/frequency",
+    "policy/base",
+    "use/policy",
+    "use_wide/policywide"
+  ],
+  "generation": [
+    "common/erase",
+    "common/abstract"
+  ],
+  "main": "Each result must use all public premises after proof expansion",
+  "method": "policywide",
+  "seed_clusters": true
+}
