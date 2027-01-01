@@ -1,0 +1,392 @@
+{
+  "studies": {
+    "6": 303,
+    "7": 78,
+    "8": 131,
+    "9": 1,
+    "10": 128,
+    "11": 108
+  },
+  "systems": {
+    "pa": {
+      "conditional": 34,
+      "independent": 42,
+      "multi": 28,
+      "recovered": 41,
+      "small": 35,
+      "spare": 3,
+      "unconditional": 0
+    },
+    "trim-pa": {
+      "conditional": 27,
+      "independent": 52,
+      "multi": 20,
+      "recovered": 44,
+      "small": 33,
+      "spare": 3,
+      "unconditional": 0
+    },
+    "hol": {
+      "conditional": 51,
+      "independent": 70,
+      "multi": 40,
+      "recovered": 61,
+      "small": 44,
+      "spare": 2,
+      "unconditional": 0
+    },
+    "trim-hol": {
+      "conditional": 100,
+      "independent": 120,
+      "multi": 61,
+      "recovered": 118,
+      "small": 96,
+      "spare": 10,
+      "unconditional": 0
+    },
+    "ql": {
+      "conditional": 62,
+      "independent": 118,
+      "multi": 41,
+      "recovered": 107,
+      "small": 66,
+      "spare": 1,
+      "unconditional": 0
+    },
+    "nf": {
+      "conditional": 30,
+      "independent": 34,
+      "multi": 13,
+      "recovered": 18,
+      "small": 11,
+      "spare": 1,
+      "unconditional": 0
+    },
+    "set": {
+      "conditional": 26,
+      "independent": 32,
+      "multi": 13,
+      "recovered": 24,
+      "small": 18,
+      "spare": 1,
+      "unconditional": 0
+    },
+    "iset": {
+      "conditional": 21,
+      "independent": 31,
+      "multi": 12,
+      "recovered": 31,
+      "small": 27,
+      "spare": 1,
+      "unconditional": 0
+    }
+  },
+  "total": {
+    "conditional": 351,
+    "independent": 499,
+    "multi": 228,
+    "recovered": 444,
+    "small": 330,
+    "spare": 22
+  },
+  "joint": {
+    "alternative": 3,
+    "alternative_unrecovered": 1,
+    "archive": 36,
+    "archive_cross": 16,
+    "archive_cross_unrecovered": 1,
+    "archive_unrecovered": 7,
+    "branch": 5,
+    "branch_unrecovered": 1,
+    "detour": 9,
+    "detour_cross": 4,
+    "detour_cross_unrecovered": 1,
+    "detour_unrecovered": 4,
+    "essential": 16,
+    "essential_cross": 6,
+    "essential_cross_unrecovered": 1,
+    "essential_unrecovered": 4,
+    "hard": 37,
+    "hard_cross": 17,
+    "hard_cross_unrecovered": 1,
+    "hard_unrecovered": 7,
+    "host": 1,
+    "incumbent": 16,
+    "incumbent_cross": 6,
+    "incumbent_cross_unrecovered": 1,
+    "incumbent_unrecovered": 4,
+    "independent": 499,
+    "inherited": 16,
+    "inherited_cross": 6,
+    "inherited_cross_unrecovered": 1,
+    "inherited_unrecovered": 4,
+    "original": 370,
+    "original_cross": 202,
+    "original_cross_unrecovered": 19,
+    "original_unrecovered": 38,
+    "parents": 36,
+    "parents_cross": 27,
+    "parents_cross_unrecovered": 8,
+    "parents_unrecovered": 12
+  },
+  "entries": {
+    "alternative": [
+      "ql/children/1376",
+      "ql/children/1664",
+      "ql/children/2767"
+    ],
+    "alternative_unrecovered": [
+      "ql/children/1664"
+    ],
+    "archive_cross": [
+      "hol/future/1246",
+      "nf/future/7981",
+      "pa/future/2281",
+      "pa/future/5426",
+      "pa/future/6944",
+      "ql/children/1376",
+      "ql/children/1664",
+      "ql/children/2767",
+      "ql/future/2328",
+      "ql/future/2368",
+      "ql/future/274",
+      "ql/future/2867",
+      "ql/future/6164",
+      "ql/future/959",
+      "set/future/5246",
+      "set/future/7344"
+    ],
+    "archive_cross_unrecovered": [
+      "ql/children/1664"
+    ],
+    "archive_unrecovered": [
+      "nf/future/6017",
+      "ql/children/1664",
+      "set/future/2022",
+      "set/future/3902",
+      "set/future/4346",
+      "set/future/600",
+      "trim-pa/future/2742"
+    ],
+    "branch": [
+      "ql/children/1376",
+      "ql/children/1664",
+      "ql/children/2767",
+      "set/future/5246",
+      "set/future/7344"
+    ],
+    "branch_unrecovered": [
+      "ql/children/1664"
+    ],
+    "detour": [
+      "iset/future/6493",
+      "iset/future/6528",
+      "nf/future/6017",
+      "ql/children/1376",
+      "ql/children/1664",
+      "ql/children/2767",
+      "ql/future/959",
+      "set/future/3902",
+      "trim-pa/future/2742"
+    ],
+    "detour_cross": [
+      "ql/children/1376",
+      "ql/children/1664",
+      "ql/children/2767",
+      "ql/future/959"
+    ],
+    "detour_cross_unrecovered": [
+      "ql/children/1664"
+    ],
+    "detour_unrecovered": [
+      "nf/future/6017",
+      "ql/children/1664",
+      "set/future/3902",
+      "trim-pa/future/2742"
+    ],
+    "essential": [
+      "iset/future/6493",
+      "iset/future/6528",
+      "nf/future/6017",
+      "pa/future/2985",
+      "pa/future/6944",
+      "ql/children/1376",
+      "ql/children/1664",
+      "ql/children/2767",
+      "ql/future/3092",
+      "ql/future/90",
+      "ql/future/959",
+      "set/future/3902",
+      "set/future/5246",
+      "set/future/725",
+      "set/future/7344",
+      "trim-pa/future/2742"
+    ],
+    "essential_cross": [
+      "ql/children/1376",
+      "ql/children/1664",
+      "ql/children/2767",
+      "ql/future/959",
+      "set/future/5246",
+      "set/future/7344"
+    ],
+    "essential_cross_unrecovered": [
+      "ql/children/1664"
+    ],
+    "essential_unrecovered": [
+      "nf/future/6017",
+      "ql/children/1664",
+      "set/future/3902",
+      "trim-pa/future/2742"
+    ],
+    "hard_cross": [
+      "hol/future/1246",
+      "nf/future/7981",
+      "pa/future/2281",
+      "pa/future/5426",
+      "pa/future/6944",
+      "ql/children/1376",
+      "ql/children/1664",
+      "ql/children/2767",
+      "ql/future/2328",
+      "ql/future/2368",
+      "ql/future/274",
+      "ql/future/2867",
+      "ql/future/6164",
+      "ql/future/959",
+      "set/future/5246",
+      "set/future/7344",
+      "trim-pa/future/6601"
+    ],
+    "hard_cross_unrecovered": [
+      "ql/children/1664"
+    ],
+    "hard_unrecovered": [
+      "nf/future/6017",
+      "ql/children/1664",
+      "set/future/2022",
+      "set/future/3902",
+      "set/future/4346",
+      "set/future/600",
+      "trim-pa/future/2742"
+    ],
+    "host": [
+      "set/future/7344"
+    ],
+    "incumbent": [
+      "iset/future/6493",
+      "iset/future/6528",
+      "nf/future/6017",
+      "pa/future/2985",
+      "pa/future/6944",
+      "ql/children/1376",
+      "ql/children/1664",
+      "ql/children/2767",
+      "ql/future/3092",
+      "ql/future/90",
+      "ql/future/959",
+      "set/future/3902",
+      "set/future/5246",
+      "set/future/725",
+      "set/future/7344",
+      "trim-pa/future/2742"
+    ],
+    "incumbent_cross": [
+      "ql/children/1376",
+      "ql/children/1664",
+      "ql/children/2767",
+      "ql/future/959",
+      "set/future/5246",
+      "set/future/7344"
+    ],
+    "incumbent_cross_unrecovered": [
+      "ql/children/1664"
+    ],
+    "incumbent_unrecovered": [
+      "nf/future/6017",
+      "ql/children/1664",
+      "set/future/3902",
+      "trim-pa/future/2742"
+    ],
+    "inherited": [
+      "iset/future/6493",
+      "iset/future/6528",
+      "nf/future/6017",
+      "pa/future/2985",
+      "pa/future/6944",
+      "ql/children/1376",
+      "ql/children/1664",
+      "ql/children/2767",
+      "ql/future/3092",
+      "ql/future/90",
+      "ql/future/959",
+      "set/future/3902",
+      "set/future/5246",
+      "set/future/725",
+      "set/future/7344",
+      "trim-pa/future/2742"
+    ],
+    "inherited_cross": [
+      "ql/children/1376",
+      "ql/children/1664",
+      "ql/children/2767",
+      "ql/future/959",
+      "set/future/5246",
+      "set/future/7344"
+    ],
+    "inherited_cross_unrecovered": [
+      "ql/children/1664"
+    ],
+    "inherited_unrecovered": [
+      "nf/future/6017",
+      "ql/children/1664",
+      "set/future/3902",
+      "trim-pa/future/2742"
+    ],
+    "original_cross_unrecovered": [
+      "hol/future/1989",
+      "hol/future/3776",
+      "nf/children/2470",
+      "nf/children/3024",
+      "nf/children/363",
+      "nf/children/54",
+      "nf/future/6017",
+      "nf/future/770",
+      "ql/children/1278",
+      "ql/children/1664",
+      "ql/children/3106",
+      "ql/future/115",
+      "set/children/1580",
+      "set/future/2022",
+      "trim-hol/future/6501",
+      "trim-pa/children/1946",
+      "trim-pa/future/3356",
+      "trim-pa/future/4584",
+      "trim-pa/future/7839"
+    ],
+    "parents_cross_unrecovered": [
+      "nf/children/2470",
+      "nf/children/3024",
+      "nf/children/363",
+      "nf/children/54",
+      "ql/children/1278",
+      "ql/children/1664",
+      "ql/children/3106",
+      "trim-pa/children/1946"
+    ],
+    "parents_unrecovered": [
+      "nf/children/1326",
+      "nf/children/1776",
+      "nf/children/2470",
+      "nf/children/2885",
+      "nf/children/2946",
+      "nf/children/3024",
+      "nf/children/363",
+      "nf/children/54",
+      "ql/children/1278",
+      "ql/children/1664",
+      "ql/children/3106",
+      "trim-pa/children/1946"
+    ]
+  }
+}

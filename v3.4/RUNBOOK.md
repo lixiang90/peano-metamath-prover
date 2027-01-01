@@ -326,3 +326,75 @@ python $r adjudicate "$w/offspring-score" "$w/descendants" "$w/offspring" --arch
 ```
 
 完全自建的运行应始终使用自己冻结的背景。第八轮计划中特别固定了已公布第六轮输入的散列。若为新实验，另建配置、更新输入散列、换种子并重新冻结，保存该次实验的独立归档。
+
+## 从发布材料重算第七到十一轮
+
+从仓库根目录运行以下 PowerShell 命令。输出目录必须是新目录。用发布材料的历史曝光标记时，重算会重新检查各题能否被整库一步覆盖，但不会从头生成旧版训练档。实测计时将沿用原记录。逐轮输出的 totals.json 可用 Get-FileHash 与相应发布文件作比较。
+
+```powershell
+$r = 'v3.4/run.py'
+$e = 'v3.4/evidence'
+$p = 'v3.4/plans'
+$w = 'outputs/v34-recheck'
+$f = "$e/future"
+$c = "$e/children"
+python $r revise "$e/selection"
+python $r balance "$e/balance"
+python $r adjudicate "$w/score7" "$e/offspring/descendants" "$e/offspring/offspring" --flags "$e/offspring/offspring-score" --lock $c
+python $r adjudicate "$w/score8" "$e/shelter/guarded" "$e/shelter/shelter" --flags "$e/shelter/safe-score" --reserve "$p/reserve.json"
+python $r adjudicate "$w/score9" "$e/strata/ladder" "$e/strata/strata" --flags "$e/strata/strata-score" --lock $c --reserve "$p/cumulative.json"
+python $r adjudicate "$w/score10" "$e/renewaltest/qualified-trial" "$e/renewaltest/renewaltest" --flags "$e/renewaltest/quality-score" --reserve "$p/quality.json"
+python $r adjudicate "$w/score11" "$e/horizon/weighted-trial" "$e/horizon/horizon" --flags "$e/horizon/balance-score" --reserve "$p/balance.json"
+python $r four "$w/four.json"
+python $r persistence "$w/eight.json"
+python $r strengthen "$w/audited"
+python $r check_rules "$w/checked" "$w/audited" --kind pressure --official --chunk 512
+python $r summary "$w/summary.json"
+python $r gallery "$w/atlas.html" --recheck "$w/audited"
+```
+
+四题、八题、删前提、联合汇总分别对应 `evidence/shelter/four.json`、`evidence/critique/eight.json`、`evidence/critique/audited/totals.json` 和 `evidence/summary.json`。重建 HTML 时每条每轮只挑一个有共同见证的问题对。支持的条件由同一份名单提供。
+
+### 重跑求证和独立检查
+
+```powershell
+python $r restart "$w/restart7" "$e/offspring/offspring/public" "$e/offspring/descendants" --lock $c
+python $r reserve_physical "$w/physical8" "$e/shelter/shelter" "$e/shelter/guarded" "$e/shelter/safe-score"
+python $r ladder_repeat "$w/physical9" "$e/strata/strata" "$e/strata/ladder" --lock $c
+python $r reserve_physical "$w/physical10" "$e/renewaltest/renewaltest" "$e/renewaltest/qualified-trial" "$e/renewaltest/quality-score"
+python $r reserve_physical "$w/physical11" "$e/horizon/horizon" "$e/horizon/weighted-trial" "$e/horizon/balance-score"
+python $r reserve "$w/rebuild11" "$p/balance.json" "$e/horizon/horizon"
+python $r check_rules "$w/check11" "$e/horizon/balance-score" --kind pressure --official --chunk 512
+python $r burden "$w/pressure11" "$e/horizon/balance-score" "$e/horizon/horizon" $f --flags "$e/horizon/balance-pressure"
+python $r roles "$w/roles11" "$e/horizon/horizon" "$e/horizon/weighted-trial" "$e/horizon/balance-score" "$w/pressure11"
+python $r show_transfer "$w/ql1664" $c "$e/offspring/offspring" "$e/offspring/descendants" "$e/offspring/offspring-score" ql 1664 --arm forecast --grade replicated --level detour --targets 1657 5501 --official
+```
+
+完整重跑求证器耗时较长。新运行的挂钟和 CPU 耗时不同，计时摘要散列也会改变。若只想查一条引理，最后一条命令单独执行即可。每个展示目录都有可阅读的 record.json 和独立的 uses.mm。也可以在 Metamath 中读取 uses.mm 并执行 `verify proof *`。
+
+### 开发标签和新测量流
+
+第十轮由第六轮的开发数据重新标注。以下从产生区重做训练时，使用与第六轮完全一致的核心、候选和开发记录。若从头训练产生新的摘要，必须使用自己匹配的冻结库，并把新计划放在独立工作区。对已发布的两份选择清单只运行不带训练参数的复算命令，不覆盖旧清单。
+
+```powershell
+python $r rolemodel "$w/qualified" "$w/encounters" "$w/payout" "$w/needs" --lock $f
+python $r value "$w/role-value" "$p/qualified_value.json" "$f/core" "$w/qualified" --device cuda
+python $r revise "$w/selection" --signals "$w/qualified" --value "$w/role-value" --bank $f
+python $r balance "$w/balance" --bank $f --selection "$w/selection"
+```
+
+第八至十一轮用 generate 命令依次生成 shelter、strata、renewaltest、horizon。每轮的排除列表包括上一节的全部早期题源、offspring 和这四个新流中已经生成的部分。保留 breed 等全部开发候选和历史排重表。第八、九、十、十一轮的 reserve 配置依次为 reserve.json、cumulative.json、quality.json 和 balance.json。第九轮用 children 作为锁，其余用 future。新生成的锁需要将 future、children、selection 和 balance 放在同一父目录，更新新配置中的散列，再开始测量。
+
+### 本地验证
+
+```powershell
+python -m ruff check v3.4
+python -m ruff format v3.4 --line-length 105 --check
+python -m pytest -q -p no:cacheprovider v3.4/tests
+Get-ChildItem v3.4/evidence -Directory | ForEach-Object {
+    if (Test-Path (Join-Path $_.FullName 'files.json')) {
+        python $r bundle $_.FullName
+        if ($LASTEXITCODE -ne 0) { throw $_.FullName }
+    }
+}
+```
