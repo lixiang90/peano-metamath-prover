@@ -1,0 +1,26 @@
+{
+  "parent": "ore",
+  "background": "distinct",
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "decisions": {
+    "agenda": 3.2,
+    "rank_cap": 12
+  },
+  "guide": "fork",
+  "access": "smaller",
+  "cap": 10,
+  "seed": 2360181,
+  "choices": 2,
+  "continuation": {
+    "expansions": 20,
+    "tests": 392,
+    "width": 9
+  },
+  "threshold": 108,
+  "open": 4,
+  "calls": 14
+}

@@ -1,0 +1,78 @@
+{
+  "system": "nf",
+  "base": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+  "plan": "5f6d815696c8c6f8c03628406cd01f5c",
+  "scores": {
+    "random": {
+      "won": 3231,
+      "gained": 14,
+      "tests": 1190249,
+      "withdrawal": 14
+    },
+    "cover": {
+      "won": 3405,
+      "gained": 188,
+      "tests": 1270115,
+      "withdrawal": 188
+    },
+    "distinct": {
+      "won": 3556,
+      "gained": 339,
+      "tests": 1333604,
+      "withdrawal": 295
+    },
+    "production": {
+      "won": 3447,
+      "gained": 230,
+      "tests": 1295756,
+      "withdrawal": 201
+    },
+    "novel": {
+      "won": 3389,
+      "gained": 172,
+      "tests": 1205326,
+      "withdrawal": 162
+    },
+    "newwins": {
+      "won": 3372,
+      "gained": 155,
+      "tests": 1211131,
+      "withdrawal": 145
+    },
+    "obstacle": {
+      "won": 3415,
+      "gained": 198,
+      "tests": 1174451,
+      "withdrawal": 189
+    }
+  },
+  "counts": {
+    "questions": 18907,
+    "base": 3217,
+    "checked": 4054
+  },
+  "stats": {
+    "queries": 18907,
+    "solved": 3217,
+    "expanded": 148839,
+    "tested": 1151670,
+    "holes": 43219,
+    "lookups": 40691,
+    "indexed": 158282,
+    "considered": 158282,
+    "extra_tests": 408041,
+    "hits": 837
+  },
+  "scoring": {
+    "opportunities": 88961,
+    "calls": 88961,
+    "decisions": 88961,
+    "scored": 415457
+  },
+  "seconds": 227.61900060000335,
+  "cpu": 142.765625,
+  "all_arms_cpu": 136.265625,
+  "entries": 328,
+  "old": 63,
+  "table.json.gz": "08e6b96d4a30ec162c05ed16ea22ce9e04e210ae58028a054a52330c2c4d9e3e"
+}

@@ -235,7 +235,7 @@ def main():
     for k in ("probe", "catalog", "model", "source"):
         p.add_argument(k, type=Path)
     a = p.parse_args()
-    if read(a.source / "plan.json")["config"]["stage"] != "probe":
+    if read(a.source / "plan.json")["config"]["stage"] not in ("probe", "assay"):
         raise ValueError("training needs the independent probe partition")
     run = read(a.probe / "plan.json")
     files = []

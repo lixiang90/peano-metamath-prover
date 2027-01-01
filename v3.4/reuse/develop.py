@@ -113,7 +113,7 @@ def main():
         p.add_argument(k, type=Path)
     p.add_argument("--limits", nargs="+", type=int, default=[16, 32, 64, 128, 256])
     a = p.parse_args()
-    if read(a.source / "plan.json")["config"]["stage"] not in ["development", "screen"]:
+    if read(a.source / "plan.json")["config"]["stage"] not in ["development", "screen", "sandbox"]:
         raise ValueError("development only")
     if read(a.picks / "plan.json")["catalog"] != checksum(a.catalog / "complete.json"):
         raise ValueError("mismatched selection")

@@ -1,0 +1,28 @@
+[
+  {
+    "file": "records0.mm",
+    "sha": "cc15258ab65de1d687e58f3a108f235b375445fedfea4c7634d83030cd5cd3c7",
+    "proofs": 768,
+    "axioms": 43,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "c8afb0866a5c3d2b51326dc01ab27e24ac4a954995d8c11d466668a1db60018b",
+    "independent": {
+      "axioms": 43,
+      "proofs": 768
+    },
+    "rejected_once": false
+  },
+  {
+    "file": "records768.mm",
+    "sha": "1301807229a2fdb6a2e7fb807f66f60f729b40f9509f6c734231fb142197c7a4",
+    "proofs": 46,
+    "axioms": 43,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "e581634fa9980510bb46a650d57c664e52bc895f24480c9ca0ec739860f6a778",
+    "independent": {
+      "axioms": 43,
+      "proofs": 46
+    },
+    "rejected_once": false
+  }
+]

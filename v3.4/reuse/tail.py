@@ -234,7 +234,12 @@ class Engine:
         self.guide = settings["guide"]
         self.decisions = Decisions(**settings["decisions"])
         self.cap = settings.get("cap", 10)
-        self.controller = Controller(Space(g), model, prior)
+        self.committed = settings.get("committed", 0)
+        if not 0 <= self.committed <= len(prior):
+            raise ValueError("incomplete first generation")
+        end = len(prior) - self.committed
+        self.first = Index(g, prior[end:]) if self.committed else None
+        self.controller = Controller(Space(g), model, prior[:end])
         self.controller.pointwise = True
         self.controller.solver.access = Access(settings.get("access", "smaller"))
         self.stats = Counter()
@@ -250,6 +255,17 @@ class Engine:
                 goals.append(turn)
 
         base = run_queue(problem, guidance, observe)
+        if self.first is not None:
+            tape = self.scan(
+                base,
+                problem,
+                goals,
+                self.first.full,
+                index=self.first,
+                offset=self.offset - self.committed,
+            )
+            base, j = select(base, tape, self.first.full, self.budget)
+            self.stats.update(first=int(j is not None), first_tests=sum(v.cost for v in tape))
         self.stats.update(
             queries=1,
             solved=int(bool(base.path)),
@@ -259,18 +275,20 @@ class Engine:
         )
         return base, problem, goals
 
-    def scan(self, base, problem, holes, mask, *, exhaustive=False):
+    def scan(self, base, problem, holes, mask, *, exhaustive=False, index=None, offset=None):
+        index = self.index if index is None else index
+        offset = self.offset if offset is None else offset
         remaining = self.budget.tests - base.tested
         if base.path or not holes or remaining <= 0 or not mask:
             return []
-        allowed, positions = self.index.prepare(problem.rigid, mask)
+        allowed, positions = index.prepare(problem.rigid, mask)
         trials = []
         for rank, turn in enumerate(holes):
-            group = self.index.heads.mask(turn.term, turn.state.types, problem.query.sorts) & allowed
+            group = index.heads.mask(turn.term, turn.state.types, problem.query.sorts) & allowed
             self.stats.update(lookups=1, indexed=group.bit_count())
             for j in bits(group):
                 cap = self.cap if exhaustive else min(self.cap, remaining)
-                cost, path = application(self.index, problem, turn, j, positions, self.offset, cap)
+                cost, path = application(index, problem, turn, j, positions, offset, cap)
                 trials.append(Trial(j, cost, rank, len(turn.address), path))
                 self.stats.update(considered=1, extra_tests=cost, hits=int(bool(path)))
                 if not exhaustive:

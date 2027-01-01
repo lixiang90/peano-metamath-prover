@@ -1,0 +1,88 @@
+{
+  "origins": {
+    "pa": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+    "trim-pa": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+    "hol": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+    "trim-hol": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+    "ql": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+    "nf": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+    "set": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+    "iset": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b"
+  },
+  "experiment": {
+    "name": "unwitnessed",
+    "source": "questions",
+    "quota": 64,
+    "split": 64,
+    "prior": true,
+    "arms": [
+      "random",
+      "cover",
+      "distinct",
+      "production",
+      "novel",
+      "newwins",
+      "obstacle"
+    ],
+    "comparisons": [
+      "distinct/base",
+      "distinct/random",
+      "distinct/cover",
+      "distinct/production",
+      "novel/base",
+      "novel/newwins",
+      "obstacle/base"
+    ],
+    "budget": {
+      "expansions": 9,
+      "tests": 176,
+      "width": 9
+    },
+    "decisions": {
+      "agenda": 3.2,
+      "rank_cap": 12
+    },
+    "guide": "fork",
+    "access": "smaller",
+    "cap": 10,
+    "seed": 2111773
+  },
+  "generation": {
+    "stage": "questions",
+    "seed": 8901123,
+    "parents": "parent",
+    "batches": 128,
+    "modes": [
+      "abstract",
+      "unlink",
+      "drop",
+      "graft",
+      "swap"
+    ],
+    "max_words": 108,
+    "edit_trials": 8,
+    "replay_cap": 1024,
+    "unwitnessed": true
+  },
+  "lock": "1b005266bf6423d5da6a95813b95b76dfa1c884ce5dd9f144f8a41050d2be974",
+  "indices": {
+    "pa": "9d33730adb1a91413e1984784d1e3288",
+    "trim-pa": "a38697e82772332b55fa2b8f7e49ed22",
+    "hol": "89df75c69b0d52cd0d8ec0290c7ac32a",
+    "trim-hol": "ef7935ba83b660a7a453efd8a8ad98c6",
+    "ql": "83dfe6c255e967744546db7d93bae84f",
+    "nf": "a462caaa3c70a4f9faf440eb00642fcc",
+    "set": "138bfaf6b5b2e07362f964ebccd9d69d",
+    "iset": "b5c3a7aeb9992b7ed7c4fafc2192c9c6"
+  },
+  "questions": {
+    "pa": "317cd85d72a66801f787243c8ec749c880f796e2afc890314f1f95b6cb251831",
+    "trim-pa": "47e473f48455a7a714d99e30d0a6da1888a3c4e102b86946821cb830dc53a380",
+    "hol": "b4340a38ff2f81d4ece18ba0e05be9494bdea46bed44e2917bf71a72c9b40335",
+    "trim-hol": "b91f9595be274925a8ae435a351ed6fdee09a1dcb0af20b65d7bd20179f72d48",
+    "ql": "e0ec1233c519170ed2c98d1806d3def8378573eebb8fd57a88b43719bdb970ba",
+    "nf": "a77f2890f7f8959aeb16bc5a1e6ebb16ab28e97951b8680324fe28beb2f9be76",
+    "set": "c66ec3dfbc2d70563a9da781d280ef5e7603185077ed31ce73f24f06248a107d",
+    "iset": "26d67294b4b309cde6de16531170b40c3e6d84c6193ff71519741989c5c27ad5"
+  }
+}

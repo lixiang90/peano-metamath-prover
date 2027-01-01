@@ -18,7 +18,7 @@ from .tail import bitset
 from .value import features, load_value, predict
 
 
-def ranked(g, library, scores, k, valid, coverage=None, blend=0.0):
+def ranked(g, library, scores, k, valid, coverage=None, blend=0.0, cores=None):
     """A lazy greedy pass under the same directional redundancy filter.
 
     Scores are nonnegative. Recompute a decreasing utility only after a higher
@@ -33,6 +33,7 @@ def ranked(g, library, scores, k, valid, coverage=None, blend=0.0):
     heapify(pool)
     covered = 0
     selected = []
+    admitted = set()
     tbl = Table(g, [])
     while pool and len(selected) < k:
         _, i, round_id = heappop(pool)
@@ -42,9 +43,13 @@ def ranked(g, library, scores, k, valid, coverage=None, blend=0.0):
             value = float(scores[i]) * (1 - blend + blend * fraction)
             heappush(pool, (-value, i, len(selected)))
             continue
+        if cores is not None and cores[i] in admitted:
+            continue
         if tbl.direct(library[i].q) is not None:
             continue
         selected.append(i)
+        if cores is not None:
+            admitted.add(cores[i])
         tbl.add(library[i].q)
         if coverage is not None:
             covered |= coverage[i]
@@ -110,6 +115,14 @@ def decide(g, n, cat, library, data, weights, spec, cfg, coverage, out=None):
         "stochastic": [v["balanced"] == 0 and v["random"] > 0 for v in cat],
         "unfitted": (data["fold"] == 3).tolist(),
     }
+    cores = None
+    if cfg.get("channels"):
+        from .topology import channels
+
+        extra, cores = channels(g, cat, library)
+        groups.update(extra)
+        for arm in cfg["arms"].values():
+            groups.setdefault(arm.get("pool", "all"), [False] * len(cat))
     chosen = {}
     for name, s in cfg["arms"].items():
         stop(out)
@@ -127,6 +140,7 @@ def decide(g, n, cat, library, data, weights, spec, cfg, coverage, out=None):
             groups[s.get("pool", "all")],
             coverage if factor else None,
             factor,
+            cores if s.get("dedup") else None,
         )
     return chosen, groups, pred, blind
 

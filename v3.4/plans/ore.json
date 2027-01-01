@@ -1,0 +1,19 @@
+{
+  "stage": "ore",
+  "seed": 22114714,
+  "batches": 64,
+  "modes": [
+    "pool",
+    "branch",
+    "walk",
+    "closed",
+    "splice"
+  ],
+  "draws": 2300,
+  "quota": 20,
+  "min_calls": 6,
+  "max_calls": 20,
+  "max_open": 4,
+  "max_words": 105,
+  "merge": 0.32
+}

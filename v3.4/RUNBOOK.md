@@ -88,3 +88,33 @@ python $r cert_panel outputs/v34-check-long "$e/longer/deep" "$e/first" --offici
 ```
 
 `release verify` 重新执行选择、验证证明、重算直接覆盖、撤回、题对和统计。默认使用公开证据中已存的产生区覆盖标记。如果也重新生成了产生区，可加 `--training "$w/produce"` 校验其逐组题面散列并独立重算这些标记。外部核验另用 `cert_panel`。两种独立检查都不需要重新训练。
+
+## 未带证明的猜想和历史压力测试
+
+下列命令延续上面的变量，不需要改动已发布的清单。生成器只读取排重信息。编辑器不看原证明。原程序是否可沿用由独立步骤判定。
+
+```powershell
+$already += "$w/heldout"
+$banks += "$w/pool"
+python $r generate "$w/parent" "$p/parent.json" --exclude @already --catalog @banks --tags $tags
+python $r certify "$w/parent-check" "$w/parent" --official --workers 4 --chunk 768
+python $r mutate "$w/mutants" "$p/questions.json" "$w/parent" --exclude @already --catalog @banks --tags $tags
+python $r scrub "$w/questions" "$w/parent" "$w/mutants"
+python $r panel "$w/open" "$w/questions" --experiment "$p/unwitnessed.json" --generation "$p/questions.json"
+python $r evaluate "$w/rescore" "$w/open" "$w/questions" "$w/produce"
+python $r cert_panel "$w/open-check" "$w/open" "$w/questions" --official --workers 4
+python $r physical "$w/confirm" "$w/questions/public" "$w/open" --workers 5
+python $r release export "$w/unwitnessed" --work $w --source questions --observed open --score rescore --physical confirm
+```
+
+从仓库复核，下面前五行不需要重训或读取旧版存档。压力审计针对本机 v3.3 运行的 `known` 目录。可以用 `bundle` 和 `check_rules` 直接核查已经发布的压力证据和证明。
+
+```powershell
+python $r release verify "$e/unwitnessed"
+python $r recurrence "$w/recurrence.json" "$e/first/score" "$e/unwitnessed/rescore"
+python $r bundle "$e/pressure"
+python $r check_rules "$w/pressure-old" "$e/pressure/first-stress" --kind pressure --official
+python $r check_rules "$w/pressure-new" "$e/pressure/open-stress" --kind pressure --official
+python $r stress "$w/open-stress" "$e/unwitnessed/public" "$e/unwitnessed/rescore" outputs/v33-dec30/known --workers 4
+python $r stress "$w/first-stress" "$e/first/public" "$e/first/score" outputs/v33-dec30/known --workers 4
+```

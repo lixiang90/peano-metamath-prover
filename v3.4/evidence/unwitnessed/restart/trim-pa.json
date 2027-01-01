@@ -1,0 +1,28 @@
+{
+  "system": "trim-pa",
+  "base": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+  "plan": "5f6d815696c8c6f8c03628406cd01f5c",
+  "counts": {
+    "base": 20200,
+    "won": 395,
+    "physical": 138635,
+    "single": 37,
+    "withdrawals": 72,
+    "lost": 71
+  },
+  "work": {
+    "queries": 20309,
+    "solved": 395,
+    "expanded": 181251,
+    "tested": 854382,
+    "holes": 26498,
+    "lookups": 178717,
+    "indexed": 244153,
+    "considered": 243351,
+    "extra_tests": 753181,
+    "hits": 110
+  },
+  "cpu": 98.703125,
+  "seconds": 100.66842119999637,
+  "answers.json.gz": "5c3fc0db7196e01f1c0af7a39992c421f52f390f696561400364f40006c3a93f"
+}

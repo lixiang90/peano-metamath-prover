@@ -1,0 +1,70 @@
+{
+  "system": "pa",
+  "plan": "a5e26f34c40808be6448b98529ead8bd",
+  "base": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+  "claims": 69731,
+  "counts": {
+    "distinct": {
+      "cases": 3,
+      "learned": 0,
+      "symbolic": 0,
+      "open": 2,
+      "drop_solved": 0,
+      "uncovered_cases": 3,
+      "necessary_cases": 3,
+      "uncovered_independent": 1,
+      "uncovered_strong": 0,
+      "uncovered_detour": 0,
+      "necessary_independent": 1,
+      "necessary_strong": 0,
+      "necessary_detour": 0
+    },
+    "cover": {
+      "cases": 2,
+      "learned": 0,
+      "symbolic": 0,
+      "open": 2,
+      "drop_solved": 0,
+      "uncovered_cases": 2,
+      "necessary_cases": 2,
+      "uncovered_independent": 1,
+      "uncovered_strong": 0,
+      "uncovered_detour": 0,
+      "necessary_independent": 1,
+      "necessary_strong": 0,
+      "necessary_detour": 0
+    },
+    "novel": {
+      "cases": 2,
+      "learned": 1,
+      "symbolic": 1,
+      "open": 2,
+      "drop_solved": 0,
+      "uncovered_cases": 2,
+      "necessary_cases": 2,
+      "old_free_cases": 1,
+      "survive_cases": 1,
+      "combined_cases": 1,
+      "fresh_cases": 1
+    },
+    "obstacle": {
+      "cases": 5,
+      "learned": 1,
+      "symbolic": 1,
+      "open": 2,
+      "drop_solved": 0,
+      "old_free_cases": 3,
+      "uncovered_cases": 5,
+      "necessary_cases": 5,
+      "survive_cases": 1,
+      "combined_cases": 1,
+      "fresh_cases": 1
+    }
+  },
+  "compared": 9,
+  "certificates": 10,
+  "seconds": 8.28652190000139,
+  "cpu": 8.21875,
+  "checks.json.gz": "6498e492c25ec9237555729884e96b226fb07e3c51ec5c4bc595b97389753861",
+  "proofs.json.gz": "92c07bc4778ad9617496aa2a58d387fea0c495990f0f7c9bd9fa69725248218e"
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "file": "answers0.mm",
+    "sha": "15b9ec9dec3bd34f87828cfc8f795c8743027c9f38bcb76b1cb599030eb0e76f",
+    "proofs": 1024,
+    "axioms": 71,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "24633a3ce22852fa65e2f10694a82460c078bcfe54c0448af2e512dc0679a8bd",
+    "independent": {
+      "axioms": 71,
+      "proofs": 1024
+    },
+    "rejected_once": false
+  },
+  {
+    "file": "answers1.mm",
+    "sha": "ae97516adb79457b2e69d51fb5b7a14074e17453d49ae5f3fae0bc41ada20e71",
+    "proofs": 893,
+    "axioms": 71,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "e41540f0f1ee422b0bbf26d5d57d5cb852bca078a1865f22d8fe4f95d9c63455",
+    "independent": {
+      "axioms": 71,
+      "proofs": 893
+    },
+    "rejected_once": false
+  }
+]

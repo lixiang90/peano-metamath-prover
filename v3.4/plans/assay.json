@@ -1,0 +1,18 @@
+{
+  "stage": "assay",
+  "seed": 32589142,
+  "batches": 128,
+  "modes": [
+    "pool",
+    "branch",
+    "walk",
+    "closed"
+  ],
+  "draws": 2400,
+  "quota": 20,
+  "min_calls": 5,
+  "max_calls": 22,
+  "max_open": 4,
+  "max_words": 112,
+  "merge": 0.3
+}

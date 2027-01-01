@@ -1,0 +1,18 @@
+{
+  "stage": "sandbox",
+  "seed": 4581171,
+  "batches": 48,
+  "modes": [
+    "pool",
+    "walk",
+    "splice",
+    "closed"
+  ],
+  "draws": 2600,
+  "quota": 16,
+  "min_calls": 6,
+  "max_calls": 24,
+  "max_open": 4,
+  "max_words": 116,
+  "merge": 0.38
+}

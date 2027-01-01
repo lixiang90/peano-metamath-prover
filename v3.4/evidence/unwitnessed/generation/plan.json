@@ -1,0 +1,50 @@
+{
+  "config": {
+    "stage": "questions",
+    "seed": 8901123,
+    "parents": "parent",
+    "batches": 128,
+    "modes": [
+      "abstract",
+      "unlink",
+      "drop",
+      "graft",
+      "swap"
+    ],
+    "max_words": 108,
+    "edit_trials": 8,
+    "replay_cap": 1024,
+    "unwitnessed": true
+  },
+  "origins": {
+    "pa": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+    "trim-pa": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+    "hol": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+    "trim-hol": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+    "ql": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+    "nf": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+    "set": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+    "iset": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b"
+  },
+  "references": {
+    "pa": "0ed57fc2e4b779c9c0807f880c18c509c83972601aff06a1c87f9a3ac206afed",
+    "trim-pa": "16de69a3a226dcf529c29f9f5cd50cfcc432ecdb6a339135c1dddced50eefce0",
+    "hol": "65be2ea9fef603229b9377366d2a32e9fd0e1b24df06ef3972ee580e73a605ca",
+    "trim-hol": "f6c3645cb3dd717f130ca22cf4bbd6140a8c9f88a5c1e02ab833125f90d4625e",
+    "ql": "0d89883d9667154a01dd9e3c83bc2b703dfde6143609cfc77188a72797e1d103",
+    "nf": "cf4febcac5679f4c3f7b9469c0ef393182fd7a8fde1a6480ca67b53a4fabbf9c",
+    "set": "2d648cc66b283fafac90dc83a03b37f89429a169df633118354e1bf787c37db4",
+    "iset": "980d4b98eabea5b1a652253b767f67374b5abf052e74e151ffd7088f0e72d825"
+  },
+  "edits": {
+    "pa": "ac8cd62541d2137798f4ce69e268daca6e12bbc3f2afbb902f0c265ea7bb9a31",
+    "trim-pa": "ad4baa4ebae9e348cbd8ea3db2c49c4e65b06adfe0e48f0577f1c2b344a10dbf",
+    "hol": "a8bcc99ac1f7822761122092d5a49d746888ee29c5d912c157ffdf3a621bf76b",
+    "trim-hol": "195c1c0311ad503add9dd36a142e7a8a598c94b9b80e025a4bb6e4c2e021939d",
+    "ql": "83b79f86315f13a833888b46b62ba58f79bfe2cec00e35f01757ad9a63e4b430",
+    "nf": "8f1ec288e884b152813737f51b8803aa758567141a569952214c44d894c041dd",
+    "set": "60c6e61ad77b36faf6738a2e57d222b8b347b472c952efb614b7ab0a1c288761",
+    "iset": "c6b7a486ee1fdd4d7d4a70659f7e8c1119344d603e95b6583c868409d5446789"
+  },
+  "version": 1
+}

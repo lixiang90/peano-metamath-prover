@@ -15,7 +15,10 @@ from .common import bases, cli, declare, finish, load_base, origins, parallel, p
 
 def contents(src, n, kind, extra=None):
     folder = src / n
-    if kind == "catalog":
+    if kind == "pressure":
+        for row in read(folder / "proofs.json.gz"):
+            yield Derivation.read(row)
+    elif kind == "catalog":
         for entry in read(folder / "catalog.json.gz"):
             yield Derivation.read(entry["derivation"])
     elif kind == "library":
@@ -75,7 +78,7 @@ def audit(job):
 def main():
     p = cli(ArgumentParser(description=__doc__), config=False)
     p.add_argument("source", type=Path)
-    p.add_argument("--kind", choices=["catalog", "reproof", "library"], default="library")
+    p.add_argument("--kind", choices=["catalog", "reproof", "library", "pressure"], default="library")
     p.add_argument("--extra", type=Path)
     p.add_argument("--official", action="store_true")
     p.add_argument("--chunk", type=int, default=1024)

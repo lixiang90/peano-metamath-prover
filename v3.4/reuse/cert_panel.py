@@ -53,8 +53,19 @@ def check(job):
     if checksum(a.source / "public" / n / "questions.json.gz") != run["questions"][n]:
         raise ValueError("different public questions")
     qs = questions(a.source / "public", n)
-    old, extra, _, _ = load_shelves(a.lock, n, run["experiment"]["arms"])
-    if "repeats" in run and "warm" in run:
+    mission = run.get("config", {})
+    names = [mission["background"]] if "continuation" in mission else run["experiment"]["arms"]
+    old, extra, _, _ = load_shelves(a.lock, n, names)
+    if "continuation" in mission:
+        log = []
+        for row in read(a.observed / n / "history.json.gz"):
+            paths = [row["short"][0]]
+            for pivot in row["pivots"]:
+                paths.append(pivot["response"][0])
+                if "without" in pivot:
+                    paths.append(pivot["without"][0])
+            log.append(([[]], None, None, [[0, 0, 0, 0, path] for path in paths if path], []))
+    elif "repeats" in run and "warm" in run:
         # Sort the physical arms' macro indices into [historical, distinct].
         # Some controls deliberately duplicate the historical rules as extras.
         _, extra, _, _ = load_shelves(a.lock, n, ["distinct"])

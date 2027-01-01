@@ -1,0 +1,88 @@
+{
+  "origins": {
+    "pa": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+    "trim-pa": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+    "hol": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+    "trim-hol": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+    "ql": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+    "nf": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+    "set": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+    "iset": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b"
+  },
+  "lock": "1b005266bf6423d5da6a95813b95b76dfa1c884ce5dd9f144f8a41050d2be974",
+  "experiment": {
+    "name": "unwitnessed",
+    "source": "questions",
+    "quota": 64,
+    "split": 64,
+    "prior": true,
+    "arms": [
+      "random",
+      "cover",
+      "distinct",
+      "production",
+      "novel",
+      "newwins",
+      "obstacle"
+    ],
+    "comparisons": [
+      "distinct/base",
+      "distinct/random",
+      "distinct/cover",
+      "distinct/production",
+      "novel/base",
+      "novel/newwins",
+      "obstacle/base"
+    ],
+    "budget": {
+      "expansions": 9,
+      "tests": 176,
+      "width": 9
+    },
+    "decisions": {
+      "agenda": 3.2,
+      "rank_cap": 12
+    },
+    "guide": "fork",
+    "access": "smaller",
+    "cap": 10,
+    "seed": 2111773
+  },
+  "arms": [
+    "distinct",
+    "cover",
+    "novel",
+    "obstacle"
+  ],
+  "questions": {
+    "pa": "317cd85d72a66801f787243c8ec749c880f796e2afc890314f1f95b6cb251831",
+    "trim-pa": "47e473f48455a7a714d99e30d0a6da1888a3c4e102b86946821cb830dc53a380",
+    "hol": "b4340a38ff2f81d4ece18ba0e05be9494bdea46bed44e2917bf71a72c9b40335",
+    "trim-hol": "b91f9595be274925a8ae435a351ed6fdee09a1dcb0af20b65d7bd20179f72d48",
+    "ql": "e0ec1233c519170ed2c98d1806d3def8378573eebb8fd57a88b43719bdb970ba",
+    "nf": "a77f2890f7f8959aeb16bc5a1e6ebb16ab28e97951b8680324fe28beb2f9be76",
+    "set": "c66ec3dfbc2d70563a9da781d280ef5e7603185077ed31ce73f24f06248a107d",
+    "iset": "26d67294b4b309cde6de16531170b40c3e6d84c6193ff71519741989c5c27ad5"
+  },
+  "archive": {
+    "pa": "8f60f92bdbafcf1173121f0bf7d2a9397d470fdc2fb5061d9788a43693d8d2be",
+    "trim-pa": "79cd741b348000b81adb0776ddb83d2caaa6657d3ae989aba7be0f932b304707",
+    "hol": "6bd876c6136d738f6423495ef1f3bb2f0998b195cfd424ab819ac5dd2e7f1a8f",
+    "trim-hol": "27a6f041680cc5ca906493133f646c37cffcce10b737d11d73d6af8847784712",
+    "ql": "9c0ffa77d0b72c1e92ba18373f879a8d41f4522d9b1cc156eb691240ae58d803",
+    "nf": "5970d806fb9948696f866b4c169605bdba910dce6c3b3f9815c471b4251d477a",
+    "set": "08920054dcaab22c6dfef8c37045aab0e2712a1b9fe5d8e9917874e4127e258a",
+    "iset": "a2f8f1feb4d30005e43be7b5de63f3d5afe9da161f9dd0d4fdd6acba81a42f5c"
+  },
+  "states": 72,
+  "assessed": {
+    "pa": "a66159a8998f4a0c982e135d9eef3387f2583d9f3753e4834b15ef91fc57fe6f",
+    "trim-pa": "df4a2304d1ecc6fb3b0dfdd5623d857999ae41967fa535ba4556c2a748045cce",
+    "hol": "7ee15154aa031128e3b9ccd11df9f84ab4d96c7b2eb8d8981772a3c359029386",
+    "trim-hol": "25b62373849f57f5aed957b87ce0b143e63ad9f2d8adadb93a4804d93f433a8e",
+    "ql": "84cd8a49eda09f45eb84dbea857f159b628c8ffef66873f7856182e0cad3f003",
+    "nf": "877104f62dd7f25f04aa6839780fc4486f326d8a7a3d1a3777e90f5c970f1847",
+    "set": "88955ab51c0e39f0c4a8bfe36bbbcad28d1ae12dbdb3feb86c94f8c7ef47fe8c",
+    "iset": "756b28b6ef8648df55295f34c4a4ef28a2882c0a5d75a06dd4a3a483a10c52ef"
+  }
+}

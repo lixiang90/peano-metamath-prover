@@ -1,0 +1,354 @@
+{
+  "max": 256,
+  "channels": true,
+  "seed": 5841001,
+  "arms": {
+    "all": {
+      "pool": "all",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "allCount": {
+      "pool": "all",
+      "score": "wins",
+      "diversify": 1
+    },
+    "allDistinct": {
+      "pool": "all",
+      "score": "variety",
+      "diversify": 0.95,
+      "dedup": true
+    },
+    "reserve": {
+      "pool": "reserve",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "reserveCount": {
+      "pool": "reserve",
+      "score": "wins",
+      "diversify": 1
+    },
+    "reserveDistinct": {
+      "pool": "reserve",
+      "score": "variety",
+      "diversify": 0.95,
+      "dedup": true
+    },
+    "graph": {
+      "pool": "graph",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "graphCount": {
+      "pool": "graph",
+      "score": "wins",
+      "diversify": 1
+    },
+    "graphDistinct": {
+      "pool": "graph",
+      "score": "variety",
+      "diversify": 0.95,
+      "dedup": true
+    },
+    "solver": {
+      "pool": "solver",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "solverCount": {
+      "pool": "solver",
+      "score": "wins",
+      "diversify": 1
+    },
+    "solverDistinct": {
+      "pool": "solver",
+      "score": "variety",
+      "diversify": 0.95,
+      "dedup": true
+    },
+    "recovery": {
+      "pool": "recovery",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "recoveryCount": {
+      "pool": "recovery",
+      "score": "wins",
+      "diversify": 1
+    },
+    "recoveryDistinct": {
+      "pool": "recovery",
+      "score": "variety",
+      "diversify": 0.95,
+      "dedup": true
+    },
+    "body": {
+      "pool": "body",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "bodyCount": {
+      "pool": "body",
+      "score": "wins",
+      "diversify": 1
+    },
+    "bodyDistinct": {
+      "pool": "body",
+      "score": "variety",
+      "diversify": 0.95,
+      "dedup": true
+    },
+    "latent": {
+      "pool": "latent",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "chain": {
+      "pool": "chain",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "recent": {
+      "pool": "recent",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "recentCount": {
+      "pool": "recent",
+      "score": "wins",
+      "diversify": 1
+    },
+    "recentDistinct": {
+      "pool": "recent",
+      "score": "variety",
+      "diversify": 0.95,
+      "dedup": true
+    },
+    "recent_fresh": {
+      "pool": "recent_fresh",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "recent_freshCount": {
+      "pool": "recent_fresh",
+      "score": "wins",
+      "diversify": 1
+    },
+    "recent_freshDistinct": {
+      "pool": "recent_fresh",
+      "score": "variety",
+      "diversify": 0.95,
+      "dedup": true
+    },
+    "joining": {
+      "pool": "joining",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "joiningCount": {
+      "pool": "joining",
+      "score": "wins",
+      "diversify": 1
+    },
+    "joiningDistinct": {
+      "pool": "joining",
+      "score": "variety",
+      "diversify": 0.95,
+      "dedup": true
+    },
+    "branch": {
+      "pool": "branch",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "branchCount": {
+      "pool": "branch",
+      "score": "wins",
+      "diversify": 1
+    },
+    "branchDistinct": {
+      "pool": "branch",
+      "score": "variety",
+      "diversify": 0.95,
+      "dedup": true
+    },
+    "recent_joining": {
+      "pool": "recent_joining",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "recent_joiningCount": {
+      "pool": "recent_joining",
+      "score": "wins",
+      "diversify": 1
+    },
+    "recent_joiningDistinct": {
+      "pool": "recent_joining",
+      "score": "variety",
+      "diversify": 0.95,
+      "dedup": true
+    },
+    "recent_balanced": {
+      "pool": "recent_balanced",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "recent_fresh_joining": {
+      "pool": "recent_fresh_joining",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "recent_fresh_balanced": {
+      "pool": "recent_fresh_balanced",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "graph_joining": {
+      "pool": "graph_joining",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "graph_joiningCount": {
+      "pool": "graph_joining",
+      "score": "wins",
+      "diversify": 1
+    },
+    "graph_joiningDistinct": {
+      "pool": "graph_joining",
+      "score": "variety",
+      "diversify": 0.95,
+      "dedup": true
+    },
+    "recovery_joining": {
+      "pool": "recovery_joining",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "recovery_joiningCount": {
+      "pool": "recovery_joining",
+      "score": "wins",
+      "diversify": 1
+    },
+    "recovery_joiningDistinct": {
+      "pool": "recovery_joining",
+      "score": "variety",
+      "diversify": 0.95,
+      "dedup": true
+    },
+    "body_joining": {
+      "pool": "body_joining",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "chain_joining": {
+      "pool": "chain_joining",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "allRandom": {
+      "pool": "all",
+      "score": "random"
+    },
+    "allGraphs": {
+      "pool": "all",
+      "score": "graphs"
+    },
+    "allStatic": {
+      "pool": "all",
+      "score": "general",
+      "dedup": true
+    },
+    "reserveRandom": {
+      "pool": "reserve",
+      "score": "random"
+    },
+    "reserveGraphs": {
+      "pool": "reserve",
+      "score": "graphs"
+    },
+    "reserveStatic": {
+      "pool": "reserve",
+      "score": "general",
+      "dedup": true
+    },
+    "recentRandom": {
+      "pool": "recent",
+      "score": "random"
+    },
+    "recentGraphs": {
+      "pool": "recent",
+      "score": "graphs"
+    },
+    "recentStatic": {
+      "pool": "recent",
+      "score": "general",
+      "dedup": true
+    },
+    "graphRandom": {
+      "pool": "graph",
+      "score": "random"
+    },
+    "graphGraphs": {
+      "pool": "graph",
+      "score": "graphs"
+    },
+    "graphStatic": {
+      "pool": "graph",
+      "score": "general",
+      "dedup": true
+    },
+    "recoveryRandom": {
+      "pool": "recovery",
+      "score": "random"
+    },
+    "recoveryGraphs": {
+      "pool": "recovery",
+      "score": "graphs"
+    },
+    "recoveryStatic": {
+      "pool": "recovery",
+      "score": "general",
+      "dedup": true
+    },
+    "bodyRandom": {
+      "pool": "body",
+      "score": "random"
+    },
+    "bodyGraphs": {
+      "pool": "body",
+      "score": "graphs"
+    },
+    "bodyStatic": {
+      "pool": "body",
+      "score": "general",
+      "dedup": true
+    },
+    "recent_joiningRandom": {
+      "pool": "recent_joining",
+      "score": "random"
+    },
+    "recent_joiningGraphs": {
+      "pool": "recent_joining",
+      "score": "graphs"
+    },
+    "recent_joiningStatic": {
+      "pool": "recent_joining",
+      "score": "general",
+      "dedup": true
+    },
+    "recent_freshRandom": {
+      "pool": "recent_fresh",
+      "score": "random"
+    },
+    "recent_freshGraphs": {
+      "pool": "recent_fresh",
+      "score": "graphs"
+    },
+    "recent_freshStatic": {
+      "pool": "recent_fresh",
+      "score": "general",
+      "dedup": true
+    }
+  }
+}
