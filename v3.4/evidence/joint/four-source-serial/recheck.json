@@ -1,0 +1,60 @@
+[
+  {
+    "run": "joins-check",
+    "name": "set/corpus1024.rejected.json",
+    "sha": "a40142bdcbd6756f1c448e344ca7ba08b71684d75b89a7e1c8b7c939c237815b",
+    "counts": {
+      "axioms": 3062,
+      "proofs": 512
+    },
+    "initial_log": "8bcc3527eda8a167638a4b1e9dbf746e87af0c07a20d6f2e4d8a2f639dcfcb73",
+    "programs": [
+      {
+        "exe": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "86af3ba70963816113c4e4b62dd917f6578e4fcfb9fe789b3764416b93efe25c",
+            "seconds": 0.1259208000046783
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "86af3ba70963816113c4e4b62dd917f6578e4fcfb9fe789b3764416b93efe25c",
+            "seconds": 0.10615720000350848
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "f4514fd2ffa051e2449dcabade88a7a4eb0088533219de2e712e516c4c597659",
+            "seconds": 0.1173242000004393
+          }
+        ]
+      },
+      {
+        "exe": "4b03cd09181bcd651465fa282c412083a015a7d175104926982ffceaf808e5a4",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "a70555c1c403e9e1045cf688e06321fea8ada0ff78fe6c3c44ad8f7cf23b96a4",
+            "seconds": 0.19079499999497784
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "a70555c1c403e9e1045cf688e06321fea8ada0ff78fe6c3c44ad8f7cf23b96a4",
+            "seconds": 0.1975836999990861
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "a70555c1c403e9e1045cf688e06321fea8ada0ff78fe6c3c44ad8f7cf23b96a4",
+            "seconds": 0.17181490000075428
+          }
+        ]
+      }
+    ]
+  }
+]

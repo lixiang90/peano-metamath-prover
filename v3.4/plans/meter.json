@@ -1,0 +1,53 @@
+{
+  "seed": 382940531,
+  "stages": [
+    "graph",
+    "inherit",
+    "recovery"
+  ],
+  "seconds": 210,
+  "slice": 14,
+  "retain": 1024,
+  "base": "distinct",
+  "modes": [
+    "pool",
+    "branch",
+    "walk",
+    "closed",
+    "splice"
+  ],
+  "draws": 1900,
+  "quota": 10,
+  "min_calls": 6,
+  "max_calls": 20,
+  "max_open": 4,
+  "max_words": 105,
+  "merge": 0.32,
+  "cuts": {
+    "samples": 4,
+    "calls": 14,
+    "open": 4,
+    "words": 108,
+    "expanded": 24
+  },
+  "search": {
+    "budget": {
+      "expansions": 9,
+      "tests": 176,
+      "width": 9
+    },
+    "decisions": {
+      "agenda": 3.2,
+      "rank_cap": 12
+    },
+    "guide": "fork",
+    "access": "smaller",
+    "cap": 10,
+    "choices": 2,
+    "continuation": {
+      "expansions": 20,
+      "tests": 392,
+      "width": 9
+    }
+  }
+}

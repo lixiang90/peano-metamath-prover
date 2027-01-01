@@ -1,0 +1,275 @@
+{
+  "config": {
+    "parent": "ore",
+    "background": "distinct",
+    "budget": {
+      "expansions": 9,
+      "tests": 176,
+      "width": 9
+    },
+    "decisions": {
+      "agenda": 3.2,
+      "rank_cap": 12
+    },
+    "guide": "fork",
+    "access": "smaller",
+    "cap": 10,
+    "seed": 2360181,
+    "choices": 2,
+    "continuation": {
+      "expansions": 20,
+      "tests": 392,
+      "width": 9
+    },
+    "threshold": 108,
+    "open": 4,
+    "calls": 14
+  },
+  "cases": [
+    {
+      "system": "ql",
+      "rule": 3152,
+      "parent_ids": [
+        4932
+      ],
+      "origin": 3667,
+      "query": [
+        [
+          0,
+          [
+            5,
+            [
+              3,
+              [
+                6,
+                [
+                  5,
+                  [
+                    3,
+                    0
+                  ],
+                  1
+                ],
+                [
+                  5,
+                  0,
+                  [
+                    6,
+                    [
+                      3,
+                      0
+                    ],
+                    [
+                      3,
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            2
+          ],
+          [
+            5,
+            [
+              5,
+              [
+                3,
+                [
+                  5,
+                  [
+                    3,
+                    [
+                      3,
+                      [
+                        19,
+                        0,
+                        1
+                      ]
+                    ]
+                  ],
+                  3
+                ]
+              ],
+              [
+                3,
+                [
+                  19,
+                  0,
+                  1
+                ]
+              ]
+            ],
+            2
+          ]
+        ],
+        [],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        []
+      ],
+      "printed": {
+        "statement": "|- ( ( ( v0 ' v v1 ) ^ ( v0 v ( v0 ' ^ v1 ' ) ) ) ' v v2 ) = ( ( ( ( v0 ==3 v1 ) ' ' v v3 ) ' v ( v0 ==3 v1 ) ' ) v v2 )",
+        "sorts": [
+          "term",
+          "term",
+          "term",
+          "term"
+        ],
+        "disjoint": []
+      },
+      "pivot": 4,
+      "address": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "discovery": {
+        "pivots": [
+          {
+            "address": [
+              0
+            ],
+            "flexible": false,
+            "rank": 0,
+            "response": [
+              [],
+              17,
+              392,
+              "limit"
+            ]
+          },
+          {
+            "address": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "body": [
+              5,
+              6,
+              0,
+              7,
+              5,
+              6,
+              13,
+              6,
+              1,
+              4
+            ],
+            "flexible": false,
+            "rank": 4,
+            "response": [
+              [
+                8,
+                101,
+                5,
+                6,
+                0,
+                7,
+                154,
+                5,
+                6,
+                0,
+                7,
+                5,
+                6,
+                13,
+                226
+              ],
+              8,
+              200,
+              "solved"
+            ],
+            "strict": true,
+            "used": [
+              50
+            ],
+            "without": [
+              [],
+              20,
+              122,
+              "limit"
+            ]
+          }
+        ],
+        "short": [
+          [],
+          9,
+          89,
+          "limit"
+        ]
+      },
+      "replay": {
+        "all": [
+          [
+            8,
+            101,
+            5,
+            6,
+            0,
+            7,
+            154,
+            5,
+            6,
+            0,
+            7,
+            5,
+            6,
+            13,
+            226
+          ],
+          8,
+          200,
+          "solved"
+        ],
+        "old": [
+          [],
+          20,
+          122,
+          "limit"
+        ],
+        "without_parents": [
+          [],
+          20,
+          271,
+          "limit"
+        ],
+        "only_parents": [
+          [
+            8,
+            101,
+            5,
+            6,
+            0,
+            7,
+            154,
+            5,
+            6,
+            0,
+            7,
+            5,
+            6,
+            13,
+            226
+          ],
+          8,
+          62,
+          "solved"
+        ]
+      },
+      "lock": "1b005266bf6423d5da6a95813b95b76dfa1c884ce5dd9f144f8a41050d2be974",
+      "successor": "010513750eb2429212909e3d8f5e436a35bbdcfa1a995b87e2575dc609deb890"
+    }
+  ]
+}

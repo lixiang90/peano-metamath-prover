@@ -1,0 +1,18 @@
+{
+  "stage": "cost_probe",
+  "seed": 4951492,
+  "batches": 96,
+  "modes": [
+    "pool",
+    "branch",
+    "walk",
+    "closed"
+  ],
+  "draws": 2400,
+  "quota": 18,
+  "min_calls": 5,
+  "max_calls": 22,
+  "max_open": 4,
+  "max_words": 112,
+  "merge": 0.3
+}

@@ -42,8 +42,15 @@ def run(job):
     ):
         raise ValueError("mixed inputs")
     net = load(a.lock / "core")
-    old, new, _, _ = load_shelves(a.lock, n, ["distinct"])
     cfg = plan["experiment"]
+    if a.live:
+        from .inside_dev import inventory
+        from .interior import Live
+
+        old, early, later, _ = inventory(g, a.lock, n, cfg["book"], plan["committed"])
+        new = early + later
+    else:
+        old, new, _, _ = load_shelves(a.lock, n, ["distinct"])
     subjects = questions(a.source, n)
     ranking = sorted(range(len(subjects)), key=lambda i: key([a.seed, n, subjects[i].tag()]))
     if len(ranking) < a.count + a.warm:
@@ -52,22 +59,41 @@ def run(job):
     warm = ranking[-a.warm :]
     engines = {}
     setup = {}
-    for label, steps, extra in (
-        ("old9", 9, []),
-        ("old10", 10, []),
-        ("old11", 11, []),
-        ("old12", 12, []),
-        ("distinct9", 9, new),
-        ("refresh9", 9, old),
-        ("both9", 9, old + new),
-    ):
+    variants = (
+        (
+            ("prior", 9, []),
+            ("prior10", 10, []),
+            ("prior12", 12, []),
+            ("both", 9, new),
+            ("first", 9, early),
+        )
+        if a.live
+        else (
+            ("old9", 9, []),
+            ("old10", 10, []),
+            ("old11", 11, []),
+            ("old12", 12, []),
+            ("distinct9", 9, new),
+            ("refresh9", 9, old),
+            ("both9", 9, old + new),
+        )
+    )
+    for label, steps, extra in variants:
         t = perf_counter()
         b = {**cfg["budget"], "expansions": steps, "tests": round(steps * cfg["budget"]["tests"] / 9)}
-        engines[label] = Engine(g, net, old, extra, {**cfg, "budget": b})
+        if a.live:
+            settings = {**cfg, **cfg["variants"][label]}
+            if b != settings["budget"]:
+                raise ValueError("different physical budget")
+            engines[label] = Live(g, net, old, extra, settings)
+        else:
+            engines[label] = Engine(g, net, old, extra, {**cfg, "budget": b})
         setup[label] = perf_counter() - t
 
     def online(label, ids):
         engine = engines[label]
+        if a.live:
+            return [engine.solve(subjects[j], engine.full) for j in ids]
         full = engine.index.full
         return [engine.solve(subjects[j], full)[0] for j in ids]
 
@@ -115,7 +141,7 @@ def summary(a):
         require(a.out, n)
         require(a.score, n)
         sample = read(a.out / n / "sample.json.gz")
-        detail = read(a.score / n / "evidence.json.gz")
+        detail = read(a.score / n / ("events.json.gz" if a.live else "evidence.json.gz"))
         per[n] = {}
         ids = sample["ids"]
         for label, answers in sample["answers"].items():
@@ -129,7 +155,11 @@ def summary(a):
                         v[rep][1] += cpu
             for j, (ans, complete) in zip(ids, answers, strict=True):
                 strict = bool(complete and detail["flags"][j][0] is None)
-                if label in ("old9", "distinct9"):
+                if a.live:
+                    idx = detail["arms"].index(label)
+                    if bool(detail["strict"][j] & (1 << idx)) != strict:
+                        raise ValueError("different active solver outcome")
+                elif label in ("old9", "distinct9"):
                     idx = detail["arms"].index("base" if label == "old9" else "distinct")
                     if bool(detail["sheet"][j][1] & (1 << idx)) != strict or bool(
                         detail["sheet"][j][0] & (1 << idx)
@@ -159,6 +189,7 @@ def main():
     p.add_argument("source", type=Path, help="public questions")
     p.add_argument("score", type=Path)
     p.add_argument("--lock", type=Path, default=HERE / "evidence/frozen")
+    p.add_argument("--live", action="store_true")
     p.add_argument("--count", type=int, default=512)
     p.add_argument("--warm", type=int, default=48)
     p.add_argument("--block", type=int, default=64)
@@ -168,7 +199,10 @@ def main():
     if min(a.count, a.warm, a.repeats, a.block) < 1:
         raise ValueError("positive settings required")
     load_lock(a.lock)
-    cfg = read(a.score / "plan.json")["experiment"]
+    previous = read(a.score / "plan.json")
+    if previous["lock"] != checksum(a.lock / "lock.json"):
+        raise ValueError("different library")
+    cfg = previous["config" if a.live else "experiment"]
     plan = dict(
         origins=origins(a),
         experiment=cfg,
@@ -180,6 +214,10 @@ def main():
         block=a.block,
         questions={n: checksum(a.source / n / "questions.json.gz") for n in a.systems},
     )
+    if a.live and any(previous["questions"][n] != q for n, q in plan["questions"].items()):
+        raise ValueError("question mismatch")
+    if a.live:
+        plan.update(live=True, committed=previous["committed"])
     declare(a.out, plan)
     jobs = [(a, n, plan) for n in a.systems if pending(a.out, n, a.resume)]
     paths = [a.out, *bases(a), a.lock / "core", a.lock / "banks", a.lock / "admit", a.source]

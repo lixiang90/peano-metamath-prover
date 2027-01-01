@@ -1,0 +1,26 @@
+{
+  "max": 64,
+  "seed": 7149062,
+  "arms": {
+    "mix": {
+      "score": "wins",
+      "estimate": "variety",
+      "prior": 1,
+      "diversify": 0.98
+    },
+    "count": {
+      "score": "wins",
+      "diversify": 1
+    },
+    "learn": {
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "short": {
+      "score": "short"
+    },
+    "support": {
+      "score": "graphs"
+    }
+  }
+}

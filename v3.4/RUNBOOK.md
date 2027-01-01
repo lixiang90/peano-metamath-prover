@@ -173,3 +173,35 @@ python $r case "$w/chain-ql" ql traceable 10269 --lineage --source "$e/growth" -
 python $r strands "$w/line-growth" "$e/growth/public" "$e/growth/renewScore" "$e/ancestry/renew-stress" --lock "$e/successor"
 python $r check_rules "$w/pressure-growth" "$e/ancestry/renew-stress" --kind pressure --official
 ```
+
+## 第四次盲测与独立重算
+
+仓库内的发布材料包括测量和去重所需数据。以下命令不需要训练语料，沿用所发布的训练题接触标签，重新计算直接覆盖、证明、独立用途和全部主表。物理重跑会逐个重建大量删减后的库，可能需要数分钟。
+
+```powershell
+$j = "$e/joint"
+python $r bundle $j
+python $r joint "$w/rescore4" "$j/live" "$j/joins" --flags "$j/live-score"
+python $r restart "$w/restart4" "$j/joins/public" "$j/live"
+python $r check_rules "$w/score-check4" "$w/rescore4" --kind pressure --official --chunk 512
+python $r show_joint "$w/ql-chain" ql 79 --targets 23 2263 --official
+python $r show_joint "$w/cooperation" trim-hol 30 99 --official
+python $r birth "$e/chains/ql-3152.json"
+```
+
+全流程从上节生成完 `forward` 继续。预实验用 `inside_dev`，正式评估用 `live`。使用 `--training` 会从训练集重建每道题的额外接触标签。
+
+```powershell
+$already += "$w/forward"
+python $r inside_dev "$w/insideDev" "$p/interior-dev.json" "$w/sandbox"
+python $r inside_dev "$w/sharingDev" "$p/sharing-dev.json" "$w/sandbox"
+python $r generate "$w/joins" "$p/joins.json" --exclude @already --catalog @banks --tags $tags
+python $r certify "$w/joins-check" "$w/joins" --official --workers 4 --chunk 512
+python $r live "$w/live" "$p/interior.json" "$w/joins"
+python $r joint "$w/live-score" "$w/live" "$w/joins" --training "$w/produce"
+python $r check_rules "$w/live-score-check" "$w/live-score" --kind pressure --official --chunk 512
+python $r restart "$w/live-restart" "$w/joins/public" "$w/live"
+python $r harden "$w/live-hard" "$w/joins/public" "$w/live" "$w/live-score" outputs/v33-dec30/known "$w/produce"
+python $r check_rules "$w/live-hard-check" "$w/live-hard" --kind pressure --official
+python $r latency "$w/live-latency" "$w/joins/public" "$w/live-score" --live --lock "$e/successor" --seed 9826559
+```
