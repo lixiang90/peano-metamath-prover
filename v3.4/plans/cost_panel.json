@@ -1,0 +1,60 @@
+{
+  "name": "equal-discovery",
+  "source": "expense",
+  "quota": 64,
+  "split": 64,
+  "prior": true,
+  "committed": 64,
+  "arms": [
+    "recovery_mix",
+    "recovery_count",
+    "recovery_learn",
+    "recovery_support",
+    "recovery_short",
+    "graph_mix",
+    "graph_count",
+    "graph_learn",
+    "graph_support",
+    "graph_short",
+    "inherit_mix",
+    "inherit_count",
+    "inherit_learn",
+    "inherit_support",
+    "inherit_short"
+  ],
+  "comparisons": [
+    "recovery_mix/graph_mix",
+    "recovery_mix/inherit_mix",
+    "inherit_mix/graph_mix",
+    "recovery_count/graph_count",
+    "recovery_learn/graph_learn",
+    "recovery_mix/base",
+    "recovery_mix/recovery_count",
+    "recovery_mix/recovery_learn",
+    "recovery_mix/recovery_support",
+    "recovery_mix/recovery_short",
+    "graph_mix/base",
+    "graph_mix/graph_count",
+    "graph_mix/graph_learn",
+    "graph_mix/graph_support",
+    "graph_mix/graph_short",
+    "inherit_mix/base",
+    "inherit_mix/inherit_count",
+    "inherit_mix/inherit_learn",
+    "inherit_mix/inherit_support",
+    "inherit_mix/inherit_short"
+  ],
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "decisions": {
+    "agenda": 3.2,
+    "rank_cap": 12
+  },
+  "guide": "fork",
+  "access": "smaller",
+  "cap": 10,
+  "seed": 4395121
+}

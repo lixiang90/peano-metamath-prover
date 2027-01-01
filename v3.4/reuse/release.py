@@ -143,9 +143,14 @@ def verify_one(job):
         replay(g, g.blueprints, d)
     if any(old_table.direct(d.q) is not None for d in library):
         raise ValueError("one step from the background")
-    if len(library) != len({d.q.tag() for d in library}):
-        raise ValueError("duplicate claim")
-    choose_again(g, n, a.lock, ref, rows, library)
+    if ref.get("channels"):
+        from .assemble import check_channels
+
+        check_channels(g, n, a.lock, ref, rows, library)
+    else:
+        if len(library) != len({d.q.tag() for d in library}):
+            raise ValueError("duplicate claim")
+        choose_again(g, n, a.lock, ref, rows, library)
     sample = provenance(g, qs, base / "hidden" / n, plan["generation"])
     layout_ = layout(read(base / "hidden" / n / "sampling.json.gz"))
     unanswered = plan["generation"].get("unwitnessed", False)

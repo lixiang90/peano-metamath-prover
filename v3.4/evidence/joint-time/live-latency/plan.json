@@ -1,0 +1,139 @@
+{
+  "origins": {
+    "pa": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+    "trim-pa": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+    "hol": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+    "trim-hol": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+    "ql": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+    "nf": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+    "set": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+    "iset": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b"
+  },
+  "experiment": {
+    "name": "interior",
+    "source": "joins",
+    "seed": 3902157,
+    "book": "mix",
+    "split": 64,
+    "budget": {
+      "expansions": 9,
+      "tests": 176,
+      "width": 9
+    },
+    "guide": "fork",
+    "access": "smaller",
+    "decisions": {
+      "agenda": 3.2,
+      "rank_cap": 12
+    },
+    "sharing": true,
+    "cap": 10,
+    "per_turn": 20,
+    "common": true,
+    "block": 32,
+    "variants": {
+      "ordinary": {
+        "mode": "ordinary",
+        "use": "none"
+      },
+      "plain": {
+        "mode": "ordinary",
+        "use": "all"
+      },
+      "late": {
+        "mode": "late",
+        "use": "all"
+      },
+      "prior": {
+        "mode": "finish",
+        "use": "none"
+      },
+      "first": {
+        "mode": "finish",
+        "use": "first"
+      },
+      "second": {
+        "mode": "finish",
+        "use": "second"
+      },
+      "both": {
+        "mode": "finish",
+        "use": "all"
+      },
+      "unfiltered": {
+        "mode": "finish",
+        "use": "all",
+        "sharing": false
+      },
+      "reduce": {
+        "mode": "reduce",
+        "use": "all",
+        "root": false,
+        "per_turn": 10,
+        "additional": 60,
+        "common": false
+      },
+      "symbolic": {
+        "mode": "finish",
+        "use": "all",
+        "guide": "none"
+      },
+      "prior10": {
+        "mode": "finish",
+        "use": "none",
+        "budget": {
+          "expansions": 10,
+          "tests": 196,
+          "width": 9
+        }
+      },
+      "prior12": {
+        "mode": "finish",
+        "use": "none",
+        "budget": {
+          "expansions": 12,
+          "tests": 235,
+          "width": 9
+        }
+      }
+    },
+    "comparisons": [
+      "both/prior",
+      "both/first",
+      "both/second",
+      "both/ordinary",
+      "both/plain",
+      "both/late",
+      "both/unfiltered",
+      "both/reduce",
+      "both/symbolic",
+      "both/prior10",
+      "both/prior12",
+      "first/prior",
+      "second/prior"
+    ],
+    "stress": {
+      "expansions": 72,
+      "tests": 1408,
+      "width": 9
+    }
+  },
+  "lock": "010513750eb2429212909e3d8f5e436a35bbdcfa1a995b87e2575dc609deb890",
+  "count": 512,
+  "warm": 48,
+  "repeats": 3,
+  "seed": 9826559,
+  "block": 64,
+  "questions": {
+    "pa": "8facac67d51455e612e705ea60986ea7e6ebafd8e27d3a233a0e7192f168172c",
+    "trim-pa": "13ddaf92fd7e42b3b4f38b73e7b0a72d5d15d1109c87920538415d1aac5921d5",
+    "hol": "a863f96d371fa8d1a1c5f6b471747796c57dfe0d3e9cf0092cc354f3284a17c2",
+    "trim-hol": "dd7e6db17fe74c48fca72347feae1704a995aae9a9d809d9d1a0ace25313e54d",
+    "ql": "ca4bb9fd9059dc287b85a7f2a355bf6059bcf8bd15a60e4f1fc20bf9427df62e",
+    "nf": "9d8730ff348e7898eba43f55599958cbeef381defca4430216e66a62d9ca18be",
+    "set": "c4debdcef57b8f8f62f8162acc7d4c36596ac8a2e25394c98fed1c1c4b4127cf",
+    "iset": "ac3b384dffd5a0242f465825fd0533253ec26597ad9a3c86e68d946d35485a46"
+  },
+  "live": true,
+  "committed": 64
+}

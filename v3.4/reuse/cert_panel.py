@@ -50,13 +50,34 @@ def check(job):
         or checksum(a.observed / "complete.json") != plan["result"]
     ):
         raise ValueError("result changed")
-    if checksum(a.source / "public" / n / "questions.json.gz") != run["questions"][n]:
+    question = run["input"][n]["questions"] if a.catalog else run["questions"][n]
+    if checksum(a.source / "public" / n / "questions.json.gz") != question:
         raise ValueError("different public questions")
     qs = questions(a.source / "public", n)
     mission = run.get("config", {})
-    names = [mission["background"]] if "continuation" in mission else run["experiment"]["arms"]
-    old, extra, _, _ = load_shelves(a.lock, n, names)
-    if "continuation" in mission:
+    if a.catalog:
+        from evolution.proof import Derivation
+
+        note = require(a.catalog, n)
+        if checksum(a.catalog / "complete.json") != plan["catalog"] or note["base"] != g.info["sha"]:
+            raise ValueError("mixed sources")
+        for field, filename in (("library", "library.json.gz"), ("old", "baseline.json.gz")):
+            if note[filename] != run["input"][n][field]:
+                raise ValueError("different observed library")
+        old = (
+            [Derivation.read(x) for x in read(a.catalog / n / "baseline.json.gz")]
+            if mission["prior"]
+            else []
+        )
+        extra = [Derivation.read(x) for x in read(a.catalog / n / "library.json.gz")]
+    elif run.get("live"):
+        old, extra, _, _ = load_shelves(a.lock, n, [run["experiment"]["book"]])
+    else:
+        names = [mission["background"]] if "continuation" in mission else run["experiment"]["arms"]
+        old, extra, _, _ = load_shelves(a.lock, n, names)
+    if a.catalog:
+        log = read(a.observed / n / "outcomes.json.gz")
+    elif "continuation" in mission:
         log = []
         for row in read(a.observed / n / "history.json.gz"):
             paths = [row["short"][0]]
@@ -68,7 +89,8 @@ def check(job):
     elif "repeats" in run and "warm" in run:
         # Sort the physical arms' macro indices into [historical, distinct].
         # Some controls deliberately duplicate the historical rules as extras.
-        _, extra, _, _ = load_shelves(a.lock, n, ["distinct"])
+        if not run.get("live"):
+            _, extra, _, _ = load_shelves(a.lock, n, ["distinct"])
         measurement = read(a.observed / n / "sample.json.gz")
         qs = [qs[j] for j in measurement["ids"]]
         offset = len(g.blueprints) + len(old)
@@ -120,25 +142,29 @@ def main():
     p.add_argument("observed", type=Path)
     p.add_argument("source", type=Path)
     p.add_argument("--lock", type=Path, default=HERE / "evidence/frozen")
+    p.add_argument("--catalog", type=Path, help="certify a full probe archive before admission")
     p.add_argument("--official", action="store_true")
     p.add_argument("--chunk", type=int, default=1024)
     a = p.parse_args()
     stop()
-    load_lock(a.lock)
-    if checksum(a.lock / "lock.json") != read(a.observed / "plan.json")["lock"]:
-        raise ValueError("different libraries")
+    if not a.catalog:
+        load_lock(a.lock)
+        if checksum(a.lock / "lock.json") != read(a.observed / "plan.json")["lock"]:
+            raise ValueError("different libraries")
     plan = dict(
         origins=origins(a),
-        lock=checksum(a.lock / "lock.json"),
+        lock=None if a.catalog else checksum(a.lock / "lock.json"),
         result=checksum(a.observed / "complete.json"),
         checker=checksum(EXE) if a.official else None,
         chunk=a.chunk,
     )
+    if a.catalog:
+        plan["catalog"] = checksum(a.catalog / "complete.json")
     declare(a.out, plan)
     parallel(
         check,
         [(a, n, plan) for n in a.systems if pending(a.out, n, a.resume)],
-        [*bases(a), a.lock, a.observed, a.source / "public", a.out, EXE],
+        [*bases(a), a.catalog or a.lock, a.observed, a.source / "public", a.out, EXE],
         a.workers,
     )
     finish(a.out, a.systems)

@@ -1,0 +1,41 @@
+[
+  {
+    "file": "records0.mm",
+    "sha": "65828b4e6d31d97f18923a2d79bd45f5a1ff92c92dfb828a189d5630fb31ea7f",
+    "proofs": 512,
+    "axioms": 71,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "33c13ae23ff96239e1ae3b6ddbb8eebe06a290af07ca8690cc5c661e38ec2d25",
+    "independent": {
+      "axioms": 71,
+      "proofs": 512
+    },
+    "rejected_once": false
+  },
+  {
+    "file": "records512.mm",
+    "sha": "a9d9dcb1961fd45909c607106e435b5273cb77e4256aad99cf084b8acecf1ac0",
+    "proofs": 512,
+    "axioms": 71,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "67c4a20066a1660c3b60fba83a74412184ac25cb19093e49e2fa3779e315e223",
+    "independent": {
+      "axioms": 71,
+      "proofs": 512
+    },
+    "rejected_once": false
+  },
+  {
+    "file": "records1024.mm",
+    "sha": "a25d3bfdff626589cd94d2b039b391bec93dbd772d423fc7e1626955e4d7d512",
+    "proofs": 172,
+    "axioms": 71,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "8867ba370d5a13bdd1d67dcea58a24d4bdb887fc0c7548dfc1f70f9bab13f1d0",
+    "independent": {
+      "axioms": 71,
+      "proofs": 172
+    },
+    "rejected_once": false
+  }
+]
