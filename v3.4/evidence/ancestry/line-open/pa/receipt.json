@@ -1,0 +1,74 @@
+{
+  "system": "pa",
+  "plan": "d83180df80d4e562bbe1741099af996d",
+  "base": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+  "counts": {
+    "cover": {
+      "reserve_selected": 0,
+      "new_selected": 0,
+      "repeated": 1,
+      "joining": 0,
+      "balanced": 0,
+      "new_repeated": 0,
+      "lineage": 0,
+      "enabled": 0,
+      "compact_ancestor": 0,
+      "line_join": 0,
+      "distinct_cores": 1,
+      "ancestors": 0
+    },
+    "distinct": {
+      "reserve_selected": 0,
+      "new_selected": 0,
+      "repeated": 1,
+      "joining": 0,
+      "balanced": 0,
+      "new_repeated": 0,
+      "lineage": 0,
+      "enabled": 0,
+      "compact_ancestor": 0,
+      "line_join": 0,
+      "distinct_cores": 1,
+      "ancestors": 0
+    },
+    "newwins": {
+      "reserve_selected": 0,
+      "new_selected": 0,
+      "distinct_cores": 0,
+      "ancestors": 0
+    },
+    "novel": {
+      "reserve_selected": 0,
+      "new_selected": 0,
+      "distinct_cores": 0,
+      "ancestors": 0
+    },
+    "obstacle": {
+      "reserve_selected": 0,
+      "new_selected": 0,
+      "distinct_cores": 0,
+      "ancestors": 0
+    },
+    "production": {
+      "reserve_selected": 0,
+      "new_selected": 0,
+      "repeated": 1,
+      "joining": 0,
+      "balanced": 0,
+      "new_repeated": 0,
+      "lineage": 0,
+      "enabled": 0,
+      "compact_ancestor": 0,
+      "line_join": 0,
+      "distinct_cores": 1,
+      "ancestors": 0
+    },
+    "random": {
+      "reserve_selected": 0,
+      "new_selected": 0,
+      "distinct_cores": 0,
+      "ancestors": 0
+    }
+  },
+  "paths.json.gz": "c54d6fb3a7ccc800c4492b05fe5e994f44ee7e18104582a1e6d131dd8b80c5b5"
+}

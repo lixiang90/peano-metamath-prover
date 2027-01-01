@@ -1,0 +1,30 @@
+{
+  "system": "nf",
+  "base": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+  "plan": "2878fe22f273083479a8d32288bf382e",
+  "counts": {
+    "base": 12538,
+    "won": 6317,
+    "physical": 136862,
+    "single": 329,
+    "withdrawals": 1078,
+    "lost": 1050
+  },
+  "work": {
+    "first": 329,
+    "first_tests": 89847,
+    "queries": 13945,
+    "solved": 6317,
+    "expanded": 97337,
+    "tested": 861811,
+    "holes": 32297,
+    "lookups": 342308,
+    "indexed": 215414,
+    "considered": 213981,
+    "extra_tests": 327456,
+    "hits": 1764
+  },
+  "cpu": 102.1875,
+  "seconds": 204.61155110000254,
+  "answers.json.gz": "5ee20bccaa652018541fdeda96719e881ade5c89aa2eed1a3e5cef55c6ccb8c1"
+}

@@ -1,0 +1,407 @@
+{
+  "system": "trim-hol",
+  "arm": "traceable",
+  "rule": 7841,
+  "condition": "diverse",
+  "lock": "010513750eb2429212909e3d8f5e436a35bbdcfa1a995b87e2575dc609deb890",
+  "statement": {
+    "statement": "v0 |= ( v1 , v2 ) |- v0 |= v1",
+    "sorts": [
+      "term",
+      "term",
+      "term"
+    ],
+    "disjoint": []
+  },
+  "proof": [
+    {
+      "address": [],
+      "source": "ax-syl",
+      "goal": "v0 |= v1"
+    },
+    {
+      "address": [
+        0
+      ],
+      "source": "premise.0",
+      "goal": "v0 |= ( v1 , v2 )"
+    },
+    {
+      "address": [
+        1
+      ],
+      "source": "record.0",
+      "goal": "( v1 , v2 ) |= v1"
+    },
+    {
+      "address": [
+        1,
+        0
+      ],
+      "source": "ax-cb2",
+      "goal": "( v1 , v2 ) : bool"
+    },
+    {
+      "address": [
+        1,
+        0,
+        0
+      ],
+      "source": "premise.0",
+      "goal": "v0 |= ( v1 , v2 )"
+    }
+  ],
+  "label": "record.1",
+  "fresh": true,
+  "cases": 5,
+  "remaining": 5,
+  "examples": [
+    {
+      "index": 5006,
+      "problem": {
+        "statement": "v0 |= v3, v3 |= ( ( ( ? \\ v1 : ( ind -> ind ) . [ ( 1-1 v1 : ( ind -> ind ) ) /\\ ( ~ ( onto v1 : ( ind -> ind ) ) ) ] ) , v2 : bool ) , v2 : bool ) |- v0 |= ( ( ? \\ v1 : ( ind -> ind ) . [ ( 1-1 v1 : ( ind -> ind ) ) /\\ ( ~ ( onto v1 : ( ind -> ind ) ) ) ] ) , v2 : bool )",
+        "sorts": [
+          "term",
+          "var",
+          "var",
+          "term"
+        ],
+        "disjoint": []
+      },
+      "batch": 62,
+      "mode": "branch",
+      "certificate": "record.2",
+      "expanded": "record.3",
+      "base": [
+        [],
+        9,
+        50,
+        "limit"
+      ],
+      "added": [
+        [
+          0,
+          -1,
+          525,
+          -2
+        ],
+        9,
+        52,
+        "bridge"
+      ],
+      "alone": [
+        [
+          0,
+          -1,
+          525,
+          -2
+        ],
+        9,
+        52,
+        "bridge"
+      ],
+      "removed": [
+        [],
+        9,
+        50,
+        "limit"
+      ],
+      "overlap": false,
+      "cycle": false,
+      "prior": false,
+      "steps": [
+        {
+          "address": [],
+          "source": "ax-syl",
+          "goal": "v0 |= ( ( ? \\ v1 : ( ind -> ind ) . [ ( 1-1 v1 : ( ind -> ind ) ) /\\ ( ~ ( onto v1 : ( ind -> ind ) ) ) ] ) , v2 : bool )"
+        },
+        {
+          "address": [
+            0
+          ],
+          "source": "premise.0",
+          "goal": "v0 |= v3"
+        },
+        {
+          "address": [
+            1
+          ],
+          "source": "record.1",
+          "goal": "v3 |= ( ( ? \\ v1 : ( ind -> ind ) . [ ( 1-1 v1 : ( ind -> ind ) ) /\\ ( ~ ( onto v1 : ( ind -> ind ) ) ) ] ) , v2 : bool )",
+          "lemma": true,
+          "bindings": [
+            "v3",
+            "( ( ? \\ v1 : ( ind -> ind ) . [ ( 1-1 v1 : ( ind -> ind ) ) /\\ ( ~ ( onto v1 : ( ind -> ind ) ) ) ] ) , v2 : bool )",
+            "v2 : bool"
+          ]
+        },
+        {
+          "address": [
+            1,
+            0
+          ],
+          "source": "premise.1",
+          "goal": "v3 |= ( ( ( ? \\ v1 : ( ind -> ind ) . [ ( 1-1 v1 : ( ind -> ind ) ) /\\ ( ~ ( onto v1 : ( ind -> ind ) ) ) ] ) , v2 : bool ) , v2 : bool )"
+        }
+      ],
+      "primitive": [
+        "ax-syl",
+        -1,
+        "ax-syl",
+        -2,
+        "ax-simpl",
+        "ax-wctl",
+        "ax-cb2",
+        -2,
+        "ax-wctr",
+        "ax-cb2",
+        -2
+      ]
+    },
+    {
+      "index": 8187,
+      "problem": {
+        "statement": "v1 : bool |= v2, T. |= ( v1 : bool , v1 : bool ), ( v2 , ( ? \\ v3 : ( ind -> ind ) . [ ( 1-1 v3 : ( ind -> ind ) ) /\\ ( ~ ( onto v3 : ( ind -> ind ) ) ) ] ) ) |= v0 |- T. |= v0",
+        "sorts": [
+          "term",
+          "var",
+          "term",
+          "var"
+        ],
+        "disjoint": []
+      },
+      "batch": 102,
+      "mode": "walk",
+      "certificate": "record.5",
+      "expanded": "record.6",
+      "base": [
+        [],
+        9,
+        57,
+        "limit"
+      ],
+      "added": [
+        [
+          0,
+          129,
+          0,
+          525,
+          -2,
+          -1,
+          -3
+        ],
+        9,
+        63,
+        "bridge"
+      ],
+      "alone": [
+        [
+          0,
+          129,
+          0,
+          525,
+          -2,
+          -1,
+          -3
+        ],
+        9,
+        63,
+        "bridge"
+      ],
+      "removed": [
+        [],
+        9,
+        57,
+        "limit"
+      ],
+      "overlap": false,
+      "cycle": false,
+      "prior": false,
+      "steps": [
+        {
+          "address": [],
+          "source": "ax-syl",
+          "goal": "T. |= v0"
+        },
+        {
+          "address": [
+            0
+          ],
+          "source": "record.4",
+          "goal": "T. |= ( v2 , ( ? \\ v3 : ( ind -> ind ) . [ ( 1-1 v3 : ( ind -> ind ) ) /\\ ( ~ ( onto v3 : ( ind -> ind ) ) ) ] ) )"
+        },
+        {
+          "address": [
+            0,
+            0
+          ],
+          "source": "ax-syl",
+          "goal": "T. |= v2"
+        },
+        {
+          "address": [
+            0,
+            0,
+            0
+          ],
+          "source": "record.1",
+          "goal": "T. |= v1 : bool",
+          "lemma": true,
+          "bindings": [
+            "T.",
+            "v1 : bool",
+            "v1 : bool"
+          ]
+        },
+        {
+          "address": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source": "premise.1",
+          "goal": "T. |= ( v1 : bool , v1 : bool )"
+        },
+        {
+          "address": [
+            0,
+            0,
+            1
+          ],
+          "source": "premise.0",
+          "goal": "v1 : bool |= v2"
+        },
+        {
+          "address": [
+            1
+          ],
+          "source": "premise.2",
+          "goal": "( v2 , ( ? \\ v3 : ( ind -> ind ) . [ ( 1-1 v3 : ( ind -> ind ) ) /\\ ( ~ ( onto v3 : ( ind -> ind ) ) ) ] ) ) |= v0"
+        }
+      ],
+      "primitive": [
+        "ax-syl",
+        "ax-jca",
+        "ax-syl",
+        "ax-syl",
+        -2,
+        "ax-simpl",
+        "ax-wctl",
+        "ax-cb2",
+        -2,
+        "ax-wctr",
+        "ax-cb2",
+        -2,
+        -1,
+        "ax-inf",
+        -3
+      ]
+    }
+  ],
+  "verified": {
+    "file": "pair.mm",
+    "sha": "2a26b80dab8b9a856a164600c634cbeff4ca90db5c48791bd6eb6bb56739ce81",
+    "proofs": 7,
+    "axioms": 43,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "fef98bae5adbf01df6dfc5fea23a7fb7ad60637f8bcb45611ceeebf14fac00af",
+    "independent": {
+      "axioms": 43,
+      "proofs": 7
+    },
+    "rejected_once": false
+  },
+  "parents": [
+    {
+      "index": 165,
+      "first": true,
+      "label": "record.0",
+      "claim": {
+        "statement": "( v0 , v1 ) : bool |- ( v0 , v1 ) |= v0",
+        "sorts": [
+          "term",
+          "term"
+        ],
+        "disjoint": []
+      }
+    }
+  ],
+  "source_index": 3558,
+  "enabled": true,
+  "independent_program": [
+    {
+      "address": [],
+      "source": "ax-syl",
+      "goal": "v0 |= v1"
+    },
+    {
+      "address": [
+        0
+      ],
+      "source": "premise.0",
+      "goal": "v0 |= ( v1 , v2 )"
+    },
+    {
+      "address": [
+        1
+      ],
+      "source": "ax-simpl",
+      "goal": "( v1 , v2 ) |= v1"
+    },
+    {
+      "address": [
+        1,
+        0
+      ],
+      "source": "ax-wctl",
+      "goal": "v1 : bool"
+    },
+    {
+      "address": [
+        1,
+        0,
+        0
+      ],
+      "source": "ax-cb2",
+      "goal": "( v1 , v2 ) : bool"
+    },
+    {
+      "address": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "source": "premise.0",
+      "goal": "v0 |= ( v1 , v2 )"
+    },
+    {
+      "address": [
+        1,
+        1
+      ],
+      "source": "ax-wctr",
+      "goal": "v2 : bool"
+    },
+    {
+      "address": [
+        1,
+        1,
+        0
+      ],
+      "source": "ax-cb2",
+      "goal": "( v1 , v2 ) : bool"
+    },
+    {
+      "address": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "source": "premise.0",
+      "goal": "v0 |= ( v1 , v2 )"
+    }
+  ]
+}

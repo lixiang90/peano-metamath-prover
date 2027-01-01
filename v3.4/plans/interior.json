@@ -1,0 +1,109 @@
+{
+  "name": "interior",
+  "source": "joins",
+  "seed": 3902157,
+  "book": "mix",
+  "split": 64,
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "guide": "fork",
+  "access": "smaller",
+  "decisions": {
+    "agenda": 3.2,
+    "rank_cap": 12
+  },
+  "sharing": true,
+  "cap": 10,
+  "per_turn": 20,
+  "common": true,
+  "block": 32,
+  "variants": {
+    "ordinary": {
+      "mode": "ordinary",
+      "use": "none"
+    },
+    "plain": {
+      "mode": "ordinary",
+      "use": "all"
+    },
+    "late": {
+      "mode": "late",
+      "use": "all"
+    },
+    "prior": {
+      "mode": "finish",
+      "use": "none"
+    },
+    "first": {
+      "mode": "finish",
+      "use": "first"
+    },
+    "second": {
+      "mode": "finish",
+      "use": "second"
+    },
+    "both": {
+      "mode": "finish",
+      "use": "all"
+    },
+    "unfiltered": {
+      "mode": "finish",
+      "use": "all",
+      "sharing": false
+    },
+    "reduce": {
+      "mode": "reduce",
+      "use": "all",
+      "root": false,
+      "per_turn": 10,
+      "additional": 60,
+      "common": false
+    },
+    "symbolic": {
+      "mode": "finish",
+      "use": "all",
+      "guide": "none"
+    },
+    "prior10": {
+      "mode": "finish",
+      "use": "none",
+      "budget": {
+        "expansions": 10,
+        "tests": 196,
+        "width": 9
+      }
+    },
+    "prior12": {
+      "mode": "finish",
+      "use": "none",
+      "budget": {
+        "expansions": 12,
+        "tests": 235,
+        "width": 9
+      }
+    }
+  },
+  "comparisons": [
+    "both/prior",
+    "both/first",
+    "both/second",
+    "both/ordinary",
+    "both/plain",
+    "both/late",
+    "both/unfiltered",
+    "both/reduce",
+    "both/symbolic",
+    "both/prior10",
+    "both/prior12",
+    "first/prior",
+    "second/prior"
+  ],
+  "stress": {
+    "expansions": 72,
+    "tests": 1408,
+    "width": 9
+  }
+}

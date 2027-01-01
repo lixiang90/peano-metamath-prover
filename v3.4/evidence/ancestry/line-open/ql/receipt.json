@@ -1,0 +1,102 @@
+{
+  "system": "ql",
+  "plan": "d83180df80d4e562bbe1741099af996d",
+  "base": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+  "counts": {
+    "cover": {
+      "reserve_selected": 0,
+      "new_selected": 0,
+      "repeated": 4,
+      "joining": 2,
+      "balanced": 0,
+      "new_repeated": 0,
+      "lineage": 0,
+      "enabled": 0,
+      "compact_ancestor": 0,
+      "line_join": 0,
+      "distinct_cores": 4,
+      "ancestors": 0
+    },
+    "distinct": {
+      "reserve_selected": 0,
+      "new_selected": 0,
+      "repeated": 4,
+      "joining": 2,
+      "balanced": 0,
+      "new_repeated": 0,
+      "lineage": 0,
+      "enabled": 0,
+      "compact_ancestor": 0,
+      "line_join": 0,
+      "robust": 1,
+      "unseen": 0,
+      "unseen_join": 0,
+      "unseen_fresh": 0,
+      "distinct_cores": 4,
+      "ancestors": 0
+    },
+    "newwins": {
+      "reserve_selected": 0,
+      "new_selected": 0,
+      "repeated": 1,
+      "joining": 0,
+      "balanced": 0,
+      "new_repeated": 0,
+      "lineage": 0,
+      "enabled": 0,
+      "compact_ancestor": 0,
+      "line_join": 0,
+      "distinct_cores": 1,
+      "ancestors": 0
+    },
+    "novel": {
+      "reserve_selected": 0,
+      "new_selected": 0,
+      "repeated": 1,
+      "joining": 0,
+      "balanced": 0,
+      "new_repeated": 0,
+      "lineage": 0,
+      "enabled": 0,
+      "compact_ancestor": 0,
+      "line_join": 0,
+      "distinct_cores": 1,
+      "ancestors": 0
+    },
+    "obstacle": {
+      "reserve_selected": 0,
+      "new_selected": 0,
+      "repeated": 3,
+      "joining": 1,
+      "balanced": 0,
+      "new_repeated": 0,
+      "lineage": 0,
+      "enabled": 0,
+      "compact_ancestor": 0,
+      "line_join": 0,
+      "distinct_cores": 3,
+      "ancestors": 0
+    },
+    "production": {
+      "reserve_selected": 0,
+      "new_selected": 0,
+      "repeated": 6,
+      "joining": 2,
+      "balanced": 0,
+      "new_repeated": 0,
+      "lineage": 0,
+      "enabled": 0,
+      "compact_ancestor": 0,
+      "line_join": 0,
+      "distinct_cores": 6,
+      "ancestors": 0
+    },
+    "random": {
+      "reserve_selected": 0,
+      "new_selected": 0,
+      "distinct_cores": 0,
+      "ancestors": 0
+    }
+  },
+  "paths.json.gz": "c5c804f27b4ca7e66678631e88a1ad4db263155e2de082ec7f9575445daf497f"
+}

@@ -1,0 +1,170 @@
+{
+  "system": "trim-hol",
+  "base": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+  "plan": "2878fe22f273083479a8d32288bf382e",
+  "scores": {
+    "mix": {
+      "won": 8298,
+      "gained": 343,
+      "tests": 722912,
+      "withdrawal": 290
+    },
+    "mixCount": {
+      "won": 8240,
+      "gained": 285,
+      "tests": 718387,
+      "withdrawal": 254
+    },
+    "mixRobust": {
+      "won": 8229,
+      "gained": 274,
+      "tests": 713691,
+      "withdrawal": 243
+    },
+    "reserve": {
+      "won": 8276,
+      "gained": 321,
+      "tests": 723781,
+      "withdrawal": 266
+    },
+    "reserveCount": {
+      "won": 8287,
+      "gained": 332,
+      "tests": 719719,
+      "withdrawal": 298
+    },
+    "recent": {
+      "won": 8178,
+      "gained": 223,
+      "tests": 714966,
+      "withdrawal": 190
+    },
+    "recentCount": {
+      "won": 8139,
+      "gained": 184,
+      "tests": 714173,
+      "withdrawal": 174
+    },
+    "recentRandom": {
+      "won": 7981,
+      "gained": 26,
+      "tests": 712058,
+      "withdrawal": 26
+    },
+    "solved": {
+      "won": 8051,
+      "gained": 96,
+      "tests": 715353,
+      "withdrawal": 69
+    },
+    "equalGraphMix": {
+      "won": 8080,
+      "gained": 125,
+      "tests": 710070,
+      "withdrawal": 101
+    },
+    "equalRecoveryMix": {
+      "won": 8138,
+      "gained": 183,
+      "tests": 711393,
+      "withdrawal": 144
+    },
+    "equalGraphCount": {
+      "won": 8073,
+      "gained": 118,
+      "tests": 710056,
+      "withdrawal": 97
+    },
+    "equalRecoveryCount": {
+      "won": 8126,
+      "gained": 171,
+      "tests": 710432,
+      "withdrawal": 156
+    },
+    "bodyMix": {
+      "won": 8123,
+      "gained": 168,
+      "tests": 711934,
+      "withdrawal": 141
+    },
+    "traceable": {
+      "won": 8049,
+      "gained": 94,
+      "tests": 717847,
+      "withdrawal": 78
+    },
+    "fresh": {
+      "won": 8144,
+      "gained": 189,
+      "tests": 719914,
+      "withdrawal": 164
+    },
+    "joinCount": {
+      "won": 8101,
+      "gained": 146,
+      "tests": 714145,
+      "withdrawal": 135
+    },
+    "freshJoin": {
+      "won": 8124,
+      "gained": 169,
+      "tests": 717590,
+      "withdrawal": 138
+    },
+    "allJoin": {
+      "won": 8191,
+      "gained": 236,
+      "tests": 719646,
+      "withdrawal": 210
+    },
+    "balanced": {
+      "won": 8154,
+      "gained": 199,
+      "tests": 712683,
+      "withdrawal": 159
+    },
+    "graphJoinMix": {
+      "won": 8075,
+      "gained": 120,
+      "tests": 713692,
+      "withdrawal": 71
+    },
+    "recoveryJoinMix": {
+      "won": 8127,
+      "gained": 172,
+      "tests": 713598,
+      "withdrawal": 157
+    }
+  },
+  "counts": {
+    "questions": 12800,
+    "base": 7955,
+    "checked": 9628
+  },
+  "stats": {
+    "first": 1115,
+    "first_tests": 74524,
+    "queries": 12800,
+    "solved": 7955,
+    "expanded": 90756,
+    "tested": 707131,
+    "holes": 22802,
+    "lookups": 12796,
+    "indexed": 85188,
+    "considered": 76784,
+    "extra_tests": 163350,
+    "hits": 2788
+  },
+  "scoring": {
+    "opportunities": 70647,
+    "calls": 70647,
+    "decisions": 70647,
+    "scored": 284605
+  },
+  "seconds": 134.718455299997,
+  "cpu": 88.03125,
+  "all_arms_cpu": 81.28125,
+  "entries": 510,
+  "old": 192,
+  "table.json.gz": "f0de1dac6486f4ad89e3439645582421aaae9c0844bbcf2d5886250ef1903236"
+}

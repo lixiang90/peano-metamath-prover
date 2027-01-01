@@ -1,0 +1,433 @@
+{
+  "config": {
+    "parent": "ore",
+    "background": "distinct",
+    "budget": {
+      "expansions": 9,
+      "tests": 176,
+      "width": 9
+    },
+    "decisions": {
+      "agenda": 3.2,
+      "rank_cap": 12
+    },
+    "guide": "fork",
+    "access": "smaller",
+    "cap": 10,
+    "seed": 2360181,
+    "choices": 2,
+    "continuation": {
+      "expansions": 20,
+      "tests": 392,
+      "width": 9
+    },
+    "threshold": 108,
+    "open": 4,
+    "calls": 14
+  },
+  "cases": [
+    {
+      "system": "ql",
+      "rule": 10269,
+      "parent_ids": [
+        46
+      ],
+      "origin": 3780,
+      "query": [
+        [
+          0,
+          0,
+          [
+            5,
+            1,
+            [
+              5,
+              2,
+              [
+                5,
+                3,
+                [
+                  5,
+                  4,
+                  [
+                    5,
+                    5,
+                    6
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              5,
+              [
+                5,
+                [
+                  5,
+                  [
+                    5,
+                    [
+                      5,
+                      1,
+                      2
+                    ],
+                    3
+                  ],
+                  4
+                ],
+                5
+              ],
+              6
+            ]
+          ]
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        []
+      ],
+      "printed": {
+        "statement": "v0 = ( ( ( ( ( v1 v v2 ) v v3 ) v v4 ) v v5 ) v v6 ) |- v0 = ( v1 v ( v2 v ( v3 v ( v4 v ( v5 v v6 ) ) ) ) )",
+        "sorts": [
+          "term",
+          "term",
+          "term",
+          "term",
+          "term",
+          "term",
+          "term"
+        ],
+        "disjoint": []
+      },
+      "pivot": 1,
+      "address": [
+        1,
+        0
+      ],
+      "discovery": {
+        "pivots": [
+          {
+            "address": [
+              1
+            ],
+            "flexible": false,
+            "rank": 0,
+            "response": [
+              [],
+              20,
+              388,
+              "limit"
+            ]
+          },
+          {
+            "address": [
+              1,
+              0
+            ],
+            "body": [
+              5,
+              6,
+              6,
+              6,
+              2,
+              2,
+              2,
+              2
+            ],
+            "flexible": false,
+            "rank": 1,
+            "response": [
+              [
+                6,
+                -1,
+                5,
+                5,
+                6,
+                6,
+                177,
+                2,
+                2
+              ],
+              15,
+              331,
+              "solved"
+            ],
+            "strict": true,
+            "used": [
+              1
+            ],
+            "without": [
+              [],
+              20,
+              239,
+              "limit"
+            ]
+          }
+        ],
+        "short": [
+          [],
+          9,
+          138,
+          "limit"
+        ]
+      },
+      "replay": {
+        "all": [
+          [
+            6,
+            -1,
+            5,
+            5,
+            6,
+            6,
+            177,
+            2,
+            2
+          ],
+          15,
+          331,
+          "solved"
+        ],
+        "old": [
+          [],
+          20,
+          239,
+          "limit"
+        ],
+        "without_parents": [
+          [],
+          16,
+          392,
+          "limit"
+        ],
+        "only_parents": [
+          [
+            6,
+            -1,
+            5,
+            5,
+            6,
+            6,
+            177,
+            2,
+            2
+          ],
+          15,
+          190,
+          "solved"
+        ]
+      },
+      "lock": "1b005266bf6423d5da6a95813b95b76dfa1c884ce5dd9f144f8a41050d2be974",
+      "successor": "010513750eb2429212909e3d8f5e436a35bbdcfa1a995b87e2575dc609deb890"
+    },
+    {
+      "system": "trim-hol",
+      "rule": 7841,
+      "parent_ids": [
+        3393
+      ],
+      "origin": 3558,
+      "query": [
+        [
+          9,
+          0,
+          [
+            8,
+            [
+              0,
+              1,
+              [
+                2
+              ]
+            ],
+            2
+          ]
+        ],
+        [
+          [
+            9,
+            0,
+            0
+          ],
+          [
+            9,
+            0,
+            [
+              8,
+              [
+                8,
+                [
+                  0,
+                  1,
+                  [
+                    2
+                  ]
+                ],
+                2
+              ],
+              2
+            ]
+          ],
+          [
+            10,
+            [
+              8,
+              [
+                0,
+                1,
+                [
+                  2
+                ]
+              ],
+              2
+            ],
+            [
+              2
+            ]
+          ]
+        ],
+        [
+          2,
+          1,
+          2
+        ],
+        []
+      ],
+      "printed": {
+        "statement": "v0 |= v0, v0 |= ( ( v1 : bool , v2 ) , v2 ), ( v1 : bool , v2 ) : bool |- v0 |= ( v1 : bool , v2 )",
+        "sorts": [
+          "term",
+          "var",
+          "term"
+        ],
+        "disjoint": []
+      },
+      "pivot": 0,
+      "address": [
+        1
+      ],
+      "discovery": {
+        "pivots": [
+          {
+            "address": [
+              1
+            ],
+            "body": [
+              2,
+              8,
+              7,
+              -2,
+              9,
+              7,
+              -2
+            ],
+            "flexible": false,
+            "rank": 0,
+            "response": [
+              [
+                0,
+                -2,
+                185,
+                7,
+                -2
+              ],
+              8,
+              122,
+              "solved"
+            ],
+            "strict": false,
+            "used": [
+              37
+            ],
+            "without": [
+              [],
+              20,
+              151,
+              "limit"
+            ]
+          },
+          {
+            "address": [
+              1,
+              1,
+              0
+            ],
+            "flexible": true,
+            "rank": 2,
+            "response": [
+              [],
+              20,
+              150,
+              "limit"
+            ]
+          }
+        ],
+        "short": [
+          [
+            0,
+            -2,
+            2,
+            -3,
+            162,
+            -1,
+            -2
+          ],
+          9,
+          94,
+          "bridge"
+        ]
+      },
+      "replay": {
+        "all": [
+          [
+            0,
+            -2,
+            185,
+            7,
+            -2
+          ],
+          8,
+          122,
+          "solved"
+        ],
+        "old": [
+          [],
+          20,
+          151,
+          "limit"
+        ],
+        "without_parents": [
+          [],
+          20,
+          187,
+          "limit"
+        ],
+        "only_parents": [
+          [
+            0,
+            -2,
+            185,
+            7,
+            -2
+          ],
+          8,
+          73,
+          "solved"
+        ]
+      },
+      "lock": "1b005266bf6423d5da6a95813b95b76dfa1c884ce5dd9f144f8a41050d2be974",
+      "successor": "010513750eb2429212909e3d8f5e436a35bbdcfa1a995b87e2575dc609deb890"
+    }
+  ]
+}

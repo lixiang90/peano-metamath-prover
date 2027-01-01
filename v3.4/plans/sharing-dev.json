@@ -1,0 +1,91 @@
+{
+  "source": "sandbox",
+  "limit": 768,
+  "seed": 74819,
+  "book": "mix",
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "guide": "fork",
+  "decisions": {
+    "agenda": 3.2,
+    "rank_cap": 12
+  },
+  "cap": 10,
+  "sharing": true,
+  "variants": {
+    "base": {
+      "mode": "ordinary",
+      "use": "none"
+    },
+    "prior": {
+      "mode": "finish",
+      "common": true,
+      "use": "none"
+    },
+    "early": {
+      "mode": "finish",
+      "use": "first"
+    },
+    "both": {
+      "mode": "finish",
+      "common": true,
+      "use": "all"
+    },
+    "paired": {
+      "mode": "finish",
+      "common": true,
+      "per_turn": 32,
+      "additional": 96,
+      "use": "all"
+    },
+    "single": {
+      "mode": "finish",
+      "use": "all"
+    },
+    "conserve": {
+      "mode": "finish",
+      "common": true,
+      "additional": 48,
+      "per_turn": 9,
+      "use": "all"
+    },
+    "narrow": {
+      "mode": "finish",
+      "common": true,
+      "additional": 60,
+      "per_turn": 12,
+      "use": "all"
+    },
+    "reduce": {
+      "mode": "reduce",
+      "use": "all",
+      "root": false,
+      "per_turn": 10,
+      "additional": 60
+    },
+    "shared": {
+      "mode": "reduce",
+      "use": "all",
+      "common": true,
+      "root": false,
+      "per_turn": 10,
+      "additional": 60
+    },
+    "root": {
+      "mode": "reduce",
+      "use": "all",
+      "common": true,
+      "per_turn": 10,
+      "additional": 60
+    },
+    "symbolic": {
+      "mode": "finish",
+      "use": "all",
+      "guide": "none",
+      "common": true
+    }
+  }
+}

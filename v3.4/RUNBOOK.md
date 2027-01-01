@@ -118,3 +118,58 @@ python $r check_rules "$w/pressure-new" "$e/pressure/open-stress" --kind pressur
 python $r stress "$w/open-stress" "$e/unwitnessed/public" "$e/unwitnessed/rescore" outputs/v33-dec30/known --workers 4
 python $r stress "$w/first-stress" "$e/first/public" "$e/first/score" outputs/v33-dec30/known --workers 4
 ```
+
+## 从未完成的推导到下一代
+
+延续前面的 `$w`、`$already`、`$banks`，不另建专用模型。再次估值只更新共享核心上的一个读出。下面的两个开发集调用只用于研究候选来源。`ablate` 是未更新估值前的观察。
+
+```powershell
+$already += "$w/parent"
+$banks = @("$w/mutants") + $banks
+python $r generate "$w/ore" "$p/ore.json" --exclude @already --catalog @banks --tags $tags
+python $r certify "$w/ore-check" "$w/ore" --official --workers 3 --chunk 768
+python $r bridges "$w/bridge" "$p/bridges.json" "$w/ore" --workers 7
+python $r cert_panel "$w/bridge-check" "$w/bridge" "$w/ore" --official --workers 4 --chunk 768
+python $r distill "$w/second" "$p/distill.json" "$w/ore" "$w/bridge" "$w/produce" $tags --workers 7
+python $r check_rules "$w/second-check" "$w/second" --official --workers 3 --chunk 512
+$already += "$w/ore"
+$banks = @("$w/second") + $banks
+foreach ($stage in 'assay','sandbox') {
+    python $r generate "$w/$stage" "$p/$stage.json" --exclude @already --catalog @banks --tags $tags
+    python $r certify "$w/$stage-check" "$w/$stage" --official --workers 4 --chunk 768
+    $already += "$w/$stage"
+}
+python $r scan "$w/minedProbe" "$p/measure.json" "$w/assay" "$w/second" "$w/core" --workers 7
+python $r scan "$w/minedDev" "$p/measure.json" "$w/sandbox" "$w/second" "$w/core" --workers 4
+python $r profiles "$w/minedSignals" "$w/minedProbe" "$w/second" "$w/core" "$w/assay"
+python $r choose "$w/minedPick" "$p/ablate.json" "$w/second" "$w/minedSignals" "$w/core" "$w/value"
+python $r develop "$w/minedCurves" "$w/minedPick" "$w/minedDev" "$w/second" "$w/sandbox" --limits 16 32 64 128
+python $r value "$w/renew" "$p/value.json" "$w/core" "$w/signals" "$w/signalsBare" "$w/minedSignals"
+python $r choose "$w/finalPicks" "$p/readmit.json" "$w/second" "$w/minedSignals" "$w/core" "$w/renew"
+python $r develop "$w/readmittedDev" "$w/finalPicks" "$w/minedDev" "$w/second" "$w/sandbox" --limits 32 64 128
+python $r lock "$w/my-successor" $w "$p/inheritance.json" "$p/forward.json" --ancestor "$e/frozen"
+```
+
+最后一次冻结增加了要求相异约束完全一致的 `traceable` 组。早先开发曲线中的 `ancestry` 只按题面检查，不能替代这个更严格的对照。全部正式试验使用已冻结的 `traceable`。本地复现若换用自己的第一代库，需在 `bridges`、`cert_panel` 和 `distill` 也传入对应的 `--lock`。锁定时核对实际前代和两次模型核心一致。
+
+```powershell
+$next = "$e/successor"
+python $r generate "$w/forward" "$p/forward.json" --exclude @already --catalog @banks --tags $tags
+python $r certify "$w/forward-check" "$w/forward" --official --workers 4 --chunk 512
+python $r panel "$w/renewal" "$w/forward" --lock $next
+python $r evaluate "$w/renewScore" "$w/renewal" "$w/forward" "$w/produce" --lock $next
+python $r physical "$w/renewRepeat" "$w/forward/public" "$w/renewal" --workers 7 --lock $next
+python $r cert_panel "$w/renewal-check" "$w/renewal" "$w/forward" --official --workers 4 --chunk 512 --lock $next
+python $r stress "$w/renew-stress" "$w/forward/public" "$w/renewScore" outputs/v33-dec30/known --arms mix reserve equalGraphMix equalRecoveryMix traceable freshJoin balanced recentCount --workers 6 --lock $next
+python $r release export "$w/growth" --work $w --source forward --observed renewal --score renewScore --physical renewRepeat --lock $next
+python $r release verify "$e/growth" --lock $next
+```
+
+[重放实际两代知识链](evidence/chains/birth.json)只需要仓库中的文件。从根目录运行。
+
+```powershell
+python $r birth "$e/chains/birth.json"
+python $r case "$w/chain-ql" ql traceable 10269 --lineage --source "$e/growth" --lock "$e/successor" --official
+python $r strands "$w/line-growth" "$e/growth/public" "$e/growth/renewScore" "$e/ancestry/renew-stress" --lock "$e/successor"
+python $r check_rules "$w/pressure-growth" "$e/ancestry/renew-stress" --kind pressure --official
+```

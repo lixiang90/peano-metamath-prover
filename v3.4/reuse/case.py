@@ -92,9 +92,42 @@ def run(a):
         raise ValueError("no such pair; available " + str(list(grades)))
     examples = []
     packet = Packet(basis(a.root, n), g)
-    lemma = packet.append(d, promote=True)
     primary = len(g.blueprints)
     history = {}
+    lineage = []
+    original = d
+    lemma_form = d
+    if a.lineage:
+        birth, statement, enabled = ref["lineage"]
+        candidate = Derivation.read(statement)
+        if candidate.q != d.q:
+            raise ValueError("different disjointness")
+        compact = []
+        for token in candidate.path:
+            if token < primary:
+                compact.append(token)
+                continue
+            j = token - primary
+            if j not in history:
+                history[j] = len(packet.db)
+                label = packet.append(old[j], promote=True)
+                lineage.append(
+                    dict(
+                        index=j,
+                        first=j >= len(old) - cfg["committed"],
+                        label=label,
+                        claim=show(g, old[j].q),
+                    )
+                )
+            compact.append(history[j])
+        if not any(r["first"] for r in lineage):
+            raise ValueError("missing first generation")
+        lemma_form = Derivation(d.q, tuple(compact))
+        d = flatten(g, old, d.q, candidate.path)
+        extra[k] = d
+    proof_steps = explain(g, packet.db, lemma_form, -999)
+    special = len(packet.db)
+    lemma = packet.append(lemma_form, promote=True)
     for i in grades[a.grade]:
         base, _, _, trials, _ = decode(records[i])
         _, actual, index, alone, removed = next(
@@ -114,11 +147,11 @@ def run(a):
                     packet.append(old[j], promote=True)
                 path.append(history[j])
             elif j - len(old) == k:
-                path.append(primary)
+                path.append(special)
             else:
                 raise ValueError("another optional rule was used")
         parsed = Derivation(q, tuple(path))
-        steps = explain(g, packet.db, parsed, primary)
+        steps = explain(g, packet.db, parsed, special)
         result = packet.append(parsed)
         full = flatten(g, old + extra, q, actual.path)
         if not all(-1 - j in full.path for j in range(len(q.premises))):
@@ -153,7 +186,7 @@ def run(a):
         condition=a.grade,
         lock=manifest["lock"],
         statement=show(g, d.q),
-        proof=explain(g, rules(g), d, -999),
+        proof=proof_steps,
         label=lemma,
         fresh=ref["fresh"],
         cases=len(details["cases"]),
@@ -161,6 +194,13 @@ def run(a):
         examples=examples,
         verified=proof,
     )
+    if a.lineage:
+        synopsis.update(
+            parents=lineage,
+            source_index=birth,
+            enabled=bool(enabled),
+            independent_program=explain(g, rules(g), original, -999),
+        )
     write(a.out / "case.json", synopsis)
     print(n, a.arm, a.rule, grades[a.grade], g.show(d.q), proof["proofs"])
 
@@ -176,5 +216,6 @@ def main():
     p.add_argument("--source", type=Path, default=HERE / "evidence/first")
     p.add_argument("--lock", type=Path, default=HERE / "evidence/frozen")
     p.add_argument("--depth", type=Path)
+    p.add_argument("--lineage", action="store_true")
     p.add_argument("--official", action="store_true")
     run(p.parse_args())

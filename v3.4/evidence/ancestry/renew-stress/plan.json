@@ -1,0 +1,117 @@
+{
+  "origins": {
+    "pa": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+    "trim-pa": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+    "hol": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+    "trim-hol": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+    "ql": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+    "nf": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+    "set": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+    "iset": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b"
+  },
+  "lock": "010513750eb2429212909e3d8f5e436a35bbdcfa1a995b87e2575dc609deb890",
+  "experiment": {
+    "name": "inheritance",
+    "source": "forward",
+    "quota": 64,
+    "split": 80,
+    "prior": true,
+    "committed": 64,
+    "arms": [
+      "mix",
+      "mixCount",
+      "mixRobust",
+      "reserve",
+      "reserveCount",
+      "recent",
+      "recentCount",
+      "recentRandom",
+      "solved",
+      "equalGraphMix",
+      "equalRecoveryMix",
+      "equalGraphCount",
+      "equalRecoveryCount",
+      "bodyMix",
+      "traceable",
+      "fresh",
+      "joinCount",
+      "freshJoin",
+      "allJoin",
+      "balanced",
+      "graphJoinMix",
+      "recoveryJoinMix"
+    ],
+    "comparisons": [
+      "mix/base",
+      "mix/mixCount",
+      "mix/reserve",
+      "mixCount/reserveCount",
+      "mixRobust/mixCount",
+      "equalRecoveryMix/equalGraphMix",
+      "equalRecoveryCount/equalGraphCount",
+      "bodyMix/equalGraphMix",
+      "equalRecoveryMix/solved",
+      "recoveryJoinMix/graphJoinMix",
+      "recent/recentCount",
+      "recent/recentRandom",
+      "traceable/base",
+      "freshJoin/base",
+      "balanced/base",
+      "allJoin/base"
+    ],
+    "budget": {
+      "expansions": 9,
+      "tests": 176,
+      "width": 9
+    },
+    "decisions": {
+      "agenda": 3.2,
+      "rank_cap": 12
+    },
+    "guide": "fork",
+    "access": "smaller",
+    "cap": 10,
+    "seed": 4211211
+  },
+  "arms": [
+    "mix",
+    "reserve",
+    "equalGraphMix",
+    "equalRecoveryMix",
+    "traceable",
+    "freshJoin",
+    "balanced",
+    "recentCount"
+  ],
+  "questions": {
+    "pa": "f15c740a27f5ad5682bde8f3a107d171f46b1b16498e69906e2f538154d288d5",
+    "trim-pa": "1193f6756c4fa07bf56cad94e945c5fb23550e1294e9ead2023df9352696f3a0",
+    "hol": "3ae7b8f05f465c3f6aaf5a6729c09ea3df91ca43f44fe88c19f3ea570b8d078f",
+    "trim-hol": "de7b8b55db1fea142ea002bfbec78eab29bafad959dbd0158e50f47adde4a956",
+    "ql": "7d1bd9a601f253878b6aa532fda211977c9660b1d77c5b70b5ec1ea4bfabbfc4",
+    "nf": "763757f95fdbbe85d5f56fef951d0b63c9763dcd4498d9c0ce4b68473845ed86",
+    "set": "cf61c1af700ee2f233bdab216596841253a6caf9da5c8a41fea0ad3df93d8099",
+    "iset": "9bd0c6ee97bf20cad6725f009cdb768ec19037fbfcb37dd8e8b11849e26e6f6a"
+  },
+  "archive": {
+    "pa": "8f60f92bdbafcf1173121f0bf7d2a9397d470fdc2fb5061d9788a43693d8d2be",
+    "trim-pa": "79cd741b348000b81adb0776ddb83d2caaa6657d3ae989aba7be0f932b304707",
+    "hol": "6bd876c6136d738f6423495ef1f3bb2f0998b195cfd424ab819ac5dd2e7f1a8f",
+    "trim-hol": "27a6f041680cc5ca906493133f646c37cffcce10b737d11d73d6af8847784712",
+    "ql": "9c0ffa77d0b72c1e92ba18373f879a8d41f4522d9b1cc156eb691240ae58d803",
+    "nf": "5970d806fb9948696f866b4c169605bdba910dce6c3b3f9815c471b4251d477a",
+    "set": "08920054dcaab22c6dfef8c37045aab0e2712a1b9fe5d8e9917874e4127e258a",
+    "iset": "a2f8f1feb4d30005e43be7b5de63f3d5afe9da161f9dd0d4fdd6acba81a42f5c"
+  },
+  "states": 72,
+  "assessed": {
+    "pa": "d67aca66511e7177f3ec0fbe3ac95a6c78c929a6a246d3463ce13495f0e419c8",
+    "trim-pa": "d1e56df6fa124067b04a53c3031ef4a863d3a99f1f75750f9171a486eb78fd87",
+    "hol": "4f0d6caa6f05c445feb4f8b7522d0bc8e3ee5798c344e0aa34bbfb474dc53595",
+    "trim-hol": "2058199b90c2f2666f580a1adf399913d541ea7a9f54b46f61db0885672fb1e4",
+    "ql": "4bd2b02238c1643e9c7b751d14a821cbf4589a5c159caa2f369a487f8769a8ea",
+    "nf": "b6516adb46f4721b06a9c706ece50a7ceee398d7785dc6b57d91d92b689c23aa",
+    "set": "fbe7b41c1032bd60e4b6ef11d44464b88044b8b5ee860ab6a8e963895f0da4fb",
+    "iset": "ba1383a01cdf124f02103929963804a5a7ff4e45b603711ed624ba591d80b95f"
+  }
+}

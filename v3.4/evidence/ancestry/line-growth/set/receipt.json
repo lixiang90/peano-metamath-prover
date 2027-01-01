@@ -1,0 +1,196 @@
+{
+  "system": "set",
+  "plan": "dd5994f6c4094abf6b0df1e8341dedf9",
+  "base": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+  "counts": {
+    "allJoin": {
+      "reserve_selected": 47,
+      "new_selected": 17,
+      "repeated": 3,
+      "joining": 3,
+      "balanced": 0,
+      "new_repeated": 0,
+      "lineage": 0,
+      "enabled": 0,
+      "compact_ancestor": 0,
+      "line_join": 0,
+      "distinct_cores": 3,
+      "ancestors": 0
+    },
+    "balanced": {
+      "reserve_selected": 0,
+      "new_selected": 64,
+      "distinct_cores": 0,
+      "ancestors": 0
+    },
+    "bodyMix": {
+      "reserve_selected": 0,
+      "new_selected": 64,
+      "distinct_cores": 0,
+      "ancestors": 0
+    },
+    "equalGraphCount": {
+      "reserve_selected": 0,
+      "new_selected": 64,
+      "distinct_cores": 0,
+      "ancestors": 0
+    },
+    "equalGraphMix": {
+      "reserve_selected": 0,
+      "new_selected": 64,
+      "distinct_cores": 0,
+      "ancestors": 0
+    },
+    "equalRecoveryCount": {
+      "reserve_selected": 0,
+      "new_selected": 64,
+      "distinct_cores": 0,
+      "ancestors": 0
+    },
+    "equalRecoveryMix": {
+      "reserve_selected": 0,
+      "new_selected": 64,
+      "distinct_cores": 0,
+      "ancestors": 0
+    },
+    "fresh": {
+      "reserve_selected": 0,
+      "new_selected": 64,
+      "distinct_cores": 0,
+      "ancestors": 0
+    },
+    "freshJoin": {
+      "reserve_selected": 0,
+      "new_selected": 64,
+      "distinct_cores": 0,
+      "ancestors": 0
+    },
+    "graphJoinMix": {
+      "reserve_selected": 0,
+      "new_selected": 64,
+      "distinct_cores": 0,
+      "ancestors": 0
+    },
+    "joinCount": {
+      "reserve_selected": 0,
+      "new_selected": 64,
+      "repeated": 1,
+      "joining": 1,
+      "balanced": 0,
+      "new_repeated": 1,
+      "lineage": 0,
+      "enabled": 0,
+      "compact_ancestor": 0,
+      "line_join": 0,
+      "distinct_cores": 1,
+      "ancestors": 0
+    },
+    "mix": {
+      "reserve_selected": 49,
+      "new_selected": 15,
+      "repeated": 5,
+      "joining": 3,
+      "balanced": 0,
+      "new_repeated": 0,
+      "lineage": 0,
+      "enabled": 0,
+      "compact_ancestor": 0,
+      "line_join": 0,
+      "distinct_cores": 5,
+      "ancestors": 0
+    },
+    "mixCount": {
+      "reserve_selected": 50,
+      "new_selected": 14,
+      "distinct_cores": 0,
+      "ancestors": 0
+    },
+    "mixRobust": {
+      "reserve_selected": 49,
+      "new_selected": 15,
+      "distinct_cores": 0,
+      "ancestors": 0
+    },
+    "recent": {
+      "reserve_selected": 0,
+      "new_selected": 64,
+      "distinct_cores": 0,
+      "ancestors": 0
+    },
+    "recentCount": {
+      "reserve_selected": 0,
+      "new_selected": 64,
+      "repeated": 1,
+      "joining": 1,
+      "balanced": 0,
+      "new_repeated": 1,
+      "lineage": 0,
+      "enabled": 0,
+      "compact_ancestor": 0,
+      "line_join": 0,
+      "distinct_cores": 1,
+      "ancestors": 0
+    },
+    "recentRandom": {
+      "reserve_selected": 0,
+      "new_selected": 64,
+      "distinct_cores": 0,
+      "ancestors": 0
+    },
+    "recoveryJoinMix": {
+      "reserve_selected": 0,
+      "new_selected": 64,
+      "distinct_cores": 0,
+      "ancestors": 0
+    },
+    "reserve": {
+      "reserve_selected": 64,
+      "new_selected": 0,
+      "repeated": 6,
+      "joining": 3,
+      "balanced": 0,
+      "new_repeated": 0,
+      "lineage": 0,
+      "enabled": 0,
+      "compact_ancestor": 0,
+      "line_join": 0,
+      "distinct_cores": 6,
+      "ancestors": 0
+    },
+    "reserveCount": {
+      "reserve_selected": 64,
+      "new_selected": 0,
+      "distinct_cores": 0,
+      "ancestors": 0
+    },
+    "solved": {
+      "reserve_selected": 0,
+      "new_selected": 64,
+      "repeated": 1,
+      "joining": 1,
+      "balanced": 0,
+      "new_repeated": 1,
+      "lineage": 0,
+      "enabled": 0,
+      "compact_ancestor": 0,
+      "line_join": 0,
+      "distinct_cores": 1,
+      "ancestors": 0
+    },
+    "traceable": {
+      "reserve_selected": 0,
+      "new_selected": 64,
+      "repeated": 1,
+      "joining": 1,
+      "balanced": 0,
+      "new_repeated": 1,
+      "lineage": 1,
+      "enabled": 0,
+      "compact_ancestor": 0,
+      "line_join": 1,
+      "distinct_cores": 1,
+      "ancestors": 1
+    }
+  },
+  "paths.json.gz": "e59602adbb617aa5a9a06cdff2b81cb93bdc1b1ea07ceb6740094c160b5b8e08"
+}

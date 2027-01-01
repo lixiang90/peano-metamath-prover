@@ -1,0 +1,415 @@
+{
+  "system": "ql",
+  "arm": "traceable",
+  "rule": 10269,
+  "condition": "independent",
+  "lock": "010513750eb2429212909e3d8f5e436a35bbdcfa1a995b87e2575dc609deb890",
+  "statement": {
+    "statement": "|- ( ( ( ( ( v0 v v1 ) v v2 ) v v3 ) v v4 ) v v5 ) = ( v0 v ( v1 v ( v2 v ( v3 v ( v4 v v5 ) ) ) ) )",
+    "sorts": [
+      "term",
+      "term",
+      "term",
+      "term",
+      "term",
+      "term"
+    ],
+    "disjoint": []
+  },
+  "proof": [
+    {
+      "address": [],
+      "source": "ax-r1",
+      "goal": "( ( ( ( ( v0 v v1 ) v v2 ) v v3 ) v v4 ) v v5 ) = ( v0 v ( v1 v ( v2 v ( v3 v ( v4 v v5 ) ) ) ) )"
+    },
+    {
+      "address": [
+        0
+      ],
+      "source": "ax-r1",
+      "goal": "( v0 v ( v1 v ( v2 v ( v3 v ( v4 v v5 ) ) ) ) ) = ( ( ( ( ( v0 v v1 ) v v2 ) v v3 ) v v4 ) v v5 )"
+    },
+    {
+      "address": [
+        0,
+        0
+      ],
+      "source": "ax-r2",
+      "goal": "( ( ( ( ( v0 v v1 ) v v2 ) v v3 ) v v4 ) v v5 ) = ( v0 v ( v1 v ( v2 v ( v3 v ( v4 v v5 ) ) ) ) )"
+    },
+    {
+      "address": [
+        0,
+        0,
+        0
+      ],
+      "source": "ax-r2",
+      "goal": "( ( ( ( ( v0 v v1 ) v v2 ) v v3 ) v v4 ) v v5 ) = ( ( v0 v v1 ) v ( v2 v ( v3 v ( v4 v v5 ) ) ) )"
+    },
+    {
+      "address": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "source": "record.0",
+      "goal": "( ( ( ( ( v0 v v1 ) v v2 ) v v3 ) v v4 ) v v5 ) = ( ( ( v0 v v1 ) v v2 ) v ( v3 v ( v4 v v5 ) ) )"
+    },
+    {
+      "address": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "source": "ax-a3",
+      "goal": "( ( ( v0 v v1 ) v v2 ) v ( v3 v ( v4 v v5 ) ) ) = ( ( v0 v v1 ) v ( v2 v ( v3 v ( v4 v v5 ) ) ) )"
+    },
+    {
+      "address": [
+        0,
+        0,
+        1
+      ],
+      "source": "ax-a3",
+      "goal": "( ( v0 v v1 ) v ( v2 v ( v3 v ( v4 v v5 ) ) ) ) = ( v0 v ( v1 v ( v2 v ( v3 v ( v4 v v5 ) ) ) ) )"
+    }
+  ],
+  "label": "record.1",
+  "fresh": false,
+  "cases": 2,
+  "remaining": 2,
+  "examples": [
+    {
+      "index": 5189,
+      "problem": {
+        "statement": "( v2 v ( v3 v ( v4 v ( v5 v ( v6 v v7 ' ) ) ) ) ) = v7 ', v0 =< v1 ' |- ( ( ( v0 v v1 ) ^ ( ( ( ( ( v2 v v3 ) v v4 ) v v5 ) v v6 ) v v7 ) ) ^ ( v0 v v1 ) ) =< ( v1 v ( v0 ^ ( ( ( ( ( v2 v v3 ) v v4 ) v v5 ) v v6 ) v ( ( ( v0 v ( ( ( ( v2 v v3 ) v v4 ) v v5 ) v v6 ) ) ^ ( v1 v v7 ) ) ^ ( ( ( v0 v v0 ) ^ ( v1 v v1 ) ) v ( ( ( ( ( ( v2 v v3 ) v v4 ) v v5 ) v v6 ) v v0 ) ^ ( v7 v v1 ) ) ) ) ) ) )",
+        "sorts": [
+          "term",
+          "term",
+          "term",
+          "term",
+          "term",
+          "term",
+          "term",
+          "term"
+        ],
+        "disjoint": []
+      },
+      "batch": 64,
+      "mode": "splice",
+      "certificate": "record.3",
+      "expanded": "record.4",
+      "base": [
+        [],
+        9,
+        174,
+        "limit"
+      ],
+      "added": [
+        [
+          78,
+          6,
+          592,
+          -1,
+          -2,
+          -2
+        ],
+        9,
+        176,
+        "bridge"
+      ],
+      "alone": [
+        [
+          78,
+          6,
+          592,
+          -1,
+          -2,
+          -2
+        ],
+        9,
+        175,
+        "bridge"
+      ],
+      "removed": [
+        [],
+        9,
+        176,
+        "limit"
+      ],
+      "overlap": false,
+      "cycle": false,
+      "prior": false,
+      "steps": [
+        {
+          "address": [],
+          "source": "record.2",
+          "goal": "( ( ( v0 v v1 ) ^ ( ( ( ( ( v2 v v3 ) v v4 ) v v5 ) v v6 ) v v7 ) ) ^ ( v0 v v1 ) ) =< ( v1 v ( v0 ^ ( ( ( ( ( v2 v v3 ) v v4 ) v v5 ) v v6 ) v ( ( ( v0 v ( ( ( ( v2 v v3 ) v v4 ) v v5 ) v v6 ) ) ^ ( v1 v v7 ) ) ^ ( ( ( v0 v v0 ) ^ ( v1 v v1 ) ) v ( ( ( ( ( ( v2 v v3 ) v v4 ) v v5 ) v v6 ) v v0 ) ^ ( v7 v v1 ) ) ) ) ) ) )"
+        },
+        {
+          "address": [
+            0
+          ],
+          "source": "ax-r2",
+          "goal": "( ( ( ( ( v2 v v3 ) v v4 ) v v5 ) v v6 ) v v7 ' ) = v7 '"
+        },
+        {
+          "address": [
+            0,
+            0
+          ],
+          "source": "record.1",
+          "goal": "( ( ( ( ( v2 v v3 ) v v4 ) v v5 ) v v6 ) v v7 ' ) = ( v2 v ( v3 v ( v4 v ( v5 v ( v6 v v7 ' ) ) ) ) )",
+          "lemma": true,
+          "bindings": [
+            "v2",
+            "v3",
+            "v4",
+            "v5",
+            "v6",
+            "v7 '"
+          ]
+        },
+        {
+          "address": [
+            0,
+            1
+          ],
+          "source": "premise.0",
+          "goal": "( v2 v ( v3 v ( v4 v ( v5 v ( v6 v v7 ' ) ) ) ) ) = v7 '"
+        },
+        {
+          "address": [
+            1
+          ],
+          "source": "premise.1",
+          "goal": "v0 =< v1 '"
+        },
+        {
+          "address": [
+            2
+          ],
+          "source": "premise.1",
+          "goal": "v0 =< v1 '"
+        }
+      ],
+      "primitive": [
+        "ax-oa6",
+        -2,
+        "df-le1",
+        "ax-r2",
+        "ax-r1",
+        "ax-r1",
+        "ax-r2",
+        "ax-r2",
+        "ax-r2",
+        "ax-a3",
+        "ax-a3",
+        "ax-a3",
+        "ax-a3",
+        -1,
+        -2
+      ]
+    },
+    {
+      "index": 5648,
+      "problem": {
+        "statement": "|- ( v0 v ( v1 v ( v2 v ( v3 v ( v4 v ( v5 v v6 ) ) ) ) ) ) ' = ( ( ( ( ( ( v0 v v1 ) v v2 ) v v3 ) v v4 ) v v5 ) v v6 ) '",
+        "sorts": [
+          "term",
+          "term",
+          "term",
+          "term",
+          "term",
+          "term",
+          "term"
+        ],
+        "disjoint": []
+      },
+      "batch": 70,
+      "mode": "closed",
+      "certificate": "record.6",
+      "expanded": "record.7",
+      "base": [
+        [],
+        9,
+        117,
+        "limit"
+      ],
+      "added": [
+        [
+          49,
+          6,
+          592,
+          2
+        ],
+        9,
+        123,
+        "bridge"
+      ],
+      "alone": [
+        [
+          49,
+          6,
+          592,
+          2
+        ],
+        9,
+        119,
+        "bridge"
+      ],
+      "removed": [
+        [],
+        9,
+        122,
+        "limit"
+      ],
+      "overlap": false,
+      "cycle": false,
+      "prior": false,
+      "steps": [
+        {
+          "address": [],
+          "source": "record.5",
+          "goal": "( v0 v ( v1 v ( v2 v ( v3 v ( v4 v ( v5 v v6 ) ) ) ) ) ) ' = ( ( ( ( ( ( v0 v v1 ) v v2 ) v v3 ) v v4 ) v v5 ) v v6 ) '"
+        },
+        {
+          "address": [
+            0
+          ],
+          "source": "ax-r2",
+          "goal": "( ( ( ( ( ( v0 v v1 ) v v2 ) v v3 ) v v4 ) v v5 ) v v6 ) = ( v0 v ( v1 v ( v2 v ( v3 v ( v4 v ( v5 v v6 ) ) ) ) ) )"
+        },
+        {
+          "address": [
+            0,
+            0
+          ],
+          "source": "record.1",
+          "goal": "( ( ( ( ( ( v0 v v1 ) v v2 ) v v3 ) v v4 ) v v5 ) v v6 ) = ( ( v0 v v1 ) v ( v2 v ( v3 v ( v4 v ( v5 v v6 ) ) ) ) )",
+          "lemma": true,
+          "bindings": [
+            "( v0 v v1 )",
+            "v2",
+            "v3",
+            "v4",
+            "v5",
+            "v6"
+          ]
+        },
+        {
+          "address": [
+            0,
+            1
+          ],
+          "source": "ax-a3",
+          "goal": "( ( v0 v v1 ) v ( v2 v ( v3 v ( v4 v ( v5 v v6 ) ) ) ) ) = ( v0 v ( v1 v ( v2 v ( v3 v ( v4 v ( v5 v v6 ) ) ) ) ) )"
+        }
+      ],
+      "primitive": [
+        "ax-r1",
+        "ax-r4",
+        "ax-r2",
+        "ax-r1",
+        "ax-r1",
+        "ax-r2",
+        "ax-r2",
+        "ax-r2",
+        "ax-a3",
+        "ax-a3",
+        "ax-a3",
+        "ax-a3",
+        "ax-a3"
+      ]
+    }
+  ],
+  "verified": {
+    "file": "pair.mm",
+    "sha": "a023032ce73c364ecb9370553c29fbe36b9d6b065444d3e6485716e26cf4b91a",
+    "proofs": 8,
+    "axioms": 77,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "a145ac63b05a406902f5ef0388f69d253b8a53133f6ae312ea8576ffebc0fab6",
+    "independent": {
+      "axioms": 77,
+      "proofs": 8
+    },
+    "rejected_once": false
+  },
+  "parents": [
+    {
+      "index": 129,
+      "first": true,
+      "label": "record.0",
+      "claim": {
+        "statement": "|- ( ( ( v0 v v1 ) v v2 ) v v3 ) = ( v0 v ( v1 v ( v2 v v3 ) ) )",
+        "sorts": [
+          "term",
+          "term",
+          "term",
+          "term"
+        ],
+        "disjoint": []
+      }
+    }
+  ],
+  "source_index": 3780,
+  "enabled": true,
+  "independent_program": [
+    {
+      "address": [],
+      "source": "ax-r2",
+      "goal": "( ( ( ( ( v0 v v1 ) v v2 ) v v3 ) v v4 ) v v5 ) = ( v0 v ( v1 v ( v2 v ( v3 v ( v4 v v5 ) ) ) ) )"
+    },
+    {
+      "address": [
+        0
+      ],
+      "source": "ax-r2",
+      "goal": "( ( ( ( ( v0 v v1 ) v v2 ) v v3 ) v v4 ) v v5 ) = ( ( v0 v v1 ) v ( v2 v ( v3 v ( v4 v v5 ) ) ) )"
+    },
+    {
+      "address": [
+        0,
+        0
+      ],
+      "source": "ax-r2",
+      "goal": "( ( ( ( ( v0 v v1 ) v v2 ) v v3 ) v v4 ) v v5 ) = ( ( ( v0 v v1 ) v v2 ) v ( v3 v ( v4 v v5 ) ) )"
+    },
+    {
+      "address": [
+        0,
+        0,
+        0
+      ],
+      "source": "ax-a3",
+      "goal": "( ( ( ( ( v0 v v1 ) v v2 ) v v3 ) v v4 ) v v5 ) = ( ( ( ( v0 v v1 ) v v2 ) v v3 ) v ( v4 v v5 ) )"
+    },
+    {
+      "address": [
+        0,
+        0,
+        1
+      ],
+      "source": "ax-a3",
+      "goal": "( ( ( ( v0 v v1 ) v v2 ) v v3 ) v ( v4 v v5 ) ) = ( ( ( v0 v v1 ) v v2 ) v ( v3 v ( v4 v v5 ) ) )"
+    },
+    {
+      "address": [
+        0,
+        1
+      ],
+      "source": "ax-a3",
+      "goal": "( ( ( v0 v v1 ) v v2 ) v ( v3 v ( v4 v v5 ) ) ) = ( ( v0 v v1 ) v ( v2 v ( v3 v ( v4 v v5 ) ) ) )"
+    },
+    {
+      "address": [
+        1
+      ],
+      "source": "ax-a3",
+      "goal": "( ( v0 v v1 ) v ( v2 v ( v3 v ( v4 v v5 ) ) ) ) = ( v0 v ( v1 v ( v2 v ( v3 v ( v4 v v5 ) ) ) ) )"
+    }
+  ]
+}

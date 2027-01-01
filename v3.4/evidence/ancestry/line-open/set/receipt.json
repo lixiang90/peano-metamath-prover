@@ -1,0 +1,90 @@
+{
+  "system": "set",
+  "plan": "d83180df80d4e562bbe1741099af996d",
+  "base": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+  "counts": {
+    "cover": {
+      "reserve_selected": 0,
+      "new_selected": 0,
+      "repeated": 2,
+      "joining": 1,
+      "balanced": 0,
+      "new_repeated": 0,
+      "lineage": 0,
+      "enabled": 0,
+      "compact_ancestor": 0,
+      "line_join": 0,
+      "distinct_cores": 2,
+      "ancestors": 0
+    },
+    "distinct": {
+      "reserve_selected": 0,
+      "new_selected": 0,
+      "repeated": 3,
+      "joining": 2,
+      "balanced": 0,
+      "new_repeated": 0,
+      "lineage": 0,
+      "enabled": 0,
+      "compact_ancestor": 0,
+      "line_join": 0,
+      "distinct_cores": 3,
+      "ancestors": 0
+    },
+    "newwins": {
+      "reserve_selected": 0,
+      "new_selected": 0,
+      "distinct_cores": 0,
+      "ancestors": 0
+    },
+    "novel": {
+      "reserve_selected": 0,
+      "new_selected": 0,
+      "repeated": 2,
+      "joining": 2,
+      "balanced": 0,
+      "new_repeated": 0,
+      "lineage": 0,
+      "enabled": 0,
+      "compact_ancestor": 0,
+      "line_join": 0,
+      "distinct_cores": 2,
+      "ancestors": 0
+    },
+    "obstacle": {
+      "reserve_selected": 0,
+      "new_selected": 0,
+      "repeated": 2,
+      "joining": 2,
+      "balanced": 0,
+      "new_repeated": 0,
+      "lineage": 0,
+      "enabled": 0,
+      "compact_ancestor": 0,
+      "line_join": 0,
+      "distinct_cores": 2,
+      "ancestors": 0
+    },
+    "production": {
+      "reserve_selected": 0,
+      "new_selected": 0,
+      "repeated": 3,
+      "joining": 2,
+      "balanced": 0,
+      "new_repeated": 0,
+      "lineage": 0,
+      "enabled": 0,
+      "compact_ancestor": 0,
+      "line_join": 0,
+      "distinct_cores": 3,
+      "ancestors": 0
+    },
+    "random": {
+      "reserve_selected": 0,
+      "new_selected": 0,
+      "distinct_cores": 0,
+      "ancestors": 0
+    }
+  },
+  "paths.json.gz": "35c99d25cb5e0ce9329774629b9c8ef510de246658fb72a2371a3029d00e3153"
+}
