@@ -72,13 +72,19 @@ class Separate:
             "unlearned": "incumbent",
             "symbolicStack": "stack",
             "unlearnedPrior": "prior",
+            "symbolic18": "prior",
+            "symbolic27": "prior",
         }.get(name, name)
         self.order = list(bits(masks[option]))
         variant = cfg["variants"].get(option, {})
         delay = "shelf" in variant
         k = (cut if variant.get("installed") else 0) if delay else len(self.order)
         budget = cfg["physical"]["controls"].get(name, cfg["budget"])
-        guide = "none" if name in ("unlearned", "unlearnedPrior", "symbolicStack") else cfg["guide"]
+        guide = (
+            "none"
+            if name in ("unlearned", "unlearnedPrior", "symbolicStack", "symbolic18", "symbolic27")
+            else cfg["guide"]
+        )
         self.engine = Live(
             g, model, old, [peers[i] for i in self.order[:k]], {**cfg, "budget": budget, "guide": guide}
         )

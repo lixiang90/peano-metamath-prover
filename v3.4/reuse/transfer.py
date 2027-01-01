@@ -37,7 +37,10 @@ from .tail import bitset
 def predecessor_paths(lock, cfg):
     if cfg.get("revised"):
         extra = lock.parent / "selection"
-        return [extra / "lock.json", extra / "admit", lock / "lock.json"]
+        paths = [extra / "lock.json", extra / "admit", lock / "lock.json"]
+        if cfg.get("balance"):
+            paths.append(lock.parent / "balance")
+        return paths
     if not cfg.get("succession"):
         return []
     previous = lock.parent / "future"
@@ -49,11 +52,17 @@ def library(lock, n, cfg):
     stable = [Derivation.read(r) for r in book["prior"]]
     current = [Derivation.read(r) for r in book["installed"]]
     chosen = read(lock / "admit" / (n + ".json"))
-    if cfg.get("revised"):
-        extra = lock.parent / "selection"
-        if checksum(extra / "lock.json") != cfg["revised"] or cfg.get("succession"):
+    if cfg.get("balance") and not cfg.get("revised"):
+        raise ValueError("missing predecessor")
+    for key_, location in (("revised", "selection"), ("balance", "balance")):
+        if not cfg.get(key_):
+            continue
+        extra = lock.parent / location
+        if checksum(extra / "lock.json") != cfg[key_] or cfg.get("succession"):
             raise ValueError("wrong revision")
         manifest = read(extra / "lock.json")
+        if key_ == "balance" and manifest["plan"]["revised"] != cfg["revised"]:
+            raise ValueError("different support")
         name = "admit/" + n + ".json"
         if (
             manifest["plan"]["lock"] != checksum(lock / "lock.json")

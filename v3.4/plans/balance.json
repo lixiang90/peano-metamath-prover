@@ -1,0 +1,150 @@
+{
+  "name": "balance",
+  "source": "horizon",
+  "split": 76,
+  "seed": 49832411,
+  "guide": "fork",
+  "access": "smaller",
+  "decisions": {
+    "agenda": 3.2,
+    "rank_cap": 12
+  },
+  "mode": "finish",
+  "common": true,
+  "sharing": true,
+  "cap": 10,
+  "per_turn": 20,
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "stress": {
+    "expansions": 72,
+    "tests": 1408,
+    "width": 9
+  },
+  "block": 32,
+  "quota": 64,
+  "discount": 0.98,
+  "variants": {
+    "reuse": {
+      "shelf": "reuse"
+    },
+    "count": {
+      "shelf": "count"
+    },
+    "role": {
+      "shelf": "role"
+    },
+    "evidence": {
+      "shelf": "evidence"
+    },
+    "product": {
+      "shelf": "product"
+    },
+    "prospect": {
+      "shelf": "prospect"
+    },
+    "repeat": {
+      "shelf": "repeat"
+    },
+    "incumbent": {
+      "installed": true
+    },
+    "extended": {
+      "installed": true,
+      "shelf": "reuse"
+    },
+    "book": {
+      "installed": true,
+      "shelf": "prospect"
+    }
+  },
+  "comparisons": [
+    "product/count",
+    "product/evidence",
+    "prospect/product",
+    "prospect/role",
+    "prospect/reuse",
+    "repeat/prospect",
+    "book/extended",
+    "role/reuse",
+    "evidence/count"
+  ],
+  "replication": [
+    "prospect/reuse",
+    "product/count"
+  ],
+  "hardness": [
+    "prospect/reuse"
+  ],
+  "deferred": true,
+  "generation": {
+    "stage": "horizon",
+    "seed": 88993913,
+    "batches": 152,
+    "modes": [
+      "pool",
+      "walk",
+      "closed"
+    ],
+    "transfer": [
+      "raw",
+      "graft",
+      "splice"
+    ],
+    "draws": 3700,
+    "quota": 20,
+    "min_calls": 6,
+    "max_calls": 22,
+    "max_open": 4,
+    "max_words": 112,
+    "merge": 0.32
+  },
+  "model": "16ab8b176265471a438a7aa5ceec69e25fb90219d5ef0cc9aebf96e4f8b549df",
+  "bank": "cb54e2de2a94337247e832894a79d45363617d81e9e27e8306fa1790ba568592",
+  "physical": {
+    "sample": 384,
+    "seed": 4110155,
+    "block": 32,
+    "arms": [
+      "prior",
+      "reuse",
+      "role",
+      "product",
+      "prospect",
+      "repeat",
+      "incumbent",
+      "book",
+      "unlearnedPrior",
+      "symbolic18",
+      "symbolic27"
+    ],
+    "controls": {
+      "symbolic18": {
+        "expansions": 18,
+        "tests": 352,
+        "width": 9
+      },
+      "symbolic27": {
+        "expansions": 27,
+        "tests": 528,
+        "width": 9
+      }
+    }
+  },
+  "revised": "8cda595acf550930ecbb5435b7260f1e1a1ee1c41d03438b8c5d34ab381d7fca",
+  "qualification": [
+    "product/count",
+    "product/evidence",
+    "prospect/product",
+    "prospect/role",
+    "prospect/reuse",
+    "repeat/prospect",
+    "book/extended",
+    "role/reuse",
+    "evidence/count"
+  ],
+  "balance": "5bf61b045b841f374e7205e3b875dd4741a3a277b9adabd4ae72686b3fe7042f"
+}
