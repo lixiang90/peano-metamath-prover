@@ -1,0 +1,89 @@
+{
+  "system": "trim-hol",
+  "plan": "fed44371446c330922900202b391b487",
+  "base": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+  "summary": {
+    "cost": {
+      "trials": 130,
+      "success": 20,
+      "states": 2135,
+      "tests": 20588
+    },
+    "arms": {
+      "blind": {
+        "original": 14,
+        "original_cross": 12
+      },
+      "clean": {
+        "original": 13,
+        "original_cross": 5
+      },
+      "count": {
+        "original": 25,
+        "original_cross": 15,
+        "hard": 1,
+        "hard_cross": 1,
+        "archive": 1,
+        "archive_cross": 1
+      },
+      "difficult": {
+        "original": 15,
+        "original_cross": 8,
+        "hard": 1,
+        "hard_cross": 1,
+        "archive": 1,
+        "archive_cross": 1
+      },
+      "extended": {
+        "original": 4,
+        "original_cross": 2
+      },
+      "forecast": {
+        "original": 23,
+        "original_cross": 18,
+        "hard": 1,
+        "archive": 1
+      },
+      "frequency": {
+        "original": 7,
+        "original_cross": 5
+      },
+      "mixed": {
+        "original": 27,
+        "original_cross": 19,
+        "hard": 1,
+        "hard_cross": 1,
+        "archive": 1,
+        "archive_cross": 1
+      },
+      "reuse": {
+        "original": 24,
+        "original_cross": 18,
+        "hard": 1,
+        "hard_cross": 1,
+        "archive": 1,
+        "archive_cross": 1
+      },
+      "short": {
+        "original": 9,
+        "original_cross": 6,
+        "hard": 1,
+        "archive": 1
+      }
+    },
+    "unique": {
+      "original": 73,
+      "original_cross": 50,
+      "hard": 2,
+      "hard_cross": 2,
+      "archive": 2,
+      "archive_cross": 2
+    }
+  },
+  "proofs": 9,
+  "parents": [],
+  "seconds": 16.47715479999897,
+  "cpu": 6.515625,
+  "details.json.gz": "aadab9989a00f1720338cd726f4d34d3decedb0c5c6d9ba92409597bcca4a7a5",
+  "proofs.json.gz": "aed480a83d1f50ba0ae45b7d86cbaa2d86a07788049146b8488a161e9acb8962"
+}

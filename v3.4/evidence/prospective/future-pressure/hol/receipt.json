@@ -1,0 +1,65 @@
+{
+  "system": "hol",
+  "plan": "fed44371446c330922900202b391b487",
+  "base": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+  "summary": {
+    "cost": {
+      "trials": 65,
+      "success": 5,
+      "states": 1513,
+      "tests": 17932
+    },
+    "arms": {
+      "blind": {
+        "original": 8,
+        "original_cross": 6
+      },
+      "clean": {
+        "original": 5,
+        "original_cross": 3
+      },
+      "count": {
+        "original": 17,
+        "original_cross": 15
+      },
+      "difficult": {
+        "original": 6,
+        "original_cross": 4
+      },
+      "extended": {
+        "original": 5,
+        "original_cross": 3
+      },
+      "forecast": {
+        "original": 20,
+        "original_cross": 17
+      },
+      "frequency": {
+        "original": 2,
+        "original_cross": 1
+      },
+      "mixed": {
+        "original": 20,
+        "original_cross": 17
+      },
+      "reuse": {
+        "original": 20,
+        "original_cross": 16
+      },
+      "short": {
+        "original": 5,
+        "original_cross": 4
+      }
+    },
+    "unique": {
+      "original": 40,
+      "original_cross": 29
+    }
+  },
+  "proofs": 4,
+  "parents": [],
+  "seconds": 18.619403999997303,
+  "cpu": 7.265625,
+  "details.json.gz": "1bc0974fb556799427fb226695858d3df207cb87f76bb99b7b970eb9db9ae497",
+  "proofs.json.gz": "7ee0bd1e61aac9b9cff907098091b60d1c19ab8d6493601f5813ac70d66aace7"
+}

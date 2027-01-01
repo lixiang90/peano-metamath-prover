@@ -1,0 +1,204 @@
+{
+  "config": {
+    "name": "prospective",
+    "source": "transfer",
+    "split": 80,
+    "seed": 34704099,
+    "guide": "fork",
+    "access": "smaller",
+    "decisions": {
+      "agenda": 3.2,
+      "rank_cap": 12
+    },
+    "mode": "finish",
+    "common": true,
+    "sharing": true,
+    "cap": 10,
+    "per_turn": 20,
+    "budget": {
+      "expansions": 9,
+      "tests": 176,
+      "width": 9
+    },
+    "stress": {
+      "expansions": 72,
+      "tests": 1408,
+      "width": 9
+    },
+    "block": 32,
+    "quota": 64,
+    "discount": 0.98,
+    "programs": {
+      "forecast": "strict",
+      "count": "count",
+      "reuse": "repeat",
+      "clean": "clean",
+      "difficult": "hard",
+      "blind": "blind",
+      "mixed": "plus",
+      "short": "short",
+      "frequency": "supply"
+    },
+    "variants": {
+      "forecast": {
+        "shelf": "forecast"
+      },
+      "count": {
+        "shelf": "count"
+      },
+      "reuse": {
+        "shelf": "reuse"
+      },
+      "clean": {
+        "shelf": "clean"
+      },
+      "difficult": {
+        "shelf": "difficult"
+      },
+      "blind": {
+        "shelf": "blind"
+      },
+      "mixed": {
+        "shelf": "mixed"
+      },
+      "short": {
+        "shelf": "short"
+      },
+      "frequency": {
+        "shelf": "frequency"
+      },
+      "incumbent": {
+        "installed": true
+      },
+      "extended": {
+        "shelf": "reuse",
+        "installed": true
+      }
+    },
+    "comparisons": [
+      "reuse/count",
+      "reuse/short",
+      "reuse/frequency",
+      "reuse/blind",
+      "forecast/count",
+      "mixed/count",
+      "difficult/count",
+      "clean/count",
+      "extended/incumbent",
+      "reuse/prior",
+      "clean/prior",
+      "count/prior",
+      "incumbent/prior"
+    ],
+    "replication": [
+      "reuse/count",
+      "reuse/short",
+      "reuse/frequency",
+      "reuse/blind",
+      "forecast/count",
+      "mixed/count",
+      "clean/count",
+      "difficult/count"
+    ],
+    "hardness": [
+      "reuse/count",
+      "clean/count",
+      "difficult/count"
+    ]
+  },
+  "origins": {
+    "pa": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+    "trim-pa": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+    "hol": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+    "trim-hol": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+    "ql": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+    "nf": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+    "set": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+    "iset": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b"
+  },
+  "questions": {
+    "pa": "dcc4a38d41cb674a6b3a1cc53428071cf4d3b7ad3e0b575532793f9fca2906a1",
+    "trim-pa": "5aeb06e6f491b6f1f64db509e8b1ff44f72ff9d90caf7df42ecddbd05ef0ec23",
+    "hol": "79811ced9ef423662295d19e1a051d3120b2e61cde8658c09a8e23546371d9e2",
+    "trim-hol": "b3c7e8293ded3d8d6f7c48e07791d3faadda367b4de432093f96b83297c4cae4",
+    "ql": "467b39487855ef8d08efee9f07e5f4856ecbd8423991144481c31818c50cf0e2",
+    "nf": "7e802aa3b6d7769a69e0556627a6f4f7d0aa6415543f2fc7a292a9555b9f8b03",
+    "set": "e184f0379bcbdc5fc4de84ddfecdcaa1534edc75995d61c4cf816463e54e339d",
+    "iset": "8fa428f12dc987c15ef4b9665ead590a2d88848f58323e0632504ddb5f93bc11"
+  },
+  "mapping": {
+    "pa": "0c139b8503261a3431c30f45b4f52bb9",
+    "trim-pa": "48c0bc90c6992c4b38a2845c0d8b94e1",
+    "hol": "7fbf828cdf822a9478b5b3e6e5f970a0",
+    "trim-hol": "d371cfdbc76703e39ac676893c1bf07e",
+    "ql": "9270931580f2353982feeafba68754b0",
+    "nf": "195c25ea08babbbb70cf353b60ab01f7",
+    "set": "b22d8e82ddb92f7a9f218764e6c618bd",
+    "iset": "d96109d08ec2da33a27cb2847b1a5302"
+  },
+  "limit": null,
+  "generation": {
+    "stage": "transfer",
+    "seed": 512097715,
+    "batches": 160,
+    "modes": [
+      "pool",
+      "walk",
+      "closed"
+    ],
+    "transfer": [
+      "raw",
+      "graft",
+      "splice"
+    ],
+    "draws": 3450,
+    "quota": 21,
+    "min_calls": 6,
+    "max_calls": 22,
+    "max_open": 4,
+    "max_words": 112,
+    "merge": 0.32
+  },
+  "lock": "cb54e2de2a94337247e832894a79d45363617d81e9e27e8306fa1790ba568592",
+  "memory": {
+    "pa": "fc86b68eaff6c915b8ad9235b944993995e9fea55a4e875d5a08921000de1395",
+    "trim-pa": "31fbc6b0a4a96ba494ded34ecd2ee08d647b9a34004f6310cac72a8c278ade6c",
+    "hol": "b25134c9c44920e300863f23ccdb3fe4991d471f7e89efa49e19b2b706d13643",
+    "trim-hol": "cdf82c855859c0cac98a91b2bdff44771c97f9ecc75c56cbbd4027d95f0ad434",
+    "ql": "64ce32af4a2ebf9c070e108a4e44311f8b5a4c52397c03ca30aaa64202cda777",
+    "nf": "48f8a1fab4d6e29fbf48e60898d3c6c1106009d4f371e415ed1797323c23683d",
+    "set": "833bee30d17f07b1ffdcfeb6e1f7bacd90749d95b9bdc87631b5f2415c69d232",
+    "iset": "14647e25c0ce826b159576f93a642d4a3bc3f5308353e9644cc2b5a8bedfb4cb"
+  },
+  "archive": {
+    "pa": "8f60f92bdbafcf1173121f0bf7d2a9397d470fdc2fb5061d9788a43693d8d2be",
+    "trim-pa": "79cd741b348000b81adb0776ddb83d2caaa6657d3ae989aba7be0f932b304707",
+    "hol": "6bd876c6136d738f6423495ef1f3bb2f0998b195cfd424ab819ac5dd2e7f1a8f",
+    "trim-hol": "27a6f041680cc5ca906493133f646c37cffcce10b737d11d73d6af8847784712",
+    "ql": "9c0ffa77d0b72c1e92ba18373f879a8d41f4522d9b1cc156eb691240ae58d803",
+    "nf": "5970d806fb9948696f866b4c169605bdba910dce6c3b3f9815c471b4251d477a",
+    "set": "08920054dcaab22c6dfef8c37045aab0e2712a1b9fe5d8e9917874e4127e258a",
+    "iset": "a2f8f1feb4d30005e43be7b5de63f3d5afe9da161f9dd0d4fdd6acba81a42f5c"
+  },
+  "observed": "d9a093aaef378c463af99b4893a4e78a42816636383b86dbed1a93efed3ad776",
+  "source": "06420a31c5bdc64cea97df81fcd39389c56daccb612f1dcea06d1b2ef2a13a8e",
+  "banks": {
+    "frozen": "1b005266bf6423d5da6a95813b95b76dfa1c884ce5dd9f144f8a41050d2be974",
+    "successor": "010513750eb2429212909e3d8f5e436a35bbdcfa1a995b87e2575dc609deb890",
+    "metered": "7ee0c2df5ebe9ad2603387bd633605f1209c5f4406964e232352cd5e137aaed9"
+  },
+  "score": "9481e14d1abcc041a1a2327429a57677675193636a87ad2d2575ab8427fa1925",
+  "probes": [
+    {
+      "pa": "ab723e3ab142170f1be940cb6bada007bb167dcecb1d0bb8be9d0888135bd381",
+      "trim-pa": "ba2e032eca79cf39c2ac1693d94de008a5dbe6166221f7428794ab6efdaae157",
+      "hol": "9edf1cdd7ddbd37ebb50201766974536c384c4ee8aef0e61a45ed6348b15e5f9",
+      "trim-hol": "ab59b160002dfb8484dd0d29d2c0cfd6adbeb6e629c8508d5ce1c89f18eef8e0",
+      "ql": "66a723c5fdc7fed58a19388c9ff96170cd090be2f97c670fc26763a85f5cb342",
+      "nf": "c50b99837a941fdfb3e080064366f65ca4128932ed42039ab16be5531f6e48a9",
+      "set": "8ba90db1ed3e6329be68c6866117cd003aecc1f596e2123c5ef0142fda16107a",
+      "iset": "62d9698182f5937ad2fc0b47f45273548681e9449e45c9ef44e9f478159b89f8"
+    }
+  ],
+  "pressure": "d808a8e6af87e2ab287c4f9a4e7190767e1cd8664fee857aa5ccacbd63afaae2"
+}

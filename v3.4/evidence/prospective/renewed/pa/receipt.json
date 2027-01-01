@@ -1,0 +1,30 @@
+{
+  "system": "pa",
+  "plan": "6d1f68fac8bc8c03970449448fd69a8f",
+  "base": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+  "offset": 244,
+  "installed": 128,
+  "targets": 10062,
+  "counts": {
+    "additional": 2378,
+    "extra_states": 47148,
+    "extra_tests": 455477,
+    "deep": 648,
+    "touched": 322,
+    "controls": 1299,
+    "repeated_requests": 868,
+    "extra_cpu": 40.0625
+  },
+  "usage": {
+    "new_moves": 412201,
+    "solved": 43283,
+    "count": 123122,
+    "expanded": 1001626,
+    "tested": 13238470,
+    "extra": 7179303,
+    "cpu": 1035.046875
+  },
+  "seconds": 1286.050775399999,
+  "cpu": 1038.4375,
+  "ledger.json.gz": "c11969f090d7ea7188fb6c21267f4c90c3236bd1e3e5c7560ed276d50ae2b41c"
+}

@@ -1,0 +1,30 @@
+{
+  "system": "trim-hol",
+  "plan": "6d1f68fac8bc8c03970449448fd69a8f",
+  "base": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+  "offset": 148,
+  "installed": 128,
+  "targets": 10080,
+  "counts": {
+    "additional": 16510,
+    "extra_states": 222382,
+    "extra_tests": 2995312,
+    "deep": 3186,
+    "repeated_requests": 4312,
+    "touched": 1763,
+    "controls": 8818,
+    "extra_cpu": 166.578125
+  },
+  "usage": {
+    "solved": 77979,
+    "count": 137470,
+    "expanded": 1057980,
+    "tested": 11360530,
+    "extra": 3834684,
+    "cpu": 801.546875,
+    "new_moves": 88905
+  },
+  "seconds": 1011.4107233999966,
+  "cpu": 804.71875,
+  "ledger.json.gz": "e5a7e8d54fd6bdb53462ea4be2fba2944b4a3f1011cdb519b722a90721ce8fdb"
+}

@@ -1,0 +1,117 @@
+{
+  "system": "nf",
+  "plan": "fed44371446c330922900202b391b487",
+  "base": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+  "summary": {
+    "cost": {
+      "trials": 187,
+      "success": 12,
+      "states": 3902,
+      "tests": 57023
+    },
+    "arms": {
+      "blind": {
+        "original": 8,
+        "original_cross": 3,
+        "hard": 1,
+        "hard_cross": 1,
+        "archive": 1,
+        "archive_cross": 1
+      },
+      "clean": {
+        "original": 9,
+        "original_cross": 6,
+        "hard": 2,
+        "archive": 2,
+        "incumbent": 1,
+        "inherited": 1,
+        "essential": 1,
+        "detour": 1,
+        "hard_cross": 1,
+        "archive_cross": 1
+      },
+      "count": {
+        "original": 4,
+        "original_cross": 1
+      },
+      "difficult": {
+        "original": 9,
+        "original_cross": 7,
+        "hard": 2,
+        "archive": 2,
+        "incumbent": 1,
+        "inherited": 1,
+        "essential": 1,
+        "detour": 1,
+        "hard_cross": 1,
+        "archive_cross": 1
+      },
+      "extended": {
+        "original": 5,
+        "original_cross": 2,
+        "hard": 1,
+        "archive": 1,
+        "incumbent": 1,
+        "inherited": 1,
+        "essential": 1,
+        "detour": 1
+      },
+      "forecast": {
+        "original": 6,
+        "original_cross": 2,
+        "hard": 1,
+        "archive": 1,
+        "incumbent": 1,
+        "inherited": 1,
+        "essential": 1,
+        "detour": 1
+      },
+      "frequency": {
+        "original": 4,
+        "original_cross": 1
+      },
+      "mixed": {
+        "original": 8,
+        "original_cross": 3,
+        "hard": 1,
+        "archive": 1,
+        "incumbent": 1,
+        "inherited": 1,
+        "essential": 1,
+        "detour": 1
+      },
+      "reuse": {
+        "original": 7,
+        "original_cross": 3,
+        "hard": 1,
+        "archive": 1,
+        "incumbent": 1,
+        "inherited": 1,
+        "essential": 1,
+        "detour": 1
+      },
+      "short": {
+        "original": 3,
+        "original_cross": 1
+      }
+    },
+    "unique": {
+      "original": 19,
+      "original_cross": 10,
+      "hard": 2,
+      "hard_cross": 1,
+      "archive": 2,
+      "archive_cross": 1,
+      "incumbent": 1,
+      "inherited": 1,
+      "essential": 1,
+      "detour": 1
+    }
+  },
+  "proofs": 5,
+  "parents": [],
+  "seconds": 11.689862999999605,
+  "cpu": 8.296875,
+  "details.json.gz": "a36056ea80ada1a3da8e3198452b39eed71eaec6e65f4ee26954d187914f8372",
+  "proofs.json.gz": "eeeb9b7fc97d2c895b0db6c4468b0d8bf3d124e07f83bfbe01ca14aa5599d967"
+}

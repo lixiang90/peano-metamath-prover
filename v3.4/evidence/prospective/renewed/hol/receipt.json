@@ -1,0 +1,30 @@
+{
+  "system": "hol",
+  "plan": "6d1f68fac8bc8c03970449448fd69a8f",
+  "base": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+  "offset": 155,
+  "installed": 128,
+  "targets": 10080,
+  "counts": {
+    "additional": 6919,
+    "extra_states": 105464,
+    "extra_tests": 1524516,
+    "deep": 1442,
+    "repeated_requests": 2333,
+    "touched": 788,
+    "controls": 3905,
+    "extra_cpu": 114.546875
+  },
+  "usage": {
+    "solved": 37527,
+    "count": 127879,
+    "expanded": 1047987,
+    "tested": 13460535,
+    "extra": 3472113,
+    "cpu": 1455.03125,
+    "new_moves": 107983
+  },
+  "seconds": 1721.0498948999957,
+  "cpu": 1458.8125,
+  "ledger.json.gz": "a2b44678de29470a970f773ed4a38e65575c39871b77524ee11f69989ad2d9a0"
+}

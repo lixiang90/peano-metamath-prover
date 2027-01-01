@@ -1,0 +1,33 @@
+{
+  "plan": "8fe05cb507451fa2be1106569da9a30a",
+  "system": "pa",
+  "base": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+  "size": 10062,
+  "events": {
+    "draws": 141544,
+    "joins": 112032,
+    "created": 44303,
+    "incompatible": 46709,
+    "duplicate": 30902,
+    "depth_cap": 18861,
+    "direct": 255,
+    "known": 514
+  },
+  "counts": {
+    "outside": 25411,
+    "exposed": 3789,
+    "kept": 10062,
+    "closed": 1717,
+    "calls": 107595,
+    "local_repeat": 5041,
+    "shortfall": 18
+  },
+  "excluded": 2761384,
+  "local": 52911,
+  "seconds": 42.25318630000402,
+  "cpu": 40.25,
+  "public": "cf0cda716e4d97197d0212e41418a2651d32ac80fdc7a75dfa4e3649f1c11f89",
+  "witnesses.json.gz": "27461fa449a932d16d5d1c4d203cf43fb7ddfa1ef6b36aedb747a32a5a34cba4",
+  "sources.json.gz": "406b1bea61c3d0b5ba41bda8ac091b5f6720f9cc4511caa4d1d297a2a05e546f",
+  "sampling.json.gz": "f62aea9ba3923529c329bf7ba7d554f6a53ebb7f6e49f6877e9c2197d4bf79cc"
+}

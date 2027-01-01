@@ -1,0 +1,126 @@
+{
+  "system": "pa",
+  "plan": "fed44371446c330922900202b391b487",
+  "base": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+  "summary": {
+    "cost": {
+      "trials": 1112,
+      "success": 69,
+      "states": 22398,
+      "tests": 253950
+    },
+    "arms": {
+      "blind": {
+        "original": 9,
+        "original_cross": 8,
+        "hard": 3,
+        "archive": 3,
+        "hard_cross": 2,
+        "archive_cross": 2,
+        "incumbent": 1,
+        "inherited": 1,
+        "essential": 1
+      },
+      "clean": {
+        "original": 15,
+        "hard": 3,
+        "archive": 3,
+        "original_cross": 7,
+        "hard_cross": 2,
+        "archive_cross": 2,
+        "incumbent": 1,
+        "inherited": 1,
+        "essential": 1
+      },
+      "count": {
+        "original": 18,
+        "hard": 5,
+        "archive": 5,
+        "original_cross": 14,
+        "hard_cross": 4,
+        "archive_cross": 4,
+        "incumbent": 1,
+        "inherited": 1,
+        "essential": 1
+      },
+      "difficult": {
+        "original": 12,
+        "hard": 4,
+        "archive": 4,
+        "original_cross": 9,
+        "hard_cross": 2,
+        "archive_cross": 2
+      },
+      "extended": {
+        "original": 4,
+        "original_cross": 2
+      },
+      "forecast": {
+        "original": 17,
+        "original_cross": 10,
+        "hard": 3,
+        "hard_cross": 3,
+        "archive": 3,
+        "archive_cross": 3,
+        "incumbent": 1,
+        "inherited": 1,
+        "essential": 1
+      },
+      "frequency": {
+        "original": 7,
+        "hard": 4,
+        "archive": 4,
+        "original_cross": 7,
+        "hard_cross": 3,
+        "archive_cross": 3
+      },
+      "mixed": {
+        "original": 20,
+        "hard": 6,
+        "archive": 6,
+        "original_cross": 13,
+        "hard_cross": 5,
+        "archive_cross": 5,
+        "incumbent": 1,
+        "inherited": 1,
+        "essential": 1
+      },
+      "reuse": {
+        "original": 17,
+        "hard": 4,
+        "archive": 4,
+        "original_cross": 11,
+        "hard_cross": 1,
+        "archive_cross": 1,
+        "incumbent": 1,
+        "inherited": 1,
+        "essential": 1
+      },
+      "short": {
+        "original": 5,
+        "hard": 3,
+        "archive": 3,
+        "original_cross": 4,
+        "hard_cross": 3,
+        "archive_cross": 3
+      }
+    },
+    "unique": {
+      "original": 28,
+      "original_cross": 21,
+      "hard": 8,
+      "archive": 8,
+      "hard_cross": 8,
+      "archive_cross": 8,
+      "incumbent": 1,
+      "inherited": 1,
+      "essential": 1
+    }
+  },
+  "proofs": 34,
+  "parents": [],
+  "seconds": 59.41717889999563,
+  "cpu": 30.203125,
+  "details.json.gz": "08d1cab63c32787eec75a0b93125350d9b7c790845be35a07cd68ffdd7e9bd0a",
+  "proofs.json.gz": "3821b7d6f7e7b63c24d06121aabc24c5f3154b7b837c2ea3178f9b70f4aca5c8"
+}

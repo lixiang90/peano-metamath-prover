@@ -1,0 +1,153 @@
+{
+  "arms": {
+    "blind": {
+      "original": 88,
+      "original_cross": 55,
+      "hard": 16,
+      "archive": 15,
+      "hard_cross": 7,
+      "archive_cross": 6,
+      "incumbent": 6,
+      "inherited": 6,
+      "essential": 6,
+      "incumbent_cross": 1,
+      "inherited_cross": 1,
+      "essential_cross": 1,
+      "detour": 4,
+      "detour_cross": 1,
+      "branch": 1,
+      "host": 1,
+      "alternative": 1
+    },
+    "clean": {
+      "original": 85,
+      "hard": 16,
+      "archive": 15,
+      "original_cross": 43,
+      "hard_cross": 8,
+      "archive_cross": 7,
+      "incumbent": 6,
+      "inherited": 6,
+      "essential": 6,
+      "incumbent_cross": 2,
+      "inherited_cross": 2,
+      "essential_cross": 2,
+      "detour": 5,
+      "detour_cross": 2,
+      "branch": 1,
+      "host": 1,
+      "alternative": 1
+    },
+    "count": {
+      "original": 130,
+      "hard": 15,
+      "archive": 15,
+      "original_cross": 83,
+      "hard_cross": 6,
+      "archive_cross": 6,
+      "incumbent": 4,
+      "inherited": 4,
+      "essential": 4,
+      "detour": 3
+    },
+    "difficult": {
+      "original": 92,
+      "hard": 18,
+      "archive": 18,
+      "original_cross": 53,
+      "hard_cross": 7,
+      "archive_cross": 7,
+      "incumbent": 4,
+      "inherited": 4,
+      "essential": 4,
+      "detour": 4
+    },
+    "extended": {
+      "original": 46,
+      "original_cross": 21,
+      "hard": 4,
+      "archive": 4,
+      "incumbent": 4,
+      "inherited": 4,
+      "essential": 4,
+      "detour": 4
+    },
+    "forecast": {
+      "original": 131,
+      "original_cross": 86,
+      "hard": 12,
+      "hard_cross": 4,
+      "archive": 12,
+      "archive_cross": 4,
+      "incumbent": 4,
+      "inherited": 4,
+      "essential": 4,
+      "detour": 3
+    },
+    "frequency": {
+      "original": 34,
+      "hard": 5,
+      "archive": 5,
+      "original_cross": 19,
+      "hard_cross": 3,
+      "archive_cross": 3
+    },
+    "mixed": {
+      "original": 146,
+      "hard": 17,
+      "archive": 15,
+      "original_cross": 96,
+      "hard_cross": 9,
+      "archive_cross": 7,
+      "incumbent": 4,
+      "inherited": 4,
+      "essential": 4,
+      "detour": 3
+    },
+    "reuse": {
+      "original": 136,
+      "hard": 13,
+      "archive": 13,
+      "original_cross": 88,
+      "hard_cross": 3,
+      "archive_cross": 3,
+      "incumbent": 4,
+      "inherited": 4,
+      "essential": 4,
+      "detour": 3
+    },
+    "short": {
+      "original": 45,
+      "hard": 7,
+      "archive": 7,
+      "original_cross": 28,
+      "hard_cross": 3,
+      "archive_cross": 3
+    }
+  },
+  "cost": {
+    "trials": 2751,
+    "success": 211,
+    "states": 61715,
+    "tests": 760989
+  },
+  "unique": {
+    "original": 303,
+    "original_cross": 189,
+    "hard": 36,
+    "archive": 34,
+    "hard_cross": 21,
+    "archive_cross": 19,
+    "incumbent": 10,
+    "inherited": 10,
+    "essential": 10,
+    "detour": 8,
+    "incumbent_cross": 3,
+    "inherited_cross": 3,
+    "essential_cross": 3,
+    "detour_cross": 3,
+    "branch": 2,
+    "host": 2,
+    "alternative": 2
+  }
+}

@@ -1,0 +1,466 @@
+[
+  {
+    "run": "transfer-check",
+    "name": "hol/corpus4096.rejected.json",
+    "sha": "73cc2756ffc583d80724d49c66b6bc9b45e4b4347694c4081f66719d913859d6",
+    "counts": {
+      "axioms": 71,
+      "proofs": 512
+    },
+    "initial_log": "a0028a49a17f553ec7390b8d277293b27b5638f7823a7f0b65955d276ccd0368",
+    "programs": [
+      {
+        "exe": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "3cccb0fb84be4402bb872fd55b89bed992a7e0d48d9fbed4ca715ab97c123a89",
+            "seconds": 0.13458550000359537
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "38b58f609eedc0343aa2a86f447a32ec107fb085144ef61fef3d089a33dcb8d7",
+            "seconds": 0.11654510000516893
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "3cccb0fb84be4402bb872fd55b89bed992a7e0d48d9fbed4ca715ab97c123a89",
+            "seconds": 0.10786150000058115
+          }
+        ]
+      },
+      {
+        "exe": "4b03cd09181bcd651465fa282c412083a015a7d175104926982ffceaf808e5a4",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "cd16d7007cb026158bcd6f0efd911c0e0fe8e79935245e35944c15e3b602d630",
+            "seconds": 0.18715760000486625
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "cd16d7007cb026158bcd6f0efd911c0e0fe8e79935245e35944c15e3b602d630",
+            "seconds": 0.1851946999959182
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "cd16d7007cb026158bcd6f0efd911c0e0fe8e79935245e35944c15e3b602d630",
+            "seconds": 0.1710839000006672
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "run": "transfer-check",
+    "name": "iset/corpus4096.rejected.json",
+    "sha": "a348838ef64189dfb35745643bb9f9272e6872e815b45d60fdd13aca512ea9fd",
+    "counts": {
+      "axioms": 909,
+      "proofs": 512
+    },
+    "initial_log": "95a55188f79ff3b5fcbd183033139a6836d37d365eca3d2c336eed843431b97f",
+    "programs": [
+      {
+        "exe": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "e0384396cd790d7365f8ef1e0ed8fc3935c1e953926062193986e97bde47ae4e",
+            "seconds": 0.12197010000090813
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "e0384396cd790d7365f8ef1e0ed8fc3935c1e953926062193986e97bde47ae4e",
+            "seconds": 0.12320899999758694
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "e0384396cd790d7365f8ef1e0ed8fc3935c1e953926062193986e97bde47ae4e",
+            "seconds": 0.11608669999986887
+          }
+        ]
+      },
+      {
+        "exe": "4b03cd09181bcd651465fa282c412083a015a7d175104926982ffceaf808e5a4",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "990c28dc432bab878ecb60b21e2063a78b2b8698e8289cec4ed20e5be64a476f",
+            "seconds": 0.19139579999318812
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "990c28dc432bab878ecb60b21e2063a78b2b8698e8289cec4ed20e5be64a476f",
+            "seconds": 0.19641959999717074
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "990c28dc432bab878ecb60b21e2063a78b2b8698e8289cec4ed20e5be64a476f",
+            "seconds": 0.19349749999673804
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "run": "transfer-check",
+    "name": "iset/corpus6144.rejected.json",
+    "sha": "2924f2c3c74586aef63e45bb437db789103be9c4dbc66eca92230dd53c792e12",
+    "counts": {
+      "axioms": 909,
+      "proofs": 512
+    },
+    "initial_log": "ce984680e9c91f17ad509f218477f9455c35676aeb483481c542e3cfd0d91181",
+    "programs": [
+      {
+        "exe": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "5fab7eb4014f8d503a2d4112e3264ab5d948f173e07765fc26ac972267b97f50",
+            "seconds": 0.11050679999607382
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "5fab7eb4014f8d503a2d4112e3264ab5d948f173e07765fc26ac972267b97f50",
+            "seconds": 0.1086425000030431
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "5fab7eb4014f8d503a2d4112e3264ab5d948f173e07765fc26ac972267b97f50",
+            "seconds": 0.11080450000008568
+          }
+        ]
+      },
+      {
+        "exe": "4b03cd09181bcd651465fa282c412083a015a7d175104926982ffceaf808e5a4",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "31eeddd599b75245f60c07d4178dd4a4ebcc07ac9af3db50c386d0b89f105422",
+            "seconds": 0.17405510000389768
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "31eeddd599b75245f60c07d4178dd4a4ebcc07ac9af3db50c386d0b89f105422",
+            "seconds": 0.16697779999958584
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "a607c096719ffb227f315d9eac00686da404c4159354cdfcd6c7ff854f745cd5",
+            "seconds": 0.17003489999478916
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "run": "transfer-check",
+    "name": "nf/corpus6144.rejected.json",
+    "sha": "46cd65d37d10aefa347566aa180fa8e5f9cd097c989a6b662ec3f8e652dc3832",
+    "counts": {
+      "axioms": 363,
+      "proofs": 512
+    },
+    "initial_log": "e95a11c62c61a65043c3cc8d49a2f09ec2a907510d999ba96d39c1ef400973eb",
+    "programs": [
+      {
+        "exe": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "7c9105ee75b352ef5b1325da3c82421aef81478aafd298b74b101ea427a2cc47",
+            "seconds": 0.14979270000185352
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "7c9105ee75b352ef5b1325da3c82421aef81478aafd298b74b101ea427a2cc47",
+            "seconds": 0.15222889999859035
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "7c9105ee75b352ef5b1325da3c82421aef81478aafd298b74b101ea427a2cc47",
+            "seconds": 0.14999900000111666
+          }
+        ]
+      },
+      {
+        "exe": "4b03cd09181bcd651465fa282c412083a015a7d175104926982ffceaf808e5a4",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "5dfc29d3f54c0a576b3cb48f8ac29c40cf59441459e008feed19948630683613",
+            "seconds": 0.27131370000279276
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "02b8b93fe838e1679d8633ca861aa7d650ed626645415da5f6fc64e056baa3e9",
+            "seconds": 0.24889490000350634
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "8bdc27caaf7155e6a4094a237ae36e2a0bf968775e879f755e1f1ab99ea395e9",
+            "seconds": 0.2525746999963303
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "run": "transfer-check",
+    "name": "nf/corpus8704.rejected.json",
+    "sha": "aef0d2036c35cb717d812614c6d7b92e806848a2ecffbcd30330c151c81ac80b",
+    "counts": {
+      "axioms": 363,
+      "proofs": 512
+    },
+    "initial_log": "168f2c7f340d1de2dc1b6dd2787d40b5cfda996d1ba3af14ae63d47e2ebcd7d9",
+    "programs": [
+      {
+        "exe": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "ad739ecc0cc3a53296afa8c5a39ec55c36312326fbe142539a7042b37524880a",
+            "seconds": 0.14001570000255015
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "ad739ecc0cc3a53296afa8c5a39ec55c36312326fbe142539a7042b37524880a",
+            "seconds": 0.13327620000200113
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "ad739ecc0cc3a53296afa8c5a39ec55c36312326fbe142539a7042b37524880a",
+            "seconds": 0.13209420000202954
+          }
+        ]
+      },
+      {
+        "exe": "4b03cd09181bcd651465fa282c412083a015a7d175104926982ffceaf808e5a4",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "549fa2dd75051b8583a0ab0e5ef0c0d05f745e8fb0e03f9e03203b26b679cf4c",
+            "seconds": 0.2267684000034933
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "549fa2dd75051b8583a0ab0e5ef0c0d05f745e8fb0e03f9e03203b26b679cf4c",
+            "seconds": 0.21947079999517882
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "549fa2dd75051b8583a0ab0e5ef0c0d05f745e8fb0e03f9e03203b26b679cf4c",
+            "seconds": 0.21678610000526533
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "run": "transfer-check",
+    "name": "pa/corpus1536.rejected.json",
+    "sha": "414efeb97101454cbf8066f63a690b537ea57ed0df2bce6d6f6e8330391d4b7e",
+    "counts": {
+      "axioms": 242,
+      "proofs": 512
+    },
+    "initial_log": "d8af669652dc1e3e96db7f9f99e7ae8c13f0646dfc9dfd01b3f681db990928af",
+    "programs": [
+      {
+        "exe": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "e1de661d7171a7f49f4334166eaf767dcd2c76200828c1f0c127fe5f622be56f",
+            "seconds": 0.2214966999963508
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "e1de661d7171a7f49f4334166eaf767dcd2c76200828c1f0c127fe5f622be56f",
+            "seconds": 0.21870380000473233
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "e1de661d7171a7f49f4334166eaf767dcd2c76200828c1f0c127fe5f622be56f",
+            "seconds": 0.21569129999988945
+          }
+        ]
+      },
+      {
+        "exe": "4b03cd09181bcd651465fa282c412083a015a7d175104926982ffceaf808e5a4",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "ecc15dfcf51d376c8220cd714d8b13e86f3ae4657a84c199f1258b9e00debc17",
+            "seconds": 0.373106099999859
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "ecc15dfcf51d376c8220cd714d8b13e86f3ae4657a84c199f1258b9e00debc17",
+            "seconds": 0.3646890000018175
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "ecc15dfcf51d376c8220cd714d8b13e86f3ae4657a84c199f1258b9e00debc17",
+            "seconds": 0.3737639000028139
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "run": "transfer-check",
+    "name": "ql/corpus7680.rejected.json",
+    "sha": "16ec3bcfc9f968f96719aa8a0d724dcc431bb4a8d29422d45bc1470d46592201",
+    "counts": {
+      "axioms": 77,
+      "proofs": 512
+    },
+    "initial_log": "69495705e7ceab5a11580bdcc15675237a5e1fc6273baa49723a54fae6ecf97a",
+    "programs": [
+      {
+        "exe": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "7839bfebb1bdb179cec5ce914eb1f2af18095b39792956ee48343ae361d00721",
+            "seconds": 0.1004014999998617
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "7839bfebb1bdb179cec5ce914eb1f2af18095b39792956ee48343ae361d00721",
+            "seconds": 0.10625319999962812
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "7839bfebb1bdb179cec5ce914eb1f2af18095b39792956ee48343ae361d00721",
+            "seconds": 0.09790200000134064
+          }
+        ]
+      },
+      {
+        "exe": "4b03cd09181bcd651465fa282c412083a015a7d175104926982ffceaf808e5a4",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "03eae8b2fe31dbb200d64f76ed65134d24af52770b1a9c9d1eb17163a6d2d509",
+            "seconds": 0.15457690000039292
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "d0453c390134a561998f08d8e737cfb276778dfd11a8ce834b757695bd740227",
+            "seconds": 0.15995850000035716
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "03eae8b2fe31dbb200d64f76ed65134d24af52770b1a9c9d1eb17163a6d2d509",
+            "seconds": 0.14972370000032242
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "run": "transfer-check",
+    "name": "trim-pa/corpus7168.rejected.json",
+    "sha": "bd79dc5c3031ff587286f22482a38f75c76e6d3b43ef2fa97b3b42d9dc71615e",
+    "counts": {
+      "axioms": 179,
+      "proofs": 512
+    },
+    "initial_log": "51f6e52e02a3ce80c814d6eff9ff120535551b2b3eb9f1df2b6e8e632469810a",
+    "programs": [
+      {
+        "exe": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "7739113fe77853dae48c43e3aeddc2c05614b02a433a343c61b49968594ee33b",
+            "seconds": 0.17156339999928605
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "7739113fe77853dae48c43e3aeddc2c05614b02a433a343c61b49968594ee33b",
+            "seconds": 0.16502999999647727
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "7739113fe77853dae48c43e3aeddc2c05614b02a433a343c61b49968594ee33b",
+            "seconds": 0.16583479999826523
+          }
+        ]
+      },
+      {
+        "exe": "4b03cd09181bcd651465fa282c412083a015a7d175104926982ffceaf808e5a4",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "f06a2e25a3dedb2339245f7d46aca624d76ca529271880a1ebfd413aff605ec1",
+            "seconds": 0.28697709999687504
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "be82c29d195c1e3d0c52a6adc9ccd24b8108e51c2084a7d0ff1fb86d841f7952",
+            "seconds": 0.2831822000007378
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "be82c29d195c1e3d0c52a6adc9ccd24b8108e51c2084a7d0ff1fb86d841f7952",
+            "seconds": 0.27742160000343574
+          }
+        ]
+      }
+    ]
+  }
+]

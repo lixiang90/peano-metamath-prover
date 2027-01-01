@@ -1,0 +1,97 @@
+{
+  "system": "set",
+  "plan": "fed44371446c330922900202b391b487",
+  "base": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+  "summary": {
+    "cost": {
+      "trials": 342,
+      "success": 33,
+      "states": 8727,
+      "tests": 121014
+    },
+    "arms": {
+      "blind": {
+        "original": 8,
+        "original_cross": 4,
+        "hard": 4,
+        "archive": 4,
+        "incumbent": 1,
+        "inherited": 1,
+        "essential": 1,
+        "detour": 1,
+        "hard_cross": 1,
+        "archive_cross": 1
+      },
+      "clean": {
+        "original": 4,
+        "original_cross": 2,
+        "hard": 1,
+        "archive": 1
+      },
+      "count": {
+        "original": 8,
+        "original_cross": 4,
+        "hard": 2,
+        "archive": 2
+      },
+      "difficult": {
+        "original": 5,
+        "original_cross": 3,
+        "hard": 2,
+        "hard_cross": 1,
+        "archive": 2,
+        "archive_cross": 1
+      },
+      "extended": {
+        "original": 3,
+        "original_cross": 1
+      },
+      "forecast": {
+        "original": 8,
+        "original_cross": 4,
+        "hard": 2,
+        "archive": 2
+      },
+      "frequency": {
+        "original": 3,
+        "original_cross": 1
+      },
+      "mixed": {
+        "original": 8,
+        "original_cross": 5,
+        "hard": 1,
+        "archive": 1
+      },
+      "reuse": {
+        "original": 8,
+        "original_cross": 4,
+        "hard": 2,
+        "archive": 2
+      },
+      "short": {
+        "original": 4,
+        "original_cross": 2,
+        "hard": 2,
+        "archive": 2
+      }
+    },
+    "unique": {
+      "original": 21,
+      "original_cross": 13,
+      "hard": 8,
+      "archive": 8,
+      "incumbent": 1,
+      "inherited": 1,
+      "essential": 1,
+      "detour": 1,
+      "hard_cross": 2,
+      "archive_cross": 2
+    }
+  },
+  "proofs": 22,
+  "parents": [],
+  "seconds": 36.607878199996776,
+  "cpu": 21.78125,
+  "details.json.gz": "dfecadf4abfc4b6672801109a34e221d0f285ed21b3a950ecd12eb2371d54cd5",
+  "proofs.json.gz": "b75a50ab415f3852313925b64d82fd91ef50f0cde2b3b96b046d5b783dc619b3"
+}

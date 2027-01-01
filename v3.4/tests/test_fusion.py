@@ -103,3 +103,69 @@ def test_equal_pools_see_the_same_number_of_candidates():
         ][:2]
     assert sum(eligible(rows, cfg, "full")) == 5
     assert all(eligible(rows, cfg, "all"))
+
+
+def test_independence_after_deleting_unary_wrappers():
+    from reuse.burden import external_core
+
+    arities = [0, 1, 2, 2]
+    x, hosts = external_core(arities, (1, 2, 1, -2, 0))
+    y, other = external_core(arities, (2, -2, 1, 0))
+    z, both = external_core(arities, (3, 2, -2, -1, -2))
+    assert x == y and x != z
+    assert hosts == other == {2}
+    assert both == {2, 3}
+    assert external_core(arities, (1, 1, -2)) == (-2, set())
+
+
+def test_distinct_hosts_must_share_a_pair_with_all_other_conditions():
+    from reuse.burden import pairs
+    from reuse.diagnostics import Event
+    from reuse.evidence import unrelated
+
+    g = load_base(PREV, "trim-pa")
+    items = Frontier(g, raw(g), 27111, Limits(), "pool").run(900, 70)
+    qs = [d.q for d in items]
+    left = Event(0, 1, "a", (0, -2, -1), "1", False, False, False, False)
+    right = next(
+        x
+        for i in range(1, len(qs))
+        if unrelated(
+            g,
+            qs,
+            left,
+            (x := replace(left, target=i, batch=3, context=(1, -2, -1), instance="2", mode="b")),
+        )
+    )
+    levels = dict(original=True, essential=True, detour=True)
+
+    def grades(ev, t):
+        return pairs(g, qs, [(left, levels), (ev, t)], 2, [2, 2, 1])
+
+    assert grades(right, levels)["alternative"] == [0, right.target]
+    assert "host" in grades(right, levels)
+    assert "host" not in grades(replace(right, instance="1"), levels)
+    assert "branch" not in grades(replace(right, context=(2, 0, -2, -1)), levels)
+    assert "alternative" not in grades(right, dict(levels, detour=False))
+    assert "branch" not in grades(right, dict(levels, essential=False))
+    assert "host" not in grades(replace(right, batch=0), levels)
+
+
+def test_masked_control_reconstruction_checks_cost_and_exit():
+    from reuse.restart import forward_requests, compare
+
+    cfg = {"variants": {"new": {"shelf": "test"}}, "seed": 51}
+    masks = {"prior": 0, "new": 1}
+    yes = [[2, 4], 2, 3, "won"]
+    no = [[], 7, 8, "limit"]
+    ledger = dict(
+        answers={"prior": [no], "new": [yes]},
+        interventions={"0": [{"new": {"0": [no, yes]}}, {"prior": [no, no]}]},
+    )
+    tasks, answers = forward_requests(ledger, cfg, 4, masks, "demo")
+    assert len(tasks) == 4
+    public = [[x.public() for x in row] for row in answers]
+    assert sum(compare(tasks, answers, public).values()) == 4
+    public[0][0] = [[], 7, 8, "another"]
+    with pytest.raises(ValueError):
+        compare(tasks, answers, public)
