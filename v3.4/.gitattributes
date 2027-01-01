@@ -1,0 +1,9 @@
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.mm -text
+*.npz binary
+*.gz binary
+*.zip binary
+.gitattributes text eol=lf
