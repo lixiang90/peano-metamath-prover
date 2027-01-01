@@ -21,6 +21,20 @@ from .tail import bitset
 from .value import load_value, predict
 
 
+def eligible(rows, cfg, label):
+    """A common size per source for designated contrasts. Order is by statement digest."""
+    subset = cfg.get("subsets", {}).get(label)
+    if not subset:
+        return [True] * len(rows)
+    indices = [i for i, r in enumerate(rows) if r["method"] == subset]
+    if label in cfg.get("balanced", []):
+        methods = {cfg["subsets"][k] for k in cfg["balanced"]}
+        count = min(sum(r["method"] == k for r in rows) for k in methods)
+        indices = indices[:count]
+    allowed = set(indices)
+    return [i in allowed for i in range(len(rows))]
+
+
 def decide(g, cfg, weights, rows, z, cover):
     pred = predict(weights, features(z, "both"))
     blind = predict(weights, features(z, "both", False))
@@ -45,8 +59,8 @@ def decide(g, cfg, weights, rows, z, cover):
         supply=np.asarray([row["graphs"] + 0.001 * row["roots"] for row in rows]),
     )
     scores = {}
-    valid = [True] * len(rows)
     for label, what in cfg["programs"].items():
+        valid = eligible(rows, cfg, label)
         # Scores are on one half of the development data. Only the mixed
         # count uses different units, so scale its count projection by two.
         empirical = what not in ("blind", "short", "supply")
@@ -73,7 +87,7 @@ def inputs(folder, n):
     return data, rows, read(path / (n + ".json.gz"))
 
 
-def verify(g, folder, n, spec):
+def verify(g, folder, n, spec, ancestor=None):
     details = spec["systems"][n]
     if details["base"] != g.info["sha"]:
         raise ValueError("different axiom set")
@@ -104,6 +118,12 @@ def verify(g, folder, n, spec):
             or any(-1 - k not in d.path for k in range(len(d.q.premises)))
         ):
             raise ValueError("invalid fresh entry")
+    if "ancestor" in spec["inputs"]:
+        from .ancestry import validate
+
+        if ancestor is None:
+            raise ValueError("ancestral bank required")
+        validate(g, model, rows, folder, n, ancestor, spec["inputs"]["ancestor"])
     return choices
 
 
@@ -120,6 +140,17 @@ def assemble(a):
     signals = read(a.profiles / "plan.json")
     model_info = read(a.value / "value.json")
     checked = read(a.certificate / "plan.json")
+    ancestral = "ancestor" in root
+    if ancestral:
+        load_lock(a.ancestor)
+        if (
+            root["ancestor"] != checksum(a.ancestor / "lock.json")
+            or checksum(a.value / "value.json") != checksum(a.ancestor / "value/value.json")
+            or checksum(a.value / "head.npz") != checksum(a.ancestor / "value/head.npz")
+            or not a.encounters
+            or not a.acquisition
+        ):
+            raise ValueError("parents or model changed")
     if (
         root["books"]["successor"] != checksum(a.background / "lock.json")
         or not checked["checker"]
@@ -129,7 +160,7 @@ def assemble(a):
         or signals["model"] != checksum(a.background / "core/model.json")
         or model_info["core"] != signals["model"]
         or model_info["labels"] != list(LABELS)
-        or model_info["sources"] != [checksum(a.profiles / "complete.json")]
+        or (not ancestral and model_info["sources"] != [checksum(a.profiles / "complete.json")])
     ):
         raise ValueError("different training or catalog")
     for file in ("weights.npz", "model.json"):
@@ -169,6 +200,10 @@ def assemble(a):
                 bank=rows,
             ),
         )
+        if ancestral:
+            from .ancestry import collect
+
+            collect(out, a.encounters, a.acquisition, a.bank, n, cfg)
         with np.load(a.profiles / n / "features.npz", allow_pickle=False) as f:
             z = {k: f[k] for k in f.files}
         save_npz(out / "signals" / (n + ".npz"), {k: x for k, x in z.items() if k != "encoding"})
@@ -200,12 +235,17 @@ def main():
         p.add_argument(name, type=Path, nargs="?")
     p.add_argument("--background", type=Path, default=HERE / "evidence/successor")
     p.add_argument("--root", type=Path, default=PREV)
+    p.add_argument("--ancestor", type=Path, default=HERE / "evidence/future")
+    p.add_argument("--encounters", type=Path)
+    p.add_argument("--acquisition", type=Path)
     a = p.parse_args()
     if a.config:
         assemble(a)
     spec = load_lock(a.out)
+    if "ancestor" in spec["inputs"]:
+        load_lock(a.ancestor)
     for n in spec["systems"]:
         stop()
         g = load_base(a.root, n)
-        picks = verify(g, a.out, n, spec)
+        picks = verify(g, a.out, n, spec, a.ancestor)
         print(n, len(picks), len(set(v for row in picks.values() for v in row)), flush=True)

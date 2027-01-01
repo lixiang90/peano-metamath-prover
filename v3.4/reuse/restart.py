@@ -65,6 +65,35 @@ def requests(ledger, cfg, offset, count, k, n):
     return idx, reference
 
 
+def forward_requests(ledger, cfg, offset, masks, n):
+    """Every actual intervention and comparison, plus a held-out audit sample."""
+    from .adjudicate import verified_controls
+    from .transfer import reference
+
+    main = ledger["answers"]
+    out = defaultdict(dict)
+
+    def request(mask, variant, i, answer):
+        response = Answer.read(answer)
+        if response != out[variant, mask].setdefault(i, response):
+            raise ValueError("inconsistent requests")
+
+    for i in range(len(main["prior"])):
+        record = ledger["interventions"].get(str(i), [{}, {}])
+        addresses = verified_controls(cfg, masks, main, i, offset, record)
+        for (mask, category), item in addresses.items():
+            request(mask, category, i, item)
+        for k in record[0]:
+            base = reference(cfg, k)
+            request(masks[k], "once", i, main[k][i])
+            request(masks[base], "once", i, main[base][i])
+        if int(key(("physical", n, i, cfg["seed"])), 16) % 64 == 0:
+            for name, row in main.items():
+                request(masks[name], "once", i, row[i])
+    idx = [(variant, mask, sorted(points)) for (variant, mask), points in sorted(out.items())]
+    return idx, [[out[v, mask][i] for i in ids] for v, mask, ids in idx]
+
+
 def worker(job):
     a, n, plan, tasks = job
     folder = a.out / n
@@ -77,16 +106,28 @@ def worker(job):
         or checksum(a.source / n / "questions.json.gz") != plan["questions"][n]
     ):
         raise ValueError("wrong order")
-    old, early, later, _ = inventory(g, a.lock, n, cfg["book"], plan["committed"])
+    prospective = "programs" in cfg
+    if prospective:
+        from .transfer import library
+
+        old, optional, _, _, _ = library(a.lock, n, cfg)
+    else:
+        old, early, later, _ = inventory(g, a.lock, n, cfg["book"], plan["committed"])
+        optional = early + later
     core = load(a.lock / "core")
-    optional = early + later
     qs = questions(a.source, n)
     counts = Counter()
     result = []
     for name, mask, ids in tasks:
         stop(a.out)
         selected = list(bits(mask))
-        if name.startswith("stress-"):
+        if prospective:
+            choice = {**cfg}
+            if name in ("deep", "symbolic"):
+                choice["budget"] = cfg["stress"]
+            if name == "symbolic":
+                choice["guide"] = "none"
+        elif name.startswith("stress-"):
             choice = {**cfg, **cfg["variants"]["both"], "budget": cfg["stress"]}
             if name == "stress-symbolic":
                 choice["guide"] = "none"
@@ -146,10 +187,15 @@ def main():
     for n in a.systems:
         info = require(a.observed, n)
         cfg = plan["config"]
-        k = plan["committed"]
-        table[n] = requests(
-            read(a.observed / n / "ledger.json.gz"), cfg, info["offset"], k + len(info["entries"]), k, n
-        )
+        ledger = read(a.observed / n / "ledger.json.gz")
+        if "programs" in cfg:
+            from .transfer import library
+
+            _, _, masks, _, _ = library(a.lock, n, cfg)
+            table[n] = forward_requests(ledger, cfg, info["offset"], masks, n)
+        else:
+            k = plan["committed"]
+            table[n] = requests(ledger, cfg, info["offset"], k + len(info["entries"]), k, n)
     plan["requests"] = {n: key(v[0]) for n, v in table.items()}
     plan["ledger"] = checksum(a.observed / "complete.json")
     declare(a.out, plan)

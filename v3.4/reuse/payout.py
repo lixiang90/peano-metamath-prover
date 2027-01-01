@@ -281,8 +281,8 @@ def main():
         run["book"] != checksum(a.catalog / "complete.json")
         or run["model"] != checksum(a.model / "model.json")
         or run["limit"] is not None
-        or run["config"]["source"] != "encounters"
-        or read(a.source / "plan.json")["config"]["stage"] != "encounters"
+        or run["config"]["source"] not in ("encounters", "crucible")
+        or read(a.source / "plan.json")["config"]["stage"] != run["config"]["source"]
     ):
         raise ValueError("wrong development input")
     core = read(a.catalog / "plan.json")

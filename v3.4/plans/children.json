@@ -1,0 +1,117 @@
+{
+  "name": "offspring",
+  "source": "offspring",
+  "split": 72,
+  "seed": 99921537,
+  "guide": "fork",
+  "access": "smaller",
+  "decisions": {
+    "agenda": 3.2,
+    "rank_cap": 12
+  },
+  "mode": "finish",
+  "common": true,
+  "sharing": true,
+  "cap": 10,
+  "per_turn": 20,
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "stress": {
+    "expansions": 72,
+    "tests": 1408,
+    "width": 9
+  },
+  "block": 32,
+  "quota": 64,
+  "discount": 0.98,
+  "programs": {
+    "reuse": "repeat",
+    "count": "count",
+    "short": "short",
+    "blind": "blind",
+    "forecast": "strict",
+    "context": "repeat",
+    "neighbor": "repeat",
+    "fusion": "repeat",
+    "combined": "repeat"
+  },
+  "variants": {
+    "reuse": {
+      "shelf": "reuse"
+    },
+    "count": {
+      "shelf": "count"
+    },
+    "short": {
+      "shelf": "short"
+    },
+    "blind": {
+      "shelf": "blind"
+    },
+    "forecast": {
+      "shelf": "forecast"
+    },
+    "context": {
+      "shelf": "context"
+    },
+    "neighbor": {
+      "shelf": "neighbor"
+    },
+    "fusion": {
+      "shelf": "fusion"
+    },
+    "combined": {
+      "shelf": "combined"
+    },
+    "incumbent": {
+      "installed": true
+    },
+    "extended": {
+      "shelf": "reuse",
+      "installed": true
+    }
+  },
+  "comparisons": [
+    "reuse/count",
+    "reuse/short",
+    "reuse/blind",
+    "reuse/forecast",
+    "reuse/prior",
+    "count/prior",
+    "fusion/neighbor",
+    "fusion/context",
+    "neighbor/context",
+    "combined/prior",
+    "fusion/prior",
+    "extended/incumbent"
+  ],
+  "replication": [
+    "reuse/count",
+    "reuse/short",
+    "reuse/blind",
+    "reuse/forecast",
+    "fusion/neighbor",
+    "fusion/context",
+    "neighbor/context",
+    "combined/fusion"
+  ],
+  "hardness": [
+    "reuse/count",
+    "fusion/neighbor",
+    "fusion/context"
+  ],
+  "subsets": {
+    "context": "context",
+    "neighbor": "neighbor",
+    "fusion": "fusion",
+    "combined": "fusion"
+  },
+  "balanced": [
+    "context",
+    "neighbor",
+    "fusion"
+  ]
+}

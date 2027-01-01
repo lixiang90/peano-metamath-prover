@@ -1,0 +1,22 @@
+{
+  "stage": "offspring",
+  "seed": 801422491,
+  "batches": 144,
+  "modes": [
+    "branch",
+    "pool",
+    "closed"
+  ],
+  "transfer": [
+    "graft",
+    "splice",
+    "walk"
+  ],
+  "draws": 3800,
+  "quota": 21,
+  "min_calls": 6,
+  "max_calls": 22,
+  "max_open": 4,
+  "max_words": 112,
+  "merge": 0.32
+}

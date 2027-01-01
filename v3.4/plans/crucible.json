@@ -1,0 +1,19 @@
+{
+  "stage": "crucible",
+  "seed": 61455292,
+  "batches": 92,
+  "modes": [
+    "pool",
+    "branch",
+    "walk",
+    "closed",
+    "splice"
+  ],
+  "draws": 2600,
+  "quota": 14,
+  "min_calls": 6,
+  "max_calls": 22,
+  "max_open": 4,
+  "max_words": 110,
+  "merge": 0.31
+}

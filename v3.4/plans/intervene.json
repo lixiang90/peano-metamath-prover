@@ -1,0 +1,28 @@
+{
+  "source": "crucible",
+  "seed": 15282081,
+  "mode": "finish",
+  "guide": "fork",
+  "access": "smaller",
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "stress": {
+    "expansions": 72,
+    "tests": 1408,
+    "width": 9
+  },
+  "decisions": {
+    "agenda": 3.2,
+    "rank_cap": 12
+  },
+  "sharing": true,
+  "common": true,
+  "cap": 10,
+  "per_turn": 20,
+  "draw": 52,
+  "try_rules": 10,
+  "prefer_complete": true
+}

@@ -1,0 +1,18 @@
+{
+  "seed": 86504614,
+  "prior": "mix",
+  "prefix": 64,
+  "attempts": 18000,
+  "quota": 1408,
+  "draws": 10,
+  "max_steps": 7,
+  "open": 4,
+  "words": 112,
+  "limit": 30,
+  "coalesce": 0.4,
+  "earlier": [
+    "frozen",
+    "successor",
+    "metered"
+  ]
+}
