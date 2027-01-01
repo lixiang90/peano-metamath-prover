@@ -33,6 +33,10 @@ def test_successor_charge_and_parent_promotion():
     old, peers, masks, ids, cut = x
     qs = [d.q for d in pieces[126:]]
     log, _ = measure(g, qs, "tiny", cfg, *x, None)
+    from reuse.ladder_repeat import compare
+
+    checks, _ = compare(Levels(g, None, old, peers, cut, cfg), qs, masks, cfg, log, "tiny")
+    assert checks["main"] > 0
     engine = Levels(g, None, old, peers, cut, cfg)
     full = rules(g, old + peers)
     extra = Levels(g, None, old, peers, cut, cfg, [peers[6], peers[12]])

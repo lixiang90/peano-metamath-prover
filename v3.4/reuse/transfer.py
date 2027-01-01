@@ -35,6 +35,9 @@ from .tail import bitset
 
 
 def predecessor_paths(lock, cfg):
+    if cfg.get("revised"):
+        extra = lock.parent / "selection"
+        return [extra / "lock.json", extra / "admit", lock / "lock.json"]
     if not cfg.get("succession"):
         return []
     previous = lock.parent / "future"
@@ -46,6 +49,26 @@ def library(lock, n, cfg):
     stable = [Derivation.read(r) for r in book["prior"]]
     current = [Derivation.read(r) for r in book["installed"]]
     chosen = read(lock / "admit" / (n + ".json"))
+    if cfg.get("revised"):
+        extra = lock.parent / "selection"
+        if checksum(extra / "lock.json") != cfg["revised"] or cfg.get("succession"):
+            raise ValueError("wrong revision")
+        manifest = read(extra / "lock.json")
+        name = "admit/" + n + ".json"
+        if (
+            manifest["plan"]["lock"] != checksum(lock / "lock.json")
+            or checksum(extra / name) != manifest["files"][name]
+        ):
+            raise ValueError("changed selection")
+        new = read(extra / name)
+        if chosen.keys() & new.keys() or any(
+            len(set(v)) != cfg["quota"]
+            or len(v) != cfg["quota"]
+            or any(not 0 <= j < len(book["bank"]) for j in v)
+            for v in new.values()
+        ):
+            raise ValueError("invalid admissions")
+        chosen.update(new)
     if cfg.get("succession"):
         from .ladder import partitions
 

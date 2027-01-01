@@ -1,0 +1,140 @@
+{
+  "name": "quality",
+  "source": "renewaltest",
+  "split": 84,
+  "seed": 3340289,
+  "guide": "fork",
+  "access": "smaller",
+  "decisions": {
+    "agenda": 3.2,
+    "rank_cap": 12
+  },
+  "mode": "finish",
+  "common": true,
+  "sharing": true,
+  "cap": 10,
+  "per_turn": 20,
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "stress": {
+    "expansions": 72,
+    "tests": 1408,
+    "width": 9
+  },
+  "block": 32,
+  "quota": 64,
+  "discount": 0.98,
+  "variants": {
+    "reuse": {
+      "shelf": "reuse"
+    },
+    "count": {
+      "shelf": "count"
+    },
+    "role": {
+      "shelf": "role"
+    },
+    "success": {
+      "shelf": "success"
+    },
+    "evidence": {
+      "shelf": "evidence"
+    },
+    "matched": {
+      "shelf": "matched"
+    },
+    "hybrid": {
+      "shelf": "hybrid"
+    },
+    "incumbent": {
+      "installed": true
+    },
+    "extended": {
+      "shelf": "reuse",
+      "installed": true
+    },
+    "validated": {
+      "installed": true,
+      "shelf": "role"
+    },
+    "observed": {
+      "installed": true,
+      "shelf": "evidence"
+    }
+  },
+  "comparisons": [
+    "role/reuse",
+    "role/count",
+    "role/evidence",
+    "evidence/count",
+    "hybrid/evidence",
+    "matched/role",
+    "validated/extended",
+    "validated/observed",
+    "success/role"
+  ],
+  "replication": [
+    "role/reuse",
+    "role/count",
+    "role/evidence"
+  ],
+  "hardness": [
+    "role/reuse"
+  ],
+  "deferred": true,
+  "generation": {
+    "stage": "renewaltest",
+    "seed": 97133501,
+    "batches": 168,
+    "modes": [
+      "pool",
+      "walk",
+      "closed"
+    ],
+    "transfer": [
+      "raw",
+      "graft",
+      "splice"
+    ],
+    "draws": 4000,
+    "quota": 22,
+    "min_calls": 6,
+    "max_calls": 22,
+    "max_open": 4,
+    "max_words": 112,
+    "merge": 0.32
+  },
+  "model": "16ab8b176265471a438a7aa5ceec69e25fb90219d5ef0cc9aebf96e4f8b549df",
+  "bank": "cb54e2de2a94337247e832894a79d45363617d81e9e27e8306fa1790ba568592",
+  "physical": {
+    "sample": 384,
+    "seed": 884995,
+    "block": 32,
+    "arms": [
+      "prior",
+      "reuse",
+      "role",
+      "count",
+      "evidence",
+      "incumbent",
+      "extended",
+      "validated"
+    ],
+    "controls": {}
+  },
+  "revised": "8cda595acf550930ecbb5435b7260f1e1a1ee1c41d03438b8c5d34ab381d7fca",
+  "qualification": [
+    "role/reuse",
+    "role/count",
+    "role/evidence",
+    "evidence/count",
+    "hybrid/evidence",
+    "matched/role",
+    "validated/extended",
+    "validated/observed",
+    "success/role"
+  ]
+}

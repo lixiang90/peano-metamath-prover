@@ -34,7 +34,7 @@ from .physical import renumber
 from .policy import load
 from .reserve import Reserve, record, branch
 from .tail import flatten
-from .transfer import library, reference
+from .transfer import library, reference, predecessor_paths
 
 
 class Loaded:
@@ -218,8 +218,10 @@ def score(g, old, peers, qs, note, flags, ledger):
     for name, answers in note["answers"].items():
         for i, row in zip(note["indices"], answers, strict=True):
             if name in ledger["answers"]:
-                if ledger["answers"][name][i] != row:
-                    raise ValueError(f"physical mismatch {name} {i}")
+                saved = Answer.read(ledger["answers"][name][i])
+                new = Answer.read(row)
+                if saved != new:
+                    raise ValueError(f"physical mismatch {name} {i}: {saved} vs {new}")
                 count += 1
             q = qs[i]
             item = Answer.read(row)
@@ -305,7 +307,20 @@ def main():
     declare(a.out, plan)
     a.source = a.source / "public"
     jobs = [(a, n, plan) for n in a.systems if pending(a.out, n, a.resume)]
-    parallel(worker, jobs, [*bases(a), a.out, a.source, a.observed, a.score, a.lock], a.workers)
+    parallel(
+        worker,
+        jobs,
+        [
+            *bases(a),
+            a.out,
+            a.source,
+            a.observed,
+            a.score,
+            a.lock,
+            *predecessor_paths(a.lock, plan["config"]),
+        ],
+        a.workers,
+    )
     finish(a.out, a.systems)
     total = defaultdict(Counter)
     comparisons = 0

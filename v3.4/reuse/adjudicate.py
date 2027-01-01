@@ -26,6 +26,7 @@ from .common import (
     parallel,
     pending,
     questions,
+    raw,
     require,
     seal,
 )
@@ -118,6 +119,11 @@ def audit(g, qs, ws, schedule, flags, cfg, old, peers, masks, ids, cut, log):
     modes = defaultdict(lambda: defaultdict(Counter))
     batches = defaultdict(lambda: defaultdict(Counter))
     registry = defaultdict(lambda: defaultdict(list))
+    qualified = defaultdict(lambda: defaultdict(list))
+    if cfg.get("revised"):
+        from .rolemodel import admissible
+
+        past = Inventory(g, raw(g) + [d.q for d in old + peers[:cut]])
     answers = log["answers"]
     arms = list(masks)
     extra = log["interventions"]
@@ -195,6 +201,17 @@ def audit(g, qs, ws, schedule, flags, cfg, old, peers, masks, ids, cut, log):
                         examined[masks[base_name], kind][0].path for kind in ("deep", "symbolic")
                     )
                     registry[name][ids[j - cut]].append((ev, stable, loop))
+                    if (
+                        cfg.get("revised")
+                        and novel
+                        and not ev.cycle
+                        and not loop
+                        and all(
+                            admissible(g, db, past, q, peers[j], v, path)
+                            for path in {solo.path, actual.path}
+                        )
+                    ):
+                        qualified[name][ids[j - cut]].append((ev, stable, loop))
                     used = True
                     clear |= novel and not ev.cycle
                     resistant |= stable and novel and not ev.cycle
@@ -224,7 +241,21 @@ def audit(g, qs, ws, schedule, flags, cfg, old, peers, masks, ids, cut, log):
         credit, details, stats = group(g, qs, registry[name], cfg["split"])
         totals[name].update(stats)
         groups[name] = details
-        for category in ("raw", "clean", "hard", "deep", "detour"):
+        categories = ["raw", "clean", "hard", "deep", "detour"]
+        if cfg.get("revised"):
+            valid, subset, counts = group(g, qs, qualified[name], cfg["split"])
+            totals[name].update(
+                valid_rules=counts["raw_rules"],
+                valid_recurrent=counts["raw_recurrent"],
+                valid_events=counts["raw_cases"],
+                valid_deep=counts["hard_recurrent"],
+            )
+            for tag, entry in subset.items():
+                details[tag]["sets"]["qualified"] = entry["sets"]["raw"]
+                details[tag]["qualified"] = [row[0][0] for row in entry["events"]]
+            credit["valid"] = valid["raw"]
+            categories.append("valid")
+        for category in categories:
             for i in credit[category]:
                 b, m = schedule[i]
                 for dest in (totals, batches[b], modes[m]):
@@ -262,6 +293,7 @@ def merge(cfg, parts):
         ("comparisons", "strict"),
         ("replication", "echo_raw"),
         ("hardness", "echo_hard"),
+        ("qualification", "echo_valid"),
     ):
         indices = sorted(k for k in batches if unit == "comparisons" or k >= cfg["split"])
         if not indices:
@@ -270,7 +302,7 @@ def merge(cfg, parts):
         def vec(tag, col):
             return [batches[k][tag][col] for k in indices]
 
-        for cmp in cfg[unit]:
+        for cmp in cfg.get(unit, []):
             x, y = cmp.split("/")
             tests[field + "_" + cmp] = paired(
                 vec("prior", "eligible"), vec(x, field), vec(y, field), seed=cfg["seed"]

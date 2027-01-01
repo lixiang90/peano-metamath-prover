@@ -95,3 +95,16 @@ def test_concrete_roles_may_identify_two_parameters():
         break
     else:
         pytest.fail("no valid identification found")
+
+
+def test_control_reader_compares_deserialized_programs_and_costs():
+    from reuse.reserve_physical import score
+
+    g = load_base(PREV, "ql")
+    public = dict(timing=[], indices=[0], answers={"prior": [((), 3, 8, "limit")]})
+    saved = dict(answers={"prior": [[[], 3, 8, "limit"]]})
+    stats, _, compared = score(g, [], [], [raw(g)[0]], public, [[None]], saved)
+    assert compared == 1 and stats["prior"]["tested"] == 8
+    saved["answers"]["prior"][0][2] = 7
+    with pytest.raises(ValueError):
+        score(g, [], [], [raw(g)[0]], public, [[None]], saved)

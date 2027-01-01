@@ -149,7 +149,14 @@ def run(a):
         raise ValueError("no mixing cores")
     configure(cfg["seed"], a.device)
     names = LABELS
-    if cfg.get("target") == "live":
+    if cfg.get("target") == "qualified":
+        from .rolemodel import inputs, LABELS as qualified_labels
+
+        if len(a.sources) != 1:
+            raise ValueError("one common development stream required")
+        full, masked, targets, fold, counts = inputs(a.sources[0])
+        names = qualified_labels
+    elif cfg.get("target") == "live":
         from .payout import inputs, LABELS as live_labels
 
         if len(a.sources) != 1:

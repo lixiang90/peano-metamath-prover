@@ -1,0 +1,22 @@
+{
+  "stage": "renewaltest",
+  "seed": 97133501,
+  "batches": 168,
+  "modes": [
+    "pool",
+    "walk",
+    "closed"
+  ],
+  "transfer": [
+    "raw",
+    "graft",
+    "splice"
+  ],
+  "draws": 4000,
+  "quota": 22,
+  "min_calls": 6,
+  "max_calls": 22,
+  "max_open": 4,
+  "max_words": 112,
+  "merge": 0.32
+}

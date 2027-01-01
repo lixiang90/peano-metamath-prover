@@ -1,0 +1,12 @@
+{
+  "seed": 791221,
+  "target": "qualified",
+  "width": 96,
+  "batch": 960,
+  "steps": 3000,
+  "rate": 0.0016,
+  "dropout": 0.15,
+  "decay": 0.025,
+  "blind": 0.23,
+  "heldout": 3
+}
