@@ -1,0 +1,24 @@
+{
+  "system": "pa",
+  "plan": "8f3a271ec3ddae9bb45e84d0d5f3a9c0",
+  "base": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+  "offset": 244,
+  "installed": 8533,
+  "targets": 8208,
+  "counts": {},
+  "sizes": {
+    "prior": 128,
+    "incumbent": 8533,
+    "reuse": 12407,
+    "context": 9591,
+    "neighbor": 9941,
+    "fusion": 9941,
+    "forecast": 8597,
+    "measured": 8597,
+    "young": 4002,
+    "reverse": 12407
+  },
+  "seconds": 117.97982920000504,
+  "cpu": 107.109375,
+  "ledger.json.gz": "ee96b07912719debd5e08f1302de886aa9d6f424630e2f6134d2397c2a2242db"
+}

@@ -1,0 +1,73 @@
+{
+  "system": "pa",
+  "plan": "5254ef233fcef8adfc4496d2b4968611",
+  "base": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+  "summary": {
+    "cost": {
+      "trials": 130,
+      "success": 4,
+      "states": 3647,
+      "tests": 40072
+    },
+    "arms": {
+      "all": {
+        "original": 3,
+        "original_cross": 2,
+        "hard": 1,
+        "hard_cross": 1,
+        "archive": 1,
+        "archive_cross": 1,
+        "incumbent": 1,
+        "incumbent_cross": 1,
+        "inherited": 1,
+        "inherited_cross": 1,
+        "essential": 1,
+        "essential_cross": 1
+      },
+      "count": {
+        "original": 2,
+        "original_cross": 2,
+        "hard": 1,
+        "hard_cross": 1,
+        "archive": 1,
+        "archive_cross": 1
+      },
+      "pooled": {
+        "original": 3,
+        "original_cross": 2,
+        "hard": 1,
+        "hard_cross": 1,
+        "archive": 1,
+        "archive_cross": 1
+      },
+      "reuse": {
+        "original": 1,
+        "original_cross": 1
+      },
+      "stack": {
+        "original": 1,
+        "original_cross": 1
+      }
+    },
+    "unique": {
+      "original": 7,
+      "original_cross": 5,
+      "hard": 2,
+      "hard_cross": 2,
+      "archive": 2,
+      "archive_cross": 2,
+      "incumbent": 1,
+      "incumbent_cross": 1,
+      "inherited": 1,
+      "inherited_cross": 1,
+      "essential": 1,
+      "essential_cross": 1
+    }
+  },
+  "proofs": 2,
+  "parents": [],
+  "seconds": 14.635439800003951,
+  "cpu": 11.0,
+  "details.json.gz": "18a8b1e98a4cb863eb5522b8399ba8b2c062763e1e14916e4f6d49a5018ef86f",
+  "proofs.json.gz": "873a0e28b59eaeaa36bc59f469758b3252fac646d178ed687a0dfc7bb85aaa45"
+}

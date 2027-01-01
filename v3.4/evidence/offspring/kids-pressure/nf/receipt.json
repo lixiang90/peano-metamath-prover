@@ -1,0 +1,90 @@
+{
+  "system": "nf",
+  "plan": "bde5e20cbc0cc902f76f1d4d0888b3fe",
+  "base": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+  "summary": {
+    "cost": {
+      "trials": 109,
+      "success": 28,
+      "states": 1528,
+      "tests": 19583
+    },
+    "arms": {
+      "blind": {
+        "original": 1,
+        "parents": 1
+      },
+      "combined": {
+        "original": 1,
+        "original_cross": 1
+      },
+      "context": {
+        "original": 2,
+        "parents": 1,
+        "original_cross": 1
+      },
+      "count": {
+        "original": 7,
+        "parents": 5,
+        "original_cross": 3,
+        "parents_cross": 3
+      },
+      "extended": {
+        "original": 8,
+        "parents": 6,
+        "original_cross": 1,
+        "parents_cross": 1
+      },
+      "forecast": {
+        "original": 7,
+        "parents": 5,
+        "original_cross": 3,
+        "parents_cross": 3
+      },
+      "fusion": {
+        "original": 1,
+        "parents": 1,
+        "original_cross": 1,
+        "parents_cross": 1
+      },
+      "neighbor": {
+        "original": 2,
+        "parents": 1,
+        "original_cross": 1,
+        "parents_cross": 1
+      },
+      "reuse": {
+        "original": 7,
+        "parents": 5,
+        "original_cross": 3,
+        "parents_cross": 3
+      },
+      "short": {
+        "original": 1,
+        "parents": 1,
+        "original_cross": 1,
+        "parents_cross": 1
+      }
+    },
+    "unique": {
+      "original": 11,
+      "parents": 8,
+      "original_cross": 5,
+      "parents_cross": 4
+    }
+  },
+  "proofs": 23,
+  "parents": [
+    1067,
+    2547,
+    5473,
+    5567,
+    6017,
+    6515,
+    6525
+  ],
+  "seconds": 12.437348200000997,
+  "cpu": 7.859375,
+  "details.json.gz": "a9731c0699711dd1fd4617da07875e20d673b1a37725db62818f413006ac17fa",
+  "proofs.json.gz": "7193d173b11bb8b8bc99e32f41151af14a4d723ccd03fd772493dfa56bac5669"
+}

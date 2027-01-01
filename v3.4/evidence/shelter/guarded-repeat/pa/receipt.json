@@ -1,0 +1,149 @@
+{
+  "system": "pa",
+  "base": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+  "plan": "07ff1f2645a3703ac6c75748db20d8ae",
+  "summary": {
+    "immediate": {
+      "wall": 12.259263200015994,
+      "cpu": 8.265625,
+      "n": 768,
+      "eligible": 760,
+      "strict": 295,
+      "solved": 319,
+      "expanded": 5712,
+      "tested": 96644
+    },
+    "inc10": {
+      "wall": 12.841904299995804,
+      "cpu": 8.625,
+      "n": 768,
+      "eligible": 760,
+      "strict": 336,
+      "solved": 359,
+      "expanded": 6177,
+      "tested": 97840
+    },
+    "prior": {
+      "wall": 10.887780699995346,
+      "cpu": 7.265625,
+      "n": 768,
+      "eligible": 760,
+      "strict": 285,
+      "solved": 304,
+      "expanded": 6172,
+      "tested": 52581
+    },
+    "early": {
+      "wall": 12.88063229999534,
+      "cpu": 8.5625,
+      "n": 768,
+      "eligible": 760,
+      "strict": 255,
+      "solved": 273,
+      "expanded": 6142,
+      "tested": 86376
+    },
+    "extended": {
+      "wall": 12.402310700010275,
+      "cpu": 8.265625,
+      "n": 768,
+      "eligible": 760,
+      "strict": 311,
+      "solved": 334,
+      "expanded": 5771,
+      "tested": 91861
+    },
+    "all": {
+      "wall": 12.355619499998284,
+      "cpu": 8.28125,
+      "n": 768,
+      "eligible": 760,
+      "strict": 294,
+      "solved": 313,
+      "expanded": 6172,
+      "tested": 77821
+    },
+    "inc12": {
+      "wall": 15.913212299987208,
+      "cpu": 10.90625,
+      "n": 768,
+      "eligible": 760,
+      "strict": 382,
+      "solved": 407,
+      "expanded": 6898,
+      "tested": 110385
+    },
+    "incumbent": {
+      "wall": 12.828455099988787,
+      "cpu": 7.953125,
+      "n": 768,
+      "eligible": 760,
+      "strict": 310,
+      "solved": 333,
+      "expanded": 5771,
+      "tested": 90957
+    },
+    "reuse": {
+      "wall": 11.06646290000208,
+      "cpu": 7.640625,
+      "n": 768,
+      "eligible": 760,
+      "strict": 286,
+      "solved": 305,
+      "expanded": 6172,
+      "tested": 58160
+    },
+    "unlearned": {
+      "wall": 6.791766299982555,
+      "cpu": 4.328125,
+      "n": 768,
+      "eligible": 760,
+      "strict": 92,
+      "solved": 106,
+      "expanded": 6520,
+      "tested": 92494
+    },
+    "symbolicStack": {
+      "wall": 8.111026299993682,
+      "cpu": 5.390625,
+      "n": 768,
+      "eligible": 760,
+      "strict": 104,
+      "solved": 118,
+      "expanded": 6520,
+      "tested": 104565
+    },
+    "stack": {
+      "wall": 13.968639600010647,
+      "cpu": 8.875,
+      "n": 768,
+      "eligible": 760,
+      "strict": 314,
+      "solved": 337,
+      "expanded": 5771,
+      "tested": 95271
+    },
+    "unlearnedPrior": {
+      "wall": 4.162591700005578,
+      "cpu": 2.75,
+      "n": 768,
+      "eligible": 760,
+      "strict": 65,
+      "solved": 75,
+      "expanded": 6699,
+      "tested": 45049
+    }
+  },
+  "comparisons": 6144,
+  "checks": {
+    "once": 792,
+    "deep": 153,
+    "symbolic": 153
+  },
+  "agreement": "21564971b81651cf8c447b43a16a4ee2",
+  "proofs": 475,
+  "seconds": 167.04841480000323,
+  "cpu": 115.78125,
+  "physical.json.gz": "3acd628f32c174c0515cf17e83fb43ed2a107783d2eea5887ccb5a58fc7217f7",
+  "proofs.json.gz": "cb66092dcad045d7cebb2e6da5555477c78612de8a1757b3753122216bd92d2b"
+}

@@ -1,0 +1,57 @@
+{
+  "system": "trim-hol",
+  "plan": "5254ef233fcef8adfc4496d2b4968611",
+  "base": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+  "summary": {
+    "cost": {
+      "trials": 15,
+      "success": 3,
+      "states": 301,
+      "tests": 2609
+    },
+    "arms": {
+      "all": {
+        "original": 15,
+        "original_cross": 9
+      },
+      "count": {
+        "original": 15,
+        "original_cross": 11
+      },
+      "expanded": {
+        "original": 4,
+        "original_cross": 1
+      },
+      "extended": {
+        "original": 4,
+        "original_cross": 2
+      },
+      "measured": {
+        "original": 5,
+        "original_cross": 3
+      },
+      "pooled": {
+        "original": 11,
+        "original_cross": 9
+      },
+      "reuse": {
+        "original": 17,
+        "original_cross": 14
+      },
+      "stack": {
+        "original": 7,
+        "original_cross": 3
+      }
+    },
+    "unique": {
+      "original": 40,
+      "original_cross": 28
+    }
+  },
+  "proofs": 1,
+  "parents": [],
+  "seconds": 7.670431200000166,
+  "cpu": 5.359375,
+  "details.json.gz": "18e27c35e59399a0a7203b039034cab0f7318ca825fbc40ba1144eba9ec967cf",
+  "proofs.json.gz": "9778159fd9337747d0b6aac67eb81615746b443a5315e27229a414c8a31736b4"
+}

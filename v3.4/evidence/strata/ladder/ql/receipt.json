@@ -1,0 +1,29 @@
+{
+  "system": "ql",
+  "plan": "8f3a271ec3ddae9bb45e84d0d5f3a9c0",
+  "base": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+  "offset": 176,
+  "installed": 8141,
+  "targets": 8208,
+  "counts": {
+    "restarts": 26,
+    "deep": 10,
+    "tests": 12535,
+    "cases": 5
+  },
+  "sizes": {
+    "prior": 128,
+    "incumbent": 8141,
+    "reuse": 12154,
+    "context": 9338,
+    "neighbor": 9549,
+    "fusion": 9549,
+    "forecast": 8205,
+    "measured": 8205,
+    "young": 4141,
+    "reverse": 12154
+  },
+  "seconds": 148.21732570000313,
+  "cpu": 113.65625,
+  "ledger.json.gz": "e9a904f05de938643c8c73fe14c768d053e8a7ca0dfe9536eb790860ba20ff24"
+}

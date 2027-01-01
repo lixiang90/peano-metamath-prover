@@ -1,0 +1,29 @@
+{
+  "system": "hol",
+  "plan": "8f3a271ec3ddae9bb45e84d0d5f3a9c0",
+  "base": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+  "offset": 155,
+  "installed": 6721,
+  "targets": 8208,
+  "counts": {
+    "restarts": 5,
+    "deep": 2,
+    "tests": 1374,
+    "cases": 1
+  },
+  "sizes": {
+    "prior": 128,
+    "incumbent": 6721,
+    "reuse": 9975,
+    "context": 7159,
+    "neighbor": 8129,
+    "fusion": 8129,
+    "forecast": 6785,
+    "measured": 6785,
+    "young": 3382,
+    "reverse": 9975
+  },
+  "seconds": 117.34313660000043,
+  "cpu": 106.140625,
+  "ledger.json.gz": "3411538cebd85528ba3711f20edeef5f2457feab405e1088b4644a9b3cc417b7"
+}

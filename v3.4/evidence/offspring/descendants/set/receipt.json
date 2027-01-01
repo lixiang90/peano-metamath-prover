@@ -1,0 +1,30 @@
+{
+  "system": "set",
+  "plan": "8dcc1323e63ef377e11722783d868da2",
+  "base": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+  "offset": 1718,
+  "installed": 128,
+  "targets": 9072,
+  "counts": {
+    "additional": 94,
+    "extra_states": 1996,
+    "extra_tests": 20261,
+    "deep": 32,
+    "touched": 16,
+    "controls": 46,
+    "repeated_requests": 30,
+    "extra_cpu": 2.28125
+  },
+  "usage": {
+    "solved": 45747,
+    "count": 108958,
+    "expanded": 797821,
+    "tested": 9114033,
+    "extra": 3484197,
+    "cpu": 870.609375,
+    "new_moves": 753731
+  },
+  "seconds": 1322.5529575999972,
+  "cpu": 874.375,
+  "ledger.json.gz": "44d0f4be0017f5a26619a6df55704f8fef7f2aec3ce307e9e800cf578261f2db"
+}

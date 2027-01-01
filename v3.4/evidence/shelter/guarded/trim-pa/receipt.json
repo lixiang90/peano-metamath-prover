@@ -1,0 +1,31 @@
+{
+  "system": "trim-pa",
+  "plan": "95103cc092578fbe8d824e21f59b161c",
+  "base": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+  "offset": 128,
+  "installed": 128,
+  "targets": 8616,
+  "counts": {
+    "restarts": 1017,
+    "deep": 420,
+    "tested": 164918,
+    "cases": 156
+  },
+  "sizes": {
+    "prior": 0,
+    "reuse": 64,
+    "count": 64,
+    "pooled": 267,
+    "all": 8191,
+    "early": 64,
+    "incumbent": 128,
+    "immediate": 192,
+    "extended": 192,
+    "measured": 192,
+    "expanded": 395,
+    "stack": 8319
+  },
+  "seconds": 582.5451307999974,
+  "cpu": 303.53125,
+  "ledger.json.gz": "054c5cdd31b7890f4e372f0335aacf7031867af557f04e263039fac063c5c481"
+}

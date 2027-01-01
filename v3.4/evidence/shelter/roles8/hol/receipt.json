@@ -1,0 +1,127 @@
+{
+  "base": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+  "system": "hol",
+  "summary": {
+    "arms": {
+      "all": {
+        "cases": 60,
+        "multi_premise": 34,
+        "collapsed": 31,
+        "old": 30,
+        "both": 29,
+        "distinct_original": 6,
+        "distinct_original_cross": 4,
+        "new_original": 7,
+        "new_original_cross": 4,
+        "both_original": 6,
+        "both_original_cross": 4,
+        "clear_original": 1,
+        "changed_original": 1
+      },
+      "count": {
+        "cases": 88,
+        "multi_premise": 54,
+        "collapsed": 51,
+        "old": 40,
+        "both": 37,
+        "distinct_original": 7,
+        "new_original": 11,
+        "both_original": 7,
+        "distinct_original_cross": 2,
+        "new_original_cross": 5,
+        "both_original_cross": 2,
+        "clear_original": 1,
+        "changed_original": 1
+      },
+      "expanded": {
+        "cases": 16,
+        "multi_premise": 7,
+        "collapsed": 7,
+        "old": 7,
+        "both": 9,
+        "distinct_original": 3,
+        "new_original": 3,
+        "both_original": 3,
+        "clear_original": 1,
+        "changed_original": 1
+      },
+      "extended": {
+        "cases": 7,
+        "multi_premise": 7,
+        "collapsed": 7,
+        "old": 7,
+        "both": 0
+      },
+      "measured": {
+        "cases": 14,
+        "multi_premise": 7,
+        "collapsed": 7,
+        "old": 7,
+        "both": 7,
+        "distinct_original": 1,
+        "new_original": 1,
+        "both_original": 1,
+        "clear_original": 1,
+        "changed_original": 1
+      },
+      "pooled": {
+        "cases": 58,
+        "multi_premise": 35,
+        "collapsed": 33,
+        "old": 33,
+        "both": 25,
+        "distinct_original": 7,
+        "new_original": 7,
+        "both_original": 7,
+        "clear_original": 1,
+        "changed_original": 1,
+        "distinct_original_cross": 2,
+        "new_original_cross": 2,
+        "both_original_cross": 2
+      },
+      "reuse": {
+        "cases": 106,
+        "multi_premise": 83,
+        "collapsed": 63,
+        "old": 34,
+        "both": 43,
+        "distinct_original": 8,
+        "new_original": 10,
+        "both_original": 8,
+        "clear_original": 1,
+        "changed_original": 1,
+        "new_original_cross": 5,
+        "distinct_original_cross": 3,
+        "both_original_cross": 3
+      },
+      "stack": {
+        "cases": 13,
+        "multi_premise": 7,
+        "collapsed": 7,
+        "old": 7,
+        "both": 6,
+        "distinct_original": 2,
+        "new_original": 2,
+        "both_original": 2,
+        "clear_original": 1,
+        "changed_original": 1
+      }
+    },
+    "unique": {
+      "distinct_original": 16,
+      "distinct_original_cross": 6,
+      "new_original": 23,
+      "new_original_cross": 11,
+      "both_original": 16,
+      "both_original_cross": 6,
+      "clear_original": 3,
+      "changed_original": 3
+    }
+  },
+  "plan": "32d26ee04f28934abd14629936715228",
+  "proofs": 70,
+  "cpu": 1.828125,
+  "seconds": 1.8528815999961807,
+  "proofs.json.gz": "94e8271fe3075b3eda59a144654a5cedb107e7b95d6293e55def67dc8be5d7ed",
+  "roles.json.gz": "6c581c076c69fbd41bdb9efe27676f3b1a8c672c0d981045374a95522a90dea1"
+}

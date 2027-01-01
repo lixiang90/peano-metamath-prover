@@ -1,0 +1,195 @@
+{
+  "config": {
+    "name": "cumulative",
+    "source": "strata",
+    "split": 72,
+    "seed": 18059417,
+    "guide": "fork",
+    "access": "smaller",
+    "decisions": {
+      "agenda": 3.2,
+      "rank_cap": 12
+    },
+    "mode": "finish",
+    "common": true,
+    "sharing": true,
+    "cap": 10,
+    "per_turn": 20,
+    "budget": {
+      "expansions": 9,
+      "tests": 176,
+      "width": 9
+    },
+    "stress": {
+      "expansions": 72,
+      "tests": 1408,
+      "width": 9
+    },
+    "block": 32,
+    "quota": 64,
+    "discount": 0.98,
+    "variants": {
+      "incumbent": {
+        "installed": true
+      },
+      "reuse": {
+        "installed": true,
+        "shelf": "all"
+      },
+      "context": {
+        "installed": true,
+        "shelf": "context"
+      },
+      "neighbor": {
+        "installed": true,
+        "shelf": "neighbor"
+      },
+      "fusion": {
+        "installed": true,
+        "shelf": "fusion"
+      },
+      "forecast": {
+        "installed": true,
+        "shelf": "forecast"
+      },
+      "measured": {
+        "installed": true,
+        "shelf": "measured"
+      },
+      "young": {
+        "extra": "all"
+      },
+      "reverse": {
+        "installed": true,
+        "extra": "all",
+        "reverse": true
+      }
+    },
+    "comparisons": [
+      "incumbent/prior",
+      "reuse/incumbent",
+      "reuse/young",
+      "reuse/reverse",
+      "young/prior",
+      "fusion/incumbent",
+      "neighbor/incumbent",
+      "context/incumbent",
+      "reuse/measured",
+      "forecast/measured"
+    ],
+    "replication": [
+      "reuse/forecast",
+      "reuse/measured",
+      "fusion/neighbor",
+      "fusion/context",
+      "neighbor/context"
+    ],
+    "hardness": [
+      "reuse/measured"
+    ],
+    "deferred": true,
+    "generation": {
+      "stage": "strata",
+      "seed": 404359152,
+      "batches": 144,
+      "modes": [
+        "pool",
+        "walk",
+        "branch"
+      ],
+      "transfer": [
+        "raw",
+        "splice",
+        "graft"
+      ],
+      "draws": 3800,
+      "quota": 19,
+      "min_calls": 6,
+      "max_calls": 22,
+      "max_open": 4,
+      "max_words": 112,
+      "merge": 0.32
+    },
+    "model": "16ab8b176265471a438a7aa5ceec69e25fb90219d5ef0cc9aebf96e4f8b549df",
+    "bank": "ef70b1eec544ee7041bf1c4f77e18285fbb131937a8096461aa3cd58d65a024e",
+    "installed_size": 128,
+    "succession": "cb54e2de2a94337247e832894a79d45363617d81e9e27e8306fa1790ba568592"
+  },
+  "origins": {
+    "pa": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+    "trim-pa": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+    "hol": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+    "trim-hol": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+    "ql": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+    "nf": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+    "set": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+    "iset": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b"
+  },
+  "questions": {
+    "pa": "0c8932654e2b52d10f9d5165a9d37a770eac41708197b6bf90beda5fa198006f",
+    "trim-pa": "ef4fe1f0c973e97b8f66a9dd5098c7bf5f4a62b4c058fa97f867a4a3a8e6d42d",
+    "hol": "0856b2ca06e191afe22f389ed3cb4cb795246eb69afc5a0c7c2209414e2dee35",
+    "trim-hol": "53dfc49d3b9e0f092eb69672e356aabc3ccefb38d045e1392267cb8e7d55d6c8",
+    "ql": "f49541c30126e7bf01536bb06c69326859b6b9f34b8fd6d0e533a46c75b1d43d",
+    "nf": "8a15e07c514e8be02d04eb5acb9cd93f25f93913dd8876ea47ffb321088f3e2f",
+    "set": "00fb23ad4827c24663d480d663c1f6472aa4bb7ac757cc79ba93feda13b71239",
+    "iset": "424a43119f8b5cd7a1806d7154f2f39945805ff6ac5217b8b49802fb7ac00069"
+  },
+  "mapping": {
+    "pa": "1be75e534f1f7e6e07b6219a04b89991",
+    "trim-pa": "109d6cb844a1064b8f04286ae6ff2303",
+    "hol": "e54544f4a3c71933c39902b8ba6ee7ed",
+    "trim-hol": "c89f6b53736b9df45cd36c534cdf4c7d",
+    "ql": "674d4dc7155b34048a595d5db6eb7f06",
+    "nf": "08010e1a1df35f29ce81756efed4d310",
+    "set": "47320eacc7e7d5e981a42bc30ddcc1cc",
+    "iset": "053a0f32ce276868de5ead449ed8c482"
+  },
+  "limit": null,
+  "generation": {
+    "stage": "strata",
+    "seed": 404359152,
+    "batches": 144,
+    "modes": [
+      "pool",
+      "walk",
+      "branch"
+    ],
+    "transfer": [
+      "raw",
+      "splice",
+      "graft"
+    ],
+    "draws": 3800,
+    "quota": 19,
+    "min_calls": 6,
+    "max_calls": 22,
+    "max_open": 4,
+    "max_words": 112,
+    "merge": 0.32
+  },
+  "lock": "ef70b1eec544ee7041bf1c4f77e18285fbb131937a8096461aa3cd58d65a024e",
+  "reserve": "6604085105c7390c98d8ae1d28e5b4e9bf37e33740bd541bfa8c97c48bddc918",
+  "memory": {
+    "pa": "fc86b68eaff6c915b8ad9235b944993995e9fea55a4e875d5a08921000de1395",
+    "trim-pa": "31fbc6b0a4a96ba494ded34ecd2ee08d647b9a34004f6310cac72a8c278ade6c",
+    "hol": "b25134c9c44920e300863f23ccdb3fe4991d471f7e89efa49e19b2b706d13643",
+    "trim-hol": "cdf82c855859c0cac98a91b2bdff44771c97f9ecc75c56cbbd4027d95f0ad434",
+    "ql": "64ce32af4a2ebf9c070e108a4e44311f8b5a4c52397c03ca30aaa64202cda777",
+    "nf": "48f8a1fab4d6e29fbf48e60898d3c6c1106009d4f371e415ed1797323c23683d",
+    "set": "833bee30d17f07b1ffdcfeb6e1f7bacd90749d95b9bdc87631b5f2415c69d232",
+    "iset": "14647e25c0ce826b159576f93a642d4a3bc3f5308353e9644cc2b5a8bedfb4cb"
+  },
+  "archive": {
+    "pa": "8f60f92bdbafcf1173121f0bf7d2a9397d470fdc2fb5061d9788a43693d8d2be",
+    "trim-pa": "79cd741b348000b81adb0776ddb83d2caaa6657d3ae989aba7be0f932b304707",
+    "hol": "6bd876c6136d738f6423495ef1f3bb2f0998b195cfd424ab819ac5dd2e7f1a8f",
+    "trim-hol": "27a6f041680cc5ca906493133f646c37cffcce10b737d11d73d6af8847784712",
+    "ql": "9c0ffa77d0b72c1e92ba18373f879a8d41f4522d9b1cc156eb691240ae58d803",
+    "nf": "5970d806fb9948696f866b4c169605bdba910dce6c3b3f9815c471b4251d477a",
+    "set": "08920054dcaab22c6dfef8c37045aab0e2712a1b9fe5d8e9917874e4127e258a",
+    "iset": "a2f8f1feb4d30005e43be7b5de63f3d5afe9da161f9dd0d4fdd6acba81a42f5c"
+  },
+  "observed": "621f51d896ab1f38c1b1f25f8aff1edd341a109fb4ba1763e59bb0852b9098ae",
+  "source": "2b63193dcdeb414ca765d49c8a3d8e7cd0dd9564357b5af2fe5f6b1efae9e6f3"
+}

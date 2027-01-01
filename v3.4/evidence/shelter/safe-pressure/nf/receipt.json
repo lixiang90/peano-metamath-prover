@@ -1,0 +1,34 @@
+{
+  "system": "nf",
+  "plan": "5254ef233fcef8adfc4496d2b4968611",
+  "base": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+  "summary": {
+    "cost": {},
+    "arms": {
+      "all": {
+        "original": 2,
+        "original_cross": 1
+      },
+      "count": {
+        "original": 3,
+        "original_cross": 1
+      },
+      "pooled": {
+        "original": 1
+      },
+      "reuse": {
+        "original": 1
+      }
+    },
+    "unique": {
+      "original": 4,
+      "original_cross": 2
+    }
+  },
+  "proofs": 0,
+  "parents": [],
+  "seconds": 5.998784900002647,
+  "cpu": 5.171875,
+  "details.json.gz": "f32ef0e727ea45b54eb0acc654c10786c9783ab09d0e17a1ac95e8592d7d1fd5",
+  "proofs.json.gz": "c56c0d08573b7497eaa9c28aa6d0c61275e182c852871520143db6558d354f2c"
+}

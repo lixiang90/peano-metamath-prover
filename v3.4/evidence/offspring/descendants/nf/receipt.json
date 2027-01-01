@@ -1,0 +1,30 @@
+{
+  "system": "nf",
+  "plan": "8dcc1323e63ef377e11722783d868da2",
+  "base": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+  "offset": 264,
+  "installed": 128,
+  "targets": 8834,
+  "counts": {
+    "additional": 1688,
+    "extra_states": 27316,
+    "extra_tests": 331166,
+    "deep": 502,
+    "repeated_requests": 530,
+    "touched": 207,
+    "controls": 858,
+    "extra_cpu": 13.328125
+  },
+  "usage": {
+    "new_moves": 460174,
+    "solved": 52139,
+    "count": 107696,
+    "expanded": 730754,
+    "tested": 8395044,
+    "extra": 2691505,
+    "cpu": 608.71875
+  },
+  "seconds": 1018.2205073000005,
+  "cpu": 611.546875,
+  "ledger.json.gz": "2db629402ecb0675989c0bdb9963f32d7d9c28c961b120a1c655da80b130ba8a"
+}

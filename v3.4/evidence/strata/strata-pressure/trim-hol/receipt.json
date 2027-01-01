@@ -1,0 +1,36 @@
+{
+  "system": "trim-hol",
+  "plan": "3ac663320a9397b5dc6f3588f77c87bb",
+  "base": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+  "summary": {
+    "cost": {
+      "trials": 3,
+      "success": 0,
+      "states": 27,
+      "tests": 243
+    },
+    "arms": {
+      "fusion": {
+        "original": 1,
+        "parents": 1
+      },
+      "reuse": {
+        "original": 1,
+        "parents": 1
+      }
+    },
+    "unique": {
+      "original": 1,
+      "parents": 1
+    }
+  },
+  "proofs": 0,
+  "parents": [
+    29,
+    5505
+  ],
+  "seconds": 8.914522599996417,
+  "cpu": 7.796875,
+  "details.json.gz": "ed25a455ec0023792c8f8cdcbe70364ae90814f453eaf70ae6357f30637a324f",
+  "proofs.json.gz": "c56c0d08573b7497eaa9c28aa6d0c61275e182c852871520143db6558d354f2c"
+}

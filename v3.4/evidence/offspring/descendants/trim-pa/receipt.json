@@ -1,0 +1,30 @@
+{
+  "system": "trim-pa",
+  "plan": "8dcc1323e63ef377e11722783d868da2",
+  "base": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+  "offset": 128,
+  "installed": 128,
+  "targets": 9059,
+  "counts": {
+    "additional": 533,
+    "extra_states": 8837,
+    "extra_tests": 62402,
+    "deep": 178,
+    "repeated_requests": 165,
+    "touched": 73,
+    "controls": 260,
+    "extra_cpu": 3.03125
+  },
+  "usage": {
+    "new_moves": 391809,
+    "solved": 34467,
+    "count": 109241,
+    "expanded": 899672,
+    "tested": 8446686,
+    "extra": 4074870,
+    "cpu": 658.75
+  },
+  "seconds": 1068.4706345000013,
+  "cpu": 661.328125,
+  "ledger.json.gz": "269fdb92ee3b6925316d59c5052a971364c580b92a2d914caf34a4fbac6ba2ef"
+}

@@ -1,0 +1,29 @@
+{
+  "system": "trim-hol",
+  "plan": "8f3a271ec3ddae9bb45e84d0d5f3a9c0",
+  "base": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+  "offset": 148,
+  "installed": 7538,
+  "targets": 8208,
+  "counts": {
+    "restarts": 26,
+    "deep": 10,
+    "tests": 7982,
+    "cases": 5
+  },
+  "sizes": {
+    "prior": 128,
+    "incumbent": 7538,
+    "reuse": 11237,
+    "context": 8421,
+    "neighbor": 8946,
+    "fusion": 8946,
+    "forecast": 7602,
+    "measured": 7602,
+    "young": 3827,
+    "reverse": 11237
+  },
+  "seconds": 56.76741970000148,
+  "cpu": 53.046875,
+  "ledger.json.gz": "a44a8f980af44c7a0283941736c7f239df178e377cff0ab8bca0c6dce4b06823"
+}

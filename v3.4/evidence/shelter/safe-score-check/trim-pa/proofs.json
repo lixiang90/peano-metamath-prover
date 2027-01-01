@@ -1,0 +1,119 @@
+[
+  {
+    "file": "records0.mm",
+    "sha": "959b740ff15270602da0c0a04cf9c5bba4d43e6b413c0b991ea4c3c1f9c2f486",
+    "proofs": 512,
+    "axioms": 179,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "c3746e196235470a942e18e3b29ad6cc842b327692f6ddd55befce244febd78b",
+    "independent": {
+      "axioms": 179,
+      "proofs": 512
+    },
+    "rejected_once": false
+  },
+  {
+    "file": "records512.mm",
+    "sha": "9e36ab9915dc340421393f808acffbb1198b352252a8b9693ba53a2c1c5f55ed",
+    "proofs": 512,
+    "axioms": 179,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "87954b7b9904cb8a3b1ede65c24e41aae372ea00cee635cdf85c027cdb715869",
+    "independent": {
+      "axioms": 179,
+      "proofs": 512
+    },
+    "rejected_once": false
+  },
+  {
+    "file": "records1024.mm",
+    "sha": "cfa3fe01b3dc2411d5f9ad14f989c860b879b9a1f6ccb51bf669de6286278b5c",
+    "proofs": 512,
+    "axioms": 179,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "8afc0b4d5470947c37b7485a8fa5e2cab6f85d3464023f5f060359247651dc24",
+    "independent": {
+      "axioms": 179,
+      "proofs": 512
+    },
+    "rejected_once": false
+  },
+  {
+    "file": "records1536.mm",
+    "sha": "76456bef5fc7fae05d04241c808b99e3deb77773accb23b5ce190a898570de11",
+    "proofs": 512,
+    "axioms": 179,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "f07235ab9c4129eb2fc731d9d086bd542b55fc4e63bd635053c1aa5898a8c1cb",
+    "independent": {
+      "axioms": 179,
+      "proofs": 512
+    },
+    "rejected_once": false
+  },
+  {
+    "file": "records2048.mm",
+    "sha": "1d515bbfd2ba34e124d078d31007573ab172172e94da1841780645cb2925f8e8",
+    "proofs": 512,
+    "axioms": 179,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "bdeeae357079644fec7ad40e1958a590077e70f86015b02ec67580e5e989063d",
+    "independent": {
+      "axioms": 179,
+      "proofs": 512
+    },
+    "rejected_once": false
+  },
+  {
+    "file": "records2560.mm",
+    "sha": "3a38a11f93b3830da2626a02fcf20ba14c7a63590ba68e22ef1ce8929df6a539",
+    "proofs": 512,
+    "axioms": 179,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "08e71ba8d6c2ee57d5bcc58633b82f7474c6735eb0c4211bee86c7747e09da05",
+    "independent": {
+      "axioms": 179,
+      "proofs": 512
+    },
+    "rejected_once": false
+  },
+  {
+    "file": "records3072.mm",
+    "sha": "484425e8947dc747d7dc47ab6fb74fa806b421c25c9acbb4591c261a1f25fea7",
+    "proofs": 512,
+    "axioms": 179,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "e55c094782a7a35d59a1332610c3b906243e4841fd5df77cd8de8e0203d5d7fe",
+    "independent": {
+      "axioms": 179,
+      "proofs": 512
+    },
+    "rejected_once": false
+  },
+  {
+    "file": "records3584.mm",
+    "sha": "7a7d1cd5088b6c6accaed6a728d2c24519c7223213124d05379f2e5fb84f9513",
+    "proofs": 512,
+    "axioms": 179,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "fd5ccf78a26d600fdd9962b81bc3e1429be6df45dfeb8a5fb54136229054c7ee",
+    "independent": {
+      "axioms": 179,
+      "proofs": 512
+    },
+    "rejected_once": false
+  },
+  {
+    "file": "records4096.mm",
+    "sha": "918f5749e1047bb1a8d5fdb92cd130bb7d064c58e468509e14d9e8487d9786e7",
+    "proofs": 71,
+    "axioms": 179,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "cc117846cbc726294ce43691b70047fc55e3ba59ca41f6836cc4db0b6aab90fa",
+    "independent": {
+      "axioms": 179,
+      "proofs": 71
+    },
+    "rejected_once": false
+  }
+]

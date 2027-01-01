@@ -1,0 +1,36 @@
+{
+  "base": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+  "system": "trim-hol",
+  "summary": {
+    "arms": {
+      "fusion": {
+        "cases": 3,
+        "multi_premise": 3,
+        "collapsed": 2,
+        "old": 0,
+        "both": 1,
+        "new_original": 1,
+        "new_parents": 1
+      },
+      "reuse": {
+        "cases": 3,
+        "multi_premise": 3,
+        "collapsed": 2,
+        "old": 0,
+        "both": 1,
+        "new_original": 1,
+        "new_parents": 1
+      }
+    },
+    "unique": {
+      "new_original": 1,
+      "new_parents": 1
+    }
+  },
+  "plan": "856746d229ddbffd90533311345912c5",
+  "proofs": 2,
+  "cpu": 2.296875,
+  "seconds": 4.165392400005658,
+  "proofs.json.gz": "b827f3bcd0fa4f7b7de926fadaac85816fca8f586b4493f801789033c575265d",
+  "roles.json.gz": "dc4002cdd44876b19e5a98dc7316aecaa35d996d07433a226d59b8e9232764ae"
+}

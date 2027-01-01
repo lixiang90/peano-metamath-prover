@@ -1,0 +1,31 @@
+{
+  "system": "set",
+  "plan": "95103cc092578fbe8d824e21f59b161c",
+  "base": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+  "offset": 1718,
+  "installed": 128,
+  "targets": 8640,
+  "counts": {
+    "restarts": 670,
+    "deep": 242,
+    "tested": 209001,
+    "cases": 100
+  },
+  "sizes": {
+    "prior": 0,
+    "reuse": 64,
+    "count": 64,
+    "pooled": 272,
+    "all": 9523,
+    "early": 64,
+    "incumbent": 128,
+    "immediate": 192,
+    "extended": 192,
+    "measured": 192,
+    "expanded": 400,
+    "stack": 9651
+  },
+  "seconds": 476.1317691000004,
+  "cpu": 386.09375,
+  "ledger.json.gz": "978dadfd7a1679af00bd0d15184270a1ad5ed30d8fc8edc545f268cb2888933b"
+}

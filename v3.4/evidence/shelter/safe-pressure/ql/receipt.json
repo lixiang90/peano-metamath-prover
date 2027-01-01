@@ -1,0 +1,68 @@
+{
+  "system": "ql",
+  "plan": "5254ef233fcef8adfc4496d2b4968611",
+  "base": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+  "summary": {
+    "cost": {
+      "trials": 118,
+      "success": 5,
+      "states": 3550,
+      "tests": 52394
+    },
+    "arms": {
+      "all": {
+        "original": 19,
+        "original_cross": 8,
+        "hard": 1,
+        "archive": 1
+      },
+      "count": {
+        "original": 12,
+        "original_cross": 6,
+        "hard": 2,
+        "archive": 2
+      },
+      "expanded": {
+        "original": 4
+      },
+      "extended": {
+        "original": 1
+      },
+      "measured": {
+        "original": 1
+      },
+      "pooled": {
+        "original": 16,
+        "original_cross": 7,
+        "hard": 2,
+        "archive": 2,
+        "incumbent": 1,
+        "inherited": 1,
+        "essential": 1
+      },
+      "reuse": {
+        "original": 13,
+        "original_cross": 8
+      },
+      "stack": {
+        "original": 6,
+        "original_cross": 2
+      }
+    },
+    "unique": {
+      "original": 32,
+      "original_cross": 13,
+      "hard": 3,
+      "archive": 3,
+      "incumbent": 1,
+      "inherited": 1,
+      "essential": 1
+    }
+  },
+  "proofs": 5,
+  "parents": [],
+  "seconds": 16.34474020000198,
+  "cpu": 12.875,
+  "details.json.gz": "f54fb51675ef06f42c1e2fd2a8b91a0113118dd01f4616cf0dafefe47feeb103",
+  "proofs.json.gz": "eff9abbc873a453bccca22bc6f58d044b23666243b801bf734a1e1bcaa90fe59"
+}

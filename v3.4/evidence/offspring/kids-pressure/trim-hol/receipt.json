@@ -1,0 +1,107 @@
+{
+  "system": "trim-hol",
+  "plan": "bde5e20cbc0cc902f76f1d4d0888b3fe",
+  "base": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+  "summary": {
+    "cost": {
+      "trials": 978,
+      "success": 81,
+      "states": 9044,
+      "tests": 87430
+    },
+    "arms": {
+      "blind": {
+        "original": 2,
+        "parents": 1,
+        "original_cross": 1,
+        "parents_cross": 1
+      },
+      "combined": {
+        "original": 4,
+        "original_cross": 3,
+        "parents": 2,
+        "parents_cross": 1
+      },
+      "context": {
+        "original": 5,
+        "parents": 3,
+        "original_cross": 2,
+        "parents_cross": 2
+      },
+      "count": {
+        "original": 9,
+        "original_cross": 6,
+        "parents": 6,
+        "parents_cross": 5
+      },
+      "extended": {
+        "original": 1,
+        "parents": 1
+      },
+      "forecast": {
+        "original": 9,
+        "original_cross": 6,
+        "parents": 6,
+        "parents_cross": 5
+      },
+      "fusion": {
+        "original": 4,
+        "original_cross": 3,
+        "parents": 2,
+        "parents_cross": 1
+      },
+      "neighbor": {
+        "original": 3,
+        "parents": 3,
+        "original_cross": 3,
+        "parents_cross": 3
+      },
+      "reuse": {
+        "original": 8,
+        "original_cross": 6,
+        "parents": 6,
+        "parents_cross": 5
+      },
+      "short": {
+        "original": 3,
+        "parents": 1,
+        "original_cross": 1,
+        "parents_cross": 1
+      }
+    },
+    "unique": {
+      "original": 19,
+      "parents": 14,
+      "original_cross": 14,
+      "parents_cross": 11
+    }
+  },
+  "proofs": 62,
+  "parents": [
+    477,
+    843,
+    846,
+    955,
+    1314,
+    1751,
+    2004,
+    2927,
+    3020,
+    3180,
+    4600,
+    4852,
+    5043,
+    5356,
+    6076,
+    6347,
+    6475,
+    6507,
+    6553,
+    6799,
+    7364
+  ],
+  "seconds": 22.389411799995287,
+  "cpu": 14.390625,
+  "details.json.gz": "bc1d293f76d2bdaf96f5a6cf04bb299188750498d89cc3727992cfd8c6cec586",
+  "proofs.json.gz": "62d04bab9ae87788c7db8b00d76eea8360de3b66f24d1e08756e66fa54befb69"
+}

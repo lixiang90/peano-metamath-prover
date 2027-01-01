@@ -1,0 +1,72 @@
+{
+  "base": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+  "system": "nf",
+  "summary": {
+    "arms": {
+      "all": {
+        "cases": 5,
+        "multi_premise": 0,
+        "collapsed": 0,
+        "old": 3,
+        "both": 2,
+        "distinct_original": 2,
+        "distinct_original_cross": 1,
+        "new_original": 1,
+        "both_original": 1,
+        "clear_original": 1,
+        "changed_original": 1
+      },
+      "count": {
+        "cases": 6,
+        "multi_premise": 0,
+        "collapsed": 0,
+        "old": 3,
+        "both": 3,
+        "distinct_original": 3,
+        "distinct_original_cross": 1,
+        "new_original": 1,
+        "both_original": 1,
+        "clear_original": 1,
+        "changed_original": 1
+      },
+      "pooled": {
+        "cases": 2,
+        "multi_premise": 0,
+        "collapsed": 0,
+        "old": 0,
+        "both": 2,
+        "distinct_original": 1,
+        "new_original": 1,
+        "both_original": 1,
+        "clear_original": 1,
+        "changed_original": 1
+      },
+      "reuse": {
+        "cases": 2,
+        "multi_premise": 0,
+        "collapsed": 0,
+        "old": 0,
+        "both": 2,
+        "distinct_original": 1,
+        "new_original": 1,
+        "both_original": 1,
+        "clear_original": 1,
+        "changed_original": 1
+      }
+    },
+    "unique": {
+      "distinct_original": 4,
+      "distinct_original_cross": 2,
+      "new_original": 1,
+      "both_original": 1,
+      "clear_original": 1,
+      "changed_original": 1
+    }
+  },
+  "plan": "32d26ee04f28934abd14629936715228",
+  "proofs": 6,
+  "cpu": 1.46875,
+  "seconds": 1.4716993999973056,
+  "proofs.json.gz": "27f07578aa87f2d7f6ce00dd0fdc8d67665350098fd25d2db7699c7a9ac1be43",
+  "roles.json.gz": "f195753d34096ff19116eb99f31ec29125b35b353757b8db5d0050433bf936da"
+}

@@ -1,0 +1,50 @@
+{
+  "system": "trim-pa",
+  "plan": "5254ef233fcef8adfc4496d2b4968611",
+  "base": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+  "summary": {
+    "cost": {},
+    "arms": {
+      "all": {
+        "original": 6,
+        "original_cross": 1
+      },
+      "count": {
+        "original": 4,
+        "original_cross": 1
+      },
+      "expanded": {
+        "original": 2,
+        "original_cross": 1
+      },
+      "extended": {
+        "original": 2,
+        "original_cross": 1
+      },
+      "measured": {
+        "original": 1
+      },
+      "pooled": {
+        "original": 6,
+        "original_cross": 2
+      },
+      "reuse": {
+        "original": 6,
+        "original_cross": 2
+      },
+      "stack": {
+        "original": 1
+      }
+    },
+    "unique": {
+      "original": 7,
+      "original_cross": 2
+    }
+  },
+  "proofs": 0,
+  "parents": [],
+  "seconds": 10.917350399999123,
+  "cpu": 7.15625,
+  "details.json.gz": "7a4a58471b782dfb3f09fab1062f8ca1d5c869e49129ce3826340cb5a10b4f0b",
+  "proofs.json.gz": "c56c0d08573b7497eaa9c28aa6d0c61275e182c852871520143db6558d354f2c"
+}

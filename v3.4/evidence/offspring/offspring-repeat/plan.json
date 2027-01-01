@@ -1,0 +1,184 @@
+{
+  "config": {
+    "name": "offspring",
+    "source": "offspring",
+    "split": 72,
+    "seed": 99921537,
+    "guide": "fork",
+    "access": "smaller",
+    "decisions": {
+      "agenda": 3.2,
+      "rank_cap": 12
+    },
+    "mode": "finish",
+    "common": true,
+    "sharing": true,
+    "cap": 10,
+    "per_turn": 20,
+    "budget": {
+      "expansions": 9,
+      "tests": 176,
+      "width": 9
+    },
+    "stress": {
+      "expansions": 72,
+      "tests": 1408,
+      "width": 9
+    },
+    "block": 32,
+    "quota": 64,
+    "discount": 0.98,
+    "programs": {
+      "reuse": "repeat",
+      "count": "count",
+      "short": "short",
+      "blind": "blind",
+      "forecast": "strict",
+      "context": "repeat",
+      "neighbor": "repeat",
+      "fusion": "repeat",
+      "combined": "repeat"
+    },
+    "variants": {
+      "reuse": {
+        "shelf": "reuse"
+      },
+      "count": {
+        "shelf": "count"
+      },
+      "short": {
+        "shelf": "short"
+      },
+      "blind": {
+        "shelf": "blind"
+      },
+      "forecast": {
+        "shelf": "forecast"
+      },
+      "context": {
+        "shelf": "context"
+      },
+      "neighbor": {
+        "shelf": "neighbor"
+      },
+      "fusion": {
+        "shelf": "fusion"
+      },
+      "combined": {
+        "shelf": "combined"
+      },
+      "incumbent": {
+        "installed": true
+      },
+      "extended": {
+        "shelf": "reuse",
+        "installed": true
+      }
+    },
+    "comparisons": [
+      "reuse/count",
+      "reuse/short",
+      "reuse/blind",
+      "reuse/forecast",
+      "reuse/prior",
+      "count/prior",
+      "fusion/neighbor",
+      "fusion/context",
+      "neighbor/context",
+      "combined/prior",
+      "fusion/prior",
+      "extended/incumbent"
+    ],
+    "replication": [
+      "reuse/count",
+      "reuse/short",
+      "reuse/blind",
+      "reuse/forecast",
+      "fusion/neighbor",
+      "fusion/context",
+      "neighbor/context",
+      "combined/fusion"
+    ],
+    "hardness": [
+      "reuse/count",
+      "fusion/neighbor",
+      "fusion/context"
+    ],
+    "subsets": {
+      "context": "context",
+      "neighbor": "neighbor",
+      "fusion": "fusion",
+      "combined": "fusion"
+    },
+    "balanced": [
+      "context",
+      "neighbor",
+      "fusion"
+    ]
+  },
+  "origins": {
+    "pa": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+    "trim-pa": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+    "hol": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+    "trim-hol": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+    "ql": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+    "nf": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+    "set": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+    "iset": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b"
+  },
+  "questions": {
+    "pa": "e3b79605eb8d03ac4e31ced8e2652dcf05410f6c379cce612185519c1823f587",
+    "trim-pa": "58b220c73ef8d00710a250f7f81d22933babfc3d927a79a023fb2792892d0515",
+    "hol": "2bc687eb04640731082d413409841638a84d859400b29815628e42965cdd3304",
+    "trim-hol": "99906851d7c05cbffefb7c34106625bec5116f3cd995b84463d4ba6f6a07b31b",
+    "ql": "596b8886a60f51e274199bbfe69feaff8ff989f1f2aca6fbc4029db2c6eb3904",
+    "nf": "eb06fcec8ec78d97eb1ee048b5051ced7f6fb0506b23acdd77c63b29cdfa4573",
+    "set": "c4d3c633b91e94c5f7f45002f5585d488fcdd259250e47d7ac0a34305a92e703",
+    "iset": "9c6059383a6c0827efa628eaba37cf92d0293f6d7ce20a135763b73f1dbc768d"
+  },
+  "mapping": {
+    "pa": "368bb68339c3a4a11b44e8c16be65493",
+    "trim-pa": "36dfcdb58474d86528cd8c8bc3368f56",
+    "hol": "f1ac745ac155c85a08969ee7c15d70e9",
+    "trim-hol": "2e2c749532e604c1b5baa11893daf092",
+    "ql": "347bc59963bc38c12e82f2f586441752",
+    "nf": "a2043318d1755af5264cb836f3b2d550",
+    "set": "87aad2bfd411aba3a75a286d1602b29b",
+    "iset": "ec18292428bb1d0df563989bf3f4a8f0"
+  },
+  "limit": null,
+  "generation": {
+    "stage": "offspring",
+    "seed": 801422491,
+    "batches": 144,
+    "modes": [
+      "branch",
+      "pool",
+      "closed"
+    ],
+    "transfer": [
+      "graft",
+      "splice",
+      "walk"
+    ],
+    "draws": 3800,
+    "quota": 21,
+    "min_calls": 6,
+    "max_calls": 22,
+    "max_open": 4,
+    "max_words": 112,
+    "merge": 0.32
+  },
+  "lock": "ef70b1eec544ee7041bf1c4f77e18285fbb131937a8096461aa3cd58d65a024e",
+  "requests": {
+    "pa": "8688b38fc4114ca0a33f5ff68b72159f",
+    "trim-pa": "eb8a9ae613fe12c0c09be8447373c34f",
+    "hol": "3516605f17bfff63fb9157ec17147366",
+    "trim-hol": "03f40f3c5b6f52fb19aa274c5075e47b",
+    "ql": "afa5e771bf2fdce18e15e603eedfe705",
+    "nf": "46e902ed724d4b50e8b01df21996d621",
+    "set": "d3038b382ef13b7933b5fa6c19cf279a",
+    "iset": "056c04b300f2601f0672a20fbfe8f129"
+  },
+  "ledger": "c8ccce70df65a0d5b549d6c3c1c523d04fc170241f8266d7589e91fbec60d3b1"
+}

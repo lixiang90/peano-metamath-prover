@@ -1,0 +1,118 @@
+[
+  {
+    "run": "offspring-score-check",
+    "name": "pa/records1024.rejected.json",
+    "sha": "158e4ac20fc6bbd4c2056f538500707802948486fa94d038847bc78270c60a8e",
+    "counts": {
+      "axioms": 242,
+      "proofs": 512
+    },
+    "initial_log": "142b1f0220b1dcce1ad8fc85cde21633edf95b8df295ba6df74b3348ad0e3045",
+    "programs": [
+      {
+        "exe": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "d9689c0421cab0a268501a8b32c2fc72af6edc0f7525230459ca7477b46a84f3",
+            "seconds": 0.1401140000016312
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "d9689c0421cab0a268501a8b32c2fc72af6edc0f7525230459ca7477b46a84f3",
+            "seconds": 0.1398752000022796
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "d9689c0421cab0a268501a8b32c2fc72af6edc0f7525230459ca7477b46a84f3",
+            "seconds": 0.1350001999962842
+          }
+        ]
+      },
+      {
+        "exe": "4b03cd09181bcd651465fa282c412083a015a7d175104926982ffceaf808e5a4",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "ef4090eb8935c298015ff9205820a7b62efca6a4fcfc8ab21e4bdcf3198cf517",
+            "seconds": 0.29659969999920577
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "ef4090eb8935c298015ff9205820a7b62efca6a4fcfc8ab21e4bdcf3198cf517",
+            "seconds": 0.23931579999771202
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "3b49de9a21b281af5ddf3f25085d54922c22da15429bfdb6596b948ff688c007",
+            "seconds": 0.2449916999976267
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "run": "offspring-score-check",
+    "name": "trim-hol/records2560.rejected.json",
+    "sha": "bc9f7c61d32b5b3943339c4543db863f2d89007e070f36a8b9cac719263a4482",
+    "counts": {
+      "axioms": 43,
+      "proofs": 512
+    },
+    "initial_log": "3ea4086dbf7d9a01d5e115bc40c01c2ef585f40a4d6f8eb875e291ce495d6a1a",
+    "programs": [
+      {
+        "exe": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "b7df6a10f0334bc21ccab2ab7e2cfc7c3d9a059f055d4326df1ecf67c8ee9241",
+            "seconds": 0.0658393999983673
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "b7df6a10f0334bc21ccab2ab7e2cfc7c3d9a059f055d4326df1ecf67c8ee9241",
+            "seconds": 0.06519670000125188
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "b7df6a10f0334bc21ccab2ab7e2cfc7c3d9a059f055d4326df1ecf67c8ee9241",
+            "seconds": 0.06572630000300705
+          }
+        ]
+      },
+      {
+        "exe": "4b03cd09181bcd651465fa282c412083a015a7d175104926982ffceaf808e5a4",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "5d9c836643c30147a0e014c5d484536a6933f820ee5f668eec74714dc3fab4fa",
+            "seconds": 0.1156738999998197
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "5d9c836643c30147a0e014c5d484536a6933f820ee5f668eec74714dc3fab4fa",
+            "seconds": 0.11241940000036266
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "5d9c836643c30147a0e014c5d484536a6933f820ee5f668eec74714dc3fab4fa",
+            "seconds": 0.11248770000383956
+          }
+        ]
+      }
+    ]
+  }
+]
