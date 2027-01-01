@@ -1,0 +1,22 @@
+{
+  "stage": "shelter",
+  "seed": 883081211,
+  "batches": 144,
+  "modes": [
+    "pool",
+    "walk",
+    "closed"
+  ],
+  "transfer": [
+    "raw",
+    "graft",
+    "splice"
+  ],
+  "draws": 3600,
+  "quota": 20,
+  "min_calls": 6,
+  "max_calls": 22,
+  "max_open": 4,
+  "max_words": 112,
+  "merge": 0.32
+}

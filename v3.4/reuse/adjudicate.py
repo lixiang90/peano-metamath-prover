@@ -354,12 +354,26 @@ def main():
     p.add_argument("--archive", type=Path)
     p.add_argument("--flags", type=Path, help="reuse released training-exposure labels")
     p.add_argument("--lock", type=Path, default=HERE / "evidence/future")
+    p.add_argument("--reserve", type=Path, help="separate preregistered delayed-access study")
     a = p.parse_args()
     spec = load_lock(a.lock)
     plan = read(a.observed / "plan.json")
+    expected = spec["experiment"]
+    if "reserve" in plan:
+        if not a.reserve or checksum(a.reserve) != plan["reserve"]:
+            raise ValueError("missing delayed-access registration")
+        expected = read(a.reserve)
+        if (
+            not expected.get("deferred")
+            or expected["bank"] != plan["lock"]
+            or expected["generation"] != plan["generation"]
+        ):
+            raise ValueError("mismatched protected shelf")
+    elif a.reserve:
+        raise ValueError("not a delayed-access study")
     if (
         plan["lock"] != checksum(a.lock / "lock.json")
-        or plan["config"] != spec["experiment"]
+        or plan["config"] != expected
         or plan["generation"] != read(a.source / "plan.json")["config"]
     ):
         raise ValueError("unexpected experiment")

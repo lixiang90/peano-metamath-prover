@@ -39,6 +39,10 @@ def library(lock, n, cfg):
     stable = [Derivation.read(r) for r in book["prior"]]
     current = [Derivation.read(r) for r in book["installed"]]
     chosen = read(lock / "admit" / (n + ".json"))
+    if cfg.get("deferred"):
+        from .reserve import partitions
+
+        return partitions(book, chosen, cfg)
     ids = sorted({k for group in chosen.values() for k in group})
     lookup = {j: i + len(current) for i, j in enumerate(ids)}
     peers = current + [Derivation.read(book["bank"][j]["derivation"]) for j in ids]

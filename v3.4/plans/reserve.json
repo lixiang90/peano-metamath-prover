@@ -1,0 +1,156 @@
+{
+  "name": "reserve",
+  "source": "shelter",
+  "split": 72,
+  "seed": 3320362,
+  "guide": "fork",
+  "access": "smaller",
+  "decisions": {
+    "agenda": 3.2,
+    "rank_cap": 12
+  },
+  "mode": "finish",
+  "common": true,
+  "sharing": true,
+  "cap": 10,
+  "per_turn": 20,
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "stress": {
+    "expansions": 72,
+    "tests": 1408,
+    "width": 9
+  },
+  "block": 32,
+  "quota": 64,
+  "discount": 0.98,
+  "variants": {
+    "reuse": {
+      "shelf": "reuse"
+    },
+    "count": {
+      "shelf": "count"
+    },
+    "pooled": {
+      "shelf": "union"
+    },
+    "all": {
+      "shelf": "catalog"
+    },
+    "early": {
+      "active": "reuse"
+    },
+    "incumbent": {
+      "installed": true
+    },
+    "immediate": {
+      "active": "reuse",
+      "installed": true
+    },
+    "extended": {
+      "shelf": "reuse",
+      "installed": true
+    },
+    "measured": {
+      "shelf": "count",
+      "installed": true
+    },
+    "expanded": {
+      "shelf": "union",
+      "installed": true
+    },
+    "stack": {
+      "shelf": "catalog",
+      "installed": true
+    }
+  },
+  "comparisons": [
+    "reuse/early",
+    "extended/immediate",
+    "stack/incumbent",
+    "stack/extended",
+    "stack/expanded",
+    "expanded/extended",
+    "extended/measured",
+    "all/prior",
+    "reuse/count",
+    "all/reuse",
+    "all/pooled",
+    "extended/incumbent",
+    "immediate/incumbent",
+    "early/prior"
+  ],
+  "replication": [
+    "stack/extended",
+    "stack/expanded",
+    "expanded/extended",
+    "extended/measured",
+    "reuse/count",
+    "all/reuse",
+    "all/pooled"
+  ],
+  "hardness": [
+    "stack/extended",
+    "all/reuse"
+  ],
+  "deferred": true,
+  "generation": {
+    "stage": "shelter",
+    "seed": 883081211,
+    "batches": 144,
+    "modes": [
+      "pool",
+      "walk",
+      "closed"
+    ],
+    "transfer": [
+      "raw",
+      "graft",
+      "splice"
+    ],
+    "draws": 3600,
+    "quota": 20,
+    "min_calls": 6,
+    "max_calls": 22,
+    "max_open": 4,
+    "max_words": 112,
+    "merge": 0.32
+  },
+  "model": "16ab8b176265471a438a7aa5ceec69e25fb90219d5ef0cc9aebf96e4f8b549df",
+  "bank": "cb54e2de2a94337247e832894a79d45363617d81e9e27e8306fa1790ba568592",
+  "physical": {
+    "sample": 768,
+    "seed": 240728,
+    "block": 32,
+    "arms": [
+      "prior",
+      "early",
+      "reuse",
+      "all",
+      "incumbent",
+      "immediate",
+      "extended",
+      "stack",
+      "inc10",
+      "inc12",
+      "unlearned",
+      "symbolicStack",
+      "unlearnedPrior"
+    ],
+    "controls": {
+      "inc10": {
+        "expansions": 10,
+        "tests": 196,
+        "width": 9
+      },
+      "inc12": {
+        "expansions": 12,
+        "tests": 235,
+        "width": 9
+      }
+    }
+  }
+}
