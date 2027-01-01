@@ -268,7 +268,10 @@ def summarize(cfg, parts):
     for compare in cfg["comparisons"]:
         a, b = compare.split("/")
         statistics[compare] = paired(
-            col("base", "eligible"), col(a, "strict"), col(b, "strict"), seed=cfg["seed"]
+            col(cfg.get("denominator", "base"), "eligible"),
+            col(a, "strict"),
+            col(b, "strict"),
+            seed=cfg["seed"],
         )
     holm(statistics)
     return dict(overall=total, systems=systems, modes=modes, batches=len(vectors), effects=statistics)
