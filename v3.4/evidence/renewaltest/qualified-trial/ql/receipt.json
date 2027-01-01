@@ -1,0 +1,31 @@
+{
+  "system": "ql",
+  "plan": "4a85e9ea02e8b4cef011bd296cbd2181",
+  "base": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+  "offset": 176,
+  "installed": 128,
+  "targets": 11070,
+  "counts": {
+    "restarts": 1992,
+    "deep": 668,
+    "tested": 603739,
+    "cases": 279
+  },
+  "sizes": {
+    "prior": 0,
+    "reuse": 64,
+    "count": 64,
+    "role": 64,
+    "success": 64,
+    "evidence": 64,
+    "matched": 64,
+    "hybrid": 64,
+    "incumbent": 128,
+    "extended": 192,
+    "validated": 192,
+    "observed": 192
+  },
+  "seconds": 429.2767168999999,
+  "cpu": 355.078125,
+  "ledger.json.gz": "6aff01d3b54282416ca12d3f088a3b3056d191df1ef62c6c6ff9f43bb8f72fc5"
+}

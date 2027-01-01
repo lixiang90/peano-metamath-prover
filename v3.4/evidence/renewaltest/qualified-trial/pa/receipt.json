@@ -1,0 +1,31 @@
+{
+  "system": "pa",
+  "plan": "4a85e9ea02e8b4cef011bd296cbd2181",
+  "base": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+  "offset": 244,
+  "installed": 128,
+  "targets": 11049,
+  "counts": {
+    "restarts": 369,
+    "deep": 118,
+    "tested": 68313,
+    "cases": 44
+  },
+  "sizes": {
+    "prior": 0,
+    "reuse": 64,
+    "count": 64,
+    "role": 64,
+    "success": 64,
+    "evidence": 64,
+    "matched": 64,
+    "hybrid": 64,
+    "incumbent": 128,
+    "extended": 192,
+    "validated": 192,
+    "observed": 192
+  },
+  "seconds": 312.9063798000061,
+  "cpu": 238.296875,
+  "ledger.json.gz": "59f7480a14a513d0f75d21f8f7f45af1b00882a0c53109360d4421216903ebbd"
+}

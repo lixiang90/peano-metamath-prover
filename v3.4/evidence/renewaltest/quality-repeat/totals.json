@@ -1,0 +1,90 @@
+{
+  "overall": {
+    "validated": {
+      "wall": 28.819604100033757,
+      "cpu": 27.5625,
+      "n": 3072,
+      "eligible": 2894,
+      "strict": 1108,
+      "solved": 1467,
+      "expanded": 21593,
+      "tested": 301444
+    },
+    "extended": {
+      "wall": 29.0478759000398,
+      "cpu": 28.046875,
+      "n": 3072,
+      "eligible": 2894,
+      "strict": 1110,
+      "solved": 1469,
+      "expanded": 21593,
+      "tested": 301760
+    },
+    "prior": {
+      "wall": 27.5864813999724,
+      "cpu": 26.53125,
+      "n": 3072,
+      "eligible": 2894,
+      "strict": 939,
+      "solved": 1223,
+      "expanded": 23338,
+      "tested": 227137
+    },
+    "evidence": {
+      "wall": 27.94321349999518,
+      "cpu": 26.96875,
+      "n": 3072,
+      "eligible": 2894,
+      "strict": 948,
+      "solved": 1241,
+      "expanded": 23338,
+      "tested": 229797
+    },
+    "role": {
+      "wall": 28.472188300023845,
+      "cpu": 27.484375,
+      "n": 3072,
+      "eligible": 2894,
+      "strict": 955,
+      "solved": 1249,
+      "expanded": 23338,
+      "tested": 235262
+    },
+    "reuse": {
+      "wall": 28.47398940002313,
+      "cpu": 27.328125,
+      "n": 3072,
+      "eligible": 2894,
+      "strict": 982,
+      "solved": 1283,
+      "expanded": 23338,
+      "tested": 237782
+    },
+    "incumbent": {
+      "wall": 27.99008039997716,
+      "cpu": 27.109375,
+      "n": 3072,
+      "eligible": 2894,
+      "strict": 1103,
+      "solved": 1460,
+      "expanded": 21593,
+      "tested": 299094
+    },
+    "count": {
+      "wall": 29.037336700021115,
+      "cpu": 27.828125,
+      "n": 3072,
+      "eligible": 2894,
+      "strict": 977,
+      "solved": 1275,
+      "expanded": 23338,
+      "tested": 234403
+    }
+  },
+  "matched": 24576,
+  "controls": {
+    "once": 19180,
+    "deep": 1985,
+    "symbolic": 1985
+  }
+}

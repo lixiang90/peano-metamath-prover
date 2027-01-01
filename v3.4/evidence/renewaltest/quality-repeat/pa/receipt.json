@@ -1,0 +1,99 @@
+{
+  "system": "pa",
+  "base": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+  "plan": "5f4452baa59cb2bce7d8f26848aacb11",
+  "summary": {
+    "validated": {
+      "wall": 3.939014799994766,
+      "cpu": 3.6875,
+      "n": 384,
+      "eligible": 378,
+      "strict": 159,
+      "solved": 172,
+      "expanded": 2841,
+      "tested": 43855
+    },
+    "extended": {
+      "wall": 4.009021100013342,
+      "cpu": 3.9375,
+      "n": 384,
+      "eligible": 378,
+      "strict": 159,
+      "solved": 172,
+      "expanded": 2841,
+      "tested": 44156
+    },
+    "prior": {
+      "wall": 3.4178857000006246,
+      "cpu": 3.234375,
+      "n": 384,
+      "eligible": 378,
+      "strict": 141,
+      "solved": 154,
+      "expanded": 3049,
+      "tested": 25346
+    },
+    "evidence": {
+      "wall": 3.3914283999911277,
+      "cpu": 3.1875,
+      "n": 384,
+      "eligible": 378,
+      "strict": 142,
+      "solved": 155,
+      "expanded": 3049,
+      "tested": 26110
+    },
+    "role": {
+      "wall": 3.3115394999986165,
+      "cpu": 3.21875,
+      "n": 384,
+      "eligible": 378,
+      "strict": 143,
+      "solved": 156,
+      "expanded": 3049,
+      "tested": 26722
+    },
+    "reuse": {
+      "wall": 3.7425001000010525,
+      "cpu": 3.5625,
+      "n": 384,
+      "eligible": 378,
+      "strict": 143,
+      "solved": 156,
+      "expanded": 3049,
+      "tested": 28274
+    },
+    "incumbent": {
+      "wall": 4.15425999998115,
+      "cpu": 4.046875,
+      "n": 384,
+      "eligible": 378,
+      "strict": 158,
+      "solved": 171,
+      "expanded": 2841,
+      "tested": 43612
+    },
+    "count": {
+      "wall": 3.7863071999890963,
+      "cpu": 3.546875,
+      "n": 384,
+      "eligible": 378,
+      "strict": 142,
+      "solved": 155,
+      "expanded": 3049,
+      "tested": 26833
+    }
+  },
+  "comparisons": 3072,
+  "checks": {
+    "once": 499,
+    "deep": 59,
+    "symbolic": 59
+  },
+  "agreement": "bf48b47f0a70441680da78dee4296365",
+  "proofs": 183,
+  "seconds": 39.463695699996606,
+  "cpu": 37.65625,
+  "physical.json.gz": "f6b30c7f51429004b246007b96cb6e2595ca4ff0097810c3d46894421e881bae",
+  "proofs.json.gz": "77e853efd55da1a3f3e99132d1d72b4e432b19f28e864fcd6571bda9fd83bb13"
+}

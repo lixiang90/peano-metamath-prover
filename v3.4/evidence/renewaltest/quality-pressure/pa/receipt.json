@@ -1,0 +1,77 @@
+{
+  "system": "pa",
+  "plan": "11c97e4050c52715130d4b033ca4d916",
+  "base": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+  "summary": {
+    "cost": {
+      "trials": 108,
+      "success": 14,
+      "states": 2231,
+      "tests": 20634
+    },
+    "arms": {
+      "count": {
+        "original": 5,
+        "original_cross": 1
+      },
+      "evidence": {
+        "original": 4,
+        "original_cross": 1
+      },
+      "extended": {
+        "original": 2,
+        "original_cross": 1
+      },
+      "hybrid": {
+        "original": 4,
+        "original_cross": 1
+      },
+      "matched": {
+        "original": 8,
+        "original_cross": 2,
+        "hard": 1,
+        "hard_cross": 1,
+        "archive": 1,
+        "archive_cross": 1
+      },
+      "observed": {
+        "original": 2,
+        "original_cross": 1
+      },
+      "reuse": {
+        "original": 4,
+        "original_cross": 1
+      },
+      "role": {
+        "original": 8,
+        "original_cross": 2,
+        "hard": 1,
+        "hard_cross": 1,
+        "archive": 1,
+        "archive_cross": 1
+      },
+      "success": {
+        "original": 4,
+        "original_cross": 1
+      },
+      "validated": {
+        "original": 2,
+        "original_cross": 1
+      }
+    },
+    "unique": {
+      "original": 9,
+      "original_cross": 2,
+      "hard": 1,
+      "hard_cross": 1,
+      "archive": 1,
+      "archive_cross": 1
+    }
+  },
+  "proofs": 6,
+  "parents": [],
+  "seconds": 12.511167299999215,
+  "cpu": 10.296875,
+  "details.json.gz": "baf7429e8871ed39f9d4d385f0d350cda71bbddecee34ab6c5ee5955ea3d69db",
+  "proofs.json.gz": "11736c2a72ef89fe17dfdbfd09cb2b0ade5b8052b2048737788e0fc32cf740cb"
+}

@@ -1,0 +1,138 @@
+{
+  "arms": {
+    "count": {
+      "original": 76,
+      "original_cross": 43,
+      "hard": 1,
+      "archive": 1,
+      "incumbent": 1,
+      "inherited": 1,
+      "essential": 1
+    },
+    "evidence": {
+      "original": 29,
+      "original_cross": 11,
+      "hard": 1,
+      "hard_cross": 1,
+      "archive": 1,
+      "archive_cross": 1
+    },
+    "extended": {
+      "original": 21,
+      "original_cross": 6,
+      "hard": 1,
+      "archive": 1,
+      "incumbent": 1,
+      "inherited": 1,
+      "essential": 1
+    },
+    "hybrid": {
+      "original": 29,
+      "original_cross": 11,
+      "hard": 1,
+      "hard_cross": 1,
+      "archive": 1,
+      "archive_cross": 1
+    },
+    "matched": {
+      "original": 48,
+      "original_cross": 24,
+      "hard": 4,
+      "hard_cross": 3,
+      "archive": 4,
+      "archive_cross": 3,
+      "incumbent": 2,
+      "incumbent_cross": 1,
+      "inherited": 2,
+      "inherited_cross": 1,
+      "essential": 2,
+      "essential_cross": 1,
+      "detour": 1,
+      "detour_cross": 1,
+      "branch": 1,
+      "alternative": 1
+    },
+    "observed": {
+      "original": 12,
+      "original_cross": 4
+    },
+    "reuse": {
+      "original": 79,
+      "original_cross": 48,
+      "hard": 2,
+      "archive": 2,
+      "incumbent": 1,
+      "inherited": 1,
+      "essential": 1
+    },
+    "role": {
+      "original": 50,
+      "original_cross": 25,
+      "hard": 4,
+      "hard_cross": 3,
+      "archive": 4,
+      "archive_cross": 3,
+      "incumbent": 2,
+      "incumbent_cross": 1,
+      "inherited": 2,
+      "inherited_cross": 1,
+      "essential": 2,
+      "essential_cross": 1,
+      "detour": 1,
+      "detour_cross": 1,
+      "branch": 1,
+      "alternative": 1
+    },
+    "success": {
+      "original": 43,
+      "original_cross": 21,
+      "hard": 4,
+      "hard_cross": 3,
+      "archive": 4,
+      "archive_cross": 3,
+      "incumbent": 2,
+      "incumbent_cross": 1,
+      "inherited": 2,
+      "inherited_cross": 1,
+      "essential": 2,
+      "essential_cross": 1,
+      "detour": 1,
+      "detour_cross": 1,
+      "branch": 1,
+      "alternative": 1
+    },
+    "validated": {
+      "original": 17,
+      "original_cross": 5,
+      "hard": 1,
+      "archive": 1,
+      "incumbent": 1,
+      "inherited": 1,
+      "essential": 1
+    }
+  },
+  "cost": {
+    "trials": 557,
+    "success": 47,
+    "states": 11811,
+    "tests": 141487
+  },
+  "unique": {
+    "original": 128,
+    "original_cross": 74,
+    "hard": 6,
+    "hard_cross": 4,
+    "archive": 6,
+    "archive_cross": 4,
+    "incumbent": 2,
+    "incumbent_cross": 1,
+    "inherited": 2,
+    "inherited_cross": 1,
+    "essential": 2,
+    "essential_cross": 1,
+    "detour": 1,
+    "detour_cross": 1,
+    "branch": 1,
+    "alternative": 1
+  }
+}

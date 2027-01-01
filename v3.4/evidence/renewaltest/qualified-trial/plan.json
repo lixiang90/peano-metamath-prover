@@ -1,0 +1,197 @@
+{
+  "config": {
+    "name": "quality",
+    "source": "renewaltest",
+    "split": 84,
+    "seed": 3340289,
+    "guide": "fork",
+    "access": "smaller",
+    "decisions": {
+      "agenda": 3.2,
+      "rank_cap": 12
+    },
+    "mode": "finish",
+    "common": true,
+    "sharing": true,
+    "cap": 10,
+    "per_turn": 20,
+    "budget": {
+      "expansions": 9,
+      "tests": 176,
+      "width": 9
+    },
+    "stress": {
+      "expansions": 72,
+      "tests": 1408,
+      "width": 9
+    },
+    "block": 32,
+    "quota": 64,
+    "discount": 0.98,
+    "variants": {
+      "reuse": {
+        "shelf": "reuse"
+      },
+      "count": {
+        "shelf": "count"
+      },
+      "role": {
+        "shelf": "role"
+      },
+      "success": {
+        "shelf": "success"
+      },
+      "evidence": {
+        "shelf": "evidence"
+      },
+      "matched": {
+        "shelf": "matched"
+      },
+      "hybrid": {
+        "shelf": "hybrid"
+      },
+      "incumbent": {
+        "installed": true
+      },
+      "extended": {
+        "shelf": "reuse",
+        "installed": true
+      },
+      "validated": {
+        "installed": true,
+        "shelf": "role"
+      },
+      "observed": {
+        "installed": true,
+        "shelf": "evidence"
+      }
+    },
+    "comparisons": [
+      "role/reuse",
+      "role/count",
+      "role/evidence",
+      "evidence/count",
+      "hybrid/evidence",
+      "matched/role",
+      "validated/extended",
+      "validated/observed",
+      "success/role"
+    ],
+    "replication": [
+      "role/reuse",
+      "role/count",
+      "role/evidence"
+    ],
+    "hardness": [
+      "role/reuse"
+    ],
+    "deferred": true,
+    "generation": {
+      "stage": "renewaltest",
+      "seed": 97133501,
+      "batches": 168,
+      "modes": [
+        "pool",
+        "walk",
+        "closed"
+      ],
+      "transfer": [
+        "raw",
+        "graft",
+        "splice"
+      ],
+      "draws": 4000,
+      "quota": 22,
+      "min_calls": 6,
+      "max_calls": 22,
+      "max_open": 4,
+      "max_words": 112,
+      "merge": 0.32
+    },
+    "model": "16ab8b176265471a438a7aa5ceec69e25fb90219d5ef0cc9aebf96e4f8b549df",
+    "bank": "cb54e2de2a94337247e832894a79d45363617d81e9e27e8306fa1790ba568592",
+    "physical": {
+      "sample": 384,
+      "seed": 884995,
+      "block": 32,
+      "arms": [
+        "prior",
+        "reuse",
+        "role",
+        "count",
+        "evidence",
+        "incumbent",
+        "extended",
+        "validated"
+      ],
+      "controls": {}
+    },
+    "revised": "8cda595acf550930ecbb5435b7260f1e1a1ee1c41d03438b8c5d34ab381d7fca",
+    "qualification": [
+      "role/reuse",
+      "role/count",
+      "role/evidence",
+      "evidence/count",
+      "hybrid/evidence",
+      "matched/role",
+      "validated/extended",
+      "validated/observed",
+      "success/role"
+    ]
+  },
+  "origins": {
+    "pa": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+    "trim-pa": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+    "hol": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+    "trim-hol": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+    "ql": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+    "nf": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+    "set": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+    "iset": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b"
+  },
+  "questions": {
+    "pa": "fa9fa41bb8e78865f0ba1aa7a96cac39fd8155ca89191516b7e694e894d57286",
+    "trim-pa": "b0dd9847b7d400e87259087a4e6af1ac269753b89d2df67ba37ce22d726c84a2",
+    "hol": "2a9ccd11b7750c8a736f1e025ddad965aad3cd0e6829061ce1aa24c90dc5c9c6",
+    "trim-hol": "1590d77781303981119268c23dc9ed5ff2a317125dd880a1b6291da9d959c690",
+    "ql": "d65ef7123cb79d7dc61e71755d0d50cf4c6f9be7a7f2e8aeeca3e01e131afafd",
+    "nf": "6e70d2de4fb229327040150c39ac59b64ddd291c2a5603e1f8fe9e08ee168ff6",
+    "set": "1882d7d5b3f5fde6d6a676d946fa078b03c6dc31ada3f87bc422a08feb90f648",
+    "iset": "13a351813e8715998eb2349948e5821db3d970c182570b5b34ee1aaa6df50b55"
+  },
+  "mapping": {
+    "pa": "8cdc4673f3bd393428dab97436854124",
+    "trim-pa": "848270fcf5302f0a8484a3eadb6754c8",
+    "hol": "782c5634b05da3f0e0c01c32503fa1a6",
+    "trim-hol": "c53b60c2e6a02b0003bd6d1c0a162605",
+    "ql": "70bbdfb4f45d12a4d1d1cefc8569a232",
+    "nf": "cf8776b4eda399c8f0050b723cb17ee3",
+    "set": "ea4f21ee606a018c7ebdf3942122394b",
+    "iset": "daa97f3a36ad1e70d5ef87504559d154"
+  },
+  "limit": null,
+  "generation": {
+    "stage": "renewaltest",
+    "seed": 97133501,
+    "batches": 168,
+    "modes": [
+      "pool",
+      "walk",
+      "closed"
+    ],
+    "transfer": [
+      "raw",
+      "graft",
+      "splice"
+    ],
+    "draws": 4000,
+    "quota": 22,
+    "min_calls": 6,
+    "max_calls": 22,
+    "max_open": 4,
+    "max_words": 112,
+    "merge": 0.32
+  },
+  "lock": "cb54e2de2a94337247e832894a79d45363617d81e9e27e8306fa1790ba568592",
+  "reserve": "deb14bc93b4249092870cda1e72b72abd3f1e7c5e32b01f2bee8246812518151"
+}

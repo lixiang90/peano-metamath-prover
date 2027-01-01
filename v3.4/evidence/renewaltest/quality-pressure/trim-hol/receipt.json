@@ -1,0 +1,69 @@
+{
+  "system": "trim-hol",
+  "plan": "11c97e4050c52715130d4b033ca4d916",
+  "base": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+  "summary": {
+    "cost": {
+      "trials": 88,
+      "success": 9,
+      "states": 1751,
+      "tests": 18478
+    },
+    "arms": {
+      "count": {
+        "original": 19,
+        "original_cross": 13
+      },
+      "evidence": {
+        "original": 5,
+        "original_cross": 2
+      },
+      "extended": {
+        "original": 5,
+        "original_cross": 2
+      },
+      "hybrid": {
+        "original": 5,
+        "original_cross": 2
+      },
+      "matched": {
+        "original": 10,
+        "original_cross": 7
+      },
+      "observed": {
+        "original": 2,
+        "original_cross": 1
+      },
+      "reuse": {
+        "original": 21,
+        "original_cross": 16,
+        "hard": 1,
+        "archive": 1
+      },
+      "role": {
+        "original": 11,
+        "original_cross": 7
+      },
+      "success": {
+        "original": 9,
+        "original_cross": 5
+      },
+      "validated": {
+        "original": 3,
+        "original_cross": 1
+      }
+    },
+    "unique": {
+      "original": 37,
+      "original_cross": 27,
+      "hard": 1,
+      "archive": 1
+    }
+  },
+  "proofs": 5,
+  "parents": [],
+  "seconds": 8.494691200001398,
+  "cpu": 6.703125,
+  "details.json.gz": "2d74a9d90e9f011c9628c73ebe5f78480b8d31fe2f70a12ffc3e8adc251425dd",
+  "proofs.json.gz": "2e65e1b901a0b40785ef1f5bdadd0e01d723b9576fe7d403fe0e404dcd4bcc52"
+}

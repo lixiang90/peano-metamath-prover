@@ -1,0 +1,43 @@
+{
+  "plan": "4f0bc38e255e720b105582d49012ffa3",
+  "hidden": {
+    "pa": "188939444e0360ab1b2cf7b07c8cac33cb0f3dcfe7c40ba48c0c6f097c84bb8a",
+    "trim-pa": "ff28a1d444218e1af4afff637b1b40d89f155c4e04730214f4289b2fd97a5075",
+    "hol": "e2180dca76781cf2fcb79e39611cf35a84d3bd04244a85f71edc98c1fcbd133a",
+    "trim-hol": "9d6859f12e1d0da2e579a4ea49f8568993d2daf3efe9db38bc3b62460af1033d",
+    "ql": "7a8757f392e9e92b0facecb190d5fff1a5d13943de38c25a3d01247b42a925c2",
+    "nf": "0cb1ec20ac89bca17d6ea39dc85a88ee34bbd2ac4c01ff271aa4f4fee24d2404",
+    "set": "adbb4444b8be4001fa48f8b5bdfd384599a4e3f15590db56c4aa40bb399a386e",
+    "iset": "66538f1d695a9695eb98769fbc91892f57ea894044c88e7f93a52b3dbc0555e4"
+  },
+  "counts": {
+    "outside": 186965,
+    "local_repeat": 20552,
+    "exposed": 18060,
+    "kept": 88362,
+    "closed": 15888,
+    "calls": 924720,
+    "shortfall": 342
+  },
+  "events": {
+    "draws": 1015229,
+    "joins": 699091,
+    "created": 313939,
+    "duplicate": 152424,
+    "depth_cap": 110949,
+    "incompatible": 422791,
+    "direct": 7619,
+    "known": 3827,
+    "unavailable": 3252
+  },
+  "surfaces": {
+    "pa": "04aa8d86b11aa05c31fad355c85b48597c6f6b0e73076c6a1010014d925cb512",
+    "trim-pa": "719a4b59ad5752f9c51a888704f0667f47401d242e64b5af3fa77e2c1f92ac8d",
+    "hol": "bc596e5431cbce6feec67810c0f836e307a87e26584e666804bda32ac412519f",
+    "trim-hol": "afed53485aa518ebe0add5cbd980efb057d18e43e3c8fc165a1fd452c438dc46",
+    "ql": "6d77c3d2b7d05795e1ccddf138efcf87377cd672b2113cb72f60b2750a8f8226",
+    "nf": "cf7b3f7763fc3256c1e3f0677d8eed8f2a72508bf481c98994496f6d9c8e7908",
+    "set": "3216791dc15ca4281c51cf8543bdd8ef764ac3f000908ce7b975225497f84fc5",
+    "iset": "4aee33df673876972bda11998386fa9882dc5261da80b3facdee8da0bca7a3b6"
+  }
+}
