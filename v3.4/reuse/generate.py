@@ -180,6 +180,15 @@ def run(a):
         if prev["config"]["stage"] == cfg["stage"]:
             raise ValueError("repeat source stream")
         excluded.extend(manifest_paths(d, prev["origins"]))
+    for src in a.catalog:
+        for name in read(src / "complete.json")["systems"]:
+            from .common import require
+
+            note = require(src, name)
+            path = src / name / "surface.json.gz"
+            if note["surface.json.gz"] != checksum(path):
+                raise ValueError("inconsistent prior")
+            excluded.append(path)
     excluded.extend(a.filter)
     local = {n: [] for n in a.systems}
     for src in a.tags:
@@ -235,6 +244,7 @@ def run(a):
 def main():
     p = cli(ArgumentParser(description=__doc__))
     p.add_argument("--exclude", nargs="*", type=Path, default=[])
+    p.add_argument("--catalog", nargs="*", type=Path, default=[])
     p.add_argument("--filter", nargs="*", type=Path, default=[])
     p.add_argument("--tags", nargs="*", type=Path, default=[])
     run(p.parse_args())

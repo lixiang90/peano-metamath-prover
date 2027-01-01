@@ -1,0 +1,18 @@
+{
+  "stage": "screen",
+  "seed": 622300,
+  "batches": 10,
+  "modes": [
+    "pool",
+    "walk",
+    "splice",
+    "closed"
+  ],
+  "draws": 1200,
+  "quota": 12,
+  "min_calls": 5,
+  "max_calls": 20,
+  "max_open": 4,
+  "max_words": 100,
+  "merge": 0.32
+}

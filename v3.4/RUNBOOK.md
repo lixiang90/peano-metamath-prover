@@ -23,3 +23,31 @@ python $r recheck "$w/serial" "$w/produce-check" --other "$w/checker/metamath-32
 ```
 
 `generate` 只从对应输入的 `$a` 图独立抽样。对单个输入可设 `--systems pa`。不同阶段的排除散列可以含其他理论的可打印题面。作用只是避免同一题跨阶段出现。每次收集隐藏的构造证明和图来源在 `hidden` 目录，求证进程只获准读 `public` 目录、相应公理、冻结权重和许可的知识库。进程内的文件访问检查用于检测实验误读，不能替代操作系统隔离。
+
+## 构造知识和独立探测
+
+```powershell
+python $r cuts "$w/cuts" "$p/cuts.json" "$w/produce"
+python $r conjectures "$w/conjectures" "$p/conjectures.json" "$w/requests"
+python $r prove "$w/reproof" "$p/prove.json" "$w/conjectures" "$w/core"
+$tags = 'v3.3/evidence/exclusions/devSeen'
+python $r catalog "$w/pool" "$w/produce" "$w/cuts" "$w/reproof" $tags
+python $r check_rules "$w/pool-check" "$w/pool" --official --workers 4
+python $r check_rules "$w/reproof-check" "$w/reproof" --kind reproof --extra "$w/conjectures" --official --workers 4
+python $r check_rules "$w/cuts-check" "$w/cuts" --kind catalog --official --workers 4
+$banks = @("$w/requests","$w/conjectures","$w/cuts","$w/reproof")
+$already = @("$w/produce","$w/obstacles")
+foreach ($stage in 'probe','screen','dev') {
+    python $r generate "$w/$stage" "$p/$stage.json" --exclude @already --catalog @banks --tags $tags
+    python $r certify "$w/$stage-check" "$w/$stage" --workers 4 --chunk 1024 --official
+    $already += "$w/$stage"
+}
+foreach ($stage in 'probe','dev') {
+    python $r scan "$w/${stage}Extra" "$p/extra.json" "$w/$stage" "$w/pool" "$w/core"
+    python $r scan "$w/${stage}Plain" "$p/plain.json" "$w/$stage" "$w/pool" "$w/core"
+}
+python $r scan "$w/screenExtra" "$p/extra.json" "$w/screen" "$w/pool" "$w/core"
+python $r profiles "$w/signals" "$w/probeExtra" "$w/pool" "$w/core" "$w/probe"
+python $r profiles "$w/signalsBare" "$w/probePlain" "$w/pool" "$w/core" "$w/probe"
+python $r value "$w/value" "$p/value.json" "$w/core" "$w/signals" "$w/signalsBare"
+```

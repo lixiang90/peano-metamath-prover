@@ -1,0 +1,17 @@
+{
+  "stage": "probe",
+  "seed": 620000,
+  "batches": 128,
+  "modes": [
+    "walk",
+    "pool",
+    "branch"
+  ],
+  "draws": 1500,
+  "quota": 24,
+  "min_calls": 5,
+  "max_calls": 20,
+  "max_open": 4,
+  "max_words": 100,
+  "merge": 0.32
+}

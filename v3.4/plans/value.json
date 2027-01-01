@@ -1,0 +1,11 @@
+{
+  "seed": 623901,
+  "width": 96,
+  "batch": 640,
+  "steps": 3200,
+  "rate": 0.002,
+  "dropout": 0.09,
+  "decay": 0.02,
+  "blind": 0.32,
+  "heldout": 3
+}

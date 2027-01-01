@@ -1,0 +1,18 @@
+{
+  "stage": "development",
+  "seed": 622000,
+  "batches": 32,
+  "modes": [
+    "pool",
+    "walk",
+    "splice",
+    "closed"
+  ],
+  "draws": 1500,
+  "quota": 12,
+  "min_calls": 6,
+  "max_calls": 20,
+  "max_open": 4,
+  "max_words": 100,
+  "merge": 0.32
+}
