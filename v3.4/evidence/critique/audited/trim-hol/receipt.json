@@ -1,0 +1,23 @@
+{
+  "base": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+  "plan": "504d0f4b95f3b6c1163667b7515fb10e",
+  "system": "trim-hol",
+  "cost": {
+    "searches": 969,
+    "states": 35095,
+    "tests": 388530
+  },
+  "summary": {
+    "independent": 120,
+    "small": 96,
+    "recovered": 118,
+    "conditional": 100,
+    "multi": 61,
+    "spare": 10
+  },
+  "proofs": 145,
+  "seconds": 31.115274600000703,
+  "cpu": 23.015625,
+  "strength.json.gz": "a955db9a0d9beffb505c51bf004c84afaa2a2a76a9f22900ef9b80042d630409",
+  "proofs.json.gz": "e64f8732498efbefadf6a11914dacf868c4e229687e1327c163d77b0af555c88"
+}

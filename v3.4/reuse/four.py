@@ -23,7 +23,12 @@ def four(g, qs, parts, distinct=False, skeleton=False):
     """One consistent clique of four. Pairwise success on disjoint pairs won't do."""
     if len(parts) != 4:
         raise ValueError("exactly four periods required")
-    if not all(parts):
+    return clique(g, qs, parts, distinct, skeleton)
+
+
+def clique(g, qs, parts, distinct=False, skeleton=False):
+    """Choose one per cohort, with the same witnesses for every constraint."""
+    if not parts or not all(parts):
         return None
     arities = [len(q.premises) for q in raw(g)]
 
@@ -58,13 +63,15 @@ def four(g, qs, parts, distinct=False, skeleton=False):
         return None
 
     result = find(dict(enumerate(parts)), {})
-    return [result[k] for k in range(4)] if result else None
+    return [result[k] for k in range(len(parts))] if result else None
 
 
 def load_periods(root, number, n, lock):
     names = {
         6: ("transfer", "challenged", "future-pressure"),
         8: ("shelter", "safe-score", "safe-pressure"),
+        10: ("renewaltest", "quality-score", "quality-pressure"),
+        11: ("horizon", "balance-score", "balance-pressure"),
     }
     source, score, pressure = names[number]
     if (root / score).is_dir():
@@ -74,7 +81,7 @@ def load_periods(root, number, n, lock):
         base = root / "prospective"
         audit = root / "prospective-roles"
     else:
-        base = audit = root / "shelter"
+        base = audit = root / source
     roles = audit / ("roles" + str(number))
     summary = base / score
     other = base / pressure

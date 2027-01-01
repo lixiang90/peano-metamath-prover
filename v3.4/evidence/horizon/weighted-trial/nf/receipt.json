@@ -1,0 +1,30 @@
+{
+  "system": "nf",
+  "plan": "b51f555bc97ecd89d2b0138555abd820",
+  "base": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+  "offset": 264,
+  "installed": 128,
+  "targets": 8845,
+  "counts": {
+    "restarts": 931,
+    "deep": 268,
+    "tested": 216167,
+    "cases": 121
+  },
+  "sizes": {
+    "prior": 0,
+    "reuse": 64,
+    "count": 64,
+    "role": 64,
+    "evidence": 64,
+    "product": 64,
+    "prospect": 64,
+    "repeat": 64,
+    "incumbent": 128,
+    "extended": 192,
+    "book": 192
+  },
+  "seconds": 175.37060230000498,
+  "cpu": 133.03125,
+  "ledger.json.gz": "18cea29110e115b5dcb3049ee246f3a18c52fd3288c5f12f377f1767e753c294"
+}

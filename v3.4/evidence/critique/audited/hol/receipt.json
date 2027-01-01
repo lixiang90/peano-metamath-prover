@@ -1,0 +1,23 @@
+{
+  "base": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+  "plan": "504d0f4b95f3b6c1163667b7515fb10e",
+  "system": "hol",
+  "cost": {
+    "searches": 597,
+    "states": 23165,
+    "tests": 315598
+  },
+  "summary": {
+    "independent": 70,
+    "conditional": 51,
+    "multi": 40,
+    "recovered": 61,
+    "small": 44,
+    "spare": 2
+  },
+  "proofs": 66,
+  "seconds": 31.065037799999118,
+  "cpu": 22.671875,
+  "strength.json.gz": "5c18d22d973491d633984148d0be415112b13e4f8a0e941c9a1d4b6d521d2b40",
+  "proofs.json.gz": "aa94d6f0acde249c73ef2070a818dc60dfc2bf3b373fbaa75ca698b3968af0d0"
+}

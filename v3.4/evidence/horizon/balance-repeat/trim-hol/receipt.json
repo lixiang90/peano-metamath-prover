@@ -1,0 +1,129 @@
+{
+  "system": "trim-hol",
+  "base": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+  "plan": "86b0df4ae5f2be1baa5b81b321def86c",
+  "summary": {
+    "reuse": {
+      "wall": 4.317954800004372,
+      "cpu": 2.640625,
+      "n": 384,
+      "eligible": 344,
+      "strict": 129,
+      "solved": 219,
+      "expanded": 2775,
+      "tested": 26961
+    },
+    "repeat": {
+      "wall": 4.687774300000456,
+      "cpu": 2.578125,
+      "n": 384,
+      "eligible": 344,
+      "strict": 126,
+      "solved": 218,
+      "expanded": 2775,
+      "tested": 27196
+    },
+    "book": {
+      "wall": 4.287008899991633,
+      "cpu": 2.578125,
+      "n": 384,
+      "eligible": 344,
+      "strict": 145,
+      "solved": 266,
+      "expanded": 2403,
+      "tested": 24914
+    },
+    "prospect": {
+      "wall": 4.636532799995621,
+      "cpu": 2.703125,
+      "n": 384,
+      "eligible": 344,
+      "strict": 126,
+      "solved": 217,
+      "expanded": 2775,
+      "tested": 27065
+    },
+    "role": {
+      "wall": 4.357151200019871,
+      "cpu": 2.890625,
+      "n": 384,
+      "eligible": 344,
+      "strict": 113,
+      "solved": 201,
+      "expanded": 2775,
+      "tested": 26690
+    },
+    "symbolic27": {
+      "wall": 6.141203900013352,
+      "cpu": 3.4375,
+      "n": 384,
+      "eligible": 344,
+      "strict": 82,
+      "solved": 175,
+      "expanded": 7153,
+      "tested": 85669
+    },
+    "symbolic18": {
+      "wall": 4.37569159999839,
+      "cpu": 2.625,
+      "n": 384,
+      "eligible": 344,
+      "strict": 72,
+      "solved": 158,
+      "expanded": 5215,
+      "tested": 59901
+    },
+    "unlearnedPrior": {
+      "wall": 2.2025453000023845,
+      "cpu": 1.359375,
+      "n": 384,
+      "eligible": 344,
+      "strict": 43,
+      "solved": 109,
+      "expanded": 2977,
+      "tested": 31885
+    },
+    "product": {
+      "wall": 4.783639400004176,
+      "cpu": 2.484375,
+      "n": 384,
+      "eligible": 344,
+      "strict": 127,
+      "solved": 222,
+      "expanded": 2775,
+      "tested": 26890
+    },
+    "incumbent": {
+      "wall": 4.053947000000335,
+      "cpu": 2.375,
+      "n": 384,
+      "eligible": 344,
+      "strict": 143,
+      "solved": 262,
+      "expanded": 2403,
+      "tested": 24750
+    },
+    "prior": {
+      "wall": 4.351219000011042,
+      "cpu": 2.578125,
+      "n": 384,
+      "eligible": 344,
+      "strict": 108,
+      "solved": 191,
+      "expanded": 2775,
+      "tested": 25861
+    }
+  },
+  "comparisons": 3072,
+  "checks": {
+    "once": 10663,
+    "deep": 767,
+    "symbolic": 767
+  },
+  "agreement": "578a9dc0e6a137e93285288e7fab72f5",
+  "proofs": 421,
+  "seconds": 111.66910859999916,
+  "cpu": 88.890625,
+  "physical.json.gz": "c712eb7f57cfe96a9605b8b503894e118761a4ef191c8cdaafe3501b5bad1b64",
+  "proofs.json.gz": "54d82be8a3757033a0c1eaa141f0974731bf68a33c6d6205217c707c52f18943"
+}

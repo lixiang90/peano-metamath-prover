@@ -1,0 +1,79 @@
+{
+  "system": "ql",
+  "plan": "15010b1f7a742927b11ea45ad7b376d5",
+  "base": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+  "summary": {
+    "cost": {
+      "trials": 92,
+      "success": 5,
+      "states": 2451,
+      "tests": 36649
+    },
+    "arms": {
+      "book": {
+        "original": 1,
+        "original_cross": 1
+      },
+      "count": {
+        "original": 15,
+        "original_cross": 13
+      },
+      "evidence": {
+        "original": 3,
+        "original_cross": 2,
+        "hard": 1,
+        "archive": 1,
+        "incumbent": 1,
+        "inherited": 1,
+        "essential": 1,
+        "detour": 1
+      },
+      "extended": {
+        "original": 3,
+        "original_cross": 3
+      },
+      "product": {
+        "original": 10,
+        "original_cross": 8
+      },
+      "prospect": {
+        "original": 12,
+        "hard": 1,
+        "archive": 1,
+        "original_cross": 10
+      },
+      "repeat": {
+        "original": 13,
+        "hard": 1,
+        "archive": 1,
+        "original_cross": 10
+      },
+      "reuse": {
+        "original": 16,
+        "original_cross": 13
+      },
+      "role": {
+        "original": 9,
+        "hard": 2,
+        "archive": 2,
+        "original_cross": 6
+      }
+    },
+    "unique": {
+      "original": 24,
+      "original_cross": 18,
+      "hard": 2,
+      "archive": 2,
+      "incumbent": 1,
+      "inherited": 1,
+      "essential": 1,
+      "detour": 1
+    }
+  },
+  "proofs": 4,
+  "parents": [],
+  "seconds": 21.252785700002278,
+  "cpu": 11.015625,
+  "details.json.gz": "a3782cade3ec9a309ad06c880fbb7277ffd681ebb170fc1e5f8fda3b2fd42c24",
+  "proofs.json.gz": "895af6eb98e61cb0e33ce10d3a850c82e7d62c8c41c722448e008e3f2a8039df"
+}

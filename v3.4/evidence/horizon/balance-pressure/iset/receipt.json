@@ -1,0 +1,42 @@
+{
+  "system": "iset",
+  "plan": "15010b1f7a742927b11ea45ad7b376d5",
+  "base": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b",
+  "summary": {
+    "cost": {},
+    "arms": {
+      "count": {
+        "original": 1
+      },
+      "evidence": {
+        "original": 1
+      },
+      "product": {
+        "original": 1
+      },
+      "prospect": {
+        "original": 1
+      },
+      "repeat": {
+        "original": 1
+      },
+      "reuse": {
+        "original": 1
+      },
+      "role": {
+        "original": 2,
+        "original_cross": 1
+      }
+    },
+    "unique": {
+      "original": 2,
+      "original_cross": 1
+    }
+  },
+  "proofs": 0,
+  "parents": [],
+  "seconds": 10.826453800000309,
+  "cpu": 5.859375,
+  "details.json.gz": "d17b2b0c6e25e2c13c3c0845842173c52b307386c75ae87360db91e64e84b1cf",
+  "proofs.json.gz": "c56c0d08573b7497eaa9c28aa6d0c61275e182c852871520143db6558d354f2c"
+}

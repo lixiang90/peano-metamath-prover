@@ -1,0 +1,72 @@
+{
+  "system": "pa",
+  "plan": "15010b1f7a742927b11ea45ad7b376d5",
+  "base": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+  "summary": {
+    "cost": {
+      "trials": 117,
+      "success": 10,
+      "states": 2553,
+      "tests": 24583
+    },
+    "arms": {
+      "count": {
+        "original": 2,
+        "original_cross": 2,
+        "hard": 2,
+        "hard_cross": 2,
+        "archive": 2,
+        "archive_cross": 2
+      },
+      "product": {
+        "original": 2,
+        "original_cross": 2,
+        "hard": 2,
+        "hard_cross": 2,
+        "archive": 2,
+        "archive_cross": 2
+      },
+      "prospect": {
+        "original": 1,
+        "original_cross": 1,
+        "hard": 1,
+        "hard_cross": 1,
+        "archive": 1,
+        "archive_cross": 1
+      },
+      "repeat": {
+        "original": 2,
+        "original_cross": 2,
+        "hard": 1,
+        "hard_cross": 1,
+        "archive": 1,
+        "archive_cross": 1
+      },
+      "reuse": {
+        "original": 1
+      },
+      "role": {
+        "original": 2,
+        "original_cross": 2,
+        "hard": 1,
+        "hard_cross": 1,
+        "archive": 1,
+        "archive_cross": 1
+      }
+    },
+    "unique": {
+      "original": 4,
+      "original_cross": 4,
+      "hard": 3,
+      "hard_cross": 3,
+      "archive": 3,
+      "archive_cross": 3
+    }
+  },
+  "proofs": 4,
+  "parents": [],
+  "seconds": 21.60106039999664,
+  "cpu": 10.546875,
+  "details.json.gz": "ab00e8aed1fe49665f07df3c99a2f7a9a06af42cab0a36e92ef3c13f16e2ccdc",
+  "proofs.json.gz": "7ac7f2d7c2e2c0f8b02f89b033d86ceb85f86b688fcd41ee3c1896f964d678b2"
+}

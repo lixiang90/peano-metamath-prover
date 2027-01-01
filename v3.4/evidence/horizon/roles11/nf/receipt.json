@@ -1,0 +1,113 @@
+{
+  "base": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+  "system": "nf",
+  "summary": {
+    "arms": {
+      "count": {
+        "cases": 5,
+        "multi_premise": 2,
+        "collapsed": 0,
+        "old": 3,
+        "both": 2,
+        "distinct_original": 2,
+        "distinct_original_cross": 2,
+        "new_original": 1,
+        "new_original_cross": 1,
+        "both_original": 1,
+        "both_original_cross": 1
+      },
+      "evidence": {
+        "cases": 2,
+        "multi_premise": 2,
+        "collapsed": 0,
+        "old": 0,
+        "both": 2,
+        "distinct_original": 1,
+        "distinct_original_cross": 1,
+        "new_original": 1,
+        "new_original_cross": 1,
+        "both_original": 1,
+        "both_original_cross": 1
+      },
+      "product": {
+        "cases": 5,
+        "multi_premise": 2,
+        "collapsed": 0,
+        "old": 3,
+        "both": 2,
+        "distinct_original": 2,
+        "distinct_original_cross": 2,
+        "new_original": 1,
+        "new_original_cross": 1,
+        "both_original": 1,
+        "both_original_cross": 1
+      },
+      "prospect": {
+        "cases": 5,
+        "multi_premise": 2,
+        "collapsed": 0,
+        "old": 3,
+        "both": 2,
+        "distinct_original": 2,
+        "distinct_original_cross": 2,
+        "new_original": 1,
+        "new_original_cross": 1,
+        "both_original": 1,
+        "both_original_cross": 1
+      },
+      "repeat": {
+        "cases": 5,
+        "multi_premise": 2,
+        "collapsed": 0,
+        "old": 3,
+        "both": 2,
+        "distinct_original": 2,
+        "distinct_original_cross": 2,
+        "new_original": 1,
+        "new_original_cross": 1,
+        "both_original": 1,
+        "both_original_cross": 1
+      },
+      "reuse": {
+        "cases": 5,
+        "multi_premise": 2,
+        "collapsed": 0,
+        "old": 3,
+        "both": 2,
+        "distinct_original": 2,
+        "distinct_original_cross": 2,
+        "new_original": 1,
+        "new_original_cross": 1,
+        "both_original": 1,
+        "both_original_cross": 1
+      },
+      "role": {
+        "cases": 2,
+        "multi_premise": 2,
+        "collapsed": 0,
+        "old": 0,
+        "both": 2,
+        "distinct_original": 1,
+        "distinct_original_cross": 1,
+        "new_original": 1,
+        "new_original_cross": 1,
+        "both_original": 1,
+        "both_original_cross": 1
+      }
+    },
+    "unique": {
+      "distinct_original": 2,
+      "distinct_original_cross": 2,
+      "new_original": 1,
+      "new_original_cross": 1,
+      "both_original": 1,
+      "both_original_cross": 1
+    }
+  },
+  "plan": "fa1f6aff3241cb790ad713c985421e6f",
+  "proofs": 5,
+  "cpu": 2.3125,
+  "seconds": 4.568795799998043,
+  "proofs.json.gz": "b5f0fc66354e9357681c3680f5849f2032c669f04ff378e87c008242058fdecf",
+  "roles.json.gz": "88eec23edb4db56e3959a3e7d4d05cb45b82f4ab2d72cd6db101113635bdcd9d"
+}

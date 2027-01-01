@@ -1,0 +1,83 @@
+{
+  "system": "hol",
+  "plan": "15010b1f7a742927b11ea45ad7b376d5",
+  "base": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+  "summary": {
+    "cost": {
+      "trials": 84,
+      "success": 9,
+      "states": 1733,
+      "tests": 23583
+    },
+    "arms": {
+      "book": {
+        "original": 4
+      },
+      "count": {
+        "original": 17,
+        "original_cross": 13,
+        "hard": 1,
+        "hard_cross": 1,
+        "archive": 1,
+        "archive_cross": 1
+      },
+      "evidence": {
+        "original": 4,
+        "original_cross": 1
+      },
+      "extended": {
+        "original": 1
+      },
+      "product": {
+        "original": 17,
+        "original_cross": 12,
+        "hard": 1,
+        "hard_cross": 1,
+        "archive": 1,
+        "archive_cross": 1
+      },
+      "prospect": {
+        "original": 12,
+        "original_cross": 10,
+        "hard": 1,
+        "hard_cross": 1,
+        "archive": 1,
+        "archive_cross": 1
+      },
+      "repeat": {
+        "original": 15,
+        "original_cross": 9,
+        "hard": 1,
+        "hard_cross": 1,
+        "archive": 1,
+        "archive_cross": 1
+      },
+      "reuse": {
+        "original": 17,
+        "original_cross": 11,
+        "hard": 1,
+        "hard_cross": 1,
+        "archive": 1,
+        "archive_cross": 1
+      },
+      "role": {
+        "original": 5,
+        "original_cross": 1
+      }
+    },
+    "unique": {
+      "original": 34,
+      "original_cross": 23,
+      "hard": 1,
+      "hard_cross": 1,
+      "archive": 1,
+      "archive_cross": 1
+    }
+  },
+  "proofs": 6,
+  "parents": [],
+  "seconds": 16.933062100004463,
+  "cpu": 7.828125,
+  "details.json.gz": "114f912599864ca7346ac3d9ba4f564807445893760d55c0637482c353e090eb",
+  "proofs.json.gz": "b1b758f05a2982586df6fd23beb9e91e91353f93f219991ab7afb3a83b367dfa"
+}

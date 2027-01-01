@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>复用证据索引 · v3.4</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#172e32;--teal:#08665c;--muted:#50696c;--line:#d6ded9;--page:#f4f5ef;--paper:#fff;--wash:#e4f2ea;--warn:#8e3d18}
+body{font:15px/1.6 "Segoe UI","Microsoft YaHei",system-ui,sans-serif;margin:0;background:var(--page);color:var(--ink)}
+header{background:#0f393b;color:#fff;padding:25px max(4vw,20px)}
+header>div,main{max-width:1480px;margin:auto}
+small{font-size:12px;color:var(--muted);font-weight:600;letter-spacing:.04em}
+header small{color:#9be0c4;letter-spacing:.18em}
+h1,h2,h3,p{margin:0}
+h1{font-size:30px;font-weight:620}header p{color:#d3e6e4;font-size:14px;margin-top:5px}
+main{padding:18px max(2vw,14px) 32px}
+.filters{display:flex;flex-wrap:wrap;align-items:end;gap:12px;margin-bottom:16px}
+label{display:flex;flex-direction:column;font-size:13px;gap:4px;color:var(--muted);font-weight:600}
+input,select,button{font:inherit;color:inherit;background:#fff;border-radius:7px;border:1px solid #bacbc4;min-height:39px;padding:6px 11px;max-width:100%}
+input,select{font-size:14px;color:var(--ink);font-weight:400}
+button{cursor:pointer;font-size:14px;font-weight:550}
+button:hover{background:var(--wash)}:focus-visible{outline:3px solid #ce8c32;outline-offset:2px}
+.find{flex:1;min-width:180px}
+.bench{display:grid;grid-template-columns:minmax(245px,27%) minmax(0,1fr);gap:18px;align-items:start}
+aside,article{border-radius:13px;border:1px solid var(--line);background:var(--paper);overflow:hidden}
+aside{position:sticky;top:10px}
+#summary{font-size:14px;font-weight:600;padding:16px;border-bottom:1px solid var(--line);color:var(--teal);background:#fafcf9}
+#list{overflow:auto;max-height:calc(100vh - 182px);padding:6px}
+.entry{width:100%;border:none;display:block;text-align:left;padding:12px 10px;margin:1px auto;color:var(--ink)}
+.entry[aria-pressed=true]{background:var(--wash);box-shadow:inset 3px 0 var(--teal)}
+.entry span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:13px/1.7 Consolas,monospace;color:#506669;margin:3px 0}
+.entry small{font-weight:450;font-size:12px;letter-spacing:0;color:var(--teal)}
+article{padding:clamp(16px,2.1vw,32px)}
+h2{font-size:24px}h3{font-size:17px;margin:18px 0 7px}
+.formula,pre,code{font-family:"Cascadia Mono",Consolas,monospace;line-height:1.55;overflow-wrap:anywhere;white-space:pre-wrap}
+.formula{background:#edf3f1;font-size:16px;color:#133e40;border-radius:8px;padding:15px;margin:8px 0}
+.meta,details,p.note,footer{font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:13px 0}
+.tag{font-size:13px;border-radius:5px;background:var(--wash);color:var(--teal);padding:3px 9px;font-weight:560}
+.warn{color:var(--warn);background:#fff0df}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.case{border:1px solid var(--line);border-radius:10px;padding:15px;min-width:0}
+.case h3{font-size:16px;margin-top:0}
+.case .formula{font-size:14px;background:#f6f7f4;padding:9px}
+details{margin:8px 0}summary{cursor:pointer;color:var(--teal)}
+table{border-collapse:collapse;width:100%;font-size:13px;text-align:right;font-variant-numeric:tabular-nums;margin:10px 0}
+td,th{padding:6px 4px;border-bottom:1px solid #e0e7e3}
+td:first-child,th:first-child{text-align:left}
+th{color:var(--muted);font-size:12px}
+tr.ok td:nth-child(2){color:var(--teal);font-weight:bold}
+pre{font-size:13px;margin:6px 0;padding:13px;background:#102f35;color:#e0f6ee;border-radius:8px;user-select:all}
+footer{padding:18px 0}
+@media(max-width:880px){.bench{grid-template-columns:1fr}aside{position:static}#list{max-height:205px}.pair{grid-template-columns:1fr}.filters{gap:8px}h1{font-size:25px}.find{min-width:100%}article{padding:14px}.case{padding:11px}label{min-width:0}select{max-width:100%}}
+</style>
+</head>
+<body>
+<header><div><small>PA+  /  METAMATH　·　V3.4</small><h1>一条引理，两道独立问题</h1>
+<p>在相同搜索上限下，旧库失败，加入引理成功，撤回它又失败。每条记录都保留了单独加入时的对照。</p></div></header>
+<main>
+<div class="filters">
+<label>公理配置<select id="system"><option value="">全部配置</option></select></label>
+<label>实验<select id="phase"><option value="">全部轮次</option></select></label>
+<label>这对问题提供的证据<select id="scope"><option value="">全部独立对</option><option value="cross">跨前后题源</option><option value="robust">跨题源且通过局部与深搜检查</option><option value="qualified">第十、十一轮合格复用</option><option value="fresh">旧库未重证引理</option><option value="spare">引理可删前提</option><option value="merged">代入后前提合并</option></select></label>
+<label class="find">检索公式或引理编号<input type="search" id="search" autocomplete="off" placeholder="如 7344、A. 或 iff"></label>
+<button id="reset">清除筛选</button>
+</div>
+<div class="bench"><aside><div id="summary" aria-live="polite"></div><nav id="list" aria-label="匹配的引理"></nav></aside><article id="detail" aria-live="polite"></article></div>
+<footer>本页可离线使用。每条引理在每轮只展示同一份名单内的一对证据。筛选和计数针对所展示的问题对，完整统计以实验报告为准。独立要求不同批次、不同外部证明，题面互不直接代换。所有搜索失败都只涉及给定预算。</footer>
+</main>
+<script type="application/json" id="dataset">%%ROWS%%</script>
+<script>
+"use strict";
+const by=id=>document.getElementById(id);
+const data=JSON.parse(by('dataset').textContent);
+const title=r=>r.system.toUpperCase()+'  /  '+r.j+'　·　第 '+r.stage+' 轮';
+const val=id=>by(id).value;
+const idOf=r=>[r.system,r.stage,r.j].join('/');
+function el(tag,parent,text,cls){const n=document.createElement(tag);if(text!=null)n.textContent=String(text);if(cls)n.className=cls;parent.append(n);return n}
+function options(id,field){for(const k of [...new Set(data.map(r=>r[field]))].sort((a,b)=>typeof a==="number"?a-b:a.localeCompare(b))){const n=el("option",by(id),id==="phase"?"第 "+k+" 轮":k.toUpperCase());n.value=k}}
+options("system","system");options("phase","stage");
+function formula(root,q){
+ el("div",root,q.statement,"formula");
+ const d=el("details",root);el("summary",d,"变量类型与互异条件");
+ el("p",d,q.sorts.map((s,i)=>"v"+i+" ∈ "+s).join("，")||"没有自由变量");
+ el("p",d,q.disjoint.length?"互异要求　"+q.disjoint.map(([a,b])=>"v"+a+" 与 v"+b).join("，"):"没有互异要求")
+}
+const badge=(node,txt,warn=false)=>el("span",node,txt,warn?"tag warn":"tag");
+function example(root,a){
+ const box=el("section",root,null,"case");
+ el("h3",box,"问题 "+a.t+"　·　第 "+a.batch+" 批");
+ el("small",box,"生成机制　"+a.mode);
+ formula(box,a.question);
+ const t=el("table",box);const head=el("tr",el("thead",t));["对照","结果","状态","试探"].forEach(x=>el("th",head,x));
+ const body=el("tbody",t);
+ a.costs.forEach((x,i)=>{let row=el("tr",body,null,i%2?"ok":"");[["旧库","全名单","撤回此条","只加此条"][i],i%2?"获证":"未解",...x].forEach(v=>el("td",row,v))});
+ el("p",box,"旧库放宽八倍后，模型排序"+(a.pressure[0]?"可解":"未解")+"，纯符号排序"+(a.pressure[1]?"可解":"未解")+"。","note");
+ let tags=el("div",box,null,"tags");
+ for(const [k,t] of Object.entries({merged:"前提合并",direct:"局部可直接替代",cycle:"分支回路",archive:"历史覆盖",overlap:"原证含相同片段"})){if(a[k])badge(tags,t,true)}
+ if(!tags.children.length)badge(tags,"未见上述冗余")
+}
+function show(r){
+ const root=by("detail");root.replaceChildren();
+ if(!r){el("p",root,"没有匹配的证据，请调整筛选条件。");return}
+ el("small",root,(r.bank==="children"?"由实绩引理生成":"第六轮候选库")+"　/　"+r.arm+"　/　"+(r.base==="prior"?"历史背景":"增强背景"));
+ el("h2",root,title(r));
+ const tags=el("div",root,null,"tags");badge(tags,"独立问题对");
+ if(r.cross)badge(tags,"跨题源");if(r.changed)badge(tags,"不同实例");if(r.hard)badge(tags,"抵抗两种八倍搜索");if(r.clean)badge(tags,"局部与历史检查通过");if(r.qualified)badge(tags,"合格复用");
+ formula(root,r.formula);
+ el("p",root,"展开后 "+r.steps+" 个基础推理动作，"+r.inputs+" 个开放前提。"+(r.parents.length?"父引理 "+r.parents.join("、")+"。":"")+"有独立对的名单包括 "+r.arms.join("、")+"。","meta");
+ if(r.recovery){const q=r.recovery;
+ el("h3",root,"直接把引理本身交给旧库");
+ el("p",root,(q.small?"常规搜索能重新证明它。":q.recovered?"放宽预算后可以重新证明它。":"三种搜索都未重新证明原陈述。")+(q.spare?"还找到了前提更少的证明。":q.conditional?"逐项删去前提后，暂未找到更强的证明。":"该条没有开放前提。"),"note")}
+ const pair=el("div",root,null,"pair");r.cases.forEach(a=>example(pair,a));
+ el("h3",root,"导出这一对问题的 Metamath 证明");
+ el("p",root,"在仓库根目录运行。输出目录需为空。需要本地官方验证器，去掉 --official 可只做内部检查。","note");
+ const pre=el("pre",root,r.command);
+ const copy=el("button",root,"复制命令");
+ copy.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(pre.textContent);copy.textContent="已复制"}catch(e){const selection=window.getSelection();const range=new Range();range.selectNodeContents(pre);selection.removeAllRanges();selection.addRange(range);copy.textContent="已选中，按 Ctrl+C 复制"}})
+}
+let chosen="";
+function match(r){
+ const q=val("search").trim().toLowerCase();
+ if(val("system")&&val("system")!==r.system||val("phase")&&+val("phase")!==r.stage)return false;
+ if(q&&!String(r.j).includes(q)&&!r.formula.statement.toLowerCase().includes(q))return false;
+ switch(val("scope")){
+ case"cross":return r.cross;
+ case"robust":return r.cross&&r.hard&&r.clean;
+ case"qualified":return r.qualified;
+ case"fresh":return r.recovery&&!r.recovery.recovered;
+ case"spare":return r.recovery&&r.recovery.spare;
+ case"merged":return r.cases.some(x=>x.merged);
+ default:return true}
+}
+function update(){
+ const rows=data.filter(match),list=by("list");list.replaceChildren();
+ by("summary").textContent=new Set(rows.map(x=>[x.bank,x.system,x.j].join("/"))).size+" 条引理　·　"+rows.length+" 份记录";
+ const current=rows.find(x=>idOf(x)===chosen)||rows[0];chosen=current?idOf(current):"";show(current);
+ for(const r of rows){
+ let b=el("button",list,title(r),"entry");b.setAttribute("aria-pressed",idOf(r)===chosen?"true":"false");
+ el("span",b,r.formula.statement);el("small",b,[r.cross?"跨题源":"同半程",r.hard?"深搜未解":"深搜可替代"].join(" · "));
+ b.onclick=()=>{const old=list.querySelector('[aria-pressed="true"]');if(old)old.setAttribute("aria-pressed","false");b.setAttribute("aria-pressed","true");chosen=idOf(r);show(r)}}
+ list.scrollTop=0;const active=list.querySelector('[aria-pressed="true"]');if(active&&active.offsetTop>list.clientHeight)list.scrollTop=active.offsetTop-120;
+}
+["search","scope","system","phase"].forEach(k=>by(k).addEventListener("input",update));
+by("reset").onclick=()=>{for(const id of ["search","scope","system","phase"])by(id).value="";chosen="";update()};update();
+</script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "base": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b",
+  "plan": "504d0f4b95f3b6c1163667b7515fb10e",
+  "system": "iset",
+  "cost": {
+    "searches": 222,
+    "states": 7115,
+    "tests": 61715
+  },
+  "summary": {
+    "independent": 31,
+    "conditional": 21,
+    "multi": 12,
+    "recovered": 31,
+    "small": 27,
+    "spare": 1
+  },
+  "proofs": 33,
+  "seconds": 7.685754199999792,
+  "cpu": 4.125,
+  "strength.json.gz": "a8a14e7cd8479da45587c875b5bf27b3a42b6f893e1a540dc6dcaf15a77ca06d",
+  "proofs.json.gz": "8b3cea00852aad3c7821bd0047fc8610243e24f1f13107b691e59a199ac7e6be"
+}

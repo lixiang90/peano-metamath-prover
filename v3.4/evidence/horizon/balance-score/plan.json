@@ -1,0 +1,229 @@
+{
+  "config": {
+    "name": "balance",
+    "source": "horizon",
+    "split": 76,
+    "seed": 49832411,
+    "guide": "fork",
+    "access": "smaller",
+    "decisions": {
+      "agenda": 3.2,
+      "rank_cap": 12
+    },
+    "mode": "finish",
+    "common": true,
+    "sharing": true,
+    "cap": 10,
+    "per_turn": 20,
+    "budget": {
+      "expansions": 9,
+      "tests": 176,
+      "width": 9
+    },
+    "stress": {
+      "expansions": 72,
+      "tests": 1408,
+      "width": 9
+    },
+    "block": 32,
+    "quota": 64,
+    "discount": 0.98,
+    "variants": {
+      "reuse": {
+        "shelf": "reuse"
+      },
+      "count": {
+        "shelf": "count"
+      },
+      "role": {
+        "shelf": "role"
+      },
+      "evidence": {
+        "shelf": "evidence"
+      },
+      "product": {
+        "shelf": "product"
+      },
+      "prospect": {
+        "shelf": "prospect"
+      },
+      "repeat": {
+        "shelf": "repeat"
+      },
+      "incumbent": {
+        "installed": true
+      },
+      "extended": {
+        "installed": true,
+        "shelf": "reuse"
+      },
+      "book": {
+        "installed": true,
+        "shelf": "prospect"
+      }
+    },
+    "comparisons": [
+      "product/count",
+      "product/evidence",
+      "prospect/product",
+      "prospect/role",
+      "prospect/reuse",
+      "repeat/prospect",
+      "book/extended",
+      "role/reuse",
+      "evidence/count"
+    ],
+    "replication": [
+      "prospect/reuse",
+      "product/count"
+    ],
+    "hardness": [
+      "prospect/reuse"
+    ],
+    "deferred": true,
+    "generation": {
+      "stage": "horizon",
+      "seed": 88993913,
+      "batches": 152,
+      "modes": [
+        "pool",
+        "walk",
+        "closed"
+      ],
+      "transfer": [
+        "raw",
+        "graft",
+        "splice"
+      ],
+      "draws": 3700,
+      "quota": 20,
+      "min_calls": 6,
+      "max_calls": 22,
+      "max_open": 4,
+      "max_words": 112,
+      "merge": 0.32
+    },
+    "model": "16ab8b176265471a438a7aa5ceec69e25fb90219d5ef0cc9aebf96e4f8b549df",
+    "bank": "cb54e2de2a94337247e832894a79d45363617d81e9e27e8306fa1790ba568592",
+    "physical": {
+      "sample": 384,
+      "seed": 4110155,
+      "block": 32,
+      "arms": [
+        "prior",
+        "reuse",
+        "role",
+        "product",
+        "prospect",
+        "repeat",
+        "incumbent",
+        "book",
+        "unlearnedPrior",
+        "symbolic18",
+        "symbolic27"
+      ],
+      "controls": {
+        "symbolic18": {
+          "expansions": 18,
+          "tests": 352,
+          "width": 9
+        },
+        "symbolic27": {
+          "expansions": 27,
+          "tests": 528,
+          "width": 9
+        }
+      }
+    },
+    "revised": "8cda595acf550930ecbb5435b7260f1e1a1ee1c41d03438b8c5d34ab381d7fca",
+    "qualification": [
+      "product/count",
+      "product/evidence",
+      "prospect/product",
+      "prospect/role",
+      "prospect/reuse",
+      "repeat/prospect",
+      "book/extended",
+      "role/reuse",
+      "evidence/count"
+    ],
+    "balance": "5bf61b045b841f374e7205e3b875dd4741a3a277b9adabd4ae72686b3fe7042f"
+  },
+  "origins": {
+    "pa": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+    "trim-pa": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+    "hol": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+    "trim-hol": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+    "ql": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+    "nf": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+    "set": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+    "iset": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b"
+  },
+  "questions": {
+    "pa": "f51a5d70bb90b8f3be19e01118919cce4f8c49506133241cdf7a05d6dd4d6795",
+    "trim-pa": "9a548b8eb4dad4ed05bf54c0896b87c935bf33b1555a7455f84a2dbe28a95cbd",
+    "hol": "ab2ad069aa892d0223919dcee07c2cabc0e049a3c2b945eba9de7d079e391f4a",
+    "trim-hol": "9a74a1bbf9275023e23eea0d85b5f9f88c77d5e1aa124ca72db124d394ead7d1",
+    "ql": "73254e20f7d238e81c65af372b7b39bcd261d4b55692d7c773d9cd7434115c9f",
+    "nf": "dff1e3ec556577a1ee4b75538d58558e9ace3fdd3a06f3895c9c0a2d94eaefaf",
+    "set": "4187e617c1d6410844a899a49e2db8641334e420a2efbcc92d2738b915719e62",
+    "iset": "23d82209b21aef10fa139bae8e8dabf45ef2b81220bf4644d5b871296ce40570"
+  },
+  "mapping": {
+    "pa": "fd16093b8515ffbbed7b86803035e57d",
+    "trim-pa": "436065cc582bf78e282c570cdda4a6b0",
+    "hol": "7bbe9c3d4ff9798a2ffd142ef4c581da",
+    "trim-hol": "276ea1033813eb60d30c6e4d57d0d79c",
+    "ql": "ca4592a2ee4ad0b5d06b14bf26fdb269",
+    "nf": "b64c3dc032dbb32e9ee9df119224c262",
+    "set": "2a4061ccd32f36f2ece3eb51f1267c37",
+    "iset": "505b74c4ce72d3be597cf3e7d80b311a"
+  },
+  "limit": null,
+  "generation": {
+    "stage": "horizon",
+    "seed": 88993913,
+    "batches": 152,
+    "modes": [
+      "pool",
+      "walk",
+      "closed"
+    ],
+    "transfer": [
+      "raw",
+      "graft",
+      "splice"
+    ],
+    "draws": 3700,
+    "quota": 20,
+    "min_calls": 6,
+    "max_calls": 22,
+    "max_open": 4,
+    "max_words": 112,
+    "merge": 0.32
+  },
+  "lock": "cb54e2de2a94337247e832894a79d45363617d81e9e27e8306fa1790ba568592",
+  "reserve": "c0853752589873fef81797b8de20ba4903c2f8eecfce7e5704a553e95d24c030",
+  "memory": {
+    "pa": "fc86b68eaff6c915b8ad9235b944993995e9fea55a4e875d5a08921000de1395",
+    "trim-pa": "31fbc6b0a4a96ba494ded34ecd2ee08d647b9a34004f6310cac72a8c278ade6c",
+    "hol": "b25134c9c44920e300863f23ccdb3fe4991d471f7e89efa49e19b2b706d13643",
+    "trim-hol": "cdf82c855859c0cac98a91b2bdff44771c97f9ecc75c56cbbd4027d95f0ad434",
+    "ql": "64ce32af4a2ebf9c070e108a4e44311f8b5a4c52397c03ca30aaa64202cda777",
+    "nf": "48f8a1fab4d6e29fbf48e60898d3c6c1106009d4f371e415ed1797323c23683d",
+    "set": "833bee30d17f07b1ffdcfeb6e1f7bacd90749d95b9bdc87631b5f2415c69d232",
+    "iset": "14647e25c0ce826b159576f93a642d4a3bc3f5308353e9644cc2b5a8bedfb4cb"
+  },
+  "archive": {
+    "pa": "8f60f92bdbafcf1173121f0bf7d2a9397d470fdc2fb5061d9788a43693d8d2be",
+    "trim-pa": "79cd741b348000b81adb0776ddb83d2caaa6657d3ae989aba7be0f932b304707",
+    "hol": "6bd876c6136d738f6423495ef1f3bb2f0998b195cfd424ab819ac5dd2e7f1a8f",
+    "trim-hol": "27a6f041680cc5ca906493133f646c37cffcce10b737d11d73d6af8847784712",
+    "ql": "9c0ffa77d0b72c1e92ba18373f879a8d41f4522d9b1cc156eb691240ae58d803",
+    "nf": "5970d806fb9948696f866b4c169605bdba910dce6c3b3f9815c471b4251d477a",
+    "set": "08920054dcaab22c6dfef8c37045aab0e2712a1b9fe5d8e9917874e4127e258a",
+    "iset": "a2f8f1feb4d30005e43be7b5de63f3d5afe9da161f9dd0d4fdd6acba81a42f5c"
+  },
+  "observed": "b390791406d8c3620955a05d541840eae656485ca9f52f8c22199bf77a0ab7fc",
+  "source": "30ae4bfd1115d26fbfa5ae71dfc5c26bb5054ea428ce64e4591aa59b1e826e9b"
+}

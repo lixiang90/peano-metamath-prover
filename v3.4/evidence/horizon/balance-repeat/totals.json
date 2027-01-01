@@ -1,0 +1,120 @@
+{
+  "overall": {
+    "incumbent": {
+      "wall": 40.37608549999277,
+      "cpu": 28.71875,
+      "n": 3072,
+      "eligible": 2871,
+      "strict": 1027,
+      "solved": 1411,
+      "expanded": 21825,
+      "tested": 301604
+    },
+    "prior": {
+      "wall": 36.73005750001175,
+      "cpu": 27.1875,
+      "n": 3072,
+      "eligible": 2871,
+      "strict": 893,
+      "solved": 1207,
+      "expanded": 23379,
+      "tested": 225526
+    },
+    "role": {
+      "wall": 38.037401100031275,
+      "cpu": 28.59375,
+      "n": 3072,
+      "eligible": 2871,
+      "strict": 909,
+      "solved": 1234,
+      "expanded": 23379,
+      "tested": 232796
+    },
+    "symbolic18": {
+      "wall": 43.18888390000211,
+      "cpu": 31.609375,
+      "n": 3072,
+      "eligible": 2871,
+      "strict": 666,
+      "solved": 968,
+      "expanded": 44337,
+      "tested": 422509
+    },
+    "symbolic27": {
+      "wall": 64.80673840001691,
+      "cpu": 47.84375,
+      "n": 3072,
+      "eligible": 2871,
+      "strict": 718,
+      "solved": 1047,
+      "expanded": 62853,
+      "tested": 608961
+    },
+    "unlearnedPrior": {
+      "wall": 18.454716799977177,
+      "cpu": 14.390625,
+      "n": 3072,
+      "eligible": 2871,
+      "strict": 474,
+      "solved": 729,
+      "expanded": 24418,
+      "tested": 225773
+    },
+    "book": {
+      "wall": 40.85185490000731,
+      "cpu": 29.5625,
+      "n": 3072,
+      "eligible": 2871,
+      "strict": 1032,
+      "solved": 1419,
+      "expanded": 21825,
+      "tested": 303988
+    },
+    "reuse": {
+      "wall": 38.81949530004931,
+      "cpu": 27.109375,
+      "n": 3072,
+      "eligible": 2871,
+      "strict": 936,
+      "solved": 1270,
+      "expanded": 23379,
+      "tested": 235932
+    },
+    "product": {
+      "wall": 38.57641899997543,
+      "cpu": 27.796875,
+      "n": 3072,
+      "eligible": 2871,
+      "strict": 927,
+      "solved": 1261,
+      "expanded": 23379,
+      "tested": 230341
+    },
+    "prospect": {
+      "wall": 39.4810844000167,
+      "cpu": 28.21875,
+      "n": 3072,
+      "eligible": 2871,
+      "strict": 930,
+      "solved": 1257,
+      "expanded": 23379,
+      "tested": 233503
+    },
+    "repeat": {
+      "wall": 37.486831600021105,
+      "cpu": 27.671875,
+      "n": 3072,
+      "eligible": 2871,
+      "strict": 931,
+      "solved": 1259,
+      "expanded": 23379,
+      "tested": 234370
+    }
+  },
+  "matched": 24576,
+  "controls": {
+    "once": 20574,
+    "deep": 1718,
+    "symbolic": 1718
+  }
+}

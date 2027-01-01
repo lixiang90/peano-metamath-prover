@@ -1,0 +1,820 @@
+{
+  "system": "pa",
+  "arm": "product",
+  "index": 5426,
+  "lock": "cb54e2de2a94337247e832894a79d45363617d81e9e27e8306fa1790ba568592",
+  "score": "93fc7e43cbe09347104fc4491ffbfe79cc0b743e2882753ca0242f3c14d7adb3",
+  "prior": "prior",
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "stress": {
+    "expansions": 72,
+    "tests": 1408,
+    "width": 9
+  },
+  "dependencies": [
+    {
+      "role": "background",
+      "entry": 0,
+      "label": "record.1",
+      "statement": {
+        "statement": "v1 |- implies v0 v1",
+        "sorts": [
+          "wff",
+          "wff"
+        ],
+        "disjoint": []
+      },
+      "steps": [
+        {
+          "address": [],
+          "source": "ax-mp",
+          "goal": "implies v0 v1"
+        },
+        {
+          "address": [
+            0
+          ],
+          "source": "premise.0",
+          "goal": "v1"
+        },
+        {
+          "address": [
+            1
+          ],
+          "source": "ax-1",
+          "goal": "implies v1 implies v0 v1"
+        }
+      ]
+    },
+    {
+      "role": "background",
+      "entry": 91,
+      "label": "record.2",
+      "statement": {
+        "statement": "|- implies and = v0 v1 = v2 v3 forall v4 iff v5 v6 v7 v0 v2 v5 v6 v7 v1 v3",
+        "sorts": [
+          "term",
+          "term",
+          "term",
+          "term",
+          "var",
+          "QUANT",
+          "var",
+          "BINPRED"
+        ],
+        "disjoint": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            6
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "address": [],
+          "source": "alpha_2",
+          "goal": "implies and = v0 v1 = v2 v3 forall v4 iff v5 v6 v7 v0 v2 v5 v6 v7 v1 v3"
+        },
+        {
+          "address": [
+            0
+          ],
+          "source": "alpha_1",
+          "goal": "implies and = v0 v1 = v2 v3 iff v5 v6 v7 v0 v2 v5 v6 v7 v1 v3"
+        },
+        {
+          "address": [
+            0,
+            0
+          ],
+          "source": "eq-congr",
+          "goal": "implies and = v0 v1 = v2 v3 iff v7 v0 v2 v7 v1 v3"
+        }
+      ]
+    },
+    {
+      "role": "background",
+      "entry": 12,
+      "label": "record.5",
+      "statement": {
+        "statement": "implies = v0 v1 iff v2 iff v5 v6 |- implies forall v0 implies = v0 v1 v2 iff v3 v4 v5 v3 v4 v6",
+        "sorts": [
+          "var",
+          "term",
+          "wff",
+          "QUANT",
+          "var",
+          "wff",
+          "wff"
+        ],
+        "disjoint": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "address": [],
+          "source": "alpha_1",
+          "goal": "implies forall v0 implies = v0 v1 v2 iff v3 v4 v5 v3 v4 v6"
+        },
+        {
+          "address": [
+            0
+          ],
+          "source": "all_elim3",
+          "goal": "implies forall v0 implies = v0 v1 v2 iff v5 v6"
+        },
+        {
+          "address": [
+            0,
+            0
+          ],
+          "source": "premise.0",
+          "goal": "implies = v0 v1 iff v2 iff v5 v6"
+        }
+      ]
+    }
+  ],
+  "acquisitions": [],
+  "lemma": {
+    "label": "record.0",
+    "statement": {
+      "statement": "v1, implies v1 implies = v2 v3 iff v4 v0, implies implies = v2 v3 iff v4 v0 forall v2 implies = v2 v3 v4 |- v0",
+      "sorts": [
+        "wff",
+        "wff",
+        "var",
+        "term",
+        "wff"
+      ],
+      "disjoint": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    "method": null,
+    "steps": [
+      {
+        "address": [],
+        "source": "ax-mp",
+        "goal": "v0"
+      },
+      {
+        "address": [
+          0
+        ],
+        "source": "ax-mp",
+        "goal": "forall v2 implies = v2 v3 v4"
+      },
+      {
+        "address": [
+          0,
+          0
+        ],
+        "source": "ax-mp",
+        "goal": "implies = v2 v3 iff v4 v0"
+      },
+      {
+        "address": [
+          0,
+          0,
+          0
+        ],
+        "source": "premise.0",
+        "goal": "v1"
+      },
+      {
+        "address": [
+          0,
+          0,
+          1
+        ],
+        "source": "premise.1",
+        "goal": "implies v1 implies = v2 v3 iff v4 v0"
+      },
+      {
+        "address": [
+          0,
+          1
+        ],
+        "source": "premise.2",
+        "goal": "implies implies = v2 v3 iff v4 v0 forall v2 implies = v2 v3 v4"
+      },
+      {
+        "address": [
+          1
+        ],
+        "source": "all_elim3",
+        "goal": "implies forall v2 implies = v2 v3 v4 v0"
+      },
+      {
+        "address": [
+          1,
+          0
+        ],
+        "source": "ax-mp",
+        "goal": "implies = v2 v3 iff v4 v0"
+      },
+      {
+        "address": [
+          1,
+          0,
+          0
+        ],
+        "source": "premise.0",
+        "goal": "v1"
+      },
+      {
+        "address": [
+          1,
+          0,
+          1
+        ],
+        "source": "premise.1",
+        "goal": "implies v1 implies = v2 v3 iff v4 v0"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "target": 4170,
+      "batch": 70,
+      "mode": "walk",
+      "problem": {
+        "statement": "v10, implies v10 implies = v11 v12 iff v13 and = v6 v8 = v7 v9, implies implies = v11 v12 iff v13 and = v6 v8 = v7 v9 forall v11 implies = v11 v12 v13 |- implies v0 forall v1 forall v2 iff v3 v4 v5 v6 v7 v3 v4 v5 v8 v9",
+        "sorts": [
+          "wff",
+          "var",
+          "var",
+          "QUANT",
+          "var",
+          "BINPRED",
+          "term",
+          "term",
+          "term",
+          "term",
+          "wff",
+          "var",
+          "term",
+          "wff"
+        ],
+        "disjoint": [
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            11,
+            12
+          ]
+        ]
+      },
+      "label": "record.3",
+      "steps": [
+        {
+          "address": [],
+          "source": "record.1",
+          "goal": "implies v0 forall v1 forall v2 iff v3 v4 v5 v6 v7 v3 v4 v5 v8 v9"
+        },
+        {
+          "address": [
+            0
+          ],
+          "source": "ax-mp",
+          "goal": "forall v1 forall v2 iff v3 v4 v5 v6 v7 v3 v4 v5 v8 v9"
+        },
+        {
+          "address": [
+            0,
+            0
+          ],
+          "source": "record.0",
+          "goal": "and = v6 v8 = v7 v9",
+          "lemma": true,
+          "bindings": [
+            "and = v6 v8 = v7 v9",
+            "v10",
+            "v11",
+            "v12",
+            "v13"
+          ]
+        },
+        {
+          "address": [
+            0,
+            0,
+            0
+          ],
+          "source": "premise.0",
+          "goal": "v10"
+        },
+        {
+          "address": [
+            0,
+            0,
+            1
+          ],
+          "source": "premise.1",
+          "goal": "implies v10 implies = v11 v12 iff v13 and = v6 v8 = v7 v9"
+        },
+        {
+          "address": [
+            0,
+            0,
+            2
+          ],
+          "source": "premise.2",
+          "goal": "implies implies = v11 v12 iff v13 and = v6 v8 = v7 v9 forall v11 implies = v11 v12 v13"
+        },
+        {
+          "address": [
+            0,
+            1
+          ],
+          "source": "alpha_2",
+          "goal": "implies and = v6 v8 = v7 v9 forall v1 forall v2 iff v3 v4 v5 v6 v7 v3 v4 v5 v8 v9"
+        },
+        {
+          "address": [
+            0,
+            1,
+            0
+          ],
+          "source": "record.2",
+          "goal": "implies and = v6 v8 = v7 v9 forall v2 iff v3 v4 v5 v6 v7 v3 v4 v5 v8 v9"
+        }
+      ],
+      "expanded": "record.4",
+      "prior": [
+        [],
+        9,
+        66,
+        "limit"
+      ],
+      "full": [
+        [
+          127,
+          3,
+          5798,
+          -1,
+          -2,
+          -3,
+          16,
+          218
+        ],
+        9,
+        68,
+        "bridge"
+      ],
+      "without": [
+        [],
+        9,
+        66,
+        "limit"
+      ],
+      "only": [
+        [
+          127,
+          3,
+          5798,
+          -1,
+          -2,
+          -3,
+          16,
+          218
+        ],
+        9,
+        68,
+        "bridge"
+      ],
+      "deep": [
+        [
+          [],
+          72,
+          834,
+          "limit"
+        ],
+        [
+          [],
+          72,
+          517,
+          "limit"
+        ]
+      ],
+      "external": [
+        3,
+        3,
+        -2,
+        16,
+        16,
+        15,
+        12,
+        0
+      ],
+      "overlap": true,
+      "cycle": false,
+      "full_cycle": false
+    },
+    {
+      "target": 4938,
+      "batch": 83,
+      "mode": "graft",
+      "problem": {
+        "statement": "v2, implies v2 implies = v3 v4 iff v5 implies = v6 v7 iff v8 iff v9 v10, implies implies = v3 v4 iff v5 implies = v6 v7 iff v8 iff v9 v10 forall v3 implies = v3 v4 v5, implies implies forall v6 implies = v6 v7 v8 iff v11 v12 v9 v11 v12 v10 implies not v1 not v0 |- implies v0 v1",
+        "sorts": [
+          "wff",
+          "wff",
+          "wff",
+          "var",
+          "term",
+          "wff",
+          "var",
+          "term",
+          "wff",
+          "wff",
+          "wff",
+          "QUANT",
+          "var"
+        ],
+        "disjoint": [
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            8,
+            12
+          ]
+        ]
+      },
+      "label": "record.6",
+      "steps": [
+        {
+          "address": [],
+          "source": "ax-mp",
+          "goal": "implies v0 v1"
+        },
+        {
+          "address": [
+            0
+          ],
+          "source": "ax-mp",
+          "goal": "implies not v1 not v0"
+        },
+        {
+          "address": [
+            0,
+            0
+          ],
+          "source": "record.5",
+          "goal": "implies forall v6 implies = v6 v7 v8 iff v11 v12 v9 v11 v12 v10"
+        },
+        {
+          "address": [
+            0,
+            0,
+            0
+          ],
+          "source": "record.0",
+          "goal": "implies = v6 v7 iff v8 iff v9 v10",
+          "lemma": true,
+          "bindings": [
+            "implies = v6 v7 iff v8 iff v9 v10",
+            "v2",
+            "v3",
+            "v4",
+            "v5"
+          ]
+        },
+        {
+          "address": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source": "premise.0",
+          "goal": "v2"
+        },
+        {
+          "address": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "source": "premise.1",
+          "goal": "implies v2 implies = v3 v4 iff v5 implies = v6 v7 iff v8 iff v9 v10"
+        },
+        {
+          "address": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "source": "premise.2",
+          "goal": "implies implies = v3 v4 iff v5 implies = v6 v7 iff v8 iff v9 v10 forall v3 implies = v3 v4 v5"
+        },
+        {
+          "address": [
+            0,
+            1
+          ],
+          "source": "premise.3",
+          "goal": "implies implies forall v6 implies = v6 v7 v8 iff v11 v12 v9 v11 v12 v10 implies not v1 not v0"
+        },
+        {
+          "address": [
+            1
+          ],
+          "source": "ax-3",
+          "goal": "implies implies not v1 not v0 implies v0 v1"
+        }
+      ],
+      "expanded": "record.7",
+      "prior": [
+        [],
+        9,
+        89,
+        "limit"
+      ],
+      "full": [
+        [
+          3,
+          3,
+          139,
+          5798,
+          -1,
+          -2,
+          -3,
+          -4,
+          2
+        ],
+        9,
+        95,
+        "bridge"
+      ],
+      "without": [
+        [],
+        9,
+        98,
+        "limit"
+      ],
+      "only": [
+        [
+          3,
+          3,
+          139,
+          5798,
+          -1,
+          -2,
+          -3,
+          -4,
+          2
+        ],
+        9,
+        93,
+        "bridge"
+      ],
+      "deep": [
+        [
+          [],
+          72,
+          764,
+          "limit"
+        ],
+        [
+          [],
+          72,
+          625,
+          "limit"
+        ]
+      ],
+      "external": [
+        3,
+        3,
+        15,
+        20,
+        -2,
+        -1,
+        2
+      ],
+      "overlap": true,
+      "cycle": false,
+      "full_cycle": false
+    }
+  ],
+  "grades": {
+    "independent": [
+      4170,
+      4938
+    ],
+    "replicated": [
+      4170,
+      4938
+    ],
+    "different": [
+      4170,
+      4938
+    ],
+    "cross": [
+      4170,
+      4938
+    ],
+    "untaught": [
+      4170,
+      4938
+    ],
+    "acyclic": [
+      4170,
+      4938
+    ],
+    "depth": [
+      4170,
+      4938
+    ],
+    "diverse": [
+      4170,
+      4938
+    ],
+    "strong": [
+      4170,
+      4938
+    ]
+  },
+  "verified": {
+    "file": "uses.mm",
+    "sha": "800b665c4ed95bbabd062432038a68c0fda81a3d35b0bbc22ce05faf6d7ffbec",
+    "proofs": 8,
+    "axioms": 242,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "c5695295dd0650fe819fe4da5aacc959e4c27a101e7b7dbefe9bfbf8ee2c1cc1",
+    "independent": {
+      "axioms": 242,
+      "proofs": 8
+    },
+    "rejected_once": false
+  }
+}

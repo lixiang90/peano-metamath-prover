@@ -1,0 +1,23 @@
+{
+  "base": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+  "plan": "504d0f4b95f3b6c1163667b7515fb10e",
+  "system": "trim-pa",
+  "cost": {
+    "searches": 321,
+    "states": 11334,
+    "tests": 100604
+  },
+  "summary": {
+    "independent": 52,
+    "recovered": 44,
+    "conditional": 27,
+    "multi": 20,
+    "small": 33,
+    "spare": 3
+  },
+  "proofs": 49,
+  "seconds": 10.689481200002774,
+  "cpu": 5.515625,
+  "strength.json.gz": "0fa841455fa7a4bbafe60dbec3661ffd1b438d865dd744dfbbddb410fcb874a0",
+  "proofs.json.gz": "95759af841119a499bfd73951c88c56b749645df29411a2297db36f4092bd243"
+}

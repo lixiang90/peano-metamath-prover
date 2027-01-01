@@ -1,0 +1,23 @@
+{
+  "base": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+  "plan": "504d0f4b95f3b6c1163667b7515fb10e",
+  "system": "ql",
+  "cost": {
+    "searches": 792,
+    "states": 29459,
+    "tests": 455247
+  },
+  "summary": {
+    "independent": 118,
+    "conditional": 62,
+    "multi": 41,
+    "small": 66,
+    "recovered": 107,
+    "spare": 1
+  },
+  "proofs": 139,
+  "seconds": 44.71227689999796,
+  "cpu": 36.21875,
+  "strength.json.gz": "337fd20fe2dc01ccae6caa8124534053a24ddea3d3ebe7e76ef1dcbbec44670c",
+  "proofs.json.gz": "b5226308242e8428e9a336b7826033a22fd189a8c89e1d7ef2b3b45abd9e6396"
+}

@@ -1,0 +1,71 @@
+{
+  "unique": {
+    "independent": 499,
+    "conditional": 351,
+    "multi": 228,
+    "small": 330,
+    "recovered": 444,
+    "spare": 22
+  },
+  "studies": {
+    "6": {
+      "conditional": 216,
+      "independent": 303,
+      "multi": 146,
+      "recovered": 275,
+      "small": 216,
+      "spare": 11,
+      "unconditional": 0
+    },
+    "7": {
+      "conditional": 58,
+      "independent": 78,
+      "multi": 34,
+      "recovered": 57,
+      "small": 30,
+      "spare": 6,
+      "unconditional": 0
+    },
+    "8": {
+      "conditional": 100,
+      "independent": 131,
+      "multi": 67,
+      "recovered": 120,
+      "small": 86,
+      "spare": 7,
+      "unconditional": 0
+    },
+    "10": {
+      "conditional": 88,
+      "independent": 128,
+      "multi": 59,
+      "recovered": 125,
+      "small": 99,
+      "spare": 8,
+      "unconditional": 0
+    },
+    "11": {
+      "conditional": 80,
+      "independent": 108,
+      "multi": 56,
+      "recovered": 103,
+      "small": 77,
+      "spare": 6,
+      "unconditional": 0
+    },
+    "9": {
+      "conditional": 1,
+      "independent": 1,
+      "multi": 1,
+      "recovered": 1,
+      "small": 1,
+      "spare": 0,
+      "unconditional": 0
+    }
+  },
+  "cost": {
+    "searches": 3729,
+    "states": 138208,
+    "tests": 1693822
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "system": "iset",
+  "plan": "b51f555bc97ecd89d2b0138555abd820",
+  "base": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b",
+  "offset": 623,
+  "installed": 128,
+  "targets": 9120,
+  "counts": {
+    "restarts": 291,
+    "deep": 82,
+    "tested": 24815,
+    "cases": 34
+  },
+  "sizes": {
+    "prior": 0,
+    "reuse": 64,
+    "count": 64,
+    "role": 64,
+    "evidence": 64,
+    "product": 64,
+    "prospect": 64,
+    "repeat": 64,
+    "incumbent": 128,
+    "extended": 192,
+    "book": 192
+  },
+  "seconds": 139.91508359999716,
+  "cpu": 97.6875,
+  "ledger.json.gz": "9466f95cc7509f560a0fe07ce55e60e7d5b3d69e778516495590e7e2d04e7fa1"
+}

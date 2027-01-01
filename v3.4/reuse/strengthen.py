@@ -27,6 +27,7 @@ STUDIES = {
     8: ("shelter", "future"),
     9: ("strata", "children"),
     10: ("renewaltest", "future"),
+    11: ("horizon", "future"),
 }
 
 

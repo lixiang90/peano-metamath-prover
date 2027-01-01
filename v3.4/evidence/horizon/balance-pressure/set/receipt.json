@@ -1,0 +1,53 @@
+{
+  "system": "set",
+  "plan": "15010b1f7a742927b11ea45ad7b376d5",
+  "base": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+  "summary": {
+    "cost": {
+      "trials": 33,
+      "success": 0,
+      "states": 588,
+      "tests": 10348
+    },
+    "arms": {
+      "count": {
+        "original": 3,
+        "original_cross": 1
+      },
+      "evidence": {
+        "original": 2,
+        "original_cross": 1
+      },
+      "product": {
+        "original": 2,
+        "original_cross": 1
+      },
+      "prospect": {
+        "original": 2,
+        "original_cross": 1
+      },
+      "repeat": {
+        "original": 2,
+        "original_cross": 1
+      },
+      "reuse": {
+        "original": 3,
+        "original_cross": 1
+      },
+      "role": {
+        "original": 2,
+        "original_cross": 1
+      }
+    },
+    "unique": {
+      "original": 3,
+      "original_cross": 1
+    }
+  },
+  "proofs": 0,
+  "parents": [],
+  "seconds": 16.039840000004915,
+  "cpu": 9.84375,
+  "details.json.gz": "b4f68f0f53b1fddafef8b78e076d311a1bab5dbddb89a48274f95c97edb651d4",
+  "proofs.json.gz": "c56c0d08573b7497eaa9c28aa6d0c61275e182c852871520143db6558d354f2c"
+}
