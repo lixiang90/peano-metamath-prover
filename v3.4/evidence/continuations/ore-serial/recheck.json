@@ -1,0 +1,60 @@
+[
+  {
+    "run": "ore-check",
+    "name": "nf/corpus768.rejected.json",
+    "sha": "8658e513e2e18bb70967dafbbff693d8034d457b525e4c431f1624a9caac3b51",
+    "counts": {
+      "axioms": 363,
+      "proofs": 768
+    },
+    "initial_log": "f3fea5f80b9439fd6085b85d732656c1a74ff15e668374953d2c9b1f2a6b85e6",
+    "programs": [
+      {
+        "exe": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "a8b01953953628e2029a4b9ed0f788960a3caaca286fbc95ac0b13b8145e2694",
+            "seconds": 0.3353888999990886
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "5425b33d06c4c1db5897b4f5a746823f1a248c918760fd846967a8f6f0e94f5d",
+            "seconds": 0.3412088000040967
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "5425b33d06c4c1db5897b4f5a746823f1a248c918760fd846967a8f6f0e94f5d",
+            "seconds": 0.3535258000047179
+          }
+        ]
+      },
+      {
+        "exe": "4b03cd09181bcd651465fa282c412083a015a7d175104926982ffceaf808e5a4",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "f8d908459386aa17f311b50057391d2939d41008013572b06c1c001d99ff64a2",
+            "seconds": 0.5896867999981623
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "12b6b492b4d22bc0faef9937d4303854c5ed858d720d2ecd89b69b5ef9d59746",
+            "seconds": 0.619705500001146
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "4c7756c6e50750b9bd8845cce425df62e2656ba4f1d5da3529c2de15d3ce2dac",
+            "seconds": 0.6273043000037433
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,482 @@
+{
+  "max": 128,
+  "channels": true,
+  "match": {
+    "recovery": 2048,
+    "graph": 2048
+  },
+  "seed": 5841001,
+  "arms": {
+    "traceable": {
+      "pool": "traceable",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "mix": {
+      "pool": "all",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "mixCount": {
+      "pool": "all",
+      "score": "wins",
+      "diversify": 1
+    },
+    "mixMix": {
+      "pool": "all",
+      "score": "wins",
+      "estimate": "variety",
+      "prior": 1,
+      "diversify": 0.98
+    },
+    "mixRobust": {
+      "pool": "all",
+      "score": "wins",
+      "reliable": true,
+      "estimate": "predict",
+      "prior": 1,
+      "diversify": 0.98,
+      "dedup": true
+    },
+    "mixRandom": {
+      "pool": "all",
+      "score": "random"
+    },
+    "reserve": {
+      "pool": "reserve",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "reserveCount": {
+      "pool": "reserve",
+      "score": "wins",
+      "diversify": 1
+    },
+    "reserveMix": {
+      "pool": "reserve",
+      "score": "wins",
+      "estimate": "variety",
+      "prior": 1,
+      "diversify": 0.98
+    },
+    "reserveRobust": {
+      "pool": "reserve",
+      "score": "wins",
+      "reliable": true,
+      "estimate": "predict",
+      "prior": 1,
+      "diversify": 0.98,
+      "dedup": true
+    },
+    "graph": {
+      "pool": "graph",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "graphCount": {
+      "pool": "graph",
+      "score": "wins",
+      "diversify": 1
+    },
+    "graphMix": {
+      "pool": "graph",
+      "score": "wins",
+      "estimate": "variety",
+      "prior": 1,
+      "diversify": 0.98
+    },
+    "graphRobust": {
+      "pool": "graph",
+      "score": "wins",
+      "reliable": true,
+      "estimate": "predict",
+      "prior": 1,
+      "diversify": 0.98,
+      "dedup": true
+    },
+    "graphRandom": {
+      "pool": "graph",
+      "score": "random"
+    },
+    "solved": {
+      "pool": "solver",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "solvedCount": {
+      "pool": "solver",
+      "score": "wins",
+      "diversify": 1
+    },
+    "solvedMix": {
+      "pool": "solver",
+      "score": "wins",
+      "estimate": "variety",
+      "prior": 1,
+      "diversify": 0.98
+    },
+    "solvedRobust": {
+      "pool": "solver",
+      "score": "wins",
+      "reliable": true,
+      "estimate": "predict",
+      "prior": 1,
+      "diversify": 0.98,
+      "dedup": true
+    },
+    "recovered": {
+      "pool": "recovery",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "recoveredCount": {
+      "pool": "recovery",
+      "score": "wins",
+      "diversify": 1
+    },
+    "recoveredMix": {
+      "pool": "recovery",
+      "score": "wins",
+      "estimate": "variety",
+      "prior": 1,
+      "diversify": 0.98
+    },
+    "recoveredRobust": {
+      "pool": "recovery",
+      "score": "wins",
+      "reliable": true,
+      "estimate": "predict",
+      "prior": 1,
+      "diversify": 0.98,
+      "dedup": true
+    },
+    "recoveredRandom": {
+      "pool": "recovery",
+      "score": "random"
+    },
+    "body": {
+      "pool": "body",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "bodyCount": {
+      "pool": "body",
+      "score": "wins",
+      "diversify": 1
+    },
+    "bodyMix": {
+      "pool": "body",
+      "score": "wins",
+      "estimate": "variety",
+      "prior": 1,
+      "diversify": 0.98
+    },
+    "bodyRobust": {
+      "pool": "body",
+      "score": "wins",
+      "reliable": true,
+      "estimate": "predict",
+      "prior": 1,
+      "diversify": 0.98,
+      "dedup": true
+    },
+    "bodyRandom": {
+      "pool": "body",
+      "score": "random"
+    },
+    "ancestry": {
+      "pool": "chain",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "ancestryCount": {
+      "pool": "chain",
+      "score": "wins",
+      "diversify": 1
+    },
+    "ancestryMix": {
+      "pool": "chain",
+      "score": "wins",
+      "estimate": "variety",
+      "prior": 1,
+      "diversify": 0.98
+    },
+    "ancestryRobust": {
+      "pool": "chain",
+      "score": "wins",
+      "reliable": true,
+      "estimate": "predict",
+      "prior": 1,
+      "diversify": 0.98,
+      "dedup": true
+    },
+    "recent": {
+      "pool": "recent",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "recentCount": {
+      "pool": "recent",
+      "score": "wins",
+      "diversify": 1
+    },
+    "recentMix": {
+      "pool": "recent",
+      "score": "wins",
+      "estimate": "variety",
+      "prior": 1,
+      "diversify": 0.98
+    },
+    "recentRobust": {
+      "pool": "recent",
+      "score": "wins",
+      "reliable": true,
+      "estimate": "predict",
+      "prior": 1,
+      "diversify": 0.98,
+      "dedup": true
+    },
+    "recentRandom": {
+      "pool": "recent",
+      "score": "random"
+    },
+    "fresh": {
+      "pool": "recent_fresh",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "freshCount": {
+      "pool": "recent_fresh",
+      "score": "wins",
+      "diversify": 1
+    },
+    "freshMix": {
+      "pool": "recent_fresh",
+      "score": "wins",
+      "estimate": "variety",
+      "prior": 1,
+      "diversify": 0.98
+    },
+    "freshRobust": {
+      "pool": "recent_fresh",
+      "score": "wins",
+      "reliable": true,
+      "estimate": "predict",
+      "prior": 1,
+      "diversify": 0.98,
+      "dedup": true
+    },
+    "join": {
+      "pool": "recent_joining",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "joinCount": {
+      "pool": "recent_joining",
+      "score": "wins",
+      "diversify": 1
+    },
+    "joinMix": {
+      "pool": "recent_joining",
+      "score": "wins",
+      "estimate": "variety",
+      "prior": 1,
+      "diversify": 0.98
+    },
+    "joinRobust": {
+      "pool": "recent_joining",
+      "score": "wins",
+      "reliable": true,
+      "estimate": "predict",
+      "prior": 1,
+      "diversify": 0.98,
+      "dedup": true
+    },
+    "joinRandom": {
+      "pool": "recent_joining",
+      "score": "random"
+    },
+    "freshJoin": {
+      "pool": "recent_fresh_joining",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "freshJoinCount": {
+      "pool": "recent_fresh_joining",
+      "score": "wins",
+      "diversify": 1
+    },
+    "freshJoinMix": {
+      "pool": "recent_fresh_joining",
+      "score": "wins",
+      "estimate": "variety",
+      "prior": 1,
+      "diversify": 0.98
+    },
+    "freshJoinRobust": {
+      "pool": "recent_fresh_joining",
+      "score": "wins",
+      "reliable": true,
+      "estimate": "predict",
+      "prior": 1,
+      "diversify": 0.98,
+      "dedup": true
+    },
+    "balanced": {
+      "pool": "recent_balanced",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "balancedCount": {
+      "pool": "recent_balanced",
+      "score": "wins",
+      "diversify": 1
+    },
+    "balancedMix": {
+      "pool": "recent_balanced",
+      "score": "wins",
+      "estimate": "variety",
+      "prior": 1,
+      "diversify": 0.98
+    },
+    "balancedRobust": {
+      "pool": "recent_balanced",
+      "score": "wins",
+      "reliable": true,
+      "estimate": "predict",
+      "prior": 1,
+      "diversify": 0.98,
+      "dedup": true
+    },
+    "equalGraph": {
+      "pool": "graph_same",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "equalGraphCount": {
+      "pool": "graph_same",
+      "score": "wins",
+      "diversify": 1
+    },
+    "equalGraphMix": {
+      "pool": "graph_same",
+      "score": "wins",
+      "estimate": "variety",
+      "prior": 1,
+      "diversify": 0.98
+    },
+    "equalGraphRobust": {
+      "pool": "graph_same",
+      "score": "wins",
+      "reliable": true,
+      "estimate": "predict",
+      "prior": 1,
+      "diversify": 0.98,
+      "dedup": true
+    },
+    "equalRecovery": {
+      "pool": "recovery_same",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "equalRecoveryCount": {
+      "pool": "recovery_same",
+      "score": "wins",
+      "diversify": 1
+    },
+    "equalRecoveryMix": {
+      "pool": "recovery_same",
+      "score": "wins",
+      "estimate": "variety",
+      "prior": 1,
+      "diversify": 0.98
+    },
+    "equalRecoveryRobust": {
+      "pool": "recovery_same",
+      "score": "wins",
+      "reliable": true,
+      "estimate": "predict",
+      "prior": 1,
+      "diversify": 0.98,
+      "dedup": true
+    },
+    "graphJoin": {
+      "pool": "graph_joining",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "graphJoinCount": {
+      "pool": "graph_joining",
+      "score": "wins",
+      "diversify": 1
+    },
+    "graphJoinMix": {
+      "pool": "graph_joining",
+      "score": "wins",
+      "estimate": "variety",
+      "prior": 1,
+      "diversify": 0.98
+    },
+    "graphJoinRobust": {
+      "pool": "graph_joining",
+      "score": "wins",
+      "reliable": true,
+      "estimate": "predict",
+      "prior": 1,
+      "diversify": 0.98,
+      "dedup": true
+    },
+    "recoveryJoin": {
+      "pool": "recovery_joining",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "recoveryJoinCount": {
+      "pool": "recovery_joining",
+      "score": "wins",
+      "diversify": 1
+    },
+    "recoveryJoinMix": {
+      "pool": "recovery_joining",
+      "score": "wins",
+      "estimate": "variety",
+      "prior": 1,
+      "diversify": 0.98
+    },
+    "recoveryJoinRobust": {
+      "pool": "recovery_joining",
+      "score": "wins",
+      "reliable": true,
+      "estimate": "predict",
+      "prior": 1,
+      "diversify": 0.98,
+      "dedup": true
+    },
+    "allJoin": {
+      "pool": "joining",
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "allJoinCount": {
+      "pool": "joining",
+      "score": "wins",
+      "diversify": 1
+    },
+    "allJoinMix": {
+      "pool": "joining",
+      "score": "wins",
+      "estimate": "variety",
+      "prior": 1,
+      "diversify": 0.98
+    },
+    "allJoinRobust": {
+      "pool": "joining",
+      "score": "wins",
+      "reliable": true,
+      "estimate": "predict",
+      "prior": 1,
+      "diversify": 0.98,
+      "dedup": true
+    }
+  }
+}

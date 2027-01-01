@@ -1,0 +1,803 @@
+{
+  "systems": {
+    "pa": {
+      "base": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+      "counts": 13432,
+      "prior": 181,
+      "selected": "6c6084e1427db5f9576f58eaa02bf2a1",
+      "checker": {
+        "system": "pa",
+        "plan": "2b01c061d0e81795872934df3deec63e",
+        "base": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+        "proofs": 13613,
+        "rejected": 1,
+        "seconds": 22.461507499996515,
+        "cpu": 18.0,
+        "proofs.json": "e41516bbd27ce1fc8beb317e286e79418a00ced72ea19d01c625d43dc5448523"
+      },
+      "source": "a0a261431db8464ef2be8ed7d01c1426880e640c4bd82a6a2177aa88903ae31b"
+    },
+    "trim-pa": {
+      "base": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+      "counts": 13466,
+      "prior": 127,
+      "selected": "9beb2482ba22f0052b540d902913aacb",
+      "checker": {
+        "system": "trim-pa",
+        "plan": "2b01c061d0e81795872934df3deec63e",
+        "base": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+        "proofs": 13593,
+        "rejected": 0,
+        "seconds": 22.31059660000028,
+        "cpu": 18.515625,
+        "proofs.json": "ead0f4af3308652bd4b388d1fd5815d773c3bc5cc88b726a53c39b3b64223840"
+      },
+      "source": "ec300c5cfd93ef906f92d07813bdea5761c47f86d9c81c6a40e3d6cd40ead453"
+    },
+    "hol": {
+      "base": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+      "counts": 12520,
+      "prior": 172,
+      "selected": "849d03e6b6dd06e0281792bab91d1595",
+      "checker": {
+        "system": "hol",
+        "plan": "2b01c061d0e81795872934df3deec63e",
+        "base": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+        "proofs": 12692,
+        "rejected": 0,
+        "seconds": 8.023345299996436,
+        "cpu": 6.625,
+        "proofs.json": "fcd1c38c34d324f0c00586f721600c4adeccc35c7f5bb5b60b612aa0313758c4"
+      },
+      "source": "07032c3c5b83e9a33b0fb8dd58521a552473cf454d747d0487df0289213f2852"
+    },
+    "trim-hol": {
+      "base": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+      "counts": 13042,
+      "prior": 192,
+      "selected": "adefcd35c9fb87b75f95b106d61da1d4",
+      "checker": {
+        "system": "trim-hol",
+        "plan": "2b01c061d0e81795872934df3deec63e",
+        "base": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+        "proofs": 13234,
+        "rejected": 0,
+        "seconds": 12.88179819999641,
+        "cpu": 9.9375,
+        "proofs.json": "7fd64ceb22db379472a51ebe4d9fe64f643c24243dab0439049bba9f72e4b5b2"
+      },
+      "source": "9eb30914711c726b496126fb9057e51f57910bd5f65b0522372b349710d8819e"
+    },
+    "ql": {
+      "base": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+      "counts": 13433,
+      "prior": 192,
+      "selected": "eeaef7dcde6013a5956de14cc79802a1",
+      "checker": {
+        "system": "ql",
+        "plan": "2b01c061d0e81795872934df3deec63e",
+        "base": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+        "proofs": 13625,
+        "rejected": 0,
+        "seconds": 26.83128040000156,
+        "cpu": 13.6875,
+        "proofs.json": "0900cd41e9d49c45ecc8c6336771cee1903dba8dcc7324bb0f9715b57a6dfb5a"
+      },
+      "source": "4ae4b5bc4dca831beb8d8483b8ad1145e6c8a5a6c5c219bc6847330ad530d5bb"
+    },
+    "nf": {
+      "base": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+      "counts": 12296,
+      "prior": 127,
+      "selected": "d78ac9420c789f85c19d73d44989443f",
+      "checker": {
+        "system": "nf",
+        "plan": "2b01c061d0e81795872934df3deec63e",
+        "base": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+        "proofs": 12423,
+        "rejected": 0,
+        "seconds": 29.967694400002074,
+        "cpu": 15.125,
+        "proofs.json": "9b1c0ce08ad7843470d0ea0e55b0560a4a3e98ca039a9541d63a9db3a483cb7d"
+      },
+      "source": "1e8ff55ce97b679373ee1bc4c58176e023bd67cb52cb71aa0a1496c5a52bf009"
+    },
+    "set": {
+      "base": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+      "counts": 13270,
+      "prior": 192,
+      "selected": "eb9aa0014acdd0f2e2a11e4c58924fb3",
+      "checker": {
+        "system": "set",
+        "plan": "2b01c061d0e81795872934df3deec63e",
+        "base": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+        "proofs": 13462,
+        "rejected": 0,
+        "seconds": 58.544179900003655,
+        "cpu": 30.28125,
+        "proofs.json": "6334b099489b0191f07150041182d1a3e04d8e9dcf02178d22fe9618462cf674"
+      },
+      "source": "acf288721c9974c56189649aaf77be8d95a80786f820b37bfbae73236ca9c6c3"
+    },
+    "iset": {
+      "base": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b",
+      "counts": 12808,
+      "prior": 192,
+      "selected": "d87ece9963ddd2b00b7fc6a340082af9",
+      "checker": {
+        "system": "iset",
+        "plan": "2b01c061d0e81795872934df3deec63e",
+        "base": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b",
+        "proofs": 13000,
+        "rejected": 0,
+        "seconds": 27.997002299998712,
+        "cpu": 14.453125,
+        "proofs.json": "06e85f29548a7393482e8fb6f69b37658283d61211e62ceeb8e38259079ef1fe"
+      },
+      "source": "78e63c011b98635059ebf1d2210b0a4796d9fdca96436c04f9af5acd03c477c4"
+    }
+  },
+  "experiment": {
+    "name": "inheritance",
+    "source": "forward",
+    "quota": 64,
+    "split": 80,
+    "prior": true,
+    "committed": 64,
+    "arms": [
+      "mix",
+      "mixCount",
+      "mixRobust",
+      "reserve",
+      "reserveCount",
+      "recent",
+      "recentCount",
+      "recentRandom",
+      "solved",
+      "equalGraphMix",
+      "equalRecoveryMix",
+      "equalGraphCount",
+      "equalRecoveryCount",
+      "bodyMix",
+      "traceable",
+      "fresh",
+      "joinCount",
+      "freshJoin",
+      "allJoin",
+      "balanced",
+      "graphJoinMix",
+      "recoveryJoinMix"
+    ],
+    "comparisons": [
+      "mix/base",
+      "mix/mixCount",
+      "mix/reserve",
+      "mixCount/reserveCount",
+      "mixRobust/mixCount",
+      "equalRecoveryMix/equalGraphMix",
+      "equalRecoveryCount/equalGraphCount",
+      "bodyMix/equalGraphMix",
+      "equalRecoveryMix/solved",
+      "recoveryJoinMix/graphJoinMix",
+      "recent/recentCount",
+      "recent/recentRandom",
+      "traceable/base",
+      "freshJoin/base",
+      "balanced/base",
+      "allJoin/base"
+    ],
+    "budget": {
+      "expansions": 9,
+      "tests": 176,
+      "width": 9
+    },
+    "decisions": {
+      "agenda": 3.2,
+      "rank_cap": 12
+    },
+    "guide": "fork",
+    "access": "smaller",
+    "cap": 10,
+    "seed": 4211211
+  },
+  "generation": {
+    "stage": "forward",
+    "seed": 33001114,
+    "batches": 160,
+    "modes": [
+      "pool",
+      "walk",
+      "branch",
+      "closed",
+      "splice"
+    ],
+    "draws": 2700,
+    "quota": 16,
+    "min_calls": 6,
+    "max_calls": 22,
+    "max_open": 4,
+    "max_words": 111,
+    "merge": 0.33
+  },
+  "admission": {
+    "config": {
+      "max": 128,
+      "channels": true,
+      "match": {
+        "recovery": 2048,
+        "graph": 2048
+      },
+      "seed": 5841001,
+      "arms": {
+        "traceable": {
+          "pool": "traceable",
+          "score": "variety",
+          "diversify": 0.95
+        },
+        "mix": {
+          "pool": "all",
+          "score": "variety",
+          "diversify": 0.95
+        },
+        "mixCount": {
+          "pool": "all",
+          "score": "wins",
+          "diversify": 1
+        },
+        "mixMix": {
+          "pool": "all",
+          "score": "wins",
+          "estimate": "variety",
+          "prior": 1,
+          "diversify": 0.98
+        },
+        "mixRobust": {
+          "pool": "all",
+          "score": "wins",
+          "reliable": true,
+          "estimate": "predict",
+          "prior": 1,
+          "diversify": 0.98,
+          "dedup": true
+        },
+        "mixRandom": {
+          "pool": "all",
+          "score": "random"
+        },
+        "reserve": {
+          "pool": "reserve",
+          "score": "variety",
+          "diversify": 0.95
+        },
+        "reserveCount": {
+          "pool": "reserve",
+          "score": "wins",
+          "diversify": 1
+        },
+        "reserveMix": {
+          "pool": "reserve",
+          "score": "wins",
+          "estimate": "variety",
+          "prior": 1,
+          "diversify": 0.98
+        },
+        "reserveRobust": {
+          "pool": "reserve",
+          "score": "wins",
+          "reliable": true,
+          "estimate": "predict",
+          "prior": 1,
+          "diversify": 0.98,
+          "dedup": true
+        },
+        "graph": {
+          "pool": "graph",
+          "score": "variety",
+          "diversify": 0.95
+        },
+        "graphCount": {
+          "pool": "graph",
+          "score": "wins",
+          "diversify": 1
+        },
+        "graphMix": {
+          "pool": "graph",
+          "score": "wins",
+          "estimate": "variety",
+          "prior": 1,
+          "diversify": 0.98
+        },
+        "graphRobust": {
+          "pool": "graph",
+          "score": "wins",
+          "reliable": true,
+          "estimate": "predict",
+          "prior": 1,
+          "diversify": 0.98,
+          "dedup": true
+        },
+        "graphRandom": {
+          "pool": "graph",
+          "score": "random"
+        },
+        "solved": {
+          "pool": "solver",
+          "score": "variety",
+          "diversify": 0.95
+        },
+        "solvedCount": {
+          "pool": "solver",
+          "score": "wins",
+          "diversify": 1
+        },
+        "solvedMix": {
+          "pool": "solver",
+          "score": "wins",
+          "estimate": "variety",
+          "prior": 1,
+          "diversify": 0.98
+        },
+        "solvedRobust": {
+          "pool": "solver",
+          "score": "wins",
+          "reliable": true,
+          "estimate": "predict",
+          "prior": 1,
+          "diversify": 0.98,
+          "dedup": true
+        },
+        "recovered": {
+          "pool": "recovery",
+          "score": "variety",
+          "diversify": 0.95
+        },
+        "recoveredCount": {
+          "pool": "recovery",
+          "score": "wins",
+          "diversify": 1
+        },
+        "recoveredMix": {
+          "pool": "recovery",
+          "score": "wins",
+          "estimate": "variety",
+          "prior": 1,
+          "diversify": 0.98
+        },
+        "recoveredRobust": {
+          "pool": "recovery",
+          "score": "wins",
+          "reliable": true,
+          "estimate": "predict",
+          "prior": 1,
+          "diversify": 0.98,
+          "dedup": true
+        },
+        "recoveredRandom": {
+          "pool": "recovery",
+          "score": "random"
+        },
+        "body": {
+          "pool": "body",
+          "score": "variety",
+          "diversify": 0.95
+        },
+        "bodyCount": {
+          "pool": "body",
+          "score": "wins",
+          "diversify": 1
+        },
+        "bodyMix": {
+          "pool": "body",
+          "score": "wins",
+          "estimate": "variety",
+          "prior": 1,
+          "diversify": 0.98
+        },
+        "bodyRobust": {
+          "pool": "body",
+          "score": "wins",
+          "reliable": true,
+          "estimate": "predict",
+          "prior": 1,
+          "diversify": 0.98,
+          "dedup": true
+        },
+        "bodyRandom": {
+          "pool": "body",
+          "score": "random"
+        },
+        "ancestry": {
+          "pool": "chain",
+          "score": "variety",
+          "diversify": 0.95
+        },
+        "ancestryCount": {
+          "pool": "chain",
+          "score": "wins",
+          "diversify": 1
+        },
+        "ancestryMix": {
+          "pool": "chain",
+          "score": "wins",
+          "estimate": "variety",
+          "prior": 1,
+          "diversify": 0.98
+        },
+        "ancestryRobust": {
+          "pool": "chain",
+          "score": "wins",
+          "reliable": true,
+          "estimate": "predict",
+          "prior": 1,
+          "diversify": 0.98,
+          "dedup": true
+        },
+        "recent": {
+          "pool": "recent",
+          "score": "variety",
+          "diversify": 0.95
+        },
+        "recentCount": {
+          "pool": "recent",
+          "score": "wins",
+          "diversify": 1
+        },
+        "recentMix": {
+          "pool": "recent",
+          "score": "wins",
+          "estimate": "variety",
+          "prior": 1,
+          "diversify": 0.98
+        },
+        "recentRobust": {
+          "pool": "recent",
+          "score": "wins",
+          "reliable": true,
+          "estimate": "predict",
+          "prior": 1,
+          "diversify": 0.98,
+          "dedup": true
+        },
+        "recentRandom": {
+          "pool": "recent",
+          "score": "random"
+        },
+        "fresh": {
+          "pool": "recent_fresh",
+          "score": "variety",
+          "diversify": 0.95
+        },
+        "freshCount": {
+          "pool": "recent_fresh",
+          "score": "wins",
+          "diversify": 1
+        },
+        "freshMix": {
+          "pool": "recent_fresh",
+          "score": "wins",
+          "estimate": "variety",
+          "prior": 1,
+          "diversify": 0.98
+        },
+        "freshRobust": {
+          "pool": "recent_fresh",
+          "score": "wins",
+          "reliable": true,
+          "estimate": "predict",
+          "prior": 1,
+          "diversify": 0.98,
+          "dedup": true
+        },
+        "join": {
+          "pool": "recent_joining",
+          "score": "variety",
+          "diversify": 0.95
+        },
+        "joinCount": {
+          "pool": "recent_joining",
+          "score": "wins",
+          "diversify": 1
+        },
+        "joinMix": {
+          "pool": "recent_joining",
+          "score": "wins",
+          "estimate": "variety",
+          "prior": 1,
+          "diversify": 0.98
+        },
+        "joinRobust": {
+          "pool": "recent_joining",
+          "score": "wins",
+          "reliable": true,
+          "estimate": "predict",
+          "prior": 1,
+          "diversify": 0.98,
+          "dedup": true
+        },
+        "joinRandom": {
+          "pool": "recent_joining",
+          "score": "random"
+        },
+        "freshJoin": {
+          "pool": "recent_fresh_joining",
+          "score": "variety",
+          "diversify": 0.95
+        },
+        "freshJoinCount": {
+          "pool": "recent_fresh_joining",
+          "score": "wins",
+          "diversify": 1
+        },
+        "freshJoinMix": {
+          "pool": "recent_fresh_joining",
+          "score": "wins",
+          "estimate": "variety",
+          "prior": 1,
+          "diversify": 0.98
+        },
+        "freshJoinRobust": {
+          "pool": "recent_fresh_joining",
+          "score": "wins",
+          "reliable": true,
+          "estimate": "predict",
+          "prior": 1,
+          "diversify": 0.98,
+          "dedup": true
+        },
+        "balanced": {
+          "pool": "recent_balanced",
+          "score": "variety",
+          "diversify": 0.95
+        },
+        "balancedCount": {
+          "pool": "recent_balanced",
+          "score": "wins",
+          "diversify": 1
+        },
+        "balancedMix": {
+          "pool": "recent_balanced",
+          "score": "wins",
+          "estimate": "variety",
+          "prior": 1,
+          "diversify": 0.98
+        },
+        "balancedRobust": {
+          "pool": "recent_balanced",
+          "score": "wins",
+          "reliable": true,
+          "estimate": "predict",
+          "prior": 1,
+          "diversify": 0.98,
+          "dedup": true
+        },
+        "equalGraph": {
+          "pool": "graph_same",
+          "score": "variety",
+          "diversify": 0.95
+        },
+        "equalGraphCount": {
+          "pool": "graph_same",
+          "score": "wins",
+          "diversify": 1
+        },
+        "equalGraphMix": {
+          "pool": "graph_same",
+          "score": "wins",
+          "estimate": "variety",
+          "prior": 1,
+          "diversify": 0.98
+        },
+        "equalGraphRobust": {
+          "pool": "graph_same",
+          "score": "wins",
+          "reliable": true,
+          "estimate": "predict",
+          "prior": 1,
+          "diversify": 0.98,
+          "dedup": true
+        },
+        "equalRecovery": {
+          "pool": "recovery_same",
+          "score": "variety",
+          "diversify": 0.95
+        },
+        "equalRecoveryCount": {
+          "pool": "recovery_same",
+          "score": "wins",
+          "diversify": 1
+        },
+        "equalRecoveryMix": {
+          "pool": "recovery_same",
+          "score": "wins",
+          "estimate": "variety",
+          "prior": 1,
+          "diversify": 0.98
+        },
+        "equalRecoveryRobust": {
+          "pool": "recovery_same",
+          "score": "wins",
+          "reliable": true,
+          "estimate": "predict",
+          "prior": 1,
+          "diversify": 0.98,
+          "dedup": true
+        },
+        "graphJoin": {
+          "pool": "graph_joining",
+          "score": "variety",
+          "diversify": 0.95
+        },
+        "graphJoinCount": {
+          "pool": "graph_joining",
+          "score": "wins",
+          "diversify": 1
+        },
+        "graphJoinMix": {
+          "pool": "graph_joining",
+          "score": "wins",
+          "estimate": "variety",
+          "prior": 1,
+          "diversify": 0.98
+        },
+        "graphJoinRobust": {
+          "pool": "graph_joining",
+          "score": "wins",
+          "reliable": true,
+          "estimate": "predict",
+          "prior": 1,
+          "diversify": 0.98,
+          "dedup": true
+        },
+        "recoveryJoin": {
+          "pool": "recovery_joining",
+          "score": "variety",
+          "diversify": 0.95
+        },
+        "recoveryJoinCount": {
+          "pool": "recovery_joining",
+          "score": "wins",
+          "diversify": 1
+        },
+        "recoveryJoinMix": {
+          "pool": "recovery_joining",
+          "score": "wins",
+          "estimate": "variety",
+          "prior": 1,
+          "diversify": 0.98
+        },
+        "recoveryJoinRobust": {
+          "pool": "recovery_joining",
+          "score": "wins",
+          "reliable": true,
+          "estimate": "predict",
+          "prior": 1,
+          "diversify": 0.98,
+          "dedup": true
+        },
+        "allJoin": {
+          "pool": "joining",
+          "score": "variety",
+          "diversify": 0.95
+        },
+        "allJoinCount": {
+          "pool": "joining",
+          "score": "wins",
+          "diversify": 1
+        },
+        "allJoinMix": {
+          "pool": "joining",
+          "score": "wins",
+          "estimate": "variety",
+          "prior": 1,
+          "diversify": 0.98
+        },
+        "allJoinRobust": {
+          "pool": "joining",
+          "score": "wins",
+          "reliable": true,
+          "estimate": "predict",
+          "prior": 1,
+          "diversify": 0.98,
+          "dedup": true
+        }
+      }
+    },
+    "origins": {
+      "pa": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+      "trim-pa": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+      "hol": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+      "trim-hol": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+      "ql": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+      "nf": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+      "set": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+      "iset": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b"
+    },
+    "catalog": "76e1aa4d7a03a8c9c8be01b4f689091219e16524bb115563b37a8be07b5c4e76",
+    "profiles": "bd2bc25974d89669ca8ee3055328ed88946874d6350773c9c2762519941282f5",
+    "model": "16ab8b176265471a438a7aa5ceec69e25fb90219d5ef0cc9aebf96e4f8b549df",
+    "value": "d7a6880e2b77605a3bab5cf2255523ef813dccd24445f2fda978b7021607b0b8"
+  },
+  "observation": {
+    "origins": {
+      "pa": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+      "trim-pa": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+      "hol": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+      "trim-hol": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+      "ql": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+      "nf": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+      "set": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+      "iset": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b"
+    },
+    "fields": [
+      "appeared",
+      "cost",
+      "opportunities",
+      "wins",
+      "strict",
+      "solo_credit",
+      "unique",
+      "deep",
+      "ground",
+      "complete_cost",
+      "programs",
+      "batches",
+      "modes",
+      "early",
+      "failed_fees"
+    ],
+    "prior": true,
+    "sampling": {
+      "pa": "ef05f93460a0cb94899cd04f7a21069f7e1ae430332b404f50f34e8502ea2346",
+      "trim-pa": "37011bd2c0752735aedca2eb0ddc878571dbe8bdd1465955b58af38212d9b496",
+      "hol": "d36cce2bf530512fa3521d80f784a2943bb5c55c3a8dd7759acff81007c6221f",
+      "trim-hol": "a2214359c415f9399f24db9e15ac81d45da21fa73b6eef7482d537d268f93715",
+      "ql": "88de568af3af2ef642049f41a01d2955f002ab06615e11cb1eca0edaef049a51",
+      "nf": "c466a1d91652e6a4b8460978451d6a04d499a8c84d8963ab5bab4cd1b5695b0a",
+      "set": "70a55a1427b0cc52bce08f581c1f851db8dc61ffd8968dd21cc2dbe9540ad96f",
+      "iset": "22979f914e2c4cf48b76c67dc1647944cc20d34f32bf7f76cfd6b0a918119f63"
+    },
+    "probe": "d2d1f992b7ff2f94a64305daa5a791a90a6f877e76c65f2019858ba223b338e4",
+    "catalog": "76e1aa4d7a03a8c9c8be01b4f689091219e16524bb115563b37a8be07b5c4e76",
+    "model": "16ab8b176265471a438a7aa5ceec69e25fb90219d5ef0cc9aebf96e4f8b549df"
+  },
+  "files": {
+    "admit/hol.json": "40ae919dd2e716015ee7d8925a8c2cfe5f9dfe6bda582a3e57137340d1e0a310",
+    "admit/iset.json": "770ac66c6cff7fbe6de89e0894edc3d8c193b9e5395cad3c5b3e3104c1d77d68",
+    "admit/nf.json": "18e7e1f2945f3d8f33511ddd83175dfd7348e1b01d31592adaad608c0a2dbd17",
+    "admit/pa.json": "5b5727486cebe4806877554da3a0986c49a877c94f42bad07783a66c47703715",
+    "admit/ql.json": "db263d440396bd4e23457b00b0e1df3874579b2b326ac387bd9fb80f7684dd0c",
+    "admit/set.json": "2e851e1d74fe3c50c5e2657f61d040cdd12cc656675c9e606f0c6d495bf41c56",
+    "admit/trim-hol.json": "98f7483553432f1e433c5d4844bb2b7130fec715cba66064ed8488445429a5d5",
+    "admit/trim-pa.json": "639355ac7e64cb86b754326bfeca452e449b782961f95bd391764399fd97bdce",
+    "banks/hol.json.gz": "379c3906ce9a5b79792a55a2c95265d1c739311016babbadacdf669b00611399",
+    "banks/iset.json.gz": "9908bef4fa416635b17e4976d8dcb28639ab4599c18e5b3700e686ac47c1933e",
+    "banks/nf.json.gz": "a10ded078c31688a16ed4d2c36f4c844c2051a656834e2ecbcfd8b79015fee25",
+    "banks/pa.json.gz": "c43b0342506afac82b2e9f8ee83768fa78cb8fb326f10200ff4a0d151f99510e",
+    "banks/ql.json.gz": "0eee5097e9722b3853d569ef0c280475dd3a9ef796c1b79a084d067feafe946b",
+    "banks/set.json.gz": "9e36986ad942b05be4c588efe114bd3a6e054a622bf99fb66638ee1b06fcbd60",
+    "banks/trim-hol.json.gz": "8250fe21c2e652d30b0d735e22328e1c30c2ffac6499d02f4e0f86a2ace67a46",
+    "banks/trim-pa.json.gz": "7001ad8eef1cd5de4406e120ee59ca01e2f3468dcc535e37399fcafa5e315039",
+    "core/model.json": "16ab8b176265471a438a7aa5ceec69e25fb90219d5ef0cc9aebf96e4f8b549df",
+    "core/weights.npz": "d3cc5cc39126a33bca488a1875bfbbe9c8c44a78fff1855ebfd4d12bf784259c",
+    "signals/hol.json.gz": "d667f017ab9fed07974785dc7b5294fccd47abca6cb1f8076e9839232666cbf0",
+    "signals/hol.npz": "68c323fb493865762f1549225dbb3ec0f0f37efa8ee5aefd5f9d385d015a8ab9",
+    "signals/iset.json.gz": "6da7e323c68148710feb59ec886a81a436158007f604f8435770517a5937510c",
+    "signals/iset.npz": "6f1ab3dee36043f3d432e5cdc00ef39efe0650e9237d5dd343a02ee2533d88a9",
+    "signals/nf.json.gz": "4f4a1839e779be2aa9b8eb0fc09530497327e8af74e5a04071dd4cd9b13b6d05",
+    "signals/nf.npz": "69155a48a2aa5838926e54f912a7fa5b7228d8854ee72f58a56c639fee1685dc",
+    "signals/pa.json.gz": "4e2796d861bfcba7b2fbb980f1540da22f5180f2d58e1bc0620f6fcd2d3061f7",
+    "signals/pa.npz": "3cd3377c82e887580ad5801ecd78b067f4317c8f7e0e6b49ced61b6512d2e879",
+    "signals/ql.json.gz": "8b2c76545948e0496556a0ee920d58653f0f0bdedd0a5f36372c1b5f1631642b",
+    "signals/ql.npz": "55c4496ce25b91ae2ef9a39aeb8581c2ae465b35e497716fdba61f0ac38ea38d",
+    "signals/set.json.gz": "a1a998e120c586dc70a9d8704d58a63e9e77bea1c2b779c95496fe5e1ec8f804",
+    "signals/set.npz": "d9d94625ae5f6f661fbb5288388066640f73e0cc5fa1339349dc27d3827c7680",
+    "signals/trim-hol.json.gz": "1c429ed968c802fd20a9d79953ae8a37d12b0f0d1a779760b909bc0b9ff8e6fa",
+    "signals/trim-hol.npz": "67a796d0db3fe1916953faa44b951916ff1636f07b070da62e4b8397337622d6",
+    "signals/trim-pa.json.gz": "529537281fdc0be72c587384ca4723f1fa6e154196f559a579a6b8f36981ec66",
+    "signals/trim-pa.npz": "addb59ad27ff789180b8c9d59a23b2b7bc87795e50f37940c389c6bada810b33",
+    "value/head.npz": "d38a4c760fbefb1297081a21adf24343413a27ec6e5db90e70f313652b57c2e8",
+    "value/value.json": "d7a6880e2b77605a3bab5cf2255523ef813dccd24445f2fda978b7021607b0b8"
+  },
+  "version": 2,
+  "ancestor": "1b005266bf6423d5da6a95813b95b76dfa1c884ce5dd9f144f8a41050d2be974"
+}

@@ -1,0 +1,19 @@
+{
+  "stage": "forward",
+  "seed": 33001114,
+  "batches": 160,
+  "modes": [
+    "pool",
+    "walk",
+    "branch",
+    "closed",
+    "splice"
+  ],
+  "draws": 2700,
+  "quota": 16,
+  "min_calls": 6,
+  "max_calls": 22,
+  "max_open": 4,
+  "max_words": 111,
+  "merge": 0.33
+}

@@ -1,0 +1,49 @@
+{
+  "config": {
+    "samples": 4,
+    "calls": 14,
+    "open": 4,
+    "words": 108,
+    "expanded": 24,
+    "seed": 247908,
+    "keep": {
+      "graph": 3072,
+      "solver": 2048,
+      "recovery": 3072,
+      "body": 2048,
+      "chain": 2048
+    }
+  },
+  "origins": {
+    "pa": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+    "trim-pa": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+    "hol": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+    "trim-hol": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+    "ql": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+    "nf": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+    "set": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+    "iset": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b"
+  },
+  "continuations": "09e70d96aa58cfd5d39364fbefb33369",
+  "lock": "1b005266bf6423d5da6a95813b95b76dfa1c884ce5dd9f144f8a41050d2be974",
+  "training": {
+    "pa": "fc86b68eaff6c915b8ad9235b944993995e9fea55a4e875d5a08921000de1395",
+    "trim-pa": "31fbc6b0a4a96ba494ded34ecd2ee08d647b9a34004f6310cac72a8c278ade6c",
+    "hol": "b25134c9c44920e300863f23ccdb3fe4991d471f7e89efa49e19b2b706d13643",
+    "trim-hol": "cdf82c855859c0cac98a91b2bdff44771c97f9ecc75c56cbbd4027d95f0ad434",
+    "ql": "64ce32af4a2ebf9c070e108a4e44311f8b5a4c52397c03ca30aaa64202cda777",
+    "nf": "48f8a1fab4d6e29fbf48e60898d3c6c1106009d4f371e415ed1797323c23683d",
+    "set": "833bee30d17f07b1ffdcfeb6e1f7bacd90749d95b9bdc87631b5f2415c69d232",
+    "iset": "14647e25c0ce826b159576f93a642d4a3bc3f5308353e9644cc2b5a8bedfb4cb"
+  },
+  "tags": {
+    "pa": "74c5288880b6e905e14f1db73f7cab5d7ea99a7904454b0fae0801874189553e",
+    "trim-pa": "a877e9152bab8806ce5fe5c781a7b11bde464f243766c68de3ef45c91c281aea",
+    "hol": "4fcf04df0b9c6ae707af88f9b0b360cf4545ef9ff539ec964e501fbe2e7c521f",
+    "trim-hol": "9f2546426b70a547230d8f163262f5716927b9da814ac79d5c150e3fb714a5df",
+    "ql": "3c2b5e942f362a105fe2b5009691d19f954d1e9ecaa22c630dc8aca08be8d433",
+    "nf": "99a3add28b6ad88c65017bce0da28f37b580c55611248aa35f6062bee83ad06b",
+    "set": "f316e996d373bf145b5836bb75c5688a79438815a46b5b8bf5482f625cbb799c",
+    "iset": "06d21076533a532e14c3fa404e20ee3cce13ab4d107b2dba27696f50484ce972"
+  }
+}

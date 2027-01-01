@@ -71,6 +71,8 @@ def channels(g, rows, library):
                 pools.add("latent")
             if r["lineage"] is not None:
                 pools.add("descendant")
+                if r["lineage"][1][0] == r["derivation"][0]:
+                    pools.add("traceable")
         if c["join"]:
             pools.add("joining")
         if c["balanced"]:

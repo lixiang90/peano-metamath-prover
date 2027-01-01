@@ -1,0 +1,63 @@
+{
+  "name": "inheritance",
+  "source": "forward",
+  "quota": 64,
+  "split": 80,
+  "prior": true,
+  "committed": 64,
+  "arms": [
+    "mix",
+    "mixCount",
+    "mixRobust",
+    "reserve",
+    "reserveCount",
+    "recent",
+    "recentCount",
+    "recentRandom",
+    "solved",
+    "equalGraphMix",
+    "equalRecoveryMix",
+    "equalGraphCount",
+    "equalRecoveryCount",
+    "bodyMix",
+    "traceable",
+    "fresh",
+    "joinCount",
+    "freshJoin",
+    "allJoin",
+    "balanced",
+    "graphJoinMix",
+    "recoveryJoinMix"
+  ],
+  "comparisons": [
+    "mix/base",
+    "mix/mixCount",
+    "mix/reserve",
+    "mixCount/reserveCount",
+    "mixRobust/mixCount",
+    "equalRecoveryMix/equalGraphMix",
+    "equalRecoveryCount/equalGraphCount",
+    "bodyMix/equalGraphMix",
+    "equalRecoveryMix/solved",
+    "recoveryJoinMix/graphJoinMix",
+    "recent/recentCount",
+    "recent/recentRandom",
+    "traceable/base",
+    "freshJoin/base",
+    "balanced/base",
+    "allJoin/base"
+  ],
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "decisions": {
+    "agenda": 3.2,
+    "rank_cap": 12
+  },
+  "guide": "fork",
+  "access": "smaller",
+  "cap": 10,
+  "seed": 4211211
+}

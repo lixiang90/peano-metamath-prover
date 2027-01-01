@@ -1,0 +1,50 @@
+{
+  "config": {
+    "parent": "ore",
+    "background": "distinct",
+    "budget": {
+      "expansions": 9,
+      "tests": 176,
+      "width": 9
+    },
+    "decisions": {
+      "agenda": 3.2,
+      "rank_cap": 12
+    },
+    "guide": "fork",
+    "access": "smaller",
+    "cap": 10,
+    "seed": 2360181,
+    "choices": 2,
+    "continuation": {
+      "expansions": 20,
+      "tests": 392,
+      "width": 9
+    },
+    "threshold": 108,
+    "open": 4,
+    "calls": 14
+  },
+  "lock": "1b005266bf6423d5da6a95813b95b76dfa1c884ce5dd9f144f8a41050d2be974",
+  "origins": {
+    "pa": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+    "trim-pa": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+    "hol": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+    "trim-hol": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+    "ql": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+    "nf": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+    "set": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+    "iset": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b"
+  },
+  "limit": null,
+  "questions": {
+    "pa": "8fbf0e9f66280661c557b735b44e3dc9d7cd784c9cab3aa986fa6c9430df1b20",
+    "trim-pa": "0e94af1c3ae4659c1ed6ab5a82898cdce3e43f2aedab6f41c4fd31b5bc492446",
+    "hol": "28ddd7b54094e8157f363f8a228d567b9779f1fa4a7e6d971949f7513ee8df03",
+    "trim-hol": "2f82999c00361f40bfdb435b48d7846d8ec8b90a7b8fe5ca2817c27f74523b7e",
+    "ql": "d4c9925fbaf137df07df77538c3442ede761ef508b101a3f8662ed4ab6322c9e",
+    "nf": "e239be1e8b42d227297956f6f6846e8f471f2818dede7d8ce671de06dbadba76",
+    "set": "ae8cce14dde4a079161f26c9da0069c5414ca4b71673b37d9a76da100df4e2aa",
+    "iset": "d709790aabe0411c7978777d9dc13b99ecf966f812abd32cc787c39f3cc0269d"
+  }
+}

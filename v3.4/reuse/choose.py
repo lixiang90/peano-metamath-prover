@@ -121,6 +121,21 @@ def decide(g, n, cat, library, data, weights, spec, cfg, coverage, out=None):
 
         extra, cores = channels(g, cat, library)
         groups.update(extra)
+        if cfg.get("match"):
+            # Shared, deterministic proposal limit prior to any utility sorting.
+            # No future question or intervention statistic enters the cap.
+            for label, quota in cfg["match"].items():
+                ids = [i for i, ok in enumerate(extra[label]) if ok]
+                if len(ids) < quota:
+                    raise ValueError("too few proposals for " + label)
+                ids.sort(
+                    key=lambda i: (
+                        -cat[i]["support"][label],
+                        seed_of("match", cfg["seed"], n, cat[i]["tag"]),
+                    )
+                )
+                keep = set(ids[:quota])
+                groups[label + "_same"] = [i in keep for i in range(len(cat))]
         for arm in cfg["arms"].values():
             groups.setdefault(arm.get("pool", "all"), [False] * len(cat))
     chosen = {}
@@ -129,6 +144,10 @@ def decide(g, n, cat, library, data, weights, spec, cfg, coverage, out=None):
         base = s["score"]
         factor = s.get("diversify", 0.0)
         objective = scores[base]
+        if s.get("reliable"):
+            # Require support in both disjoint probe halves for a reliability bonus.
+            counts = [data[part][:, FIELD["strict"]] for part in ("a", "b")]
+            objective = objective + 2.0 * np.sqrt(counts[0] * counts[1])
         if "prior" in s:
             # Shrink sparse counts towards a prospective count estimate.
             objective = objective + s["prior"] * scores[s["estimate"]]

@@ -91,7 +91,6 @@ def bounds(archive, caps):
 def evaluate(folder, obs, score, lock, n):
     root = folder / n
     plan = read(folder / "plan.json")
-    plan["experiment"]
     require(obs, n)
     require(score, n)
     original = read(obs / n / "table.json.gz")
@@ -117,6 +116,8 @@ def main():
     if checksum(a.lock / "lock.json") != ref["lock"]:
         raise ValueError("lock mismatch")
     cfg = ref["experiment"]
+    if cfg.get("committed"):
+        raise ValueError("a committed terminal pass depends on the cap. Use independent runs or stress.")
     b = cfg["budget"]
     if a.steps[0] != b["expansions"] or sorted(set(a.steps)) != a.steps:
         raise ValueError("first budget must agree")

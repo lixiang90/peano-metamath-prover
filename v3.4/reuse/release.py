@@ -15,7 +15,7 @@ from .choose import decide
 from .common import HERE, PREV, check, load_base, parallel, questions, require
 from .evaluate import labels, provenance, score, summarize
 from .evidence import layout
-from .lock import load_lock
+from .lock import inheritance, load_lock
 from .panel import load_shelves
 from .policy import load
 from .profiles import structural
@@ -135,6 +135,9 @@ def verify_one(job):
         raise ValueError("answers correspond to different choices")
     rows = read(a.lock / "banks" / (n + ".json.gz"))["bank"]
     library = [Derivation.read(d["derivation"]) for d in rows]
+    if ref.get("ancestor"):
+        check(a.ancestor / "lock.json", ref["ancestor"])
+        inheritance(g, a.ancestor, n, old, rows, cfg["committed"])
     old_table = Table(g, [d.q for d in old])
     for d in old + library:
         replay(g, g.blueprints, d)
@@ -188,12 +191,21 @@ def verify(a):
         check(a.out / rel, digest)
     check(a.lock / "lock.json", manifest["lock"])
     ref = load_lock(a.lock)
+    if ref.get("ancestor"):
+        load_lock(a.ancestor)
     systems = list(ref["systems"])
     jobs = [(a, n, ref, manifest) for n in systems]
     results = parallel(
         verify_one,
         jobs,
-        [a.root / "bases", a.root / "trim", a.lock, a.out, *([a.training] if a.training else [])],
+        [
+            a.root / "bases",
+            a.root / "trim",
+            a.lock,
+            a.out,
+            *([a.training] if a.training else []),
+            *([a.ancestor] if ref.get("ancestor") else []),
+        ],
         a.workers,
     )
     report = a.out / manifest["score"]
@@ -215,6 +227,7 @@ def main():
     p.add_argument("--lock", type=Path, default=HERE / "evidence/frozen")
     p.add_argument("--root", type=Path, default=PREV)
     p.add_argument("--source", default="heldout")
+    p.add_argument("--ancestor", type=Path, default=HERE / "evidence/frozen")
     p.add_argument("--observed", default="panel")
     p.add_argument("--score", default="score")
     p.add_argument("--physical", default="revisit")
