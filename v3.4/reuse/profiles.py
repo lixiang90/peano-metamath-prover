@@ -205,7 +205,9 @@ def make(job):
         )
         if name == "all":
             support = dict(strict=actual, any=loose)
-    if not np.array_equal(data["a"][:, FIELD["wins"]] + data["b"][:, FIELD["wins"]], data["all"][:, FIELD["wins"]]):
+    if not np.array_equal(
+        data["a"][:, FIELD["wins"]] + data["b"][:, FIELD["wins"]], data["all"][:, FIELD["wins"]]
+    ):
         raise ValueError("lost counts")
     save_npz(folder / "features.npz", data)
     write(folder / "sets.json.gz", support)

@@ -1,0 +1,18 @@
+{
+  "stage": "heldout",
+  "seed": 660000,
+  "batches": 128,
+  "modes": [
+    "pool",
+    "walk",
+    "splice",
+    "closed"
+  ],
+  "draws": 2100,
+  "quota": 16,
+  "min_calls": 6,
+  "max_calls": 21,
+  "max_open": 4,
+  "max_words": 108,
+  "merge": 0.32
+}

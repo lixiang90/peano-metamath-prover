@@ -1,0 +1,126 @@
+{
+  "seed": 623910,
+  "max": 256,
+  "arms": {
+    "random": {
+      "score": "random"
+    },
+    "short": {
+      "score": "short"
+    },
+    "graphs": {
+      "score": "graphs"
+    },
+    "balanced": {
+      "score": "balanced"
+    },
+    "demands": {
+      "score": "demands"
+    },
+    "wins": {
+      "score": "wins"
+    },
+    "allwins": {
+      "score": "allwins"
+    },
+    "credit": {
+      "score": "credit"
+    },
+    "general": {
+      "score": "general"
+    },
+    "anticipated": {
+      "score": "anticipated"
+    },
+    "predict": {
+      "score": "predict"
+    },
+    "reward": {
+      "score": "reward"
+    },
+    "variety": {
+      "score": "variety"
+    },
+    "repeat": {
+      "score": "repeat"
+    },
+    "cover": {
+      "score": "wins",
+      "diversify": 1
+    },
+    "adaptive": {
+      "score": "predict",
+      "diversify": 0.95
+    },
+    "distinct": {
+      "score": "variety",
+      "diversify": 0.95
+    },
+    "blended": {
+      "score": "wins",
+      "prior": 1,
+      "estimate": "predict",
+      "diversify": 0.95
+    },
+    "novel": {
+      "score": "predict",
+      "pool": "novel",
+      "diversify": 0.95
+    },
+    "known": {
+      "score": "predict",
+      "pool": "known",
+      "diversify": 0.95
+    },
+    "cut": {
+      "score": "predict",
+      "pool": "cut",
+      "diversify": 0.95
+    },
+    "obstacle": {
+      "score": "predict",
+      "pool": "obstacle",
+      "diversify": 0.95
+    },
+    "request": {
+      "score": "predict",
+      "pool": "request",
+      "diversify": 0.95
+    },
+    "stochastic": {
+      "score": "predict",
+      "pool": "stochastic",
+      "diversify": 0.95
+    },
+    "unfitted": {
+      "score": "predict",
+      "pool": "unfitted",
+      "diversify": 0.95
+    },
+    "production": {
+      "score": "predict",
+      "pool": "production",
+      "diversify": 0.95
+    },
+    "newshort": {
+      "score": "short",
+      "pool": "novel"
+    },
+    "newgraphs": {
+      "score": "graphs",
+      "pool": "novel"
+    },
+    "newwins": {
+      "score": "wins",
+      "pool": "novel"
+    },
+    "newrandom": {
+      "score": "random",
+      "pool": "novel"
+    },
+    "newgeneral": {
+      "score": "general",
+      "pool": "novel"
+    }
+  }
+}
