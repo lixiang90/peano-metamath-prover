@@ -1,0 +1,17 @@
+{
+  "stage": "questions",
+  "seed": 8901123,
+  "parents": "parent",
+  "batches": 128,
+  "modes": [
+    "abstract",
+    "unlink",
+    "drop",
+    "graft",
+    "swap"
+  ],
+  "max_words": 108,
+  "edit_trials": 8,
+  "replay_cap": 1024,
+  "unwitnessed": true
+}
