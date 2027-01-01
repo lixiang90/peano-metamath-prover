@@ -1,0 +1,17 @@
+{
+  "stage": "produce",
+  "seed": 610000,
+  "batches": 144,
+  "modes": [
+    "pool",
+    "walk",
+    "branch"
+  ],
+  "draws": 840,
+  "quota": 108,
+  "min_calls": 2,
+  "max_calls": 18,
+  "max_open": 4,
+  "max_words": 94,
+  "merge": 0.32
+}

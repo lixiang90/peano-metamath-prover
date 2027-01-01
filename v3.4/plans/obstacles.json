@@ -1,0 +1,17 @@
+{
+  "stage": "obstacles",
+  "seed": 614000,
+  "batches": 72,
+  "modes": [
+    "walk",
+    "pool",
+    "branch"
+  ],
+  "draws": 1000,
+  "quota": 28,
+  "min_calls": 5,
+  "max_calls": 22,
+  "max_open": 4,
+  "max_words": 112,
+  "merge": 0.38
+}

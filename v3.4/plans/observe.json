@@ -1,0 +1,16 @@
+{
+  "sources": [
+    "obstacles"
+  ],
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "guide": "fork",
+  "decisions": {
+    "agenda": 3.2,
+    "rank_cap": 12
+  },
+  "max_size": 80
+}

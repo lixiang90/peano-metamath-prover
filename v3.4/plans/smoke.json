@@ -1,0 +1,19 @@
+{
+  "stage": "smoke",
+  "seed": 601000,
+  "batches": 2,
+  "modes": [
+    "pool",
+    "walk",
+    "branch",
+    "closed",
+    "splice"
+  ],
+  "draws": 250,
+  "quota": 12,
+  "min_calls": 3,
+  "max_calls": 18,
+  "max_open": 4,
+  "max_words": 94,
+  "merge": 0.32
+}
