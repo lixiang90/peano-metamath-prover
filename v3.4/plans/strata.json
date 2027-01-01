@@ -1,0 +1,22 @@
+{
+  "stage": "strata",
+  "seed": 404359152,
+  "batches": 144,
+  "modes": [
+    "pool",
+    "walk",
+    "branch"
+  ],
+  "transfer": [
+    "raw",
+    "splice",
+    "graft"
+  ],
+  "draws": 3800,
+  "quota": 19,
+  "min_calls": 6,
+  "max_calls": 22,
+  "max_open": 4,
+  "max_words": 112,
+  "merge": 0.32
+}

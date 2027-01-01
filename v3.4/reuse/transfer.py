@@ -34,11 +34,29 @@ from .policy import load
 from .tail import bitset
 
 
+def predecessor_paths(lock, cfg):
+    if not cfg.get("succession"):
+        return []
+    previous = lock.parent / "future"
+    return [previous / "lock.json", previous / "banks"]
+
+
 def library(lock, n, cfg):
     book = read(lock / "banks" / (n + ".json.gz"))
     stable = [Derivation.read(r) for r in book["prior"]]
     current = [Derivation.read(r) for r in book["installed"]]
     chosen = read(lock / "admit" / (n + ".json"))
+    if cfg.get("succession"):
+        from .ladder import partitions
+
+        previous = lock.parent / "future"
+        if checksum(previous / "lock.json") != cfg["succession"]:
+            raise ValueError("different earlier layer")
+        spec = read(previous / "lock.json")
+        name = "banks/" + n + ".json.gz"
+        if checksum(previous / name) != spec["files"][name]:
+            raise ValueError("changed previous layer")
+        return partitions(read(previous / name), book, chosen, cfg)
     if cfg.get("deferred"):
         from .reserve import partitions
 

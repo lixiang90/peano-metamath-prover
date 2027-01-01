@@ -1,0 +1,116 @@
+{
+  "name": "cumulative",
+  "source": "strata",
+  "split": 72,
+  "seed": 18059417,
+  "guide": "fork",
+  "access": "smaller",
+  "decisions": {
+    "agenda": 3.2,
+    "rank_cap": 12
+  },
+  "mode": "finish",
+  "common": true,
+  "sharing": true,
+  "cap": 10,
+  "per_turn": 20,
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "stress": {
+    "expansions": 72,
+    "tests": 1408,
+    "width": 9
+  },
+  "block": 32,
+  "quota": 64,
+  "discount": 0.98,
+  "variants": {
+    "incumbent": {
+      "installed": true
+    },
+    "reuse": {
+      "installed": true,
+      "shelf": "all"
+    },
+    "context": {
+      "installed": true,
+      "shelf": "context"
+    },
+    "neighbor": {
+      "installed": true,
+      "shelf": "neighbor"
+    },
+    "fusion": {
+      "installed": true,
+      "shelf": "fusion"
+    },
+    "forecast": {
+      "installed": true,
+      "shelf": "forecast"
+    },
+    "measured": {
+      "installed": true,
+      "shelf": "measured"
+    },
+    "young": {
+      "extra": "all"
+    },
+    "reverse": {
+      "installed": true,
+      "extra": "all",
+      "reverse": true
+    }
+  },
+  "comparisons": [
+    "incumbent/prior",
+    "reuse/incumbent",
+    "reuse/young",
+    "reuse/reverse",
+    "young/prior",
+    "fusion/incumbent",
+    "neighbor/incumbent",
+    "context/incumbent",
+    "reuse/measured",
+    "forecast/measured"
+  ],
+  "replication": [
+    "reuse/forecast",
+    "reuse/measured",
+    "fusion/neighbor",
+    "fusion/context",
+    "neighbor/context"
+  ],
+  "hardness": [
+    "reuse/measured"
+  ],
+  "deferred": true,
+  "generation": {
+    "stage": "strata",
+    "seed": 404359152,
+    "batches": 144,
+    "modes": [
+      "pool",
+      "walk",
+      "branch"
+    ],
+    "transfer": [
+      "raw",
+      "splice",
+      "graft"
+    ],
+    "draws": 3800,
+    "quota": 19,
+    "min_calls": 6,
+    "max_calls": 22,
+    "max_open": 4,
+    "max_words": 112,
+    "merge": 0.32
+  },
+  "model": "16ab8b176265471a438a7aa5ceec69e25fb90219d5ef0cc9aebf96e4f8b549df",
+  "bank": "ef70b1eec544ee7041bf1c4f77e18285fbb131937a8096461aa3cd58d65a024e",
+  "installed_size": 128,
+  "succession": "cb54e2de2a94337247e832894a79d45363617d81e9e27e8306fa1790ba568592"
+}

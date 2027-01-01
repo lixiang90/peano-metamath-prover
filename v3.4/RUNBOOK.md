@@ -246,3 +246,83 @@ python $r check_rules "$w/paid-stress-check" "$w/paid-stress" --kind pressure --
 ```
 
 在复现已发布结果时仍将 `$m` 指向已发布清单。若自行构建新库和新模型，`assemble` 的 `--ancestor` 和 `--teacher` 应对应自己的两代发现库，并改用新冻结目录。各轮的散列绑定实验输入和训练资料，重新计时不会得到与本机完全相同的收据。
+
+
+## 第六至八轮共有的核查入口
+
+只复核已发布证据时，不需要 CUDA、开发探针的完整原始档或本机的旧运行目录。以下为各轮陆续发布时使用的命令。工作目录取新路径。Python 入口要在仓库根目录运行。
+
+```powershell
+$r = 'v3.4/run.py'
+$e = 'v3.4/evidence'
+$p = 'v3.4/plans'
+$w = 'outputs/v34-check'
+$f = "$e/future"
+$b = "$e/prospective"
+python $r nominate $f
+python $r bundle $b
+python $r bundle "$e/prospective-roles"
+python $r adjudicate "$w/again6" "$b/renewed" "$b/transfer" --flags "$b/challenged"
+python $r restart "$w/rebuilt6" "$b/transfer/public" "$b/renewed" --lock $f
+python $r burden "$w/stress6" "$b/challenged" "$b/transfer" $f --flags "$b/future-pressure"
+python $r roles "$w/instances6" "$b/transfer" "$b/renewed" "$b/challenged" "$b/future-pressure"
+python $r show_transfer "$w/nf" $f "$b/transfer" "$b/renewed" "$b/challenged" nf 6017 --arm reuse --grade independent --level detour --targets 1320 4619 --official
+python $r show_transfer "$w/ql" $f "$b/transfer" "$b/renewed" "$b/challenged" ql 959 --arm clean --level detour --targets 224 8440 --official
+Get-FileHash "$w/again6/totals.json","$b/challenged/totals.json"
+Get-FileHash "$w/stress6/totals.json","$b/future-pressure/totals.json"
+Get-FileHash "$w/instances6/totals.json","$e/prospective-roles/roles6/totals.json"
+python $r nominate "$e/children"
+python $r bundle "$e/children-checks"
+```
+
+`nominate` 不带训练参数时复算排序、特征和清单。复核第七轮时还会用父代的实际调用材料重新求证，包含背景库失解和单加成功的检查。评分用 `--flags` 时会重算整题能否一步套用候选库，沿用档案覆盖标记。压力检查的同名参数沿用开发档案的单步覆盖标记，重新执行删前提、旧库加长和父代替换。修改本地文件后，要用新目录重跑。摘要中存有环境相关的时间，不要求两次独立求证得到相同耗时。原始计分读取同一份测量计时，因而可比较输出散列。
+
+`--official` 需要本地可执行的官方 Metamath。没有官方程序时可去掉该选项做内部和独立字符串复核，这种运行不满足正式入库要求。也可以用其他平台的 Metamath 直接读例子的 `uses.mm`，执行 `verify proof *`。
+
+## 从发现阶段构建第六、七轮
+
+接第五轮的工作目录。下面以已发布的前三个清单为背景，重做新一轮开发试用和价值训练。旧档的生成见 [v3.3](../v3.3/README.md)。使用同一份已发布的行动核心，确保与背景散列相符。自己重新训练行动核心时，要连同上游冻结清单一起更新，不能只替换某个权重文件。
+
+```powershell
+$w = 'outputs/v34-repeat'
+$h = 'outputs/v33-dec30/known'
+$m = "$e/successor/core"
+$already += "$w/expense"
+python $r fresh "$w/newborn" "$p/novel.json" "$w/produce" $h
+python $r check_rules "$w/newborn-check" "$w/newborn" --official --chunk 512
+python $r generate "$w/encounters" "$p/encounters.json" --exclude @already --catalog @banks --tags $tags
+python $r certify "$w/encounters-check" "$w/encounters" --official --chunk 512
+python $r needs "$w/needs" "$p/needs.json" "$w/encounters" "$w/newborn" $m
+python $r check_rules "$w/needs-check" "$w/needs" --kind pressure --official --chunk 512
+python $r payout "$w/payout" "$w/needs" "$w/newborn" "$w/encounters" "$w/produce" $h $m
+python $r value "$w/live-value" "$p/live_value.json" $m "$w/payout"
+$f = "$w/my-future"
+python $r nominate $f "$p/prospective.json" "$p/transfer.json" "$w/newborn" "$w/payout" "$w/live-value" "$w/newborn-check"
+$already += "$w/encounters"
+python $r generate "$w/transfer" "$p/transfer.json" --exclude @already --catalog @banks --tags $tags
+python $r certify "$w/transfer-check" "$w/transfer" --official --chunk 512
+python $r transfer "$w/renewed" "$w/transfer" --lock $f
+python $r adjudicate "$w/challenged" "$w/renewed" "$w/transfer" --archive $h --training "$w/produce/public" --lock $f
+python $r check_rules "$w/challenge-check" "$w/challenged" --kind pressure --official --chunk 512
+python $r restart "$w/transfer-repeat" "$w/transfer/public" "$w/renewed" --lock $f
+python $r burden "$w/future-pressure" "$w/challenged" "$w/transfer" $f --probes "$w/encounters"
+python $r roles "$w/roles6" "$w/transfer" "$w/renewed" "$w/challenged" "$w/future-pressure" --lock $f
+python $r fusion "$w/breed" "$p/fusion.json" "$w/needs" "$w/encounters" "$w/produce" $h --ancestor $f
+python $r check_rules "$w/breed-check" "$w/breed" --official --chunk 512
+$already += "$w/transfer"
+$banks = @("$w/breed") + $banks
+python $r generate "$w/crucible" "$p/crucible.json" --exclude @already --catalog @banks --tags $tags
+python $r certify "$w/crucible-check" "$w/crucible" --official --chunk 512
+python $r needs "$w/newNeeds" "$p/intervene.json" "$w/crucible" "$w/breed" $m
+python $r check_rules "$w/newNeeds-check" "$w/newNeeds" --kind pressure --official --chunk 512
+python $r payout "$w/newScore" "$w/newNeeds" "$w/breed" "$w/crucible" "$w/produce" $h $m
+$c = "$w/my-children"
+python $r nominate $c "$p/children.json" "$p/offspring.json" "$w/breed" "$w/newScore" "$f/value" "$w/breed-check" --ancestor $f --encounters "$w/encounters" --acquisition "$w/needs"
+$already += "$w/crucible"
+python $r generate "$w/offspring" "$p/offspring.json" --exclude @already --catalog @banks --tags $tags
+python $r certify "$w/offspring-check" "$w/offspring" --official --chunk 512
+python $r transfer "$w/descendants" "$w/offspring" --lock $c
+python $r adjudicate "$w/offspring-score" "$w/descendants" "$w/offspring" --archive $h --training "$w/produce/public" --lock $c
+```
+
+完全自建的运行应始终使用自己冻结的背景。第八轮计划中特别固定了已公布第六轮输入的散列。若为新实验，另建配置、更新输入散列、换种子并重新冻结，保存该次实验的独立归档。

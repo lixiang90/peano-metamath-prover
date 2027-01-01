@@ -405,11 +405,14 @@ def main():
         p.add_argument(name, type=Path)
     p.add_argument("--evidence", type=Path, default=HERE / "evidence")
     p.add_argument("--attempts", type=int)
+    p.add_argument(
+        "--ancestor", type=Path, help="the development lock bound to this specific acquisition run"
+    )
     a = p.parse_args()
     cfg = read(a.config)
     if a.attempts is not None:
         cfg["attempts"] = a.attempts
-    a.lock = a.evidence / "future"
+    a.lock = a.ancestor or a.evidence / "future"
     frozen = load_lock(a.lock)
     a.books = {k: a.evidence / k for k in cfg["earlier"]}
     for path in a.books.values():

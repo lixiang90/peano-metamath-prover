@@ -272,7 +272,18 @@ def worker(job):
     if ancestors:
         parents = read(a.evidence / "future" / "banks" / (n + ".json.gz"))["bank"]
         optional.extend(Derivation.read(parents[i]["derivation"]) for i in ancestors)
-    active = Live(g, load(a.lock / "core"), old, optional, cfg)
+    if cfg.get("succession"):
+        from .ladder import Levels
+
+        active = Levels(g, load(a.lock / "core"), old, peers, cut, cfg, optional[len(peers) :])
+    elif cfg.get("deferred"):
+        from .reserve_physical import Loaded
+
+        if ancestors:
+            raise ValueError("ancestral intervention not available under late access")
+        active = Loaded(g, load(a.lock / "core"), old, peers, cut, cfg)
+    else:
+        active = Live(g, load(a.lock / "core"), old, optional, cfg)
     if a.flags:
         require(a.flags, n)
         prior = Recorded(qs, read(a.flags / n / "details.json.gz")["groups"])
@@ -349,7 +360,13 @@ def main():
     a.source = a.source / "public"
     declare(a.out, plan)
     jobs = [(a, n, plan) for n in a.systems if pending(a.out, n, a.resume)]
-    paths = [a.evidence / b / "banks" for b in a.books] + [f / "public" for f in a.probes]
+    from .transfer import predecessor_paths
+
+    paths = (
+        [a.evidence / b / "banks" for b in a.books]
+        + [f / "public" for f in a.probes]
+        + predecessor_paths(a.lock, plan["config"])
+    )
     parallel(
         worker,
         jobs,

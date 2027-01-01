@@ -37,7 +37,7 @@ from .lock import load_lock
 from .obstacles import run_queue
 from .policy import load
 from .tail import Index, application, bitset
-from .transfer import expand_requests, library
+from .transfer import expand_requests, library, predecessor_paths
 
 
 def partitions(book, chosen, cfg):
@@ -225,7 +225,10 @@ def worker(job):
     ):
         raise ValueError("input drift")
     qs = questions(a.source, n)[: a.limit]
-    ledger, counts = measure(g, qs, n, cfg, old, peers, masks, ids, cut, load(a.lock / "core"))
+    run = measure
+    if cfg.get("succession"):
+        from .ladder import measure as run
+    ledger, counts = run(g, qs, n, cfg, old, peers, masks, ids, cut, load(a.lock / "core"))
     folder = a.out / n
     write(folder / "ledger.json.gz", ledger)
     note = dict(
@@ -259,6 +262,8 @@ def main():
         or frozen["files"]["core/model.json"] != cfg["model"]
     ):
         raise ValueError("wrong experiment")
+    if cfg.get("succession") and cfg["succession"] != frozen["inputs"]["ancestor"]:
+        raise ValueError("mismatched parents")
     if checksum(a.lock / "lock.json") != cfg["bank"]:
         raise ValueError("wrong bank")
     mapping = {}
@@ -281,7 +286,15 @@ def main():
     parallel(
         worker,
         jobs,
-        [*bases(a), a.source, a.out, a.lock / "core", a.lock / "banks", a.lock / "admit"],
+        [
+            *bases(a),
+            a.source,
+            a.out,
+            a.lock / "core",
+            a.lock / "banks",
+            a.lock / "admit",
+            *predecessor_paths(a.lock, cfg),
+        ],
         a.workers,
     )
     finish(a.out, a.systems)

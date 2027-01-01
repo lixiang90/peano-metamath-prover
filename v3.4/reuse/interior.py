@@ -52,7 +52,7 @@ def eligible(index, facts, mask, one):
     return exact, one_off, rows
 
 
-def advance(index, j, offset, turn, p, slots, cap, residual):
+def advance(index, j, offset, turn, p, slots, cap, residual, *, fast_rigid=False):
     """Find the first simultaneous binding with at most one smaller, rigid premise left."""
     if cap <= 0:
         raise ValueError("empty allowance")
@@ -99,6 +99,11 @@ def advance(index, j, offset, turn, p, slots, cap, residual):
         goal = subst(t, env)
         if goal in p.facts:
             return walk(at + 1, env, spare)
+        # Replaying the completion-only engine: earlier matches may just
+        # have grounded this slot. Failed rigid lookups spend no unification.
+        # Live search keeps its original charging convention by default.
+        if fast_rigid and not residual and not any(v >= 0 for v in leaves(goal)):
+            return None
         for i in candidates:
             if used == cap:
                 break

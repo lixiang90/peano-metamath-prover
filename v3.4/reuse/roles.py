@@ -31,7 +31,7 @@ from .common import (
 )
 from .diagnostics import Event, ancestor_repeat
 from .lock import load_lock
-from .transfer import library
+from .transfer import library, predecessor_paths
 
 
 def specialize(g, q, d, gap, record):
@@ -185,7 +185,19 @@ def main():
     a.source = a.source / "public"
     jobs = [(a, n, plan) for n in a.systems if pending(a.out, n, a.resume)]
     parallel(
-        worker, jobs, [*bases(a), a.out, a.lock, a.source, a.score, a.observed, a.pressure], a.workers
+        worker,
+        jobs,
+        [
+            *bases(a),
+            a.out,
+            a.lock,
+            a.source,
+            a.score,
+            a.observed,
+            a.pressure,
+            *predecessor_paths(a.lock, plan["config"]),
+        ],
+        a.workers,
     )
     finish(a.out, a.systems)
     categories = defaultdict(Counter)

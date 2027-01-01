@@ -36,7 +36,7 @@ from .joint import event, outside
 from .lock import load_lock
 from .stress import history
 from .tail import flatten
-from .transfer import library, reference, requests
+from .transfer import library, reference, requests, predecessor_paths
 
 
 def verified_controls(cfg, masks, main, i, offset, record):
@@ -391,6 +391,7 @@ def main():
         if not a.training or not a.archive:
             raise ValueError("missing label data")
         paths = [a.training, a.archive]
+    paths.extend(predecessor_paths(a.lock, expected))
     declare(a.out, plan)
     jobs = [(a, n, plan) for n in a.systems if pending(a.out, n, a.resume)]
     parallel(worker, jobs, [*bases(a), *paths, a.out, a.observed, a.source, a.lock], a.workers)

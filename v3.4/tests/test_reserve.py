@@ -9,6 +9,7 @@ from reuse.interior import Live
 from reuse.physical import renumber
 from reuse.reserve import record, Reserve, branch
 from reuse.roles import used
+from reuse.reserve_physical import alternative
 from reuse.tail import bitset
 
 
@@ -34,6 +35,7 @@ def test_protected_restarts_preserve_old_programs_and_physical_ids(name):
         new = large.attempt(state, mask, traces)
         actual = small.attempt(state, small.index.full)
         assert new == renumber(actual, large.offset, candidates)
+        assert new == alternative(large, state, mask)
         assert new.expanded == old.expanded
         assert old.tested + sum(t[2] for t in traces) == new.tested <= cfg["budget"]["tests"]
         if old.path:
