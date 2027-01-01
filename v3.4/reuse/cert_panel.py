@@ -1,0 +1,119 @@
+"""Rebuild every distinct successful primary or counterfactual path using axioms only."""
+
+from argparse import ArgumentParser
+from pathlib import Path
+from time import perf_counter, process_time
+
+from evolution.ledger import EXE, checksum, key, read, stop, write
+from evolution.proof import Packet
+from evolution.study import basis
+
+from .certify import certify
+from .common import (
+    HERE,
+    bases,
+    cli,
+    declare,
+    finish,
+    load_base,
+    origins,
+    parallel,
+    pending,
+    questions,
+    require,
+    seal,
+)
+from .lock import load_lock
+from .panel import load_shelves
+from .tail import flatten
+
+
+def proofs(qs, archive, g, library):
+    for q, record in zip(qs, archive, strict=True):
+        base, _, _, trials, _ = record
+        seen = set()
+        for path in [base[0], *(r[4] for r in trials)]:
+            if path and tuple(path) not in seen:
+                seen.add(tuple(path))
+                yield flatten(g, library, q, path)
+
+
+def check(job):
+    a, n, plan = job
+    folder = a.out / n
+    tic, cpu = perf_counter(), process_time()
+    base = basis(a.root, n)
+    g = load_base(a.root, n)
+    run = read(a.observed / "plan.json")
+    if (
+        require(a.observed, n)["base"] != g.info["sha"]
+        or checksum(a.observed / "complete.json") != plan["result"]
+    ):
+        raise ValueError("result changed")
+    if checksum(a.source / "public" / n / "questions.json.gz") != run["questions"][n]:
+        raise ValueError("different public questions")
+    qs = questions(a.source / "public", n)
+    old, extra, _, _ = load_shelves(a.lock, n, run["experiment"]["arms"])
+    if "caps" in run:
+        # A longer search uses only the historical shelf. Reuse the same
+        # certificate path without ever accepting a new-rule index.
+        extra = []
+        log = [(ans, None, None, [], []) for ans, _ in read(a.observed / n / "answers.json.gz")]
+    else:
+        log = read(a.observed / n / "table.json.gz")
+    certificates = []
+    rows = []
+    for item in proofs(qs, log, g, old + extra):
+        if not rows or rows[-1].n == a.chunk:
+            if rows:
+                certificates.append(
+                    certify(rows.pop(), folder, "answers" + str(len(certificates)), a.official)
+                )
+            rows.append(Packet(base, g))
+        rows[-1].append(item)
+    if rows:
+        certificates.append(certify(rows.pop(), folder, "answers" + str(len(certificates)), a.official))
+    expected = sum(bool(b[0]) + len({tuple(t[4]) for t in tape if t[4]}) for b, _, _, tape, _ in log)
+    if sum(x["proofs"] for x in certificates) != expected:
+        raise ValueError("missing answers")
+    write(folder / "proofs.json", certificates)
+    info = dict(
+        system=n,
+        plan=key(plan),
+        base=g.info["sha"],
+        proofs=expected,
+        rejected=sum(v["rejected_once"] for v in certificates),
+        cpu=process_time() - cpu,
+        seconds=perf_counter() - tic,
+    )
+    seal(folder, info, ["proofs.json"])
+    return n, expected, info["rejected"], round(info["seconds"], 1)
+
+
+def main():
+    p = cli(ArgumentParser(description=__doc__), config=False)
+    p.add_argument("observed", type=Path)
+    p.add_argument("source", type=Path)
+    p.add_argument("--lock", type=Path, default=HERE / "evidence/frozen")
+    p.add_argument("--official", action="store_true")
+    p.add_argument("--chunk", type=int, default=1024)
+    a = p.parse_args()
+    stop()
+    load_lock(a.lock)
+    if checksum(a.lock / "lock.json") != read(a.observed / "plan.json")["lock"]:
+        raise ValueError("different libraries")
+    plan = dict(
+        origins=origins(a),
+        lock=checksum(a.lock / "lock.json"),
+        result=checksum(a.observed / "complete.json"),
+        checker=checksum(EXE) if a.official else None,
+        chunk=a.chunk,
+    )
+    declare(a.out, plan)
+    parallel(
+        check,
+        [(a, n, plan) for n in a.systems if pending(a.out, n, a.resume)],
+        [*bases(a), a.lock, a.observed, a.source / "public", a.out, EXE],
+        a.workers,
+    )
+    finish(a.out, a.systems)

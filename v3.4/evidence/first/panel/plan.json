@@ -1,0 +1,104 @@
+{
+  "origins": {
+    "pa": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+    "trim-pa": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+    "hol": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+    "trim-hol": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+    "ql": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+    "nf": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+    "set": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+    "iset": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b"
+  },
+  "experiment": {
+    "name": "independent",
+    "source": "heldout",
+    "quota": 64,
+    "split": 64,
+    "prior": true,
+    "arms": [
+      "random",
+      "short",
+      "balanced",
+      "graphs",
+      "wins",
+      "cover",
+      "variety",
+      "distinct",
+      "production",
+      "novel",
+      "newrandom",
+      "newgraphs",
+      "newwins",
+      "obstacle",
+      "general",
+      "credit"
+    ],
+    "comparisons": [
+      "distinct/base",
+      "distinct/random",
+      "distinct/short",
+      "distinct/balanced",
+      "distinct/wins",
+      "distinct/cover",
+      "distinct/variety",
+      "distinct/production",
+      "novel/base",
+      "novel/newgraphs",
+      "novel/newrandom",
+      "novel/newwins",
+      "obstacle/base"
+    ],
+    "budget": {
+      "expansions": 9,
+      "tests": 176,
+      "width": 9
+    },
+    "decisions": {
+      "agenda": 3.2,
+      "rank_cap": 12
+    },
+    "guide": "fork",
+    "access": "smaller",
+    "cap": 10,
+    "seed": 641120
+  },
+  "generation": {
+    "stage": "heldout",
+    "seed": 660000,
+    "batches": 128,
+    "modes": [
+      "pool",
+      "walk",
+      "splice",
+      "closed"
+    ],
+    "draws": 2100,
+    "quota": 16,
+    "min_calls": 6,
+    "max_calls": 21,
+    "max_open": 4,
+    "max_words": 108,
+    "merge": 0.32
+  },
+  "lock": "1b005266bf6423d5da6a95813b95b76dfa1c884ce5dd9f144f8a41050d2be974",
+  "indices": {
+    "pa": "5279f5cc8b8b4f5243d8ac90ac603c9a",
+    "trim-pa": "adb41bdc333ad7a8114728d61d6399c2",
+    "hol": "ec71bfe280e7154a1987ce39204f4e78",
+    "trim-hol": "22503aadf5a6f896960a3357296f2fff",
+    "ql": "ab6b94719e05bc220b2022342cc18d34",
+    "nf": "d0054535483834e0583aa781da4390d6",
+    "set": "f54b6cd71be37649fe257cb30db8baf7",
+    "iset": "4b4d36f30cce9d0a334cbc1b2b5a98db"
+  },
+  "questions": {
+    "pa": "1d9b03aff8599d7d2b89ce7a54f9575bb82fe0a9097bde61b8d91ddfb065eb74",
+    "trim-pa": "415ee1a747f65f31e2cd77fc1b0f81a126f6629f338c5a5a6a8a5608629ceec7",
+    "hol": "a711e1cf7dff5746a23753b3f850e040bcdf080d88e0b4b1c189165a14836714",
+    "trim-hol": "e7b02dad5abd9fa4e3f9b890c62bc4466608815d383a0f293026ae000a9cfc13",
+    "ql": "79ccc9f13d38a8e8a3050cdffb112f22cfd0f234d6115c02333c42c873940f04",
+    "nf": "a2a7e91bdf120208e8b6257c6a5f93a3d824a3e8fc67a3b545c8647972250cfd",
+    "set": "4e731df8a2be4b50c9e550f59e491b9eee7942276643d6f9a68ffdeb947113e9",
+    "iset": "a2428106f5db7e1db84a725d039d811057d306bfa5db61d5ec71c2776bf64a27"
+  }
+}

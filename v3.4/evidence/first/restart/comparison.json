@@ -1,0 +1,58 @@
+{
+  "pa": {
+    "shared": 54912,
+    "answers": 76064,
+    "withdrawals": 2592,
+    "single": 2592,
+    "critical": 2416
+  },
+  "trim-pa": {
+    "shared": 41472,
+    "answers": 89600,
+    "withdrawals": 1772,
+    "single": 1772,
+    "critical": 1733
+  },
+  "hol": {
+    "answers": 98240,
+    "shared": 32832,
+    "withdrawals": 3706,
+    "single": 3706,
+    "critical": 2197
+  },
+  "trim-hol": {
+    "shared": 69184,
+    "answers": 61888,
+    "withdrawals": 8175,
+    "single": 8175,
+    "critical": 3438
+  },
+  "ql": {
+    "shared": 57472,
+    "answers": 73600,
+    "withdrawals": 4239,
+    "single": 4239,
+    "critical": 3296
+  },
+  "nf": {
+    "shared": 59984,
+    "answers": 67360,
+    "withdrawals": 1938,
+    "single": 1938,
+    "critical": 1623
+  },
+  "set": {
+    "answers": 57504,
+    "withdrawals": 1529,
+    "single": 1529,
+    "critical": 1346,
+    "shared": 73568
+  },
+  "iset": {
+    "answers": 48736,
+    "shared": 82336,
+    "withdrawals": 1999,
+    "single": 1999,
+    "critical": 1793
+  }
+}

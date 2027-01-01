@@ -1,0 +1,67 @@
+[
+  {
+    "file": "answers0.mm",
+    "sha": "136e45eea73272c8ca38a51a3952bee63ba52a07e7820bcacec467f6e5692313",
+    "proofs": 1024,
+    "axioms": 77,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "384469467412926850e0ae6b56ce6f3b5dca966ac1907b5f7ffd7853ed035031",
+    "independent": {
+      "axioms": 77,
+      "proofs": 1024
+    },
+    "rejected_once": false
+  },
+  {
+    "file": "answers1.mm",
+    "sha": "bc90faa582082c6da9846b7cde0bf44709a78282c23ed91a4e1bec401c9db8f6",
+    "proofs": 1024,
+    "axioms": 77,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "6a4e16985f26cd2d1a09173da72c676f2a234d99260373fe3d5937ee70ac0b8a",
+    "independent": {
+      "axioms": 77,
+      "proofs": 1024
+    },
+    "rejected_once": false
+  },
+  {
+    "file": "answers2.mm",
+    "sha": "2a5ebdfd525b9cfeb3e9fe89e45f03b555cbb21cda0a957917fe8c7c4e21afc0",
+    "proofs": 1024,
+    "axioms": 77,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "c8dae1eef364e1226f97e742b32fc3a00987c1d9ef6f7d7f51eb984d5eea7691",
+    "independent": {
+      "axioms": 77,
+      "proofs": 1024
+    },
+    "rejected_once": false
+  },
+  {
+    "file": "answers3.mm",
+    "sha": "8226505643f1cb6359a322c9d8a67a17e772dde7112e2f1c7f37d58572512e13",
+    "proofs": 1024,
+    "axioms": 77,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "4ee4aaad8693aa24483734af116ffa640e97fd022be19825905e7d3bc6afea7a",
+    "independent": {
+      "axioms": 77,
+      "proofs": 1024
+    },
+    "rejected_once": false
+  },
+  {
+    "file": "answers4.mm",
+    "sha": "3f91796a1bca947b30eb344abcb6403cc279740e2ea0172ede2e04073520050b",
+    "proofs": 923,
+    "axioms": 77,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "51df5309cfc1fdfdddb14ba0e6274409d3380723133969960e25ecc4147c2ed6",
+    "independent": {
+      "axioms": 77,
+      "proofs": 923
+    },
+    "rejected_once": false
+  }
+]

@@ -51,3 +51,40 @@ python $r profiles "$w/signals" "$w/probeExtra" "$w/pool" "$w/core" "$w/probe"
 python $r profiles "$w/signalsBare" "$w/probePlain" "$w/pool" "$w/core" "$w/probe"
 python $r value "$w/value" "$p/value.json" "$w/core" "$w/signals" "$w/signalsBare"
 ```
+
+## 冻结和第一次盲测
+
+```powershell
+python $r choose "$w/pick" "$p/choices-dev.json" "$w/pool" "$w/signals" "$w/core" "$w/value"
+python $r choose "$w/pickBare" "$p/choices-dev.json" "$w/pool" "$w/signalsBare" "$w/core" "$w/value"
+python $r develop "$w/curves" "$w/pick" "$w/devExtra" "$w/pool" "$w/dev"
+python $r develop "$w/curvesBare" "$w/pickBare" "$w/devPlain" "$w/pool" "$w/dev"
+python $r lock "$w/my-lock" "$w" "$p/independent.json" "$p/heldout.json"
+python $r generate "$w/heldout" "$p/heldout.json" --exclude @already --catalog @banks "$w/pool" --tags $tags
+python $r certify "$w/heldout-check" "$w/heldout" --workers 4 --chunk 1024 --official
+python $r panel "$w/panel" "$w/heldout"
+python $r evaluate "$w/score" "$w/panel" "$w/heldout" "$w/produce"
+python $r cert_panel "$w/panel-check" "$w/panel" "$w/heldout" --official --workers 5
+python $r physical "$w/revisit" "$w/heldout/public" "$w/panel"
+python $r deeper "$w/deep" "$w/heldout/public" "$w/panel" "$w/score" --workers 7
+python $r cert_panel "$w/deep-check" "$w/deep" "$w/heldout" --official --workers 5
+python $r latency "$w/latency" "$w/heldout/public" "$w/score"
+python $r release export "$w/first" --work $w
+```
+
+默认读取已发布的冻结库。全程使用本地重训时，从 `panel` 起对用到冻结库的命令追加 `--lock "$w/my-lock"`。训练浮点环境、计时和校验日志可能使字节摘要不同。实际检验时检查规则顺序、题面、证明和统计结果。
+
+## 只用仓库里的发布文件
+
+```powershell
+$r = 'v3.4/run.py'
+$e = 'v3.4/evidence'
+python $r release verify "$e/first"
+python $r bundle "$e/longer"
+python $r physical outputs/v34-check-physical "$e/first/public" "$e/first/panel"
+python $r deeper outputs/v34-check-depth "$e/first/public" "$e/first/panel" "$e/first/score"
+python $r cert_panel outputs/v34-check-answers "$e/first/panel" "$e/first" --official
+python $r cert_panel outputs/v34-check-long "$e/longer/deep" "$e/first" --official
+```
+
+`release verify` 重新执行选择、验证证明、重算直接覆盖、撤回、题对和统计。默认使用公开证据中已存的产生区覆盖标记。如果也重新生成了产生区，可加 `--training "$w/produce"` 校验其逐组题面散列并独立重算这些标记。外部核验另用 `cert_panel`。两种独立检查都不需要重新训练。

@@ -1,0 +1,15 @@
+{
+  "system": "trim-pa",
+  "base": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+  "plan": "0d49df5185f3992cc6952602a734159a",
+  "counts": {
+    "queries": 8192,
+    "solved": 6579,
+    "expanded": 219093,
+    "tested": 1002680,
+    "holes": 29438
+  },
+  "cpu": 112.25,
+  "seconds": 112.86877979999554,
+  "answers.json.gz": "d48e4da262582a4472d2894d20faf2c773eee832290e48686ad44c576c20107a"
+}

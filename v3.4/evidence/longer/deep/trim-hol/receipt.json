@@ -1,0 +1,15 @@
+{
+  "system": "trim-hol",
+  "base": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+  "plan": "0d49df5185f3992cc6952602a734159a",
+  "counts": {
+    "queries": 8192,
+    "solved": 7251,
+    "expanded": 153037,
+    "tested": 1090205,
+    "holes": 30584
+  },
+  "cpu": 104.375,
+  "seconds": 105.19734880000033,
+  "answers.json.gz": "ef1df4b63d8c259ddedc3254aadda441e0e454c57549502cb82379e86e6c687b"
+}

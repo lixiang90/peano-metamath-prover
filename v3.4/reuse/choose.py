@@ -94,6 +94,43 @@ def alternatives(data, cat, library, weights, old, seed):
     return scores, preds, blind
 
 
+def decide(g, n, cat, library, data, weights, spec, cfg, coverage, out=None):
+    scores, pred, blind = alternatives(
+        data, cat, library, weights, spec["prior"], seed_of("admit", n, cfg["seed"])
+    )
+    groups = {
+        "all": [True] * len(cat),
+        "cut": [v["roots"] > 0 for v in cat],
+        "request": [v["requests"] > 0 for v in cat],
+        "obstacle": [not v["roots"] for v in cat],
+        "novel": [v["fresh"] for v in cat],
+        "known": [not v["fresh"] for v in cat],
+        "production": [v["production"] for v in cat],
+        "intersection": [v["intersection"] > 0 for v in cat],
+        "stochastic": [v["balanced"] == 0 and v["random"] > 0 for v in cat],
+        "unfitted": (data["fold"] == 3).tolist(),
+    }
+    chosen = {}
+    for name, s in cfg["arms"].items():
+        stop(out)
+        base = s["score"]
+        factor = s.get("diversify", 0.0)
+        objective = scores[base]
+        if "prior" in s:
+            # Shrink sparse counts towards a prospective count estimate.
+            objective = objective + s["prior"] * scores[s["estimate"]]
+        chosen[name] = ranked(
+            g,
+            library,
+            objective,
+            s.get("max", cfg["max"]),
+            groups[s.get("pool", "all")],
+            coverage if factor else None,
+            factor,
+        )
+    return chosen, groups, pred, blind
+
+
 def choose(job):
     a, n, plan = job
     tic, cpu = perf_counter(), process_time()
@@ -117,39 +154,7 @@ def choose(job):
     weights = load_value(a.value, a.model)
     if checksum(a.value / "value.json") != plan["value"]:
         raise ValueError("different readout")
-    scores, pred, blind = alternatives(
-        data, cat, library, weights, spec["prior"], seed_of("admit", n, cfg["seed"])
-    )
-    groups = {
-        "all": [True] * len(cat),
-        "cut": [v["roots"] > 0 for v in cat],
-        "request": [v["requests"] > 0 for v in cat],
-        "obstacle": [not v["roots"] for v in cat],
-        "novel": [v["fresh"] for v in cat],
-        "known": [not v["fresh"] for v in cat],
-        "production": [v["production"] for v in cat],
-        "intersection": [v["intersection"] > 0 for v in cat],
-        "stochastic": [v["balanced"] == 0 and v["random"] > 0 for v in cat],
-        "unfitted": (data["fold"] == 3).tolist(),
-    }
-    chosen = {}
-    for name, s in cfg["arms"].items():
-        stop(a.out)
-        base = s["score"]
-        factor = s.get("diversify", 0.0)
-        objective = scores[base]
-        if "prior" in s:
-            # Shrink sparse counts towards a prospective count estimate.
-            objective = objective + s["prior"] * scores[s["estimate"]]
-        chosen[name] = ranked(
-            g,
-            library,
-            objective,
-            s.get("max", cfg["max"]),
-            groups[s.get("pool", "all")],
-            coverage if factor else None,
-            factor,
-        )
+    chosen, groups, pred, blind = decide(g, n, cat, library, data, weights, spec, cfg, coverage, a.out)
     write(folder / "chosen.json.gz", chosen)
     write(folder / "estimates.json.gz", dict(blind=blind.tolist(), future=pred.tolist()))
     info = dict(

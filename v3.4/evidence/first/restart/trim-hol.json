@@ -1,0 +1,28 @@
+{
+  "system": "trim-hol",
+  "base": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+  "plan": "a530caed248935cb635773982f35bfe5",
+  "counts": {
+    "base": 8192,
+    "won": 4324,
+    "physical": 61888,
+    "single": 4135,
+    "withdrawals": 8175,
+    "lost": 3438
+  },
+  "work": {
+    "queries": 20502,
+    "solved": 4324,
+    "expanded": 168823,
+    "tested": 1249268,
+    "holes": 61152,
+    "lookups": 127798,
+    "indexed": 518709,
+    "considered": 430041,
+    "extra_tests": 928346,
+    "hits": 17047
+  },
+  "cpu": 123.015625,
+  "seconds": 123.95068370000081,
+  "answers.json.gz": "4adce0d78078cca8a12cb926de08989197149252da4d91b9db6fbedf36f9497b"
+}

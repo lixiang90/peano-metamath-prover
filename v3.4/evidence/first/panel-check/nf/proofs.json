@@ -1,0 +1,67 @@
+[
+  {
+    "file": "answers0.mm",
+    "sha": "9cc45aa05e0f422d7de8367e791558289c04b82c6e704f73612f8ede99372632",
+    "proofs": 1024,
+    "axioms": 363,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "34463e3e885f1e91f170b0906e3b76698d57a81ef27e23a1c0a9bfced442becd",
+    "independent": {
+      "axioms": 363,
+      "proofs": 1024
+    },
+    "rejected_once": false
+  },
+  {
+    "file": "answers1.mm",
+    "sha": "605c16ef0ba62f7ff5b9bf91dcdf52c98bfc53d4d33c3ba69cd20c9b4427d2f7",
+    "proofs": 1024,
+    "axioms": 363,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "e9c248d4210ebc81a470147fe5c1d0689bc07da511b135761cf68dad51291edb",
+    "independent": {
+      "axioms": 363,
+      "proofs": 1024
+    },
+    "rejected_once": false
+  },
+  {
+    "file": "answers2.mm",
+    "sha": "d493eb9750ad1508f9600b4da5f1084eab3dc6f98752d124a905ddd3572415e6",
+    "proofs": 1024,
+    "axioms": 363,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "581979eb49643c17f0af2a47eaa96872e1db6c8dd7a80927162f4d04d7719592",
+    "independent": {
+      "axioms": 363,
+      "proofs": 1024
+    },
+    "rejected_once": false
+  },
+  {
+    "file": "answers3.mm",
+    "sha": "89dfa4ad3fd38da9b5586cbeadaf28c42109f8ae2a444535e68e23f0ee19db85",
+    "proofs": 1024,
+    "axioms": 363,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "3de0ea19a29590c5e49724f9460529e11cb77e8bd635b22318cb58416418f086",
+    "independent": {
+      "axioms": 363,
+      "proofs": 1024
+    },
+    "rejected_once": false
+  },
+  {
+    "file": "answers4.mm",
+    "sha": "315311d28f35bfe8b12985faea98ebbc3857cedca731051dad85f4f61488fb8c",
+    "proofs": 424,
+    "axioms": 363,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "cd197c238cb33b14024a04c79a8770d999837a55564d963357475e710ae98415",
+    "independent": {
+      "axioms": 363,
+      "proofs": 424
+    },
+    "rejected_once": false
+  }
+]
