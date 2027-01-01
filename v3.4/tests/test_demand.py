@@ -94,3 +94,48 @@ def test_discovery_observer_changes_no_decisions():
         a = live.solve(item.q, 0)
         b, _, _ = discover(live, idx, share, item.q, cfg, Random(7))
         assert a == b
+
+
+def test_replication_is_prospective_and_does_not_double_count():
+    from dataclasses import replace
+    from reuse.adjudicate import group
+    from reuse.diagnostics import Event
+    from reuse.evidence import unrelated
+
+    g = load_base(PREV, "ql")
+    items = Frontier(g, raw(g), 404, Limits(), "walk").run(850, 90)
+    qs = [d.q for d in items]
+    left = Event(0, 0, "one", (1, -2, 3), "a", False, False, False, True)
+    right = next(
+        candidate
+        for k in range(1, len(qs))
+        if unrelated(
+            g, qs, left, (candidate := replace(left, target=k, batch=3, mode="two", context=(2, -2, 1)))
+        )
+    )
+    entries = {k: [(left, True, False), (right, True, False)] for k in (1, 2)}
+    credit, records, stats = group(g, qs, entries, 2)
+    assert stats["raw_recurrent"] == stats["hard_recurrent"] == 2
+    assert credit["hard"] == {right.target}
+    assert records["1"]["sets"]["raw"]["matched"] == {right.target: 0}
+    for a, b in (
+        (replace(left, batch=2), right),
+        (left, replace(right, context=left.context)),
+        (left, replace(right, target=left.target)),
+    ):
+        assert not group(g, qs, {1: [(a, True, False), (b, True, False)]}, 2)[0]["raw"]
+    for b in (replace(right, cycle=True), replace(right, prior=True)):
+        uses = group(g, qs, {1: [(left, True, False), (b, True, False)]}, 2)[0]
+        assert uses["raw"] and not uses["hard"]
+
+
+def test_other_shelf_cannot_supply_a_retracted_rule():
+    from reuse.adjudicate import verified_controls
+
+    cfg = {"variants": {"new": {"shelf": "active"}}}
+    masks = {"prior": 0, "new": 3}
+    results = {"prior": [[[]]], "new": [[[4]]]}
+    controls = [{"new": {"0": [[[]], [[4]]]}}, {"prior": [[[]], [[]]]}]
+    assert len(verified_controls(cfg, masks, results, 0, 4, controls)) == 4
+    with pytest.raises(ValueError):
+        verified_controls(cfg, masks, results, 0, 4, [controls[0], {}])

@@ -1,0 +1,53 @@
+{
+  "config": {
+    "source": "encounters",
+    "seed": 188490,
+    "mode": "finish",
+    "guide": "fork",
+    "access": "smaller",
+    "budget": {
+      "expansions": 9,
+      "tests": 176,
+      "width": 9
+    },
+    "stress": {
+      "expansions": 72,
+      "tests": 1408,
+      "width": 9
+    },
+    "decisions": {
+      "agenda": 3.2,
+      "rank_cap": 12
+    },
+    "sharing": true,
+    "common": true,
+    "cap": 10,
+    "per_turn": 20,
+    "draw": 48,
+    "try_rules": 12,
+    "prefer_complete": true
+  },
+  "origins": {
+    "pa": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+    "trim-pa": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+    "hol": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+    "trim-hol": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+    "ql": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+    "nf": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+    "set": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+    "iset": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b"
+  },
+  "model": "16ab8b176265471a438a7aa5ceec69e25fb90219d5ef0cc9aebf96e4f8b549df",
+  "questions": {
+    "pa": "ab723e3ab142170f1be940cb6bada007bb167dcecb1d0bb8be9d0888135bd381",
+    "trim-pa": "ba2e032eca79cf39c2ac1693d94de008a5dbe6166221f7428794ab6efdaae157",
+    "hol": "9edf1cdd7ddbd37ebb50201766974536c384c4ee8aef0e61a45ed6348b15e5f9",
+    "trim-hol": "ab59b160002dfb8484dd0d29d2c0cfd6adbeb6e629c8508d5ce1c89f18eef8e0",
+    "ql": "66a723c5fdc7fed58a19388c9ff96170cd090be2f97c670fc26763a85f5cb342",
+    "nf": "c50b99837a941fdfb3e080064366f65ca4128932ed42039ab16be5531f6e48a9",
+    "set": "8ba90db1ed3e6329be68c6866117cd003aecc1f596e2123c5ef0142fda16107a",
+    "iset": "62d9698182f5937ad2fc0b47f45273548681e9449e45c9ef44e9f478159b89f8"
+  },
+  "limit": null,
+  "book": "80b017bcf4d491325ad5c70eb1feee03926b2b80a9b0dd5d1b2bf8f44b95982a"
+}
