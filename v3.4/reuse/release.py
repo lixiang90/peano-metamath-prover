@@ -13,7 +13,7 @@ from evolution.proof import Derivation, replay
 
 from .choose import decide
 from .common import HERE, PREV, check, load_base, parallel, questions, require
-from .evaluate import labels, score, summarize
+from .evaluate import labels, provenance, score, summarize
 from .evidence import layout
 from .lock import load_lock
 from .panel import load_shelves
@@ -29,6 +29,8 @@ def export(a):
     lock = load_lock(a.lock)
     src = a.work
     paths = {}
+    unanswered = read(src / a.source / "plan.json")["config"].get("unwitnessed", False)
+    record = "parents.json.gz" if unanswered else "witnesses.json.gz"
 
     def add(file, rel):
         target = a.out / rel
@@ -48,12 +50,12 @@ def export(a):
     for n in lock["systems"]:
         for side, files in [
             ("public", ["questions.json.gz"]),
-            ("hidden", ["witnesses.json.gz", "sampling.json.gz"]),
+            ("hidden", [record, "sampling.json.gz"]),
         ]:
             for file in files:
                 add(src / a.source / side / n / file, f"{side}/{n}/{file}")
     add(src / a.score / "totals.json", a.score + "/totals.json")
-    for name in (a.source, a.observed):
+    for name in [a.observed] if unanswered else [a.source, a.observed]:
         folder = src / (name + "-check")
         if read(folder / "plan.json")["checker"] is None:
             raise ValueError("official verifier missing")
@@ -141,10 +143,16 @@ def verify_one(job):
     if len(library) != len({d.q.tag() for d in library}):
         raise ValueError("duplicate claim")
     choose_again(g, n, a.lock, ref, rows, library)
-    sample = read(base / "hidden" / n / "witnesses.json.gz")
+    sample = provenance(g, qs, base / "hidden" / n, plan["generation"])
     layout_ = layout(read(base / "hidden" / n / "sampling.json.gz"))
-    for q, path in zip(qs, sample, strict=True):
-        replay(g, g.blueprints, Derivation(q, tuple(path)))
+    unanswered = plan["generation"].get("unwitnessed", False)
+    if unanswered:
+        primitive = Table(g)
+        if any(q.goal in q.premises or primitive.direct(q) is not None for q in qs):
+            raise ValueError("trivial question")
+    else:
+        for q, path in zip(qs, sample, strict=True):
+            replay(g, g.blueprints, Derivation(q, tuple(path)))
     archives = read(observed / n / "table.json.gz")
     detail = read(scored / n / "evidence.json.gz")
     flags = detail["flags"]
@@ -165,10 +173,11 @@ def verify_one(job):
     result["batches"] = {str(k): v for k, v in result["batches"].items()}
     if result != read(scored / n / "summary.json.gz"):
         raise ValueError("different counts")
-    corpus = require(base / (manifest["source"] + "-check"), n)
+    if not unanswered and require(base / (manifest["source"] + "-check"), n)["proofs"] != len(qs):
+        raise ValueError("construction count mismatch")
     cert = require(base / (manifest["observed"] + "-check"), n)
     actual = sum(bool(r[0][0]) + len({tuple(t[4]) for t in r[3] if t[4]}) for r in archives)
-    if corpus["proofs"] != len(qs) or actual != cert["proofs"]:
+    if actual != cert["proofs"]:
         raise ValueError("certificate count mismatch")
     return n, len(library) + len(old), len(qs), actual
 
@@ -193,7 +202,7 @@ def verify(a):
     if summary != read(report / "totals.json"):
         raise ValueError("independent summary mismatch")
     print(
-        "Verified rules, construction proofs, answer paths",
+        "Verified rules, original or parent proofs, answer paths",
         *[sum(t[j] for t in results) for j in (1, 2, 3)],
     )
 

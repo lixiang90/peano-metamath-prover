@@ -54,7 +54,21 @@ def check(job):
         raise ValueError("different public questions")
     qs = questions(a.source / "public", n)
     old, extra, _, _ = load_shelves(a.lock, n, run["experiment"]["arms"])
-    if "caps" in run:
+    if "repeats" in run and "warm" in run:
+        # Sort the physical arms' macro indices into [historical, distinct].
+        # Some controls deliberately duplicate the historical rules as extras.
+        _, extra, _, _ = load_shelves(a.lock, n, ["distinct"])
+        measurement = read(a.observed / n / "sample.json.gz")
+        qs = [qs[j] for j in measurement["ids"]]
+        offset = len(g.blueprints) + len(old)
+        paths = [[] for _ in qs]
+        for name, row in measurement["answers"].items():
+            shift = len(old) if name in ("both9", "refresh9") else 0
+            for outcomes, (answer, _) in zip(paths, row, strict=True):
+                if answer[0]:
+                    outcomes.append([v - shift if v >= offset else v for v in answer[0]])
+        log = [([[]], None, None, [[0, 0, 0, 0, path] for path in solved], []) for solved in paths]
+    elif "caps" in run:
         # A longer search uses only the historical shelf. Reuse the same
         # certificate path without ever accepting a new-rule index.
         extra = []

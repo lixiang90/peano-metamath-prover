@@ -1,0 +1,436 @@
+{
+  "system": "trim-pa",
+  "arm": "distinct",
+  "rule": 163,
+  "condition": "strong",
+  "lock": "1b005266bf6423d5da6a95813b95b76dfa1c884ce5dd9f144f8a41050d2be974",
+  "statement": {
+    "statement": "v2, implies v2 implies not v1 not v0 |- implies v0 v1",
+    "sorts": [
+      "wff",
+      "wff",
+      "wff"
+    ],
+    "disjoint": []
+  },
+  "proof": [
+    {
+      "address": [],
+      "source": "ax-mp",
+      "goal": "implies v0 v1"
+    },
+    {
+      "address": [
+        0
+      ],
+      "source": "ax-mp",
+      "goal": "implies not v1 not v0"
+    },
+    {
+      "address": [
+        0,
+        0
+      ],
+      "source": "premise.0",
+      "goal": "v2"
+    },
+    {
+      "address": [
+        0,
+        1
+      ],
+      "source": "premise.1",
+      "goal": "implies v2 implies not v1 not v0"
+    },
+    {
+      "address": [
+        1
+      ],
+      "source": "ax-3",
+      "goal": "implies implies not v1 not v0 implies v0 v1"
+    }
+  ],
+  "label": "record.0",
+  "fresh": false,
+  "cases": 4,
+  "remaining": 2,
+  "examples": [
+    {
+      "index": 1039,
+      "problem": {
+        "statement": "v31, implies v31 implies not iff v29 v30 not v0 |- implies v0 iff v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19 v20 v21 v22 v23 v24 v25 v26 v27 v28 v29 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19 v20 v21 v22 v23 v24 v25 v26 v27 v28 v30",
+        "sorts": [
+          "wff",
+          "QUANT",
+          "var",
+          "QUANT",
+          "var",
+          "QUANT",
+          "var",
+          "QUANT",
+          "var",
+          "QUANT",
+          "var",
+          "QUANT",
+          "var",
+          "QUANT",
+          "var",
+          "QUANT",
+          "var",
+          "QUANT",
+          "var",
+          "QUANT",
+          "var",
+          "QUANT",
+          "var",
+          "QUANT",
+          "var",
+          "QUANT",
+          "var",
+          "QUANT",
+          "var",
+          "wff",
+          "wff",
+          "wff"
+        ],
+        "disjoint": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            0,
+            16
+          ],
+          [
+            0,
+            18
+          ],
+          [
+            0,
+            20
+          ],
+          [
+            0,
+            22
+          ],
+          [
+            0,
+            24
+          ],
+          [
+            0,
+            26
+          ],
+          [
+            0,
+            28
+          ]
+        ]
+      },
+      "batch": 16,
+      "mode": "pool",
+      "certificate": "record.3",
+      "expanded": "record.4",
+      "base": [
+        [],
+        9,
+        103,
+        "limit"
+      ],
+      "added": [
+        [
+          127,
+          127,
+          76,
+          148,
+          -1,
+          -2
+        ],
+        9,
+        125,
+        "bridge"
+      ],
+      "alone": [
+        [
+          127,
+          127,
+          76,
+          148,
+          -1,
+          -2
+        ],
+        9,
+        109,
+        "bridge"
+      ],
+      "removed": [
+        [],
+        9,
+        155,
+        "limit"
+      ],
+      "overlap": true,
+      "cycle": false,
+      "prior": false,
+      "steps": [
+        {
+          "address": [],
+          "source": "record.1",
+          "goal": "implies v0 iff v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19 v20 v21 v22 v23 v24 v25 v26 v27 v28 v29 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19 v20 v21 v22 v23 v24 v25 v26 v27 v28 v30"
+        },
+        {
+          "address": [
+            0
+          ],
+          "source": "record.1",
+          "goal": "implies v0 iff v13 v14 v15 v16 v17 v18 v19 v20 v21 v22 v23 v24 v25 v26 v27 v28 v29 v13 v14 v15 v16 v17 v18 v19 v20 v21 v22 v23 v24 v25 v26 v27 v28 v30"
+        },
+        {
+          "address": [
+            0,
+            0
+          ],
+          "source": "record.2",
+          "goal": "implies v0 iff v25 v26 v27 v28 v29 v25 v26 v27 v28 v30"
+        },
+        {
+          "address": [
+            0,
+            0,
+            0
+          ],
+          "source": "record.0",
+          "goal": "implies v0 iff v29 v30",
+          "lemma": true,
+          "bindings": [
+            "v0",
+            "iff v29 v30",
+            "v31"
+          ]
+        },
+        {
+          "address": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source": "premise.0",
+          "goal": "v31"
+        },
+        {
+          "address": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "source": "premise.1",
+          "goal": "implies v31 implies not iff v29 v30 not v0"
+        }
+      ],
+      "primitive": [
+        "alpha_1",
+        "alpha_1",
+        "alpha_1",
+        "alpha_1",
+        "alpha_1",
+        "alpha_1",
+        "alpha_1",
+        "alpha_1",
+        "alpha_1",
+        "alpha_1",
+        "alpha_1",
+        "alpha_1",
+        "alpha_1",
+        "alpha_1",
+        "ax-mp",
+        "ax-mp",
+        -1,
+        -2,
+        "ax-3"
+      ],
+      "long": [
+        [],
+        72,
+        445,
+        "limit"
+      ]
+    },
+    {
+      "index": 5085,
+      "problem": {
+        "statement": "v2, implies v1 v0, implies v2 implies not v1 not v0 |- iff v0 v1",
+        "sorts": [
+          "wff",
+          "wff",
+          "wff"
+        ],
+        "disjoint": []
+      },
+      "batch": 79,
+      "mode": "walk",
+      "certificate": "record.5",
+      "expanded": "record.6",
+      "base": [
+        [],
+        9,
+        40,
+        "limit"
+      ],
+      "added": [
+        [
+          3,
+          -2,
+          3,
+          148,
+          -1,
+          -3,
+          6
+        ],
+        9,
+        42,
+        "bridge"
+      ],
+      "alone": [
+        [
+          3,
+          -2,
+          3,
+          148,
+          -1,
+          -3,
+          6
+        ],
+        9,
+        42,
+        "bridge"
+      ],
+      "removed": [
+        [],
+        9,
+        63,
+        "limit"
+      ],
+      "overlap": true,
+      "cycle": false,
+      "prior": false,
+      "steps": [
+        {
+          "address": [],
+          "source": "ax-mp",
+          "goal": "iff v0 v1"
+        },
+        {
+          "address": [
+            0
+          ],
+          "source": "premise.1",
+          "goal": "implies v1 v0"
+        },
+        {
+          "address": [
+            1
+          ],
+          "source": "ax-mp",
+          "goal": "implies implies v1 v0 iff v0 v1"
+        },
+        {
+          "address": [
+            1,
+            0
+          ],
+          "source": "record.0",
+          "goal": "implies v0 v1",
+          "lemma": true,
+          "bindings": [
+            "v0",
+            "v1",
+            "v2"
+          ]
+        },
+        {
+          "address": [
+            1,
+            0,
+            0
+          ],
+          "source": "premise.0",
+          "goal": "v2"
+        },
+        {
+          "address": [
+            1,
+            0,
+            1
+          ],
+          "source": "premise.2",
+          "goal": "implies v2 implies not v1 not v0"
+        },
+        {
+          "address": [
+            1,
+            1
+          ],
+          "source": "bi3",
+          "goal": "implies implies v0 v1 implies implies v1 v0 iff v0 v1"
+        }
+      ],
+      "primitive": [
+        "ax-mp",
+        -2,
+        "ax-mp",
+        "ax-mp",
+        "ax-mp",
+        -1,
+        -3,
+        "ax-3",
+        "bi3"
+      ],
+      "long": [
+        [],
+        72,
+        348,
+        "limit"
+      ]
+    }
+  ],
+  "verified": {
+    "file": "pair.mm",
+    "sha": "189056680afb8a39e8af55ed2b7539f687ee28a6263bed880704af79917e60eb",
+    "proofs": 7,
+    "axioms": 179,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "a72f210b28df803b5e2c6116c479ac9eb806800d87428b789ba5f1d9849ea3b0",
+    "independent": {
+      "axioms": 179,
+      "proofs": 7
+    },
+    "rejected_once": false
+  }
+}

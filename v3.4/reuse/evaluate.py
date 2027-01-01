@@ -181,6 +181,20 @@ def score(g, qs, witnesses, schedule, stored, cfg, old, extras, picks, indices, 
     return result, details
 
 
+def provenance(g, qs, hidden, generation):
+    if generation.get("unwitnessed"):
+        from .scrub import validate_parent
+
+        pairs = read(hidden / "parents.json.gz")
+        if len({row[0] for row in pairs}) != len(pairs):
+            raise ValueError("a parent was reused")
+        return [
+            validate_parent(g, q, row, generation["replay_cap"])
+            for q, row in zip(qs, pairs, strict=True)
+        ]
+    return read(hidden / "witnesses.json.gz")
+
+
 def job(args):
     a, n, plan = args
     tic, cpu = perf_counter(), process_time()
@@ -202,7 +216,7 @@ def job(args):
     ):
         raise ValueError("changed evaluation questions")
     schedule = layout(read(a.source / "hidden" / n / "sampling.json.gz"))
-    ws = read(a.source / "hidden" / n / "witnesses.json.gz")
+    ws = provenance(g, qs, a.source / "hidden" / n, read(a.source / "plan.json")["config"])
     records = read(a.observed / n / "table.json.gz")
     old, extras, picks, ids = load_shelves(a.lock, n, cfg["arms"])
     book = read(a.lock / "banks" / (n + ".json.gz"))["bank"]

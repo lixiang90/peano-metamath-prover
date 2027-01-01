@@ -1,0 +1,359 @@
+{
+  "system": "trim-hol",
+  "arm": "distinct",
+  "rule": 4285,
+  "condition": "strong",
+  "lock": "1b005266bf6423d5da6a95813b95b76dfa1c884ce5dd9f144f8a41050d2be974",
+  "statement": {
+    "statement": "( v1 , ( ( v2 , v0 ) , v3 ) ) : bool |- v0 : bool",
+    "sorts": [
+      "term",
+      "term",
+      "term",
+      "term"
+    ],
+    "disjoint": []
+  },
+  "proof": [
+    {
+      "address": [],
+      "source": "ax-wctr",
+      "goal": "v0 : bool"
+    },
+    {
+      "address": [
+        0
+      ],
+      "source": "ax-wctl",
+      "goal": "( v2 , v0 ) : bool"
+    },
+    {
+      "address": [
+        0,
+        0
+      ],
+      "source": "ax-wctr",
+      "goal": "( ( v2 , v0 ) , v3 ) : bool"
+    },
+    {
+      "address": [
+        0,
+        0,
+        0
+      ],
+      "source": "premise.0",
+      "goal": "( v1 , ( ( v2 , v0 ) , v3 ) ) : bool"
+    }
+  ],
+  "label": "record.0",
+  "fresh": false,
+  "cases": 15,
+  "remaining": 5,
+  "examples": [
+    {
+      "index": 514,
+      "problem": {
+        "statement": "( v1 , v2 ) : bool, ( v3 , ( ( v4 , ( v0 , v5 ) ) , v6 ) ) : bool |- ( v0 , v1 ) |= T.",
+        "sorts": [
+          "term",
+          "term",
+          "term",
+          "term",
+          "term",
+          "term",
+          "term"
+        ],
+        "disjoint": []
+      },
+      "batch": 8,
+      "mode": "pool",
+      "certificate": "record.1",
+      "expanded": "record.2",
+      "base": [
+        [],
+        9,
+        59,
+        "limit"
+      ],
+      "added": [
+        [
+          5,
+          10,
+          8,
+          588,
+          -2,
+          8,
+          -1
+        ],
+        9,
+        140,
+        "bridge"
+      ],
+      "alone": [
+        [
+          5,
+          10,
+          8,
+          588,
+          -2,
+          8,
+          -1
+        ],
+        9,
+        63,
+        "bridge"
+      ],
+      "removed": [
+        [],
+        9,
+        176,
+        "limit"
+      ],
+      "overlap": true,
+      "cycle": false,
+      "prior": false,
+      "steps": [
+        {
+          "address": [],
+          "source": "ax-trud",
+          "goal": "( v0 , v1 ) |= T."
+        },
+        {
+          "address": [
+            0
+          ],
+          "source": "ax-wct",
+          "goal": "( v0 , v1 ) : bool"
+        },
+        {
+          "address": [
+            0,
+            0
+          ],
+          "source": "ax-wctl",
+          "goal": "v0 : bool"
+        },
+        {
+          "address": [
+            0,
+            0,
+            0
+          ],
+          "source": "record.0",
+          "goal": "( v0 , v5 ) : bool",
+          "lemma": true,
+          "bindings": [
+            "( v0 , v5 )",
+            "v3",
+            "v4",
+            "v6"
+          ]
+        },
+        {
+          "address": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "source": "premise.1",
+          "goal": "( v3 , ( ( v4 , ( v0 , v5 ) ) , v6 ) ) : bool"
+        },
+        {
+          "address": [
+            0,
+            1
+          ],
+          "source": "ax-wctl",
+          "goal": "v1 : bool"
+        },
+        {
+          "address": [
+            0,
+            1,
+            0
+          ],
+          "source": "premise.0",
+          "goal": "( v1 , v2 ) : bool"
+        }
+      ],
+      "primitive": [
+        "ax-trud",
+        "ax-wct",
+        "ax-wctl",
+        "ax-wctr",
+        "ax-wctl",
+        "ax-wctr",
+        -2,
+        "ax-wctl",
+        -1
+      ],
+      "long": [
+        [],
+        72,
+        497,
+        "limit"
+      ]
+    },
+    {
+      "index": 7456,
+      "problem": {
+        "statement": "( v2 , ( ( v3 , ( \\ v4 : ( v5 -> bool ) . ( ! \\ v6 : v5 . [ ( v4 : ( v5 -> bool ) v6 : v5 ) ==> ( v4 : ( v5 -> bool ) ( @ v4 : ( v5 -> bool ) ) ) ] ) , v7 ) ) , v8 ) ) : bool, ! : ( bool -> bool ), typedef v1 ( v0 , v9 ) ! |- v0 : ( bool -> v1 )",
+        "sorts": [
+          "term",
+          "type",
+          "term",
+          "term",
+          "var",
+          "type",
+          "var",
+          "term",
+          "term",
+          "term"
+        ],
+        "disjoint": [
+          [
+            4,
+            6
+          ]
+        ]
+      },
+      "batch": 116,
+      "mode": "splice",
+      "certificate": "record.3",
+      "expanded": "record.4",
+      "base": [
+        [],
+        9,
+        58,
+        "limit"
+      ],
+      "added": [
+        [
+          15,
+          8,
+          588,
+          -1,
+          -2,
+          18,
+          -3
+        ],
+        9,
+        96,
+        "bridge"
+      ],
+      "alone": [
+        [
+          15,
+          8,
+          588,
+          -1,
+          -2,
+          18,
+          -3
+        ],
+        9,
+        62,
+        "bridge"
+      ],
+      "removed": [
+        [],
+        9,
+        176,
+        "limit"
+      ],
+      "overlap": true,
+      "cycle": false,
+      "prior": false,
+      "steps": [
+        {
+          "address": [],
+          "source": "ax-wabs",
+          "goal": "v0 : ( bool -> v1 )"
+        },
+        {
+          "address": [
+            0
+          ],
+          "source": "ax-wctl",
+          "goal": "\\ v4 : ( v5 -> bool ) . ( ! \\ v6 : v5 . [ ( v4 : ( v5 -> bool ) v6 : v5 ) ==> ( v4 : ( v5 -> bool ) ( @ v4 : ( v5 -> bool ) ) ) ] ) : bool"
+        },
+        {
+          "address": [
+            0,
+            0
+          ],
+          "source": "record.0",
+          "goal": "( \\ v4 : ( v5 -> bool ) . ( ! \\ v6 : v5 . [ ( v4 : ( v5 -> bool ) v6 : v5 ) ==> ( v4 : ( v5 -> bool ) ( @ v4 : ( v5 -> bool ) ) ) ] ) , v7 ) : bool",
+          "lemma": true,
+          "bindings": [
+            "( \\ v4 : ( v5 -> bool ) . ( ! \\ v6 : v5 . [ ( v4 : ( v5 -> bool ) v6 : v5 ) ==> ( v4 : ( v5 -> bool ) ( @ v4 : ( v5 -> bool ) ) ) ] ) , v7 )",
+            "v2",
+            "v3",
+            "v8"
+          ]
+        },
+        {
+          "address": [
+            0,
+            0,
+            0
+          ],
+          "source": "premise.0",
+          "goal": "( v2 , ( ( v3 , ( \\ v4 : ( v5 -> bool ) . ( ! \\ v6 : v5 . [ ( v4 : ( v5 -> bool ) v6 : v5 ) ==> ( v4 : ( v5 -> bool ) ( @ v4 : ( v5 -> bool ) ) ) ] ) , v7 ) ) , v8 ) ) : bool"
+        },
+        {
+          "address": [
+            1
+          ],
+          "source": "premise.1",
+          "goal": "! : ( bool -> bool )"
+        },
+        {
+          "address": [
+            2
+          ],
+          "source": "ax-ac",
+          "goal": "T. |= ( ! \\ v4 : ( v5 -> bool ) . ( ! \\ v6 : v5 . [ ( v4 : ( v5 -> bool ) v6 : v5 ) ==> ( v4 : ( v5 -> bool ) ( @ v4 : ( v5 -> bool ) ) ) ] ) )"
+        },
+        {
+          "address": [
+            3
+          ],
+          "source": "premise.2",
+          "goal": "typedef v1 ( v0 , v9 ) !"
+        }
+      ],
+      "primitive": [
+        "ax-wabs",
+        "ax-wctl",
+        "ax-wctr",
+        "ax-wctl",
+        "ax-wctr",
+        -1,
+        -2,
+        "ax-ac",
+        -3
+      ],
+      "long": [
+        [],
+        72,
+        562,
+        "limit"
+      ]
+    }
+  ],
+  "verified": {
+    "file": "pair.mm",
+    "sha": "6abe09b118f4c8bf121df8d6e6f6504a8f93cf201302aa8eca3190cd565ce3cf",
+    "proofs": 5,
+    "axioms": 43,
+    "verifier": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+    "log": "c38c5be2fcbd2a38f1735b80283244cc1e335d19674ab01f5db5e3e81e15b0ec",
+    "independent": {
+      "axioms": 43,
+      "proofs": 5
+    },
+    "rejected_once": false
+  }
+}
