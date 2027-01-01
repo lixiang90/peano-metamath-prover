@@ -1,0 +1,107 @@
+{
+  "name": "prospective",
+  "source": "transfer",
+  "split": 80,
+  "seed": 34704099,
+  "guide": "fork",
+  "access": "smaller",
+  "decisions": {
+    "agenda": 3.2,
+    "rank_cap": 12
+  },
+  "mode": "finish",
+  "common": true,
+  "sharing": true,
+  "cap": 10,
+  "per_turn": 20,
+  "budget": {
+    "expansions": 9,
+    "tests": 176,
+    "width": 9
+  },
+  "stress": {
+    "expansions": 72,
+    "tests": 1408,
+    "width": 9
+  },
+  "block": 32,
+  "quota": 64,
+  "discount": 0.98,
+  "programs": {
+    "forecast": "strict",
+    "count": "count",
+    "reuse": "repeat",
+    "clean": "clean",
+    "difficult": "hard",
+    "blind": "blind",
+    "mixed": "plus",
+    "short": "short",
+    "frequency": "supply"
+  },
+  "variants": {
+    "forecast": {
+      "shelf": "forecast"
+    },
+    "count": {
+      "shelf": "count"
+    },
+    "reuse": {
+      "shelf": "reuse"
+    },
+    "clean": {
+      "shelf": "clean"
+    },
+    "difficult": {
+      "shelf": "difficult"
+    },
+    "blind": {
+      "shelf": "blind"
+    },
+    "mixed": {
+      "shelf": "mixed"
+    },
+    "short": {
+      "shelf": "short"
+    },
+    "frequency": {
+      "shelf": "frequency"
+    },
+    "incumbent": {
+      "installed": true
+    },
+    "extended": {
+      "shelf": "reuse",
+      "installed": true
+    }
+  },
+  "comparisons": [
+    "reuse/count",
+    "reuse/short",
+    "reuse/frequency",
+    "reuse/blind",
+    "forecast/count",
+    "mixed/count",
+    "difficult/count",
+    "clean/count",
+    "extended/incumbent",
+    "reuse/prior",
+    "clean/prior",
+    "count/prior",
+    "incumbent/prior"
+  ],
+  "replication": [
+    "reuse/count",
+    "reuse/short",
+    "reuse/frequency",
+    "reuse/blind",
+    "forecast/count",
+    "mixed/count",
+    "clean/count",
+    "difficult/count"
+  ],
+  "hardness": [
+    "reuse/count",
+    "clean/count",
+    "difficult/count"
+  ]
+}

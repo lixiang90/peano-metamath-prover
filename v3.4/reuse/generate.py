@@ -27,6 +27,10 @@ from .common import (
 
 def grow(g, clauses, mode, seed, cfg):
     limits = Limits(cfg["max_open"], cfg["max_words"], cfg["max_calls"], cfg["merge"])
+    if mode == "graft":
+        from .graft import Graft
+
+        return Graft(g, clauses, seed, limits)
     if mode == "closed":
         return Closure(g, clauses, seed, limits)
     if mode == "splice":
@@ -77,7 +81,8 @@ def generate(job):
     events = Counter()
     qs, ws, metadata, keys, runs = [], [], [], [], []
     for batch in range(cfg["batches"]):
-        for mode in cfg["modes"]:
+        challenge = cfg.get("transfer") if batch >= cfg["batches"] // 2 else None
+        for mode in challenge or cfg["modes"]:
             stop(a.out)
             seed = seed_of("v34", cfg["stage"], n, cfg["seed"] + batch, mode)
             stream = grow(g, clauses, mode, seed, cfg)
@@ -172,6 +177,15 @@ def run(a):
     cfg = read(a.config)
     if not cfg["modes"] or len(cfg["modes"]) != len(set(cfg["modes"])):
         raise ValueError("bad modes")
+    if "transfer" in cfg:
+        other = cfg["transfer"]
+        if (
+            cfg["batches"] % 2
+            or not other
+            or len(set(other)) != len(other)
+            or set(other) & set(cfg["modes"])
+        ):
+            raise ValueError("transfer needs distinct mechanisms and two disjoint halves")
     if min(cfg["draws"], cfg["quota"], cfg["batches"], cfg["min_calls"] - 1) < 1:
         raise ValueError("bad sizes")
     excluded = []

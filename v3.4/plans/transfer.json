@@ -1,0 +1,22 @@
+{
+  "stage": "transfer",
+  "seed": 512097715,
+  "batches": 160,
+  "modes": [
+    "pool",
+    "walk",
+    "closed"
+  ],
+  "transfer": [
+    "raw",
+    "graft",
+    "splice"
+  ],
+  "draws": 3450,
+  "quota": 21,
+  "min_calls": 6,
+  "max_calls": 22,
+  "max_open": 4,
+  "max_words": 112,
+  "merge": 0.32
+}

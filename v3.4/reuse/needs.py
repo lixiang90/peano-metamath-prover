@@ -148,10 +148,10 @@ def worker(job):
         suggested = [j for j, row in observed.items() if row["open"] or row["final"]]
         if len(suggested) > cfg["try_rules"]:
             if cfg.get("prefer_complete"):
-                solved=[j for j in suggested if observed[j]["final"]]
-                live=[j for j in suggested if not observed[j]["final"]]
-                keep=min(len(solved),cfg["try_rules"])
-                suggested=rng.sample(solved,keep)+rng.sample(live,cfg["try_rules"]-keep)
+                solved = [j for j in suggested if observed[j]["final"]]
+                live = [j for j in suggested if not observed[j]["final"]]
+                keep = min(len(solved), cfg["try_rules"])
+                suggested = rng.sample(solved, keep) + rng.sample(live, cfg["try_rules"] - keep)
             else:
                 suggested = rng.sample(suggested, cfg["try_rules"])
         outcomes = []

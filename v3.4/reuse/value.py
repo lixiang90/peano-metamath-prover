@@ -108,18 +108,20 @@ def dataset(paths):
     return [np.concatenate(xs) for xs in zip(*groups)]
 
 
-def diagnostic(y, seen, raw, blind):
+def diagnostic(y, seen, raw, blind, names=LABELS):
     def summary(pred):
         order = np.argsort(-pred, kind="stable")
         groups = {}
         for frac in (0.005, 0.02, 0.10):
             k = max(1, round(len(order) * frac))
-            groups[str(frac)] = dict(
-                n=k,
-                strict=float(y[order[:k], 0].sum()),
-                repeated=int(y[order[:k], 3].sum()),
-                credit=float(y[order[:k], 1].sum()),
-            )
+            groups[str(frac)] = {
+                "n": k,
+                names[0]: float(y[order[:k], 0].sum()),
+                names[3]: int(y[order[:k], 3].sum()),
+                names[1]: float(y[order[:k], 1].sum()),
+            }
+            if names != LABELS:
+                groups[str(frac)][names[2]] = float(y[order[:k], 2].sum())
         return groups
 
     return dict(
@@ -146,7 +148,16 @@ def run(a):
     if any(read(f / "plan.json")["model"] != checksum(a.model / "model.json") for f in a.sources):
         raise ValueError("no mixing cores")
     configure(cfg["seed"], a.device)
-    full, masked, targets, fold, counts = dataset(a.sources)
+    names = LABELS
+    if cfg.get("target") == "live":
+        from .payout import inputs, LABELS as live_labels
+
+        if len(a.sources) != 1:
+            raise ValueError("one common live measurement expected")
+        full, masked, targets, fold, counts = inputs(a.sources[0])
+        names = live_labels
+    else:
+        full, masked, targets, fold, counts = dataset(a.sources)
     test = fold == cfg["heldout"]
     use = ~test
     x = np.stack([full[use], masked[use]])
@@ -195,14 +206,14 @@ def run(a):
     if not err < 1e-4:
         raise ValueError("inconsistent portable scores")
     diag = diagnostic(
-        targets[test], counts[test], predict(weights, full[test]), predict(weights, masked[test])
+        targets[test], counts[test], predict(weights, full[test]), predict(weights, masked[test]), names
     )
     save_npz(a.out / "head.npz", weights)
     info = dict(
         core=checksum(a.model / "model.json"),
         sources=[checksum(f / "complete.json") for f in a.sources],
         training_rows=len(y),
-        labels=LABELS,
+        labels=names,
         config=cfg,
         diagnostic=diag,
         loss=history,
