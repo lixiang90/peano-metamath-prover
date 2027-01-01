@@ -1,0 +1,128 @@
+{
+  "system": "nf",
+  "base": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+  "plan": "7467f32ff442f66080d0560328e2ea24",
+  "scores": {
+    "recovery_mix": {
+      "won": 4834,
+      "gained": 53,
+      "tests": 657407,
+      "withdrawal": 53
+    },
+    "recovery_count": {
+      "won": 4831,
+      "gained": 50,
+      "tests": 656390,
+      "withdrawal": 50
+    },
+    "recovery_learn": {
+      "won": 4844,
+      "gained": 63,
+      "tests": 656691,
+      "withdrawal": 63
+    },
+    "recovery_support": {
+      "won": 4853,
+      "gained": 72,
+      "tests": 659956,
+      "withdrawal": 70
+    },
+    "recovery_short": {
+      "won": 4824,
+      "gained": 43,
+      "tests": 658873,
+      "withdrawal": 35
+    },
+    "graph_mix": {
+      "won": 4818,
+      "gained": 37,
+      "tests": 653448,
+      "withdrawal": 37
+    },
+    "graph_count": {
+      "won": 4818,
+      "gained": 37,
+      "tests": 653204,
+      "withdrawal": 37
+    },
+    "graph_learn": {
+      "won": 4818,
+      "gained": 37,
+      "tests": 653546,
+      "withdrawal": 33
+    },
+    "graph_support": {
+      "won": 4855,
+      "gained": 74,
+      "tests": 657220,
+      "withdrawal": 59
+    },
+    "graph_short": {
+      "won": 4817,
+      "gained": 36,
+      "tests": 656488,
+      "withdrawal": 36
+    },
+    "inherit_mix": {
+      "won": 4892,
+      "gained": 111,
+      "tests": 659175,
+      "withdrawal": 79
+    },
+    "inherit_count": {
+      "won": 4835,
+      "gained": 54,
+      "tests": 658811,
+      "withdrawal": 53
+    },
+    "inherit_learn": {
+      "won": 4892,
+      "gained": 111,
+      "tests": 657992,
+      "withdrawal": 79
+    },
+    "inherit_support": {
+      "won": 4857,
+      "gained": 76,
+      "tests": 653448,
+      "withdrawal": 67
+    },
+    "inherit_short": {
+      "won": 4856,
+      "gained": 75,
+      "tests": 662319,
+      "withdrawal": 60
+    }
+  },
+  "counts": {
+    "questions": 10392,
+    "base": 4781,
+    "checked": 5501
+  },
+  "stats": {
+    "first": 315,
+    "first_tests": 73137,
+    "queries": 10392,
+    "solved": 4781,
+    "expanded": 71321,
+    "tested": 649287,
+    "holes": 21922,
+    "lookups": 27407,
+    "indexed": 63796,
+    "considered": 63421,
+    "extra_tests": 137743,
+    "hits": 1035
+  },
+  "scoring": {
+    "opportunities": 44655,
+    "calls": 44655,
+    "decisions": 44655,
+    "scored": 206367
+  },
+  "seconds": 69.91368990000046,
+  "cpu": 64.015625,
+  "all_arms_cpu": 59.921875,
+  "entries": 602,
+  "old": 127,
+  "table.json.gz": "699413c7b123e8aab5363db0254e64f3a1c94f31bad473b288719358132a07f8"
+}

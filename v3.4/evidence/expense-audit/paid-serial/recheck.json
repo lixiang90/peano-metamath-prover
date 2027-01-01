@@ -1,0 +1,176 @@
+[
+  {
+    "run": "expense-check",
+    "name": "nf/corpus5632.rejected.json",
+    "sha": "1a48edc0f3ef241f017ec08b87087c617a58d84cfcff404fb868ed602e37e474",
+    "counts": {
+      "axioms": 363,
+      "proofs": 512
+    },
+    "initial_log": "f80bad6595ed81dac3cea96a0569acf8f7a57eb593f2b870f9952cdab630cf62",
+    "programs": [
+      {
+        "exe": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "b3c4d7852a9e53b67f18d6e66ca3e6f4aa792e2edffdf9c53cf655edb9b5f7bf",
+            "seconds": 0.23320029999740655
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "8a33a6289a268167bcf21edc697d6d677c2aa2f2a7b02a1a579e2832ed212055",
+            "seconds": 0.2362384000007296
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "8a33a6289a268167bcf21edc697d6d677c2aa2f2a7b02a1a579e2832ed212055",
+            "seconds": 0.23637269999744603
+          }
+        ]
+      },
+      {
+        "exe": "4b03cd09181bcd651465fa282c412083a015a7d175104926982ffceaf808e5a4",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "d2dfaa656d0e677966fdf4d014782add69c751d7ec00f7a7e61f644e090bd4d0",
+            "seconds": 0.39821890000166604
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "c528a7ff8edac1a2391d43dddc98e116306d8cad37d56f9ef3aaaf1d11e80cbe",
+            "seconds": 0.3750228999997489
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "c528a7ff8edac1a2391d43dddc98e116306d8cad37d56f9ef3aaaf1d11e80cbe",
+            "seconds": 0.36067670000193175
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "run": "expense-check",
+    "name": "set/corpus8704.rejected.json",
+    "sha": "104e67e8e7aa7dc8d1d16db6400f59a8d7ac64bf83c38419c18eda8fe747e52b",
+    "counts": {
+      "axioms": 3062,
+      "proofs": 512
+    },
+    "initial_log": "a45fd10e946717bdb2388a3327360e19e5a229d7f66e48ebdedfce1b47120375",
+    "programs": [
+      {
+        "exe": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "9d2a0cb04f463fbb658913c2dbbf52e425049f5789137809b490c8419edb48cc",
+            "seconds": 0.24897840000630822
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "9be9dae2f8f3d0f49c43b2c76f4675eaa083e14cd4efbf264ad5e449daafba27",
+            "seconds": 0.23986660000082338
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "9d2a0cb04f463fbb658913c2dbbf52e425049f5789137809b490c8419edb48cc",
+            "seconds": 0.25490159999753814
+          }
+        ]
+      },
+      {
+        "exe": "4b03cd09181bcd651465fa282c412083a015a7d175104926982ffceaf808e5a4",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "5d4975616b9d00709910487f35a50167229f2e5d97c08f9f8479c63652812c2a",
+            "seconds": 0.48515190000034636
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "20236933ec34f33915c5aa382ed0303b21346921be2382ef6e31ec512e1ca734",
+            "seconds": 0.4389752999995835
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "879d6672630c672e894f4d09158faa15dc67e02ddcb006207299b804d3bb467f",
+            "seconds": 0.41272079999907874
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "run": "expense-check",
+    "name": "trim-pa/corpus7168.rejected.json",
+    "sha": "38173e5de63e21d65ada7e9415987a38da0d664d6a9af0d7fd992b09ea6e120f",
+    "counts": {
+      "axioms": 179,
+      "proofs": 512
+    },
+    "initial_log": "33132422bc5d9634294a96aa0f9efbdb67ef3a858ad93a7b9006125646fc1b16",
+    "programs": [
+      {
+        "exe": "e4d688cfdc5c168a45a8d17eca639d57e9135e65d1104e40c423b5ceddf75e18",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "cf1ce686803ef9a6aa6c4d65ee427efb15883680ef94c74c35d590f8b6d0e2d8",
+            "seconds": 0.2585051000060048
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "cf1ce686803ef9a6aa6c4d65ee427efb15883680ef94c74c35d590f8b6d0e2d8",
+            "seconds": 0.2586012999963714
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "cf1ce686803ef9a6aa6c4d65ee427efb15883680ef94c74c35d590f8b6d0e2d8",
+            "seconds": 0.25391059999674326
+          }
+        ]
+      },
+      {
+        "exe": "4b03cd09181bcd651465fa282c412083a015a7d175104926982ffceaf808e5a4",
+        "trials": [
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "3d14a77f20ec10c31c452104fdc3afac4dc36a613a60e99203eafeb5b5dc21b5",
+            "seconds": 0.44777130000147736
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "fcca37c68972a2d0596ef8846960899a446387aa05d4d738d26548feb35eb9d2",
+            "seconds": 0.4484002999961376
+          },
+          {
+            "ok": true,
+            "exit": 0,
+            "log": "fcca37c68972a2d0596ef8846960899a446387aa05d4d738d26548feb35eb9d2",
+            "seconds": 0.4398956000004546
+          }
+        ]
+      }
+    ]
+  }
+]

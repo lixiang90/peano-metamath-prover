@@ -1,0 +1,76 @@
+{
+  "experiment": {
+    "name": "equal-discovery",
+    "source": "expense",
+    "quota": 64,
+    "split": 64,
+    "prior": true,
+    "committed": 64,
+    "arms": [
+      "recovery_mix",
+      "recovery_count",
+      "recovery_learn",
+      "recovery_support",
+      "recovery_short",
+      "graph_mix",
+      "graph_count",
+      "graph_learn",
+      "graph_support",
+      "graph_short",
+      "inherit_mix",
+      "inherit_count",
+      "inherit_learn",
+      "inherit_support",
+      "inherit_short"
+    ],
+    "comparisons": [
+      "recovery_mix/graph_mix",
+      "recovery_mix/inherit_mix",
+      "inherit_mix/graph_mix",
+      "recovery_count/graph_count",
+      "recovery_learn/graph_learn",
+      "recovery_mix/base",
+      "recovery_mix/recovery_count",
+      "recovery_mix/recovery_learn",
+      "recovery_mix/recovery_support",
+      "recovery_mix/recovery_short",
+      "graph_mix/base",
+      "graph_mix/graph_count",
+      "graph_mix/graph_learn",
+      "graph_mix/graph_support",
+      "graph_mix/graph_short",
+      "inherit_mix/base",
+      "inherit_mix/inherit_count",
+      "inherit_mix/inherit_learn",
+      "inherit_mix/inherit_support",
+      "inherit_mix/inherit_short"
+    ],
+    "budget": {
+      "expansions": 9,
+      "tests": 176,
+      "width": 9
+    },
+    "decisions": {
+      "agenda": 3.2,
+      "rank_cap": 12
+    },
+    "guide": "fork",
+    "access": "smaller",
+    "cap": 10,
+    "seed": 4395121
+  },
+  "run": "0af1c99e89f1c2989a4975e1ebc2df6a3899bab0ba97b64b35c11e5074c4a00f",
+  "source": "25607a8e4d682b293e17de85276907702fcff5987705a6347408a17d045cbcea",
+  "training": "a477deea4792784bdde0d00e691ec7453f019ef0954f5b04c148bb4cbad8dee2",
+  "origins": {
+    "pa": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+    "trim-pa": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+    "hol": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+    "trim-hol": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+    "ql": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+    "nf": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+    "set": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+    "iset": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b"
+  },
+  "lock": "7ee0c2df5ebe9ad2603387bd633605f1209c5f4406964e232352cd5e137aaed9"
+}

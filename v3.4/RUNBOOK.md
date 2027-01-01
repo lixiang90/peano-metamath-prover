@@ -205,3 +205,44 @@ python $r harden "$w/live-hard" "$w/joins/public" "$w/live" "$w/live-score" outp
 python $r check_rules "$w/live-hard-check" "$w/live-hard" --kind pressure --official
 python $r latency "$w/live-latency" "$w/joins/public" "$w/live-score" --live --lock "$e/successor" --seed 9826559
 ```
+
+## 第五次盲测
+
+若只需要重算已发布的结果，运行以下命令。会分通道复算候选表示、学习筛选和探针选择，逐条检查测量和归因。
+
+```powershell
+$m = "$e/metered"
+python $r release verify "$e/expense" --lock $m
+python $r bundle "$e/expense-audit"
+python $r bundle "$e/cost-checks"
+```
+
+从上述生成流程继续时，每个发现通道按本机 CPU 计时。在另一台机器上生成相同候选请给 `meter` 附加 `--replay "$m/prefixes"`。重放按已计时的随机块数校验目录内摘要和输出，记录新的运行耗时。重放期间不重新宣称同一 CPU 时间。对新实验做 `assemble` 时只接受重新计时、不带重放参数的发现记录。
+
+```powershell
+python $r meter "$w/funding" "$p/meter.json" "$w/produce" --workers 8 --exclude "$w/heldout" "$w/parent" "$w/forward" "$w/joins" --catalog "$w/mutants"
+$names = @('graph','inherit','recovery')
+$already += "$w/joins"
+$banks = @("$w/funding/graph","$w/funding/inherit","$w/funding/recovery") + $banks
+python $r generate "$w/cost_probe" "$p/cost_probe.json" --exclude @already --catalog @banks --tags $tags
+python $r certify "$w/cost_probe-check" "$w/cost_probe" --official --chunk 512
+foreach ($n in $names) {
+    python $r check_rules "$w/meter-check/$n" "$w/funding/$n" --official --chunk 512
+    python $r scan "$w/meter-scan/$n" "$p/cost_scan.json" "$w/cost_probe" "$w/funding/$n" "$w/core"
+    python $r cert_panel "$w/scancheck5/$n" "$w/meter-scan/$n" "$w/cost_probe" --catalog "$w/funding/$n" --official --chunk 512
+    python $r profiles "$w/meter-signals/$n" "$w/meter-scan/$n" "$w/funding/$n" "$w/core" "$w/cost_probe"
+    python $r choose "$w/meter-picks/$n" "$p/cost_rank.json" "$w/funding/$n" "$w/meter-signals/$n" "$w/core" "$w/renew"
+}
+python $r assemble "$w/my-metered" $w "$p/cost_panel.json" "$p/expense.json"
+$already += "$w/cost_probe"
+python $r generate "$w/expense" "$p/expense.json" --exclude @already --catalog @banks --tags $tags
+python $r certify "$w/expense-check" "$w/expense" --official --chunk 512
+python $r panel "$w/paid" "$w/expense" --lock $m
+python $r evaluate "$w/paidScore" "$w/paid" "$w/expense" "$w/produce" --lock $m
+python $r physical "$w/paidRepeat" "$w/expense/public" "$w/paid" --lock $m
+python $r cert_panel "$w/paid-check" "$w/paid" "$w/expense" --lock $m --official --chunk 512
+python $r stress "$w/paid-stress" "$w/expense/public" "$w/paidScore" outputs/v33-dec30/known --arms graph_mix recovery_mix inherit_mix graph_learn recovery_learn inherit_learn --lock $m
+python $r check_rules "$w/paid-stress-check" "$w/paid-stress" --kind pressure --official
+```
+
+在复现已发布结果时仍将 `$m` 指向已发布清单。若自行构建新库和新模型，`assemble` 的 `--ancestor` 和 `--teacher` 应对应自己的两代发现库，并改用新冻结目录。各轮的散列绑定实验输入和训练资料，重新计时不会得到与本机完全相同的收据。

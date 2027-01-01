@@ -1,0 +1,19 @@
+{
+  "stage": "encounters",
+  "seed": 118298403,
+  "batches": 112,
+  "modes": [
+    "pool",
+    "branch",
+    "walk",
+    "closed",
+    "splice"
+  ],
+  "draws": 2300,
+  "quota": 14,
+  "min_calls": 6,
+  "max_calls": 22,
+  "max_open": 4,
+  "max_words": 110,
+  "merge": 0.31
+}

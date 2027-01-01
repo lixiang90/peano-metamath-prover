@@ -1,0 +1,112 @@
+{
+  "origins": {
+    "pa": "6ebee219c9bbfebf1698104768a0a8d995c9f7bb8f93c5914aa7c3b3b2547821",
+    "trim-pa": "b67381d173ecd7af2d6e052859fa1ba86735b0d9fed000d86c2f93bb81760ba7",
+    "hol": "d52bdedcfba975f6653bc13c1f8a03178dc50b97a242d60974b6f84828362b13",
+    "trim-hol": "05322d410433e76acc30ce6b6deedaa43feef7b12201c097701bb967b561f6d0",
+    "ql": "2c805d41ea531310bc066f64581a895ced4fed84664f09df9cee81229fafbd5d",
+    "nf": "a2cb16dac82c9dff922fc504d0013ec4d0278010339f10f2a04e07e3f1e259ab",
+    "set": "9f4bb4b43c640993382ad51e0a8251052242d3635c6450049e1c1eba74daa561",
+    "iset": "124905ec07858799f27a6cd1e7e8ab11cfb9d7cb065d12dac1e7bed6333cf13b"
+  },
+  "lock": "7ee0c2df5ebe9ad2603387bd633605f1209c5f4406964e232352cd5e137aaed9",
+  "experiment": {
+    "name": "equal-discovery",
+    "source": "expense",
+    "quota": 64,
+    "split": 64,
+    "prior": true,
+    "committed": 64,
+    "arms": [
+      "recovery_mix",
+      "recovery_count",
+      "recovery_learn",
+      "recovery_support",
+      "recovery_short",
+      "graph_mix",
+      "graph_count",
+      "graph_learn",
+      "graph_support",
+      "graph_short",
+      "inherit_mix",
+      "inherit_count",
+      "inherit_learn",
+      "inherit_support",
+      "inherit_short"
+    ],
+    "comparisons": [
+      "recovery_mix/graph_mix",
+      "recovery_mix/inherit_mix",
+      "inherit_mix/graph_mix",
+      "recovery_count/graph_count",
+      "recovery_learn/graph_learn",
+      "recovery_mix/base",
+      "recovery_mix/recovery_count",
+      "recovery_mix/recovery_learn",
+      "recovery_mix/recovery_support",
+      "recovery_mix/recovery_short",
+      "graph_mix/base",
+      "graph_mix/graph_count",
+      "graph_mix/graph_learn",
+      "graph_mix/graph_support",
+      "graph_mix/graph_short",
+      "inherit_mix/base",
+      "inherit_mix/inherit_count",
+      "inherit_mix/inherit_learn",
+      "inherit_mix/inherit_support",
+      "inherit_mix/inherit_short"
+    ],
+    "budget": {
+      "expansions": 9,
+      "tests": 176,
+      "width": 9
+    },
+    "decisions": {
+      "agenda": 3.2,
+      "rank_cap": 12
+    },
+    "guide": "fork",
+    "access": "smaller",
+    "cap": 10,
+    "seed": 4395121
+  },
+  "arms": [
+    "graph_mix",
+    "recovery_mix",
+    "inherit_mix",
+    "graph_learn",
+    "recovery_learn",
+    "inherit_learn"
+  ],
+  "questions": {
+    "pa": "45feab8c3fdc3072ba7195e0e96f67c50d1fe2f0cc17014a35b8a46c1be0ac60",
+    "trim-pa": "4159de1eaeb08c4e450b6786a7c773b1514406abe9b97b8f663ba5e2693ce920",
+    "hol": "3ff7555b76bd69d38aa3733f8f8b0aee84579bb544f9141ffdd5da9b10464403",
+    "trim-hol": "913b3e4dad047a43a850e983626f404c5d3870c6644755a669f5b29f6dddcaf0",
+    "ql": "16d2df213271b2e870ed5dc6b13550292972c2b8e2b3761fb7243443bf8b5bae",
+    "nf": "0fbf9fc91fb9a8601485d97eff132abb42804163b11ce5bb2d2d834929ff6bad",
+    "set": "c68a9c808943d43f0024cb541fa823027a6b739b91d0c6e04367314000d8bed2",
+    "iset": "e29b0c33d3fcf28676f4957cc0bba071a6a49e70206c92a492f70ff813a08869"
+  },
+  "archive": {
+    "pa": "8f60f92bdbafcf1173121f0bf7d2a9397d470fdc2fb5061d9788a43693d8d2be",
+    "trim-pa": "79cd741b348000b81adb0776ddb83d2caaa6657d3ae989aba7be0f932b304707",
+    "hol": "6bd876c6136d738f6423495ef1f3bb2f0998b195cfd424ab819ac5dd2e7f1a8f",
+    "trim-hol": "27a6f041680cc5ca906493133f646c37cffcce10b737d11d73d6af8847784712",
+    "ql": "9c0ffa77d0b72c1e92ba18373f879a8d41f4522d9b1cc156eb691240ae58d803",
+    "nf": "5970d806fb9948696f866b4c169605bdba910dce6c3b3f9815c471b4251d477a",
+    "set": "08920054dcaab22c6dfef8c37045aab0e2712a1b9fe5d8e9917874e4127e258a",
+    "iset": "a2f8f1feb4d30005e43be7b5de63f3d5afe9da161f9dd0d4fdd6acba81a42f5c"
+  },
+  "states": 72,
+  "assessed": {
+    "pa": "73fa724b781d0cf0525f16a0432e18e55e3147b17a1997973a112683e4b38dd8",
+    "trim-pa": "cec7062801978fe1f40f21b84029be37dc05c9438ac6d87c02045b7f91627a66",
+    "hol": "8da9f4407237a1372034e0c76d74e7103ec1da4c66a2c55cb1d9864838a032f8",
+    "trim-hol": "dbaff65c4dc233c454db682172826e4e9c799b99e06741f398a96595c1c7b97b",
+    "ql": "78a8804420a863a262ed661f0427d2078e8fcec935204b93e517048860929480",
+    "nf": "586a5483534574f53f88f9032bebcddf4ce3f68331fd6145420636f944e941e0",
+    "set": "6e70e80331621c2f90abaaec077261397980c798537eccfb208ca7cb563d1523",
+    "iset": "946369999c92b48b96a7a72d2aadfdd2c54427ad365327fb09f3c8f96e922bf6"
+  }
+}
